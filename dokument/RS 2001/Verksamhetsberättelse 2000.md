@@ -48,7 +48,7 @@ Ref: [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdoms
 
 Ansvarig: [Mikael Nilsson](../../personer/Mikael%20Nilsson.md)
 
-NORNA är ett veckolångt sommarläger för gymnasieungdomar som har arrangerats varje år sedan 1983. Syftet med NORNA är att skapa möjligheter för intresserade ungdomar från hela Norden att träffa varandra, samt ge dem ett roligt och annorlunda komplement till skolundervisningen. NORNA 2000 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [[Helgö]] i Mälaren strax utanför Stockholm, mellan den 24 och den 29 juli.
+NORNA är ett veckolångt sommarläger för gymnasieungdomar som har arrangerats varje år sedan 1983. Syftet med NORNA är att skapa möjligheter för intresserade ungdomar från hela Norden att träffa varandra, samt ge dem ett roligt och annorlunda komplement till skolundervisningen. NORNA 2000 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [Helgö](../../platser/orter/Helgö.md) i Mälaren strax utanför Stockholm, mellan den 24 och den 29 juli.
 
 Årets NORNA samlade 40 deltagare, varav två danska och sju norska. Andelen skolstipendiater var 80% medan övriga deltagare kom från Unga Forskare-föreningar i Sverige, Norge och Danmark. <!-- OCR: "8090", tolkat som 80%. -->
 
@@ -90,7 +90,7 @@ På Riksstämman, det högsta beslutande organet för förbundet, väljer medlem
 
 Ref: [Scientium](../../verksamheter/Scientium.md)
 
-Ansvarig: [[Karin Stenback]]
+Ansvarig: [Karin Stenback](../../personer/Karin%20Stenback.md)
 
 Scientium är förbundets medlemstidning och innehåller information om vad som sker i förbundet samt naturvetenskapliga och tekniska artiklar. Scientium har under år 2000 kommit ut med fyra nummer. Nummer ett kom ut under våren och de tre sista under hösten och vintern. Nummer tre av tidningen var "NT-guiden" som gavs ut av NT-guide gruppen i samarbete med Scientiumredaktionen. Detta nummer kom ut under oktober månad.
 
@@ -197,7 +197,7 @@ Det är i huvudsak verksamhetsgrupper som driver verksamheten på förbundsnivå
 
 Under 2000 har följande verksamhetsgrupper varit aktiva:
 
-- [Scientium](../../verksamheter/Scientium.md): [[Karin Stenback]]
+- [Scientium](../../verksamheter/Scientium.md): [Karin Stenback](../../personer/Karin%20Stenback.md)
 - [Specialarbetsnätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md): [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
 - Utbildningsansvarig: [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 - Internationell sekreterare: [Kristina Svensson](../../personer/Kristina%20Svensson.md)
@@ -319,7 +319,7 @@ Stockholm den 9 maj 2001
 - [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md)
 - [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md)
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
-- [[Lunds tekniska högskola|Lunds Tekniska Högskola]]
+- [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
 - [[Ny Teknik]]
 - [[Saab]]
 - [Scania](../../organisationer/Scania.md)

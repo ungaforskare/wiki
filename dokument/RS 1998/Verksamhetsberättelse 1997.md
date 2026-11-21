@@ -26,7 +26,7 @@ Fyra nummer har utkommit, varav nummer tre och fyra utgjorde ett dubbelnummer un
 
 Infogruppen representerar förbundet på utställningar och mässor. De tar även fram profilmateriel och informationsmaterial. Gruppens syfte är att sprida kunskap om förbundet och dess verksamhet.
 
-Under 1997 besöktes [[Tekniska Mässan]] där gruppen representerade förbundet med en monter. Mässan är en fackmässa för teknik och naturvetenskap och ger förbundet en bra möjlighet att visa sin verksamhet. Intresset för montern var stort både från mässans yngre som äldre besökare. Till mässan införskaffades en ny monter.
+Under 1997 besöktes [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) där gruppen representerade förbundet med en monter. Mässan är en fackmässa för teknik och naturvetenskap och ger förbundet en bra möjlighet att visa sin verksamhet. Intresset för montern var stort både från mässans yngre som äldre besökare. Till mässan införskaffades en ny monter.
 
 ### Almanackan
 
@@ -114,7 +114,7 @@ Riksstämman är förbundets ytterst beslutande organ. Där väljer medlemmar de
 
 Ref: [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md)
 
-NORNA 1997 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [[Helgö]] i Mälaren mellan 28 juli och den 2 augusti. Under veckan följde 41 deltagare en av ämneskurserna Närradio, Marinbiologi, Energi/Miljö eller Kvantfysik. Närradiokursen producerade ett eget radioprogram, marinbiologigruppen avslutade veckan med att presentera rapporten "Östersjön – ett övergött hav?" och energi/miljögruppen skrev om framtidsvisioner i sin rapport "Framtiden om 30 år". Marinbiologerna gjorde en exkursion med båt och tog prover, radiogruppen fick se sig om hos Radio Stockholm, fysikgruppen tog en närmare titt på Manne Siegbahninstitutet. Energi/miljögruppen fick möjlighet att lära sig mer om energi och värmedistribution i Stockholm genom besök på ett kraftverk. Dessutom besöktes [Tom Tits](../../organisationer/Tom%20Tits%20Experiment.md) med allehanda experiment och lärdomar. Icke kursanknutna föredrag hölls också med ämnen som "Gummidiamanter och universum – en kaffekopp?"
+NORNA 1997 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [Helgö](../../platser/orter/Helgö.md) i Mälaren mellan 28 juli och den 2 augusti. Under veckan följde 41 deltagare en av ämneskurserna Närradio, Marinbiologi, Energi/Miljö eller Kvantfysik. Närradiokursen producerade ett eget radioprogram, marinbiologigruppen avslutade veckan med att presentera rapporten "Östersjön – ett övergött hav?" och energi/miljögruppen skrev om framtidsvisioner i sin rapport "Framtiden om 30 år". Marinbiologerna gjorde en exkursion med båt och tog prover, radiogruppen fick se sig om hos Radio Stockholm, fysikgruppen tog en närmare titt på Manne Siegbahninstitutet. Energi/miljögruppen fick möjlighet att lära sig mer om energi och värmedistribution i Stockholm genom besök på ett kraftverk. Dessutom besöktes [Tom Tits](../../organisationer/Tom%20Tits%20Experiment.md) med allehanda experiment och lärdomar. Icke kursanknutna föredrag hölls också med ämnen som "Gummidiamanter och universum – en kaffekopp?"
 
 ### Stockholm International Youth Science Seminar, SIYSS
 
@@ -178,7 +178,7 @@ Förbundet Unga Forskare är ett ideellt ungdomsförbund som är religiöst och 
 
 Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. Varje grupp har en chef som ansvarar för gruppens verksamhet inför förbundsstyrelsen. Grupperna styr till stor del över sin egen verksamhet och presenterar årligen en arbetsplan och budget för förbundsstyrelsen. Till sin hjälp har verksamhetsgrupperna kansliet som kan bistå med administration och fungera som en länk för gruppens interna och externa kontakter. Alla förbundets verksamhetsgrupper bidrar med en del av sina intäkter till kansliet för dessa tjänster. Under det gångna året har ansvaret för flera olika projekt och verksamheter övergått från en grupp till en ansvarig person. Den ansvarige möter samma krav på arbetsuppgifter som gruppchefen tidigare gjort, men kan själv välja arbetsform för sitt ansvarsområde. Under 1997 har följande verksamhetsgrupper varit aktiva:
 
-* [Scientium](../../verksamheter/Scientium.md), [[Hans Lindqvist]]
+* [Scientium](../../verksamheter/Scientium.md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 * Infogruppen, [[Markus Ahlstrand]]
 * Almanackan, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md)
 * [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [[Åsa Thulin]]
@@ -188,7 +188,7 @@ Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. V
 * NT-projektet, [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
 * [Skolturnén](../../verksamheter/Skolturnén.md), [Anna Karlsson](../../personer/Anna%20Karlsson.md)
 * [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), [Magnus Viström](../../personer/Magnus%20Viström.md)
-* [Riksstämman](../../verksamheter/RS%20(Riksstämman).md), [[Hans Lindqvist]]
+* [Riksstämman](../../verksamheter/RS%20(Riksstämman).md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 * [Nordiska Naturvetenskapliga Ungdomsveckan](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md), [Kristofer Hallén](../../personer/Kristofer%20Hallén.md)
 * [Stockholm International Youth Science Seminar](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md), [Björn Holm](../../personer/Björn%20Holm.md)
 

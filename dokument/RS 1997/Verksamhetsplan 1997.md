@@ -20,7 +20,7 @@ Ref: [Scientium](../../verksamheter/Scientium.md)
 
 En målsättning för det kommande året är att utöka upplagan för att nå fler av förbundets medlemmar. Scientiumgruppen hoppas även med en större upplaga kunna locka fler annonsörer till tidningen. De skall även söka nya former för tidningens distribution. Fler medlemmar kommer att behövas till redaktionen under det kommande året.
 
-Kontaktperson: [[Hans Lindqvist]]
+Kontaktperson: [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 
 >[!NOTE]
 >
@@ -30,7 +30,7 @@ Kontaktperson: [[Hans Lindqvist]]
 
 ### Infogruppen
 
-Den utrustning som i dag finns för att representera förbundet börjar bli sliten. En ny monter med tillhörande utrustning skall därför skaffas till förbundet. Nya broschyrer och affischer skall sättas samman och tryckas. I mitten av oktober kommer infogruppen att representera förbundet på [[Tekniska Mässan]] i Stockholm.
+Den utrustning som i dag finns för att representera förbundet börjar bli sliten. En ny monter med tillhörande utrustning skall därför skaffas till förbundet. Nya broschyrer och affischer skall sättas samman och tryckas. I mitten av oktober kommer infogruppen att representera förbundet på [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) i Stockholm.
 
 Kontaktperson: [[Markus Ahlstrand]]
 

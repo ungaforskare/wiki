@@ -26,7 +26,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 - [[CPU 2.0]] (CPU 2.0)
 - [[Scyssta Klubben Unga Forskare]] (SKUF)
 - [[Masslösa Bosonerna|Masslösa bosonerna]] (MaBo) <!-- OCR: distrikt "UFY"; föreningen ligger i Göteborg (UFV) enligt RS 2002. -->
-- [[Udda Forskare]] (krfsm)
+- [Udda Forskare](../../föreningar/Udda%20Forskare.md) (krfsm)
 
 <!-- Lillån Unga Forskare Förening står under UFV i källan men i Örebro (UFB) i förteckningen i RS 2002. -->
 
@@ -40,7 +40,7 @@ Ref: [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 
 Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 
-- [[Spånga Unga Forskare]] (SPUF)
+- [Spånga Unga Forskare](../../föreningar/Spånga%20Unga%20Forskare.md) (SPUF)
 - [[Danderyds Unga Forskare]] (DUF)
 
 ### UFSk

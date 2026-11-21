@@ -2,7 +2,7 @@
 start: 2000-04-30
 end: 2000-04-30
 mötesordförande:
-  - "[[Karin Stenback]]"
+  - "[Karin Stenback](../../personer/Karin%20Stenback.md)"
 mötessekreterare:
   - "[[Hanna Åslund]]"
 platser:
@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> [[Karin Stenback]], [Scientium](../../verksamheter/Scientium.md), väljs till mötesordförande och [[Hanna Åslund]], [Matematikföreningen Alef Noll](../../föreningar/Alef%20Noll.md), väljs till mötessekreterare.
+> [Karin Stenback](../../personer/Karin%20Stenback.md), [Scientium](../../verksamheter/Scientium.md), väljs till mötesordförande och [[Hanna Åslund]], [Matematikföreningen Alef Noll](../../föreningar/Alef%20Noll.md), väljs till mötessekreterare.
 
 ## §3 Val av två justerare, tillika rösträknare
 
