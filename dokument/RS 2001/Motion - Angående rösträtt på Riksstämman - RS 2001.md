@@ -9,7 +9,7 @@ namn: Angående rösträtt på riksstämman
 
 Motion till Förbundet Unga Forskares riksstämma 2001, 24-27 maj
 
-Motionär: [Ulrik Franke](../../personer/Ulrik%20Franke.md), [[Gotlands Unga Forskare]]
+Motionär: [Ulrik Franke](../../personer/Ulrik%20Franke.md), [Gotlands Unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md)
 
 Enligt nuvarande förbundsstadgar, § 24, äger endast ombuden (utsedda av föreningar och distrikt) att rösta vid riksstämman, Det kan tyckas decentraliserat och gräsrotsaktigt, men ignorerar samtidigt åtminstone en grupp människor som i sin dagliga gärning arbetar och sliter för förbundets väl - förbundsstyrelsen.
 

@@ -84,7 +84,7 @@ Ansvarig: [Jens Ekengren](../../personer/Jens%20Ekengren.md)
 
 På Riksstämman, det högsta beslutande organet för förbundet, väljer medlemmarna den styrelse som under året ska förvalta och leda förbundet. Riksstämman är ett bra tillfälle att påverka förbundets verksamhet och att träffa andra unga forskare från hela Sverige.
 
-År 2000 anordnade [Östergötland-Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) Riksstämman i [[Norrköping]]. Stämman samlade ett 50-tal deltagare från hela Sverige. I de plenumförberedande diskussionerna lades mycket tid på att diskutera förbundets framtida inriktning och vem förbundet är till för. Förutom själva årsmötet och diskussionerna hölls ett studiebesök på Campus Norrköping där lärare från [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md) höll föreläsningar.
+År 2000 anordnade [Östergötland-Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) Riksstämman i [Norrköping](../../platser/orter/Norrköping.md). Stämman samlade ett 50-tal deltagare från hela Sverige. I de plenumförberedande diskussionerna lades mycket tid på att diskutera förbundets framtida inriktning och vem förbundet är till för. Förutom själva årsmötet och diskussionerna hölls ett studiebesök på Campus Norrköping där lärare från [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md) höll föreläsningar.
 
 ## Scientium
 
@@ -217,7 +217,7 @@ Det är glädjande att så många företag, högskolor, universitet, stiftelser 
 
 ## Revisorer
 
-Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouseCoopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Svenska Ingenjörssamfundet]], Stockholm. Revisorssuppleanter var [[Ronnie Andersson]], Stockholm och [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings PriceWaterHouseCoopers, Stockholm
+Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouseCoopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm. Revisorssuppleanter var [Ronnie Andersson](../../personer/Ronnie%20Andersson.md) och [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings PriceWaterHouseCoopers, Stockholm
 
 ## GCB-fonden
 

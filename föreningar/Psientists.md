@@ -1,0 +1,6 @@
+---
+aliases:
+  - Psi
+kategorier:
+  - förening
+---

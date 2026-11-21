@@ -4,7 +4,7 @@ end: 2001-05-26
 mötesordförande:
   - "[Magnus Kårén](../../personer/Magnus%20Kårén.md)"
 mötessekreterare:
-  - "[[Linda Johansson]]"
+  - "[Linda Johansson](../../personer/Linda%20Johansson.md)"
 platser:
   - "[[Ljungskile Folkhögskola]]"
 orter:
@@ -28,7 +28,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> [Magnus Kårén](../../personer/Magnus%20Kårén.md) väljs till mötesordförande och [[Linda Johansson]] väljs till mötessekreterare.
+> [Magnus Kårén](../../personer/Magnus%20Kårén.md) väljs till mötesordförande och [Linda Johansson](../../personer/Linda%20Johansson.md) väljs till mötessekreterare.
 
 ## §3 Val av två justerare, tillika rösträknare
 
@@ -262,13 +262,13 @@ kategorier:
 
 > [Valberedningen](../../verksamheter/Valberedningen.md) föreslår omval av revisorer och revisorsuppleanter. Inga ytterligare förslag presenteras.
 >
-> [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouse Coopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), samt [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Svenska Ingenjörssamfundet]], väljs till revisorer för Förbundet Unga Forskare år 2001.
+> [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouse Coopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), samt [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), väljs till revisorer för Förbundet Unga Forskare år 2001.
 >
 > [Anders Winqvist](../../personer/Anders%20Winqvist.md), [ÖhrlingsPriceWaterHouse Coopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), samt [Björn Sällström](../../personer/Björn%20Sällström.md) väljs till revisorssuppleanter för Förbundet Unga Forskare år 2001.
 
 ## §25 Val av valberedning
 
-> [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), [[Joakim Ekh]], [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Pererik Andreasson](../../personer/Pererik%20Andreasson.md) och [[Linda Johansson]] föreslås till ny [valberedning](../../verksamheter/Valberedningen.md).
+> [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), [[Joakim Ekh]], [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Pererik Andreasson](../../personer/Pererik%20Andreasson.md) och [Linda Johansson](../../personer/Linda%20Johansson.md) föreslås till ny [valberedning](../../verksamheter/Valberedningen.md).
 >
 > José-Gabriel Sato Folatre (sammankallande), Joakim Ekh, Martin Lennartsson, Pererik Andreasson och Linda Johansson väljs till valberedning inför Riksstämman år 2002.
 
@@ -294,7 +294,7 @@ kategorier:
 
 ### Tillägg till stadgan §24
 
-> [Ulrik Franke](../../personer/Ulrik%20Franke.md), [[Gotlands Unga Forskare]], och [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Unga Forskare Östergötland Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md), presenterar förslag till stadgeändring av stadgan §24 (se bilaga 17).
+> [Ulrik Franke](../../personer/Ulrik%20Franke.md), [Gotlands Unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md), och [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Unga Forskare Östergötland Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md), presenterar förslag till stadgeändring av stadgan §24 (se bilaga 17).
 
 >[!beslut]
 > Beslutas att genomföra stadgeändringen.

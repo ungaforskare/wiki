@@ -53,10 +53,10 @@ Ref: [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 
 Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 
-- [[Herkules Amatörastronomiska Sällskap]] (HAAS)
-- [[Psientists]] (Psi)
-- [[Codex Unga Forskare]] (CODEX)
-- [[Puh]] (Puh)
+- [Herkules Amatörastronomiska Sällskap](../../föreningar/Herkules%20Amatörastronomiska%20Sällskap.md) (HAAS)
+- [Psientists](../../föreningar/Psientists.md) (Psi)
+- [Codex Unga Forskare](../../föreningar/Codex%20Unga%20Forskare.md) (CODEX)
+- [Puh](../../föreningar/Puh.md) (Puh)
 - [[Gislaveds Unga Forskare]] (GUF)
 
 ### UFÖN

@@ -14,6 +14,16 @@
     "källor": "multitext",
     "bilagor": "multitext",
     "länkar": "multitext",
-    "title": "text"
+    "title": "text",
+    "mötesordförande": "multitext",
+    "mötessekreterare": "multitext",
+    "justerare": "multitext",
+    "rösträknare": "multitext",
+    "inflytandepunktsansvariga": "multitext",
+    "redaktionsutskott": "multitext",
+    "år": "number",
+    "antal_föreningar": "number",
+    "motionärer": "multitext",
+    "förslagsställare": "multitext"
   }
 }

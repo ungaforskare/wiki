@@ -73,11 +73,17 @@ Under 1997 har Förbundet Unga Forskare delat ut följande större stipendier:
   * "United States Coast Guard Recreational Boating Safety Award, Third Place"
 
   Totalt $10 000 samt ett stipendium till University of Louisville för fyra års studier.
+
 * Fritt deltagande för två personer till Canada Wide Science Fair i Regina, [Kanada](../../platser/länder/Kanada.md).
+
 * Fritt deltagande för en person vid Dr. B. F. Lawrence International Summer Science Institute, en forskarskola i Israel.
+
 * Fritt deltagande för fyra personer vid [EU Contest](../../organisationer/EU%20Contest.md), en utställning för ungdomar anordnad av Europeiska Unionen i Milano, Italien.
+
 * Fritt deltagande för fyra personer vid London International Youth Science Forum i London, Storbritannien.
+
 * Fritt deltagande för två personer vid Young Europeans' Environmental Research i Leipzig, [Tyskland](../../platser/länder/Tyskland.md).
+
 * Fritt deltagande för en person vid International Wildlife Research Week i Zürich, Schweiz.
 
 Förbundet har även sedan 1983 på uppdrag av [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) nominerat en stipendiat inom området vetenskaplig forskning. Det stipendium som delades ut 1997 var på 75 000 kronor och tilldelades [[Per Kangru]].
@@ -209,7 +215,7 @@ Förbundsstyrelsen bestod 1997 av 11 ungdomar, jämngamla med eller något äldr
 
 #### Ledamöter
 
-* [[Ronnie Andersson]], förbundskassör, ledamot sedan 1997.
+* [Ronnie Andersson](../../personer/Ronnie%20Andersson.md), förbundskassör, ledamot sedan 1997.
 * [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), ledamot sedan 1996.
 * [Raffael Dessi](../../personer/Raffael%20Dessi.md), vice förbundskassör, ledamot sedan 1996.
 * [Linda Eriksson](../../personer/Linda%20Eriksson.md), ledamot sedan 1993.

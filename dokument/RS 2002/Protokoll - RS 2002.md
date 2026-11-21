@@ -481,7 +481,7 @@ Omval:
 Nyval:
 
 - [Linus Gustafsson](../../personer/Linus%20Gustafsson.md) <!-- Källan stavar "Linus Gustavsson". -->
-- [[Linda Johansson]]
+- [Linda Johansson](../../personer/Linda%20Johansson.md)
 
 >[!yrkande]
 > [Martin Lennartsson](../../personer/Martin%20Lennartsson.md) yrkar

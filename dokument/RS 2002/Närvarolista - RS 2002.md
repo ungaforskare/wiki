@@ -43,7 +43,7 @@ kategorier:
 29. [[Ann-Sofie Hellström]]
 30. [[Eva Holgersson]]
 31. [Robert Jacobsson](../../personer/Robert%20Jacobsson.md) ([Pirog](../../föreningar/Unga%20Forskare%20Föreningen%20Pirog%20i%20Tranås.md))
-32. [[Linda Johansson]]
+32. [Linda Johansson](../../personer/Linda%20Johansson.md)
 33. [[Maria Johansson]]
 34. [[Linnea Kjellgård]]
 35. [[Linda Kjellgård]]

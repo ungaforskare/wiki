@@ -152,14 +152,14 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - [Elektronikföreningen Admittansen](../../föreningar/Elektronikföreningen%20Admittansen.md) (Linköping)
 - [[Linköpings Naturvetare-förening]]
 - [[Vitastjerna]] (Visby)
-- [[Gotlands unga Forskare]] (Visby)
+- [Gotlands unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md) (Visby)
 - [[Datasektionen]] (Linköping)
 - [[Det Slutna Kretsloppet]] (Visby)
-- [[Herkules Amatörastronomiska Sällskap]] (Ljungby)
-- [[Psientists]] (Jönköping)
-- [[Codex Unga Forskare]] (Gnosjö)
+- [Herkules Amatörastronomiska Sällskap](../../föreningar/Herkules%20Amatörastronomiska%20Sällskap.md) (Ljungby)
+- [Psientists](../../föreningar/Psientists.md) (Jönköping)
+- [Codex Unga Forskare](../../föreningar/Codex%20Unga%20Forskare.md) (Gnosjö)
 - verksam: [[Frasse 45]] (Linköping)
-- [[Puh]] (Norrköping)
+- [Puh](../../föreningar/Puh.md) (Norrköping)
 - [[Klintes Intelligenta Forskar Förening]] (Klintehamn)
 - verksam: [Unga Forskar Föreningen Pirog i Tranås](../../föreningar/Unga%20Forskare%20Föreningen%20Pirog%20i%20Tranås.md)
 - [Teknik För Alla](../../föreningar/Teknik%20För%20Alla.md) (Linköping)
@@ -178,7 +178,7 @@ Ref: [UföN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 - [[Datorföreningen Cygnus]] (Luleå)
 - verksam: [[Föreningen för Kinesiska studier & Forskning i Luleå]]
 - [[Legend]] (Älvsbyn)
-- [[Gällivares Unga Datorförening]]
+- [Gällivares Unga Datorförening](../../föreningar/Gällivares%20Unga%20Datorförening.md)
 
 ## Förteckning över antagna och avregistrerade föreningar 2001
 
