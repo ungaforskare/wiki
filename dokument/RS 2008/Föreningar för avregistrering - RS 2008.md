@@ -70,7 +70,7 @@
 
 ### UFÖN; Unga Forskare Övre Norrland
 
-- [[Datorföreningen Cygnus]]
+- [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md)
 - [Gällivares Unga datorförening](../../föreningar/Gällivares%20Unga%20Datorförening.md)
 - [[Proxima dataförening]]
 - [[Strömbacka dataförening]]

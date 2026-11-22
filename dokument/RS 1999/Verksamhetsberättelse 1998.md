@@ -162,7 +162,7 @@ Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. V
 
 Under 1998 har följande personer varit ansvariga för förbundets verksamhet:
 
-- [Scientium](../../verksamheter/Scientium.md): [[Anna-Maja Svarén]]
+- [Scientium](../../verksamheter/Scientium.md): [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md)
 - Ansvarig utgivare, Scientium: [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 - Infogruppen: [[Anders Frick]]
 - [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md): [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)

@@ -27,7 +27,7 @@ Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 
 Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
-- [[Den Ideella Föreningen Equus Tremis Artys]] (ETA)
+- [Den Ideella Föreningen Equus Tremis Artys](../../föreningar/Den%20Ideella%20Föreningen%20Equus%20Tremis%20Artys.md) (ETA)
 - [[Samskolans Fria Radikaler]] (SFR)
 
 ### UfnN; Unga Forskare nedre Norrland

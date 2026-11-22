@@ -24,7 +24,7 @@ Ref: [Scientium](../../verksamheter/Scientium.md)
 
 En målsättning för det kommande året är att höja kvaliteten på och utöka antalet faktaartiklar i tidningen. För att göra detta kommer gruppen att honorera införda artiklar. Antalet utgivningstillfällen kommer att minskas till fyra nummer under 1998.
 
-Kontaktperson: [[Anna-Maja Svarén|AnnaMaja Svaren]]
+Kontaktperson: [AnnaMaja Svaren](../../personer/Anna-Maja%20Svarén.md)
 
 >[!NOTE]
 >

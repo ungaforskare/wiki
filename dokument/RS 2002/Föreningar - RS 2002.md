@@ -175,7 +175,7 @@ Ref: [UföN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 - [[Dataklubben Orion]] (Boden)
 - [[Rigel Computor Club]] (Övertorneå)
 - verksam: [[Dead Deckers Society]] (Piteå)
-- [[Datorföreningen Cygnus]] (Luleå)
+- [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Luleå)
 - verksam: [[Föreningen för Kinesiska studier & Forskning i Luleå]]
 - [[Legend]] (Älvsbyn)
 - [Gällivares Unga Datorförening](../../föreningar/Gällivares%20Unga%20Datorförening.md)

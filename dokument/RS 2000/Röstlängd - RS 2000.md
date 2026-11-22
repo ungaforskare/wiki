@@ -31,5 +31,5 @@ kategorier:
 17. [Ulrik Franke](../../personer/Ulrik%20Franke.md) ([Gotlands UF](../../föreningar/Gotlands%20Unga%20Forskare.md))
 18. [Hanna Modin](../../personer/Hanna%20Modin.md) ([[HVA|HVA?]])
 19. [[Karl Schmidt]] ([[HVA|HVA?]])
-20. [Rafael Dessi](../../personer/Raffael%20Dessi.md) ([[Lambda]])
-21. [[Jon Larsson]] ([[Lambda]])
+20. [Rafael Dessi](../../personer/Raffael%20Dessi.md) ([Lambda](../../föreningar/Lambda.md))
+21. [[Jon Larsson]] ([Lambda](../../föreningar/Lambda.md))
