@@ -238,7 +238,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 #### Skolturnén
 
 - [AGA Gas AB](../../organisationer/AGA.md)
-- [[A&M Ax:son Johnsons stiftelse|Axel & Margaret Ax:son Johnsons stiftelse]]
+- [Axel & Margaret Ax:son Johnsons stiftelse](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
 - [[Jämtkraft]]
 - [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)

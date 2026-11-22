@@ -13,6 +13,9 @@ Förbundsstyrelsens förslag till verksamhetsplan för 1998/1999, presenterat p�
 
 Verksamhetsplanen beskriver vad verksamhetsgrupper och ansvariga inom förbundet har för planer inför kommande verksamhetsår. Planen är förbundsstyrelsens förslag, den slutgiltiga verksamhetsplanen beslutas av riksstämman. Förslaget täcker även inledningen av 1999 då riksstämman inträffar drygt fyra månader in på det nya verksamhetsåret.
 
+>[!warning]
+> Förslagsrutorna ("FÖRSLAG") finns bara i webbversionen. I stämmohandlingarnas version av verksamhetsplanen (bilaga 8 till protokollet) saknas de, men texten är i övrigt densamma.
+
 ## Kontinuerlig verksamhet
 
 ### Scientium

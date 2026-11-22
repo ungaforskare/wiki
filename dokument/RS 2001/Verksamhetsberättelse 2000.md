@@ -291,7 +291,7 @@ Stockholm den 9 maj 2001
 
 #### Skolturnén
 
-- [[A&M Ax:son Johnsons stiftelse]]
+- [A&M Ax:son Johnsons stiftelse](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
 - [AGA Gas AB](../../organisationer/AGA.md)
 - [[Elfa|Elfa AB]]
 - [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)

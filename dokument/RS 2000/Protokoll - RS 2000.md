@@ -193,7 +193,7 @@ kategorier:
 
 ## §23 Val av styrelseledamöter
 
-> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Ytterligare ett förslag på styrelseledamot presenteras: [[Rikard Strömmer]].
+> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Ytterligare ett förslag på styrelseledamot presenteras: [Rikard Strömmer](../../personer/Rikard%20Strömmer.md).
 
 >[!beslut]
 > Beslutas att anta valberedningens förslag.

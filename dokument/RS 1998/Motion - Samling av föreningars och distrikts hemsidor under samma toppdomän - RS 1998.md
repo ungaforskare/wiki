@@ -12,11 +12,11 @@ namn: Samling av föreningars och distrikts hemsidor under samma toppdomän
 Anders Frick, Norrköping, 1998-04-25
 
 >[!yrkande]
-> [[Anders Frick]] från föreningen ÄFÄFÄF föreslår riksstämman att:
+> [[Anders Frick]] från föreningen [ÄFÄFÄF](../../föreningar/ÄFÄFÄF.md) föreslår riksstämman att:
 >
 > Besluta att, åt alla föreningar och distrikt runtom i hela Sverige, för i informationsspridningsändamål via Internet, upplåta datorn som administrerar domännamnet fuf.org, samt på ett tydligt sätt informera om att det är möjligt för alla dessa att lägga upp sina websidor på ett lättvindigt sätt.
 
-<!-- Föreningsnamnet är svårläst i källan, troligen "ÄFÄFÄF". Anders Frick står under Fel Funtade Forskare i närvarolistan. -->
+<!-- Föreningsnamnet är svårläst i källan, troligen "ÄFÄFÄF". -->
 
 ## Bakgrund, motivering och förtydligande av förslaget
 

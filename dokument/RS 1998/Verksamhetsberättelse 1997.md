@@ -279,7 +279,7 @@ Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året 
 
 #### Skolturnén
 
-- [[A&M Ax:son Johnsons stiftelse|Axel och Margaret Ax:son Johnsons stiftelse för allmännyttiga ändamål]]
+- [Axel och Margaret Ax:son Johnsons stiftelse för allmännyttiga ändamål](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 - [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
 - [AGA Gas AB](../../organisationer/AGA.md)

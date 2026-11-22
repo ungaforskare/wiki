@@ -13,6 +13,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Naturvetenskapliga Föreningen](../föreningar/Naturvetenskapliga%20Föreningen.md) (Gävle, nr 327) | "Naturvetenskapliga Föreningen Vasaskolan Gävle" (RS 2018) | Kan vara samma förening. |
 | [Elektronikföreningen Admittansen](../föreningar/Elektronikföreningen%20Admittansen.md) | "Elektronikföreningen" (25) (RS 2013) | Kan vara samma förening. |
 | [Oscar och Maria Ekmans Donationsfond](../organisationer/Oscar%20och%20Maria%20Ekmans%20Donationsfond.md) | "Ekmans Stiftelserna" (RS 2023, 2024) | Kan vara samma stiftelse eller en paraplyorganisation. |
+| [ÄFÄFÄF](../föreningar/ÄFÄFÄF.md) | "Fel Funtade Forskare" (RS 1998, 1999) | Svårläst föreningsnamn i Anders Fricks motion till RS 1998. Han står under Fel Funtade Forskare i närvarolistan. |
 | [AstraZenecas Sommarforskarskola](../verksamheter/AstraZenecas%20Sommarforskarskola.md) | "Sommarforskarskolan" (RS 2016, 2024), "Sommarforskarskolan - Göteborg" och "- Södertälje", "Sommarforskarskolan teknik", "Scania Sommarforskarskola Teknik", "Borealis-Unga Forskare Sommarforskarskola" | Olika sommarforskarskolor. I RS 2015 är "Sommarforskarskolan" (1178) en förening. |
 
 ## Olika, men lätta att förväxla

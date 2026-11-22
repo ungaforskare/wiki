@@ -39,14 +39,17 @@ kategorier:
 
 ## §4 Fastställande av dagordningen
 
+>[!beslut]
 > Dagordningen fastställs utan ändringar.
 
 ## §5 Frågan om stämman är stadgeenligt kallad
 
+>[!beslut]
 > Fastställs att stämman är kallad i enlighet med förbundsstadgan.
 
 ## §6 Justering av röstlängden
 
+>[!beslut]
 > Mötet fastställer röstlängden (bilaga 2).
 
 ## §7 Styrelsens verksamhetsberättelse för 1997
