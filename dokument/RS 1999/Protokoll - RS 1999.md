@@ -38,14 +38,19 @@ kategorier:
 
 ## §4 Fastställande av dagordningen
 
-> Dagordningen fastställs med ändringen att §16, medlemsavgift, ska behandlas före §15, budget. Två övriga frågor anmäls: Riksstämman 2000 ska hållas tidigare än under maj månad, samt Valberedningens förslag ska skickas ut med stämmohandlingarna.
+>[!beslut]
+> Dagordningen fastställs med ändringen att §16, medlemsavgift, ska behandlas före §15, budget.
+
+> Två övriga frågor anmäls: Riksstämman 2000 ska hållas tidigare än under maj månad, samt Valberedningens förslag ska skickas ut med stämmohandlingarna.
 
 ## §5 Fråga om stämman är stadgeenligt kallad
 
+>[!beslut]
 > Fastställs att stämman är kallad i enlighet med förbundsstadgan.
 
 ## §6 Justering av röstlängden
 
+>[!beslut]
 > Mötet fastställer röstlängden (se bilaga 2).
 
 ## §7 Styrelsens verksamhetsberättelse för 1998

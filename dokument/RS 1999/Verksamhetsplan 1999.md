@@ -9,8 +9,7 @@ kategorier:
 >[!warning]
 > Bilaga 11 till protokollet från riksstämman 1999: verksamhetsplanen med de ändringar och kompletteringar som riksstämman beslutade (se §14 i [protokollet](Protokoll%20-%20RS%201999.md)). Förbundsstyrelsens ursprungliga förslag finns också i stämmohandlingarna men konverteras inte.
 
-<!-- Sidorna av den antagna verksamhetsplanen är inskannade i omvänd ordning (efter titelsidan) och här återställda i läsordning, med förbundsstyrelsens förslag som stöd för ordningen. -->
-<!-- OCR: titelsidans sidhuvud läses "Bilaga NN mu ändringar pt" och titeln "Förbundet Unga Forskares" (resten av titeln saknas i OCR-texten). Vad står på titelsidan i pdf:en? -->
+<!-- Titelsidan har titeln "Förbundet Unga Forskares Verksamhetsplan 1999/2000" och sidhuvudet "Bilaga 11 inkl. ändringar", med en överstruken 3:a (bilagan har troligen först fått fel nummer). -->
 
 Verksamhetsplanen beskriver vad verksamhetsgrupper och ansvariga inom förbundet har för planer inför kommande verksamhetsår. Planen har tagits upp till diskussion på riksstämman och stämman har beslutat vad som ska vara med i planen. Förslaget täcker även inledningen av 2000 då riksstämman inträffar drygt fyra månader in på det nya verksamhetsåret.
 
@@ -45,7 +44,7 @@ Infogruppen skall skapa en informationshandledningspärm.
 
 Vidare ämnar infogruppen vara med och informera om förbundet och dess verksamhet på [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), [Vetenskapsfestivalen](../../organisationer/Vetenskapsfestivalen.md) och [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md).
 
-<!-- OCR: "Tilldela" står med versal mitt i meningen nedan (i förslaget inleder ordet en ny rad). Står det så i pdf:en? -->
+<!-- "Tilldela" står med versal i källan, kvar från förslagets uppställning som att-sats. -->
 
 >[!beslut]
 > Stämman beslutar att Tilldela gruppen budgeterad del av de obundna medlen för att genomföra sin planerade verksamhet.
