@@ -6,7 +6,7 @@ mötesordförande:
 mötessekreterare:
   - "[Hugo Christiansson](../../personer/Hugo%20Christiansson.md)"
 platser:
-  - "[[Norrbergaskolan]]"
+  - "[[Norrbergasskolan]]"
 orter:
   - "[[Vaxholm]]"
 justerare:
@@ -23,7 +23,6 @@ kategorier:
 ---
 
 <!-- Källan anger tid 15 maj 1999, klockan 9:00-12:15 samt 13:00-16:00 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Personernas hemorter efter namnen i §19 är borttagna (inga personuppgifter utöver namn, se CONTRIBUTING.md). Föreningarnas orter i §12 står inom parentes. -->
-<!-- OCR: plats "Norrbergasskolan" i OCR-texten, rättat till Norrbergaskolan. -->
 
 ## §1 Stämmans öppnande
 
@@ -83,8 +82,6 @@ kategorier:
 >
 > Beslutas att fastställa balansräkningen per 1998-12-31 för Gundel Cornelias Stipendiefond för Unga Forskare (se bilaga 10).
 
-<!-- OCR: rubriknumret läses "$14u" i OCR-texten, rättat till §11 utifrån ordningen och dagordningen. -->
-
 ## §11 Frågan om ansvarsfrihet för styrelsen
 
 >[!beslut]
@@ -97,7 +94,7 @@ kategorier:
 >[!beslut]
 > Beslutas att följande föreningar skall avregistreras:
 >
-> - 241 [[Lindesbergs Naturvetenskapliga & Tekniska förening]] (Lindesberg) <!-- OCR: orten läses "Lindsberg". -->
+> - 241 [[Lindesbergs Naturvetenskapliga & Tekniska förening]] (Lindesberg) <!-- Källan stavar "Lindsberg". -->
 > - 244 [[Aurora]] (Fagersta)
 > - 254 [[Teknis Äpplen]] (Örebro)
 > - 333 [[ANOWA]] (Uppsala)
@@ -115,7 +112,7 @@ kategorier:
 > - 755 [[GNU]] (Lund)
 > - 770 [[Eniac]] (Helsingborg)
 > - 774 [[Delta-Pi]] (Skurup)
-> - 777 [[Unga Teknokrater]] (Karlskrona) <!-- OCR: orten läses "Karlskona". -->
+> - 777 [[Unga Teknokrater]] (Karlskrona) <!-- Källan stavar "Karlskona". -->
 > - 836 [[Radix Unga Forskare]] (Hultsfred)
 > - 847 [[Unga Forskare i Oskarshamn]] (Oskarshamn)
 > - 852 [[Amiga User Group Sweden]] (Linköping)
@@ -144,8 +141,6 @@ kategorier:
 
 > Vice förbundskassör [Björn Sällström](../../personer/Björn%20Sällström.md) och vice förbundssekreterare [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md) presenterar styrelsens förslag på verksamhetsplan för 1999 (se bilaga 11).
 
-<!-- OCR: "verksamhetsplanen för 1998" nedan, fast punkten gäller verksamhetsplanen för 1999. Fel i pdf:en eller OCR? -->
-
 >[!beslut]
 > Beslutas att fastställa verksamhetsplanen för 1998, med följande ändringar och kompletteringar:
 >
@@ -168,7 +163,7 @@ kategorier:
 > - För att underlätta för föreningsstyrelserna i deras styrelsearbete, och för att förhindra att de blir inaktiva på grund av att det inte vet hur föreningen ska skötas, kommer förbundet under hösten att utbilda distrikten i föreningskunskap. Förbundet ska sedan stötta distrikten i deras arbete med att lära föreningarna styrelsearbete.
 > - I mån av plats skall aktiva på förenings- och distriktsnivå få deltaga på förbundets utbildningar.
 >
-> Specialarbets Nätverket
+> SpecialarbetsNätverket
 >
 > - Under året kommer förbundet aktivt att söka medel för att fortsätta driva SAN. Nya former och breddning av verksamheten kommer att undersökas.
 > - SAN skall upprätta ett register med högskolestuderande och Unga Forskare som kan verka som handledare för specialarbeten.
@@ -197,7 +192,8 @@ kategorier:
 >   - Studieresa till svenska fjällen i samarbete med en geolog och en biolog.
 >   - Arrangera en svensk motsvarighet till norska Biomed Camp.
 
-<!-- OCR: "Jury och stipendier" läses "ury och stipendier" och "organisationer." läses "organisationer," i OCR-texten. -->
+>[!warning]
+> Källan skriver "verksamhetsplanen för 1998", men beslutet gäller verksamhetsplanen för 1999 (se rubriken och bilaga 11).
 
 ## §15 Fastställande av medlemsavgift för 1999
 
@@ -238,7 +234,7 @@ kategorier:
 > - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md), omval
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), omval
 > - [José Gabriel Sato-Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), omval
-> - [Linda Svensson](../../personer/Linda%20Svenson.md), omval <!-- OCR: källan stavar "Linda Svensson" här och "Linda Svenson" i §12 och i verksamhetsberättelsen. -->
+> - [Linda Svenson](../../personer/Linda%20Svenson.md), omval
 > - [Björn Sällström](../../personer/Björn%20Sällström.md), omval
 > - [Kristofer Hallén](../../personer/Kristofer%20Hallén.md), nyval
 > - [Sara Karlsson](../../personer/Sara%20Karlsson.md), nyval
@@ -255,9 +251,7 @@ kategorier:
 
 ## §21 Val av valberedning
 
-<!-- OCR: "Raffeal Dessi", "valberdningen" och "David Lennartson"/"David Lennartsson" nedan – står det så i pdf:en? -->
-
-> [Raffeal Dessi](../../personer/Raffael%20Dessi.md), [Unga Forskare Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md), [[Anders Frick]], Infogruppschef, och [Mikael Nilsson](../../personer/Mikael%20Nilsson.md), [Norna-gruppen](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md) och [[Fel Funtade Forskare]], som suttit i valberdningen inför denna stämma ställer upp för omval. Förslag om att [[David Lennartsson|David Lennartson]], före detta ordförande i [Unga Forskare Göteborgsdistriktet](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md), ska sitta i [valberedningen](../../verksamheter/Valberedningen.md) inkommer.
+> [Raffael Dessi](../../personer/Raffael%20Dessi.md), [Unga Forskare Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md), [[Anders Frick]], Infogruppschef, och [Mikael Nilsson](../../personer/Mikael%20Nilsson.md), [Norna-gruppen](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md) och [[Fel Funtade Forskare]], som suttit i valberedningen <!-- Källan stavar "valberdningen". --> inför denna stämma ställer upp för omval. Förslag om att [David Lennartson](../../personer/David%20Lennartson.md), före detta ordförande i [Unga Forskare Göteborgsdistriktet](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md), ska sitta i [valberedningen](../../verksamheter/Valberedningen.md) inkommer.
 >
 > Rafael Dessi, Anders Frick, David Lennartsson och Mikael Nilsson väljs till valberedning inför Riksstämman 2000.
 
@@ -293,7 +287,7 @@ kategorier:
 7. Revisorernas berättelse för Förbundet Unga Forskare 1998
 8. Revisorernas berättelse för Gundel Cornelias Stipendiefond för Unga Forskare 1998
 9. Balansräkning för Förbundet Unga Forskare per 981231
-10. Balansräkning för Gundel Cornelias Stipendiefond för Unga Forskare per 991231 <!-- OCR: "991231", men balansräkningen i §10 avser 1998-12-31. Fel i pdf:en eller OCR? -->
+10. Balansräkning för Gundel Cornelias Stipendiefond för Unga Forskare per 991231 <!-- Källan skriver "991231", men balansräkningen i §10 avser 1998-12-31 (troligen 981231 som i bilaga 9). -->
 11. Verksamhetsplan för 1999
 12. Budget för 1999
 

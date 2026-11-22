@@ -17,7 +17,7 @@ Ref: [Skolturnén](../../verksamheter/Skolturnén.md)
 
 Sedan 1988 har Förbundet Unga Forskare genomfört skolturnén för att väcka och stimulera intresset för naturvetenskap och teknik hos ungdomar. Skolturnén vänder sig främst till ungdomar som följer det naturvetenskapliga programmet på gymnasiet. Syftet med att besöka gymnasieskolor är att visa eleverna att naturvetenskap och teknik är roligt, att uppmuntra till fortsatta studier inom dessa områden och att locka fler att engagera sig inom Förbundet Unga Forskare. Även elever på högstadiet får besök av skolturnén, med syftet att locka elever att välja det naturvetenskapliga programmet på gymnasiet.
 
-Skolturnén genomfördes under hösten 1998 av tre ungdomar som besökte skolor med en föreställning som innehöll naturvetenskapliga experiment varvat med information om Förbundet Unga Forskare. Turnén sågs av nära 5500 åskådare. Totalt besöktes 25 skolor, varav 19 i Stockholmsområdet, fem på Gotland och en i Ängelholm. Skolturnén besökte dessutom Jamtlinatt i Östersund, [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) i [Stockholm](../../platser/orter/Stockholm.md) samt [[Observatoriemuseet]] i Stockholm där framträdanden gjordes för skollediga barn och ungdomar. Som ett resultat av skolturnén har flera lokalföreningar bildats och redan existerande föreningar har fått nya medlemmar. <!-- OCR: "Jamtlinatt" – står det så i pdf:en? -->
+Skolturnén genomfördes under hösten 1998 av tre ungdomar som besökte skolor med en föreställning som innehöll naturvetenskapliga experiment varvat med information om Förbundet Unga Forskare. Turnén sågs av nära 5500 åskådare. Totalt besöktes 25 skolor, varav 19 i Stockholmsområdet, fem på Gotland och en i Ängelholm. Skolturnén besökte dessutom Jamtlinatt i Östersund, [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) i [Stockholm](../../platser/orter/Stockholm.md) samt [[Observatoriemuseet]] i Stockholm där framträdanden gjordes för skollediga barn och ungdomar. Som ett resultat av skolturnén har flera lokalföreningar bildats och redan existerande föreningar har fått nya medlemmar.
 
 ### SpecialarbetsNätverket
 
@@ -197,8 +197,6 @@ Förbundet Unga Forskare var 1998 anslutet till:
 
 ## Bidragsgivare 1998
 
-<!-- OCR: sidan är satt i två spalter som OCR flätat ihop. Indelningen nedan är rekonstruerad (listorna är i stort sett alfabetiska inom varje rubrik) och behöver kontrolleras mot pdf:en. -->
-
 ### Obundet stöd
 
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
@@ -227,7 +225,6 @@ Förbundet Unga Forskare var 1998 anslutet till:
 #### Riksstämman
 
 - [[Alfa Laval|Alfa Laval AB]]
-- AMN <!-- OCR: "AMN ;" – oklart namn. -->
 - [[Scancem|Scancem Service AB]]
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
 
@@ -287,9 +284,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [[Ny Teknik]]
 - [[Saab]]
 - [Scania](../../organisationer/Scania.md)
-- <!-- OCR: oläslig rad ("st tnsuaret") mellan Scania och Stockholm Universitet. -->
 - [Stockholm Universitet](../../skolor/Stockholms%20universitet.md)
-- <!-- OCR: oläslig rad ("sket") mellan Stockholm Universitet och Sveriges Lantbruksuniversitet. -->
 - [Sveriges Lantbruksuniversitet](../../skolor/SLU%20(Sveriges%20lantbruksuniversitet).md)
 - [Tekniska Museet](../../organisationer/Tekniska%20Museet.md)
 - [Uppsala Universitet](../../skolor/Uppsala%20universitet.md)
