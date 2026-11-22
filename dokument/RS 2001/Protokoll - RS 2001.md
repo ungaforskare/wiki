@@ -268,7 +268,7 @@ kategorier:
 
 ## §25 Val av valberedning
 
-> [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), [[Joakim Ekh]], [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Pererik Andreasson](../../personer/Pererik%20Andreasson.md) och [Linda Johansson](../../personer/Linda%20Johansson.md) föreslås till ny [valberedning](../../verksamheter/Valberedningen.md).
+> [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), [Joakim Ekh](../../personer/Joakim%20Ekh.md), [Martin Lennartsson](../../personer/Martin%20Lennartsson.md), [Pererik Andreasson](../../personer/Pererik%20Andreasson.md) och [Linda Johansson](../../personer/Linda%20Johansson.md) föreslås till ny [valberedning](../../verksamheter/Valberedningen.md).
 >
 > José-Gabriel Sato Folatre (sammankallande), Joakim Ekh, Martin Lennartsson, Pererik Andreasson och Linda Johansson väljs till valberedning inför Riksstämman år 2002.
 

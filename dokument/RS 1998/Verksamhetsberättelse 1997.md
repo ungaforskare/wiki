@@ -205,7 +205,7 @@ Förbundet Unga Forskare är anslutet till:
 
 Ref: [FS (Förbundsstyrelsen)](../../verksamheter/FS%20(Förbundsstyrelsen).md)
 
-Förbundsstyrelsen bestod 1997 av 11 ungdomar, jämngamla med eller något äldre än förbundets medlemmar, de flesta studerande på universitet och högskolor. Under 1997 har styrelsen träffats under 10 förbundsstyrelsemöten och det verkställande utskottet har haft 13 möten. Styrelsens arbetsuppgifter är i huvudsak att samordna förbundets verksamhet och ekonomi samt att representera förbundet inför företag och andra organisationer. En viktig uppgift för styrelsen är arbetsgivaransvaret för förbundets anställda.
+Förbundsstyrelsen bestod 1997 av 11 ungdomar, jämngamla med eller något äldre än förbundets medlemmar, de flesta studerande på universitet och högskolor. Under 1997 har styrelsen träffats under 10 förbundsstyrelsemöten och det verkställande utskottet har haft 13 möten. Styrelsens arbetsuppgifter är i huvudsak att samordna förbundets verksamhet och ekonomi samt att representera förbundet inför företag och andra organisationer. En viktig uppgift för styrelsen är arbetsgivaransvaret för förbundets anställda. Följande personer valdes av Riksstämman 1997 att representera Förbundet Unga Forskare:
 
 ### Förbundsstyrelsen 1997
 

@@ -49,8 +49,8 @@ Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 - [[MacUp Föreningen för Användarvänliga Datorer]] (Uppsala)
 - [[Katedralskolans Fotoförening]] (Uppsala)
 - verksam: [[Ars Scientiae Naturae]] (Uppsala)
-- [[Chemistry in Action]] (Gävle)
-- [[Hudiksvalls Unga Forskare]]
+- [Chemistry in Action](../../föreningar/Chemistry%20in%20Action.md) (Gävle)
+- [Hudiksvalls Unga Forskare](../../föreningar/Hudiksvalls%20Unga%20Forskare.md)
 - [[Datorföreningen DelNet]] (Hudiksvall)
 - [[Örbyhus-Dannemora Charmkvarkar]] (Tierp)
 - verksam: [[Amiga Computer Group - Gävleborg|Amiga Computor Group Gävleborg]] (Gävle)
@@ -84,7 +84,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
 Ref: [UfnN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 
-- [[Sundsvalls Commsoft]]
+- [Sundsvalls Commsoft](../../föreningar/Sundsvalls%20Commsoft.md)
 - [[Omikron 42]] (Östersund)
 - [[Computor Union]] (Härnösand)
 - [[Millenium- Sundsvalls IT Förening]]
@@ -106,7 +106,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 - [[Stockholms Unga Naturvetare]]
 - [[Upplands Väsbys Herpetologiska]] (Sollentuna)
 - [[Sofiaskolans Unga Forskare]] (Stockholm)
-- [[Unga Forskare på Matteusskolan]] (Stockholm)
+- [Unga Forskare på Matteusskolan](../../föreningar/Unga%20Forskare%20på%20Matteusskolan.md) (Stockholm)
 - [Radio Unga Forskare Stockholm](../../föreningar/Radio%20UFS.md)
 - [[POFF Organiserad Forskar- Förening]]
 - [Spånga Unga Forskare](../../föreningar/Spånga%20Unga%20Forskare.md) (Stockholm)
@@ -153,8 +153,8 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - [[Linköpings Naturvetare-förening]]
 - [[Vitastjerna]] (Visby)
 - [Gotlands unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md) (Visby)
-- [[Datasektionen]] (Linköping)
-- [[Det Slutna Kretsloppet]] (Visby)
+- [Datasektionen](../../föreningar/Datasektionen.md) (Linköping)
+- [Det Slutna Kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md) (Visby)
 - [Herkules Amatörastronomiska Sällskap](../../föreningar/Herkules%20Amatörastronomiska%20Sällskap.md) (Ljungby)
 - [Psientists](../../föreningar/Psientists.md) (Jönköping)
 - [Codex Unga Forskare](../../föreningar/Codex%20Unga%20Forskare.md) (Gnosjö)

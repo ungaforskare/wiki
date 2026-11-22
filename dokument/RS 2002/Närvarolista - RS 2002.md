@@ -31,7 +31,7 @@ kategorier:
 17. [[Henrik Blosfeld]]
 18. [[Gabriel Cleverland]] ([[Ars Scientiae Naturae]])
 19. [[Erik Druid]] ([Unga Forskare Stockholm](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
-20. [[Joakim Ekh]]
+20. [Joakim Ekh](../../personer/Joakim%20Ekh.md)
 21. [[Elin Engström]] ([[Bore]])
 22. [[Henrik Esbjörnsson]]
 23. [[Johan Allansson]]

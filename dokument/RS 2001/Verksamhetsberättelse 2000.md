@@ -182,7 +182,7 @@ Förbundsstyrelsen bestod 2000 av tretton ungdomar, jämngamla med eller något 
 - [Sara Karlsson](../../personer/Sara%20Karlsson.md) (sekreterare). Ledamot sedan 1999.
 - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md). Ledamot sedan 1997.
 - [Martin Olsson](../../personer/Martin%20Olsson.md). Ledamot sedan 2000.
-- [[Helena Persson]] (kassör). Ledamot sedan 2000.
+- [Helena Persson](../../personer/Helena%20Persson.md) (kassör). Ledamot sedan 2000.
 - [Anders Sahlman](../../personer/Anders%20Sahlman.md). Ledamot sedan 2000.
 - [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md). Ledamot sedan 1997.
 - [[Patrick Schooner]]. Ledamot sedan 2000.
@@ -249,7 +249,7 @@ Stockholm den 9 maj 2001
 - [Kristofer Hallén](../../personer/Kristofer%20Hallén.md), ordförande
 - [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
 - [[Patrick Schooner]]
-- [[Helena Persson]]
+- [Helena Persson](../../personer/Helena%20Persson.md)
 - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 - [Martin Olsson](../../personer/Martin%20Olsson.md)
 - [Sara Karlsson](../../personer/Sara%20Karlsson.md)

@@ -18,8 +18,8 @@
 - [[Bessemergymnasiets naturvetenskapliga förening]]
 - [[Katedrals fotoförening]]
 - [[ARS Scientiae Naturae]]
-- [[Chemistry in action]]
-- [[Hudiksvalls Unga Forskare]]
+- [Chemistry in action](../../föreningar/Chemistry%20in%20Action.md)
+- [Hudiksvalls Unga Forskare](../../föreningar/Hudiksvalls%20Unga%20Forskare.md)
 - [[Datorföreningen DelNet]]
 - [[StarWars föreningen]]
 - [[Rosendals unga forskare]]
@@ -32,13 +32,13 @@
 
 ### UFNN; Unga Forskare Nedre Norrland
 
-- [[Sundsvalls commsoft]]
+- [Sundsvalls commsoft](../../föreningar/Sundsvalls%20Commsoft.md)
 
 ### UFS; Unga Forskare Stockholm
 
 - [[Södertälje dataförening]]
 - [[Stockholms unga naturvetare]]
-- [[Unga forskare på Matteusskolan]]
+- [Unga forskare på Matteusskolan](../../föreningar/Unga%20Forskare%20på%20Matteusskolan.md)
 - [[Hagalundskolans unga teknikforskare]]
 - [[Existimo]]
 - [[Fuffar i Österåker]]
@@ -60,8 +60,8 @@
 - [[Unigor]]
 - [[Utopia]]
 - [[Linköpings naturvetareförening]]
-- [[Datasektionen]]
-- [[Det slutna kretsloppet]]
+- [Datasektionen](../../föreningar/Datasektionen.md)
+- [Det slutna kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md)
 - [[Mullegruppen]]
 - [[Radio "S"]]
 - [[H2O]]

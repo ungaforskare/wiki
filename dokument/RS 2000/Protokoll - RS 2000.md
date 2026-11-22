@@ -209,7 +209,7 @@ kategorier:
 > - [Björn Sällström](../../personer/Björn%20Sällström.md), omval
 > - [[Karl Berglind]], nyval
 > - [Martin Olsson](../../personer/Martin%20Olsson.md), nyval
-> - [[Helena Persson]], nyval
+> - [Helena Persson](../../personer/Helena%20Persson.md), nyval
 > - [Anders Sahlman](../../personer/Anders%20Sahlman.md), nyval
 > - [[Patrik Schooner]], nyval
 
