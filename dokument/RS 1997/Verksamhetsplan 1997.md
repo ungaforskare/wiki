@@ -32,7 +32,7 @@ Kontaktperson: [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 
 Den utrustning som i dag finns för att representera förbundet börjar bli sliten. En ny monter med tillhörande utrustning skall därför skaffas till förbundet. Nya broschyrer och affischer skall sättas samman och tryckas. I mitten av oktober kommer infogruppen att representera förbundet på [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) i Stockholm.
 
-Kontaktperson: [[Markus Ahlstrand]]
+Kontaktperson: [Markus Ahlstrand](../../personer/Markus%20Ahlstrand.md)
 
 >[!NOTE]
 >

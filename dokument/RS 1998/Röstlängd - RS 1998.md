@@ -22,7 +22,7 @@ kategorier:
 11. [Martin Olsson](../../personer/Martin%20Olsson.md) ([Fuffens](../../föreningar/FUFFENS.md))
 12. [[Annika Berggren]] ([Lambda](../../föreningar/Lambda.md))
 13. [[Helena Käll]] ([Lambda](../../föreningar/Lambda.md))
-14. [[Jesper Friis]] ([Lysator](../../föreningar/Lysator.md))
+14. [Jesper Friis](../../personer/Jesper%20Friis.md) ([Lysator](../../föreningar/Lysator.md))
 15. [[Kjell Enblom]] ([Lysator](../../föreningar/Lysator.md))
 16. [[Martin Samuelsson]] ([Lysator](../../föreningar/Lysator.md))
 17. [[Essa Hedbor]] ([Matematisk Naturvetenskapliga Föreningen](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))

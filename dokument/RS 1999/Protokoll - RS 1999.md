@@ -55,7 +55,7 @@ kategorier:
 
 ## §7 Styrelsens verksamhetsberättelse för 1998
 
-> Förbundsordförande [Anders Lindström](../../personer/Anders%20Lindström.md) presenterar förbundets verksamhetsberättelsen för 1998. Förbundskassör [[Annika Gabrielsson]] presenterar verksamhetsberättelsen för [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md) som Förbundet Unga Forskare styrelse förvaltar.
+> Förbundsordförande [Anders Lindström](../../personer/Anders%20Lindström.md) presenterar förbundets verksamhetsberättelsen för 1998. Förbundskassör [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) presenterar verksamhetsberättelsen för [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md) som Förbundet Unga Forskare styrelse förvaltar.
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen för Förbundet Unga Forskare år 1998 (se bilaga 3) till handlingarna, med ändringen att en bidragsgivare på egen anmodan stryks från sponsorförteckningen.
@@ -64,7 +64,7 @@ kategorier:
 
 ## §8 Resultaträkning och balansräkning för 1998
 
-> Förbundskassör [[Annika Gabrielsson]] presenterar resultat- och balansräkningen för 1998 för Förbundet Unga Forskare och för [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md).
+> Förbundskassör [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) presenterar resultat- och balansräkningen för 1998 för Förbundet Unga Forskare och för [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md).
 
 >[!beslut]
 > Beslutas att lägga resultaträkningen för Förbundet Unga Forskare år 1998 till handlingarna (se bilaga 5).
@@ -209,7 +209,7 @@ kategorier:
 
 ## §16 Fastställande av budget för 1999
 
-> Förbundskassör [[Annika Gabrielsson]] presenterar styrelsens förslag till budget för Förbundet Unga Forskare år 1999 (se bilaga 12).
+> Förbundskassör [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) presenterar styrelsens förslag till budget för Förbundet Unga Forskare år 1999 (se bilaga 12).
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag till budget för 1999.
@@ -235,7 +235,7 @@ kategorier:
 >
 > - [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), omval
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
-> - [[Annika Gabrielsson]], omval
+> - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
 > - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md), omval
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), omval
 > - [José Gabriel Sato-Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), omval

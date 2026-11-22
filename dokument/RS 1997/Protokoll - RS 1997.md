@@ -2,7 +2,7 @@
 start: 1997-05-10
 end: 1997-05-10
 mötesordförande:
-  - "[[Jesper Friis]]"
+  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
 mötessekreterare:
   - "[Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)"
 platser:
@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> [[Jesper Friis]] väljs till mötesordförande och [Lisa Hagquist](../../personer/Lisa%20Hagqvist.md) väljs till mötessekreterare. <!-- Under namnteckningen stavas namnet "Lisa Hagqvist". -->
+> [Jesper Friis](../../personer/Jesper%20Friis.md) väljs till mötesordförande och [Lisa Hagquist](../../personer/Lisa%20Hagqvist.md) väljs till mötessekreterare. <!-- Under namnteckningen stavas namnet "Lisa Hagqvist". -->
 
 ## §3 Val av justeringsmän, tillika rösträknare
 
@@ -262,7 +262,7 @@ kategorier:
 > - [Rikard Gothäll](../../personer/Rikard%20Gothäll.md), omval
 > - [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), nyval
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), nyval
-> - [[Caroline Larsson]], omval
+> - [Caroline Larsson](../../personer/Caroline%20Larsson.md), omval
 > - [[Eva Olsson]], nyval
 > - [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), nyval
 
@@ -272,7 +272,7 @@ kategorier:
 >
 > [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm väljs till revisorer för Förbundet Unga Forskare för 1997.
 >
-> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [[Anna Grahn]] väljs till revisorssuppleanter för Förbundet Unga Forskare för 1997. <!-- Källan stavar "Anders Wingvist". -->
+> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Anna Grahn](../../personer/Anna%20Grahn.md) väljs till revisorssuppleanter för Förbundet Unga Forskare för 1997. <!-- Källan stavar "Anders Wingvist". -->
 
 ## §21 Val av valberedning
 

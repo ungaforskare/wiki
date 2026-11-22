@@ -183,7 +183,7 @@ kategorier:
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), omval
 > - [José Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), omval
 > - [[Magnus Berger]], nyval
-> - [[Annika Gabrielsson]], nyval
+> - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), nyval
 > - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md), nyval
 > - [Linda Svenson](../../personer/Linda%20Svenson.md), nyval <!-- Källan stavar "Linda Svensson". -->
 > - [Björn Sällström](../../personer/Björn%20Sällström.md), nyval
@@ -194,7 +194,7 @@ kategorier:
 >
 > [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm väljs till revisorer för Förbundet Unga Forskare 1998.
 >
-> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Mats Lundin]] väljs till revisorssuppleanter för Förbundet Unga Forskare för 1998.
+> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Mats Lundin](../../personer/Mats%20Lundin.md) väljs till revisorssuppleanter för Förbundet Unga Forskare för 1998.
 
 ## §22 Val av valberedning
 

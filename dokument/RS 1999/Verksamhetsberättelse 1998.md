@@ -148,7 +148,7 @@ Följande personer valdes av Riksstämman 1998 till styrelse för Förbundet Ung
 - [[Magnus Berger]], ledamot sedan 1998
 - [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), ledamot sedan 1996
 - [Linda Eriksson](../../personer/Linda%20Eriksson.md), ledamot sedan 1993 (sekreterare)
-- [[Annika Gabrielsson]], ledamot 1993-97 och sedan 1998 (förbundskassör)
+- [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), ledamot 1993-97 och sedan 1998 (förbundskassör)
 - [Rikard Gothäll](../../personer/Rikard%20Gothäll.md), ledamot sedan 1996
 - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md), ledamot sedan 1998 (vice ordförande)
 - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), ledamot sedan 1997
@@ -184,7 +184,7 @@ Under 1998 fortsatte det långvariga samarbetet med [Vattenfall AB](../../organi
 
 ### Revisorer
 
-Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), Öhrlings, Coopers & Lybrand AB, Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm. Revisorssuppleanter var [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings, Coopers & Lybrand AB, Stockholm och [[Mats Lundin]].
+Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), Öhrlings, Coopers & Lybrand AB, Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm. Revisorssuppleanter var [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings, Coopers & Lybrand AB, Stockholm och [Mats Lundin](../../personer/Mats%20Lundin.md).
 
 ### Medlemskap
 

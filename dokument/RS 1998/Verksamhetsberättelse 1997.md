@@ -56,7 +56,7 @@ Under en helg i slutet av september hölls förbundets årliga utbildningskonfer
 
 ### Internationell verksamhet
 
-Vårt samarbete med internationella kollegor sker framförallt genom Utställningen Unga Forskare och [Stockholm International Youth Science Seminar, SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md). Under utställningen väljs varje år ett antal stipendiater som representerar Förbundet Unga Forskare och Sverige på internationella utställningar och läger. Som motprestation tar Unga Forskare emot stipendiater till SIYSS. Till några tävlingar medföljer eskorter som möjliggör en kontinuerlig personlig kontakt mellan de olika organisationerna. De internationella mötena är utmärkta tillfällen att utbyta erfarenheter och få inspiration till det fortsatta arbetet på hemmaplan. I detta syfte deltog [[Mats Lundin]] i [International Science and Engineering Fair, ISEF](../../organisationer/Intel%20ISEF.md), som i år förlades till Louisville, USA, av Science Service. På den tyska miljöutställningen Young Europeans' Environmental Research, YEER, som arrangeras av Stiftung Jugend Forscht och Deutsche Bank representerades förbundet av utställningschef [Magnus Viström](../../personer/Magnus%20Viström.md). [Kristina Svensson](../../personer/Kristina%20Svensson.md) besökte [EU Contest for Young Scientists](../../organisationer/EU%20Contest.md) som i år arrangerades av Federazione delle Associazioni Scientifiche e Techniche i Milano.
+Vårt samarbete med internationella kollegor sker framförallt genom Utställningen Unga Forskare och [Stockholm International Youth Science Seminar, SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md). Under utställningen väljs varje år ett antal stipendiater som representerar Förbundet Unga Forskare och Sverige på internationella utställningar och läger. Som motprestation tar Unga Forskare emot stipendiater till SIYSS. Till några tävlingar medföljer eskorter som möjliggör en kontinuerlig personlig kontakt mellan de olika organisationerna. De internationella mötena är utmärkta tillfällen att utbyta erfarenheter och få inspiration till det fortsatta arbetet på hemmaplan. I detta syfte deltog [Mats Lundin](../../personer/Mats%20Lundin.md) i [International Science and Engineering Fair, ISEF](../../organisationer/Intel%20ISEF.md), som i år förlades till Louisville, USA, av Science Service. På den tyska miljöutställningen Young Europeans' Environmental Research, YEER, som arrangeras av Stiftung Jugend Forscht och Deutsche Bank representerades förbundet av utställningschef [Magnus Viström](../../personer/Magnus%20Viström.md). [Kristina Svensson](../../personer/Kristina%20Svensson.md) besökte [EU Contest for Young Scientists](../../organisationer/EU%20Contest.md) som i år arrangerades av Federazione delle Associazioni Scientifiche e Techniche i Milano.
 
 Ett annat sätt att utbyta erfarenheter är att bjuda in internationella kollegor. Under utställningen gästades förbundet i år av [[John McGrath]], ordförande för Youth Science Ireland och representant för [the European Youth Science Network](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md). Besöket blev mycket lyckat och vi kommer fortsätta bjuda in internationella representanter till förbundet under kommande år. Under året har arbete lagts ner på att göra de ihopsamlade internationella erfarenheterna tillgängliga för intresserade medlemmar i ett kontaktregister.
 
@@ -179,7 +179,7 @@ Förbundet Unga Forskare är ett ideellt ungdomsförbund som är religiöst och 
 Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. Varje grupp har en chef som ansvarar för gruppens verksamhet inför förbundsstyrelsen. Grupperna styr till stor del över sin egen verksamhet och presenterar årligen en arbetsplan och budget för förbundsstyrelsen. Till sin hjälp har verksamhetsgrupperna kansliet som kan bistå med administration och fungera som en länk för gruppens interna och externa kontakter. Alla förbundets verksamhetsgrupper bidrar med en del av sina intäkter till kansliet för dessa tjänster. Under det gångna året har ansvaret för flera olika projekt och verksamheter övergått från en grupp till en ansvarig person. Den ansvarige möter samma krav på arbetsuppgifter som gruppchefen tidigare gjort, men kan själv välja arbetsform för sitt ansvarsområde. Under 1997 har följande verksamhetsgrupper varit aktiva:
 
 - [Scientium](../../verksamheter/Scientium.md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
-- Infogruppen, [[Markus Ahlstrand]]
+- Infogruppen, [Markus Ahlstrand](../../personer/Markus%20Ahlstrand.md)
 - Almanackan, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md)
 - [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [[Åsa Thulin]]
 - Utbildningsansvarig, [Linda Eriksson](../../personer/Linda%20Eriksson.md)
@@ -222,13 +222,13 @@ Förbundsstyrelsen bestod 1997 av 11 ungdomar, jämngamla med eller något äldr
 - [Rikard Gothäll](../../personer/Rikard%20Gothäll.md), ledamot sedan 1996.
 - [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), vice ordförande, ledamot sedan 1995.
 - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), ledamot sedan 1997.
-- [[Caroline Larsson]], sekreterare, ledamot sedan 1996.
+- [Caroline Larsson](../../personer/Caroline%20Larsson.md), sekreterare, ledamot sedan 1996.
 - [[Eva Olsson]], ledamot sedan 1997.
 - [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), ledamot sedan 1997.
 
 ### Revisorer
 
-Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), Öhrlings Coopers & Lybrand AB, och [Sune Hilstad](../../personer/Sune%20Hilstad.md), Ingenjörssamfundet. Revisorssuppleanter var [Anders Wingvist](../../personer/Anders%20Winqvist.md), Öhrlings Coopers & Lybrand AB, och [[Anna Grahn]].
+Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), Öhrlings Coopers & Lybrand AB, och [Sune Hilstad](../../personer/Sune%20Hilstad.md), Ingenjörssamfundet. Revisorssuppleanter var [Anders Wingvist](../../personer/Anders%20Winqvist.md), Öhrlings Coopers & Lybrand AB, och [Anna Grahn](../../personer/Anna%20Grahn.md).
 
 ### Förbundskansliet
 
