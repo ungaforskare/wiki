@@ -200,18 +200,18 @@ Förbundet Unga Forskare var 1998 anslutet till:
 ### Obundet stöd
 
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
-- [[Crafoordska stiftelsen]]
+- [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
 - [[ABB (Asea Brown Boveri)|Asea Brown Boveri AB]]
-- [[Pharmacia|Pharmacia & Upjohn AB]]
+- [Pharmacia & Upjohn AB](../../organisationer/Pharmacia.md)
 - [[Sparbankernas företagsinstitut]]
 - [[Stiftelsen E J Ljungbergs Utbildningsfond]]
 - [[Olle och Signhild Engkvists stiftelser]]
 - [[Volvo|Volvo AB]]
-- [[Biologilärarnas förening]]
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
 - [[Boliden|Boliden Mineral AB]]
-- [[Industriförbundet]]
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
 - [[Ingenjörsförbundet TLI]]
-- [[Sandvik|Sandvik AB]]
+- [Sandvik AB](../../organisationer/Sandvik.md)
 - [[Stiftelsen Bioteknisk forskning]]
 
 ### Projektbundet stöd
@@ -233,14 +233,14 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [Intel](../../organisationer/Intel.md)
 - [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md)
 - [[Q-Med|Q-med AB]]
-- [[Skanska]]
+- [Skanska](../../organisationer/Skanska.md)
 
 #### Skolturnén
 
-- [[AGA|AGA Gas AB]]
+- [AGA Gas AB](../../organisationer/AGA.md)
 - [[A&M Ax:son Johnsons stiftelse|Axel & Margaret Ax:son Johnsons stiftelse]]
 - [[Jämtkraft]]
-- [[Kebo Lab|Kebo Lab AB]]
+- [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 
@@ -258,14 +258,14 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [Anders Walls stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md)
 - [Ericsson](../../organisationer/Ericsson.md)
 - [Forskning och Framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
-- [[Gertrude och Ivar Philipsons stiftelse|Gertrud och Ivar Philipsons stiftelse]]
+- [Gertrud och Ivar Philipsons stiftelse](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
 - [Gundel Cornelias stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md)
-- [[Industriförbundet|Industri Förbundet]]
+- [Industri Förbundet](../../organisationer/Industriförbundet.md)
 - [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md)
-- [[Ny Teknik]]
-- [[Philips|Philips AB]]
+- [Ny Teknik](../../organisationer/Ny%20Teknik.md)
+- [Philips AB](../../organisationer/Philips.md)
 - [[SCA (Svenska Cellulosa Aktiebolaget)|SCA]]
-- [[Skanska|Skanska AB]]
+- [Skanska AB](../../organisationer/Skanska.md)
 
 #### Utställningen Unga Forskare
 
@@ -281,7 +281,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md)
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
 - [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
-- [[Ny Teknik]]
+- [Ny Teknik](../../organisationer/Ny%20Teknik.md)
 - [[Saab]]
 - [Scania](../../organisationer/Scania.md)
 - [Stockholm Universitet](../../skolor/Stockholms%20universitet.md)

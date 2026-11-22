@@ -60,7 +60,7 @@
 - [[Unigor]]
 - [[Utopia]]
 - [[Linköpings naturvetareförening]]
-- [Datasektionen](../../föreningar/Datasektionen.md)
+- [Datasektionen](../../föreningar/Datasektionen%20i%20Linköping.md)
 - [Det slutna kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md)
 - [[Mullegruppen]]
 - [[Radio "S"]]

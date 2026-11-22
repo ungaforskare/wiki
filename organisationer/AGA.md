@@ -1,4 +1,4 @@
 ---
 kategorier:
-  - förening
+  - extern
 ---

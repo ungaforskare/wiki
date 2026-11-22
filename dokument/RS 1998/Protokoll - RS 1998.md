@@ -23,7 +23,7 @@ kategorier:
 ---
 
 <!-- Källan anger tid 23 maj 1998, 10.00-12.00, 13.00-14.30 och närvarande "Bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Föreningarnas orter i §12 och §13 står inom parentes. -->
-<!-- OCR: Mötesordföranden heter "Mats Ohlsson" i §2 men "Mats Olsson" i signaturblocket. Vilken stavning står i pdf:en? -->
+<!-- Mötesordföranden stavas "Mats Ohlsson" i §2 men "Mats Olsson" i signaturblocket. -->
 
 ## §1 Stämmans öppnande
 
@@ -96,18 +96,18 @@ kategorier:
 > - 251 [[Tillberga Kem-Tek]] (Västerås)
 > - 359 [[HP-föreningen Skrapan]] (Uppsala)
 > - 439 [[Kattegatts Miljögrupp]] (Halmstad)
-> - 536 [[Ain't no nolas here]] (Örnsköldsvik) <!-- OCR: Står "Ain't no nolas here" i pdf:en? -->
+> - 536 [[Ain't no nolas here]] (Örnsköldsvik)
 > - 547 [[Unga Forskare Skellefteå]] (Skellefteå)
 > - 662 [[Sollentuna Public Computer Association]] (Sollentuna)
-> - 678 [[Unga Forskare Noerd]] (Stockholm) <!-- OCR: Står "Noerd" i pdf:en? -->
-> - 687 [[Kreativa allkemister omkring Sollentuna]] (Sollentuna) <!-- OCR: Står "allkemister" (två l) i pdf:en? -->
+> - 678 [[Unga Forskare Noerd]] (Stockholm)
+> - 687 [[Kreativa allkemister omkring Sollentuna]] (Sollentuna)
 > - 820 [[Teknis Datorklubb]] (Jönköping)
 > - 861 [[Heureka - Unga Forskare på ED]] (Jönköping)
 > - 917 [[Midskogsskolans Dataförening]] (Luleå)
 
 ## §13 Föreningar antagna sedan föregående stämma
 
-> [[Fredrik Söderlund]] presenterar de föreningar som antagits till Förbundet Unga Forskare sedan Riksstämman 1996. Föreningarna hälsas välkomna av stämman! <!-- OCR: Står "sedan Riksstämman 1996" i pdf:en? Föregående stämma var Riksstämman 1997. -->
+> [[Fredrik Söderlund]] presenterar de föreningar som antagits till Förbundet Unga Forskare sedan Riksstämman 1996. Föreningarna hälsas välkomna av stämman!
 >
 > - 255 [[Rudbecks Unga Forskareförening]] (Västerås)
 > - 364 [[Unix Computing Society]] (Ockelbo)
@@ -121,8 +121,11 @@ kategorier:
 > - 695 [[Föreningen Radio Unga Forskare Stockholm]] (Stockholm)
 > - 781 [[Fel Funtade Forskare]] (Lund)
 > - 863 [Gotlands Unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md) (Gotland)
-> - 864 [Datasektionen](../../föreningar/Datasektionen.md) (Linköping)
+> - 864 [Datasektionen](../../föreningar/Datasektionen%20i%20Linköping.md) (Linköping)
 > - 865 [Det slutna kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md) (Gotland)
+
+>[!warning]
+> Källan skriver "sedan Riksstämman 1996", men föregående stämma var Riksstämman 1997.
 
 ## §14 Motioner
 
@@ -167,7 +170,7 @@ kategorier:
 
 ## §20 Val av styrelseledamöter
 
-> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Inga yterligare förslag presenteras. <!-- OCR: Står "yterligare" (ett t) i pdf:en? -->
+> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Inga ytterligare förslag presenteras.
 >
 > Följande personer väljs till styrelseledamöter i Förbundet Unga Forskare:
 >
@@ -179,7 +182,7 @@ kategorier:
 > - [[Magnus Berger]], nyval
 > - [[Annika Gabrielsson]], nyval
 > - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md), nyval
-> - [Linda Svensson](../../personer/Linda%20Svenson.md), nyval <!-- OCR: Står "Linda Svensson" (två s) i pdf:en? I RS 1999 stavas hon "Svenson". -->
+> - [Linda Svenson](../../personer/Linda%20Svenson.md), nyval <!-- Källan stavar "Linda Svensson". -->
 > - [Björn Sällström](../../personer/Björn%20Sällström.md), nyval
 
 ## §21 Val av två revisorer samt två revisorsuppleanter

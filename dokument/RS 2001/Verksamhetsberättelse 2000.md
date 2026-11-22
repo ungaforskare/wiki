@@ -269,13 +269,13 @@ Stockholm den 9 maj 2001
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 - [[Jernkontoret]]
 - [[Fundia]]
-- [[Sandvik]]
+- [Sandvik](../../organisationer/Sandvik.md)
 - [[SSAB]]
 
 ### Obundet stöd/övrigt
 
-- [[Crafoordska stiftelsen]]
-- [[Pharmacia]]
+- [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
+- [Pharmacia](../../organisationer/Pharmacia.md)
 
 ### Projektbundet stöd
 
@@ -292,9 +292,9 @@ Stockholm den 9 maj 2001
 #### Skolturnén
 
 - [[A&M Ax:son Johnsons stiftelse]]
-- [[AGA|AGA Gas AB]]
+- [AGA Gas AB](../../organisationer/AGA.md)
 - [[Elfa|Elfa AB]]
-- [[Kebo Lab|Kebo Lab AB]]
+- [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
 
 #### NT-Scientium
 
@@ -320,7 +320,7 @@ Stockholm den 9 maj 2001
 - [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md)
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
 - [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
-- [[Ny Teknik]]
+- [Ny Teknik](../../organisationer/Ny%20Teknik.md)
 - [[Saab]]
 - [Scania](../../organisationer/Scania.md)
 - [Stockholms Universitet](../../skolor/Stockholms%20universitet.md)
@@ -331,19 +331,19 @@ Stockholm den 9 maj 2001
 ### Stipendier
 
 - [Anders Walls stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md)
-- [[Biologilärarnas förening]]
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
 - [Forskning och framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
-- [[Gertrude och Ivar Philipsons stiftelse]]
+- [Gertrude och Ivar Philipsons stiftelse](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
 - [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md)
 - [[IAR Systems]]
-- [[Industriförbundet]]
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
 - [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md)
 - [[International Data Group]]
 - [IVA](../../organisationer/IVA%20(Kungliga%20Ingenjörsakademien).md)
-- [[Ny Teknik|NyTeknik]]
-- [[Philips|Philips AB]]
-- [[Skanska|Skanska AB]]
+- [NyTeknik](../../organisationer/Ny%20Teknik.md)
+- [Philips AB](../../organisationer/Philips.md)
+- [Skanska AB](../../organisationer/Skanska.md)
 - [[Svenska fysikersamfundet]]
 - [[SNF (Svenska Naturskyddsföreningen)|Svenska naturskyddsföreningen]]
 - [[Witec]]

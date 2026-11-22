@@ -33,7 +33,7 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 
 - [[Skrapans Naturvetenskapliga Förening]] (Uppsala)
-- [[Matematisk- Naturvetenskapliga Föreningen]] (Uppsala)
+- [Matematisk- Naturvetenskapliga Föreningen](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md) (Uppsala)
 - [Celsius Naturvetenskapliga Förening](../../föreningar/Celsius%20Naturvetenskapliga%20Förening.md) (Uppsala)
 - [[Uppsala Amatörastronomer]]
 - verksam: [[Föreningen för Astronomi och Astronautik]] (Gävle)
@@ -153,7 +153,7 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - [[Linköpings Naturvetare-förening]]
 - [[Vitastjerna]] (Visby)
 - [Gotlands unga Forskare](../../föreningar/Gotlands%20Unga%20Forskare.md) (Visby)
-- [Datasektionen](../../föreningar/Datasektionen.md) (Linköping)
+- [Datasektionen](../../föreningar/Datasektionen%20i%20Linköping.md) (Linköping)
 - [Det Slutna Kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md) (Visby)
 - [Herkules Amatörastronomiska Sällskap](../../föreningar/Herkules%20Amatörastronomiska%20Sällskap.md) (Ljungby)
 - [Psientists](../../föreningar/Psientists.md) (Jönköping)

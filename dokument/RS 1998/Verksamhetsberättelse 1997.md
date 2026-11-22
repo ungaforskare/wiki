@@ -8,7 +8,7 @@ kategorier:
   - "[[verksamhetsberättelse]]"
 ---
 
-Förbundsstyrelsens verksamhetsberättelse för 1997, presenterad på riksstämman 1998. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999). Födelseår, hemort och sysselsättning för styrelseledamöterna är borttagna.
+Förbundsstyrelsens verksamhetsberättelse för 1997, presenterad på riksstämman 1998. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999). Födelseår, hemort och sysselsättning för styrelseledamöterna är borttagna. Avsnittet Bidragsgivare 1997 saknas i webbversionen och är hämtat ur stämmohandlingarna.
 
 ## Kontinuerlig verksamhet
 
@@ -66,25 +66,25 @@ Förbundet Unga Forskare delar årligen ut ett antal stipendier i samband med si
 
 Under 1997 har Förbundet Unga Forskare delat ut följande större stipendier:
 
-* Fritt deltagande för två personer vid [International Science and Engineering Fair](../../organisationer/Intel%20ISEF.md), en utställning för naturvetenskapliga och tekniska projekt i Louisville, USA. En av våra stipendiater var särskilt lyckosam och kammade hem:
-  * "Best of Category Award, Engineering"
-  * "First Place Award, Engineering"
-  * "Intel Fellow Discretionary Award"
-  * "United States Coast Guard Recreational Boating Safety Award, Third Place"
+- Fritt deltagande för två personer vid [International Science and Engineering Fair](../../organisationer/Intel%20ISEF.md), en utställning för naturvetenskapliga och tekniska projekt i Louisville, USA. En av våra stipendiater var särskilt lyckosam och kammade hem:
+  - "Best of Category Award, Engineering"
+  - "First Place Award, Engineering"
+  - "Intel Fellow Discretionary Award"
+  - "United States Coast Guard Recreational Boating Safety Award, Third Place"
 
   Totalt $10 000 samt ett stipendium till University of Louisville för fyra års studier.
 
-* Fritt deltagande för två personer till Canada Wide Science Fair i Regina, [Kanada](../../platser/länder/Kanada.md).
+- Fritt deltagande för två personer till Canada Wide Science Fair i Regina, [Kanada](../../platser/länder/Kanada.md).
 
-* Fritt deltagande för en person vid Dr. B. F. Lawrence International Summer Science Institute, en forskarskola i Israel.
+- Fritt deltagande för en person vid Dr. B. F. Lawrence International Summer Science Institute, en forskarskola i Israel.
 
-* Fritt deltagande för fyra personer vid [EU Contest](../../organisationer/EU%20Contest.md), en utställning för ungdomar anordnad av Europeiska Unionen i Milano, Italien.
+- Fritt deltagande för fyra personer vid [EU Contest](../../organisationer/EU%20Contest.md), en utställning för ungdomar anordnad av Europeiska Unionen i Milano, Italien.
 
-* Fritt deltagande för fyra personer vid London International Youth Science Forum i London, Storbritannien.
+- Fritt deltagande för fyra personer vid London International Youth Science Forum i London, Storbritannien.
 
-* Fritt deltagande för två personer vid Young Europeans' Environmental Research i Leipzig, [Tyskland](../../platser/länder/Tyskland.md).
+- Fritt deltagande för två personer vid Young Europeans' Environmental Research i Leipzig, [Tyskland](../../platser/länder/Tyskland.md).
 
-* Fritt deltagande för en person vid International Wildlife Research Week i Zürich, Schweiz.
+- Fritt deltagande för en person vid International Wildlife Research Week i Zürich, Schweiz.
 
 Förbundet har även sedan 1983 på uppdrag av [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) nominerat en stipendiat inom området vetenskaplig forskning. Det stipendium som delades ut 1997 var på 75 000 kronor och tilldelades [[Per Kangru]].
 
@@ -178,28 +178,28 @@ Förbundet Unga Forskare är ett ideellt ungdomsförbund som är religiöst och 
 
 Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. Varje grupp har en chef som ansvarar för gruppens verksamhet inför förbundsstyrelsen. Grupperna styr till stor del över sin egen verksamhet och presenterar årligen en arbetsplan och budget för förbundsstyrelsen. Till sin hjälp har verksamhetsgrupperna kansliet som kan bistå med administration och fungera som en länk för gruppens interna och externa kontakter. Alla förbundets verksamhetsgrupper bidrar med en del av sina intäkter till kansliet för dessa tjänster. Under det gångna året har ansvaret för flera olika projekt och verksamheter övergått från en grupp till en ansvarig person. Den ansvarige möter samma krav på arbetsuppgifter som gruppchefen tidigare gjort, men kan själv välja arbetsform för sitt ansvarsområde. Under 1997 har följande verksamhetsgrupper varit aktiva:
 
-* [Scientium](../../verksamheter/Scientium.md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
-* Infogruppen, [[Markus Ahlstrand]]
-* Almanackan, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md)
-* [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [[Åsa Thulin]]
-* Utbildningsansvarig, [Linda Eriksson](../../personer/Linda%20Eriksson.md)
-* Internationell sekreterare, [Kristina Svensson](../../personer/Kristina%20Svensson.md)
-* IT-ansvarig, [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)
-* NT-projektet, [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
-* [Skolturnén](../../verksamheter/Skolturnén.md), [Anna Karlsson](../../personer/Anna%20Karlsson.md)
-* [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), [Magnus Viström](../../personer/Magnus%20Viström.md)
-* [Riksstämman](../../verksamheter/RS%20(Riksstämman).md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
-* [Nordiska Naturvetenskapliga Ungdomsveckan](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md), [Kristofer Hallén](../../personer/Kristofer%20Hallén.md)
-* [Stockholm International Youth Science Seminar](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md), [Björn Holm](../../personer/Björn%20Holm.md)
+- [Scientium](../../verksamheter/Scientium.md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
+- Infogruppen, [[Markus Ahlstrand]]
+- Almanackan, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md)
+- [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [[Åsa Thulin]]
+- Utbildningsansvarig, [Linda Eriksson](../../personer/Linda%20Eriksson.md)
+- Internationell sekreterare, [Kristina Svensson](../../personer/Kristina%20Svensson.md)
+- IT-ansvarig, [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)
+- NT-projektet, [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
+- [Skolturnén](../../verksamheter/Skolturnén.md), [Anna Karlsson](../../personer/Anna%20Karlsson.md)
+- [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), [Magnus Viström](../../personer/Magnus%20Viström.md)
+- [Riksstämman](../../verksamheter/RS%20(Riksstämman).md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
+- [Nordiska Naturvetenskapliga Ungdomsveckan](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md), [Kristofer Hallén](../../personer/Kristofer%20Hallén.md)
+- [Stockholm International Youth Science Seminar](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md), [Björn Holm](../../personer/Björn%20Holm.md)
 
 ### Medlemskap
 
 Förbundet Unga Forskare är anslutet till:
 
-* [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), Mouvement International pour le Loisir Scientifique et Technique, en internationell ungdomsorganisation med 25 medlemsorganisationer som bildades 1987.
-* [EURYSN](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md), European Youth Science Network.
-* [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md), Landsrådet för Sveriges Ungdomsorganisationer
-* [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
+- [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), Mouvement International pour le Loisir Scientifique et Technique, en internationell ungdomsorganisation med 25 medlemsorganisationer som bildades 1987.
+- [EURYSN](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md), European Youth Science Network.
+- [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md), Landsrådet för Sveriges Ungdomsorganisationer
+- [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
 
 ## Förbundsstyrelsen
 
@@ -211,20 +211,20 @@ Förbundsstyrelsen bestod 1997 av 11 ungdomar, jämngamla med eller något äldr
 
 #### Ordförande
 
-* [Anders Lindström](../../personer/Anders%20Lindström.md), ledamot sedan 1995, ordförande sedan 1997.
+- [Anders Lindström](../../personer/Anders%20Lindström.md), ledamot sedan 1995, ordförande sedan 1997.
 
 #### Ledamöter
 
-* [Ronnie Andersson](../../personer/Ronnie%20Andersson.md), förbundskassör, ledamot sedan 1997.
-* [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), ledamot sedan 1996.
-* [Raffael Dessi](../../personer/Raffael%20Dessi.md), vice förbundskassör, ledamot sedan 1996.
-* [Linda Eriksson](../../personer/Linda%20Eriksson.md), ledamot sedan 1993.
-* [Rikard Gothäll](../../personer/Rikard%20Gothäll.md), ledamot sedan 1996.
-* [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), vice ordförande, ledamot sedan 1995.
-* [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), ledamot sedan 1997.
-* [[Caroline Larsson]], sekreterare, ledamot sedan 1996.
-* [[Eva Olsson]], ledamot sedan 1997.
-* [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), ledamot sedan 1997.
+- [Ronnie Andersson](../../personer/Ronnie%20Andersson.md), förbundskassör, ledamot sedan 1997.
+- [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), ledamot sedan 1996.
+- [Raffael Dessi](../../personer/Raffael%20Dessi.md), vice förbundskassör, ledamot sedan 1996.
+- [Linda Eriksson](../../personer/Linda%20Eriksson.md), ledamot sedan 1993.
+- [Rikard Gothäll](../../personer/Rikard%20Gothäll.md), ledamot sedan 1996.
+- [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), vice ordförande, ledamot sedan 1995.
+- [Joakim Karlsson](../../personer/Joakim%20Karlsson.md), ledamot sedan 1997.
+- [[Caroline Larsson]], sekreterare, ledamot sedan 1996.
+- [[Eva Olsson]], ledamot sedan 1997.
+- [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md), ledamot sedan 1997.
 
 ### Revisorer
 
@@ -237,3 +237,96 @@ Första halvåret 1997 minskades personalstyrkan på kansliet. Förbundsadminist
 ## Slutord
 
 Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året bidragit till och möjliggjort Förbundet Unga Forskares verksamhet.
+
+## Bidragsgivare 1997
+
+### Obundet stöd
+
+- [Vattenfall AB](../../organisationer/Vattenfall.md)
+- [[ABB (Asea Brown Boveri)|ASEA Brown Boveri AB]]
+- [[Atlas Copco|Atlas Copco AB]]
+- [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
+- [Pharmacia & Upjohn AB](../../organisationer/Pharmacia.md)
+- [[Volvo|Volvo AB]]
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
+- [[Kraft Freia Marabou|Kraft Freia Marabou AB]]
+- [[Stiftelsen E J Ljungbergs Utbildningsfond|Stiftelsen Erik Johan Ljungbergs Utbildningsfond]]
+- [[Sydkrafts forskningsstiftelse]]
+- [[Boliden|Boliden Mineral AB]]
+- [[Ingenjörsförbundet TLI]]
+- [Sandvik AB](../../organisationer/Sandvik.md)
+- [[Stiftelsen Bioteknisk forskning]]
+- [[Volvo Aero Corporation]]
+
+### Projektbundet stöd
+
+#### NORNA
+
+- [[Konung Gustav V:s 90-årsfond]]
+
+#### Riksstämman
+
+- [[Västernorrlands utvecklingsfond]]
+- [[Mitthögskolan]]
+- [[Sundsvalls kommun]]
+
+#### SIYSS
+
+- [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md)
+- [Skanska](../../organisationer/Skanska.md) / [[Ideon|IDEON]]
+- [[Q-Med|Q-MED AB]]
+
+#### Skolturnén
+
+- [[A&M Ax:son Johnsons stiftelse|Axel och Margaret Ax:son Johnsons stiftelse för allmännyttiga ändamål]]
+- [Vattenfall AB](../../organisationer/Vattenfall.md)
+- [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
+- [AGA Gas AB](../../organisationer/AGA.md)
+
+#### SpecialarbetsNätverket
+
+- [Stiftelsen för miljöstrategisk forskning](../../organisationer/MISTRA.md)
+- [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
+- [[Stockholms Miljöförvaltning]]
+
+#### Stipendier
+
+- [Anders Walls stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md)
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
+- [[Föreningen för Teknisk Information]]
+- [Gertrud & Ivar Philipsons stiftelse](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
+- [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md)
+- [[International Data Group]]
+- [[Kemivärlden]]
+- [[Lunds universitet|Lunds Universitet]]
+- [[Naturhistoriska riksmuseets vänner]]
+- [Philips Norden AB](../../organisationer/Philips.md)
+- [Skanska AB](../../organisationer/Skanska.md)
+- [[SKF|SKF AB]]
+- [[Stiftelsen Bioteknisk forskning]]
+- [[Svenska Läkaresällskapet]]
+- [Tidningen Ny Teknik](../../organisationer/Ny%20Teknik.md)
+- [Vattenfall AB](../../organisationer/Vattenfall.md)
+
+#### Utställningen Unga Forskare
+
+- [[Akzo Nobel|Akzo Nobel AB]]
+- [[Timrå kommun]]
+- [[Astra|Astra AB]]
+- [[Atle Miljöteknik|Atle Miljöteknik AB]]
+- [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
+- [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md)
+- [[Lunds universitet|Lunds Universitet]]
+- [[Naturhistoriska riksmuseet]]
+- [[Nya Skogsindustrin]]
+- [[SSAB]]
+- [Stockholms Universitet](../../skolor/Stockholms%20universitet.md)
+- [[Sven och Dagmar Saléns stiftelse]]
+- [[Svenska Dagbladet]]
+- [Tidningen Ny Teknik](../../organisationer/Ny%20Teknik.md)
+- [[Umeå universitet]]
+- [Uppsala universitet](../../skolor/Uppsala%20universitet.md)
+- [Vattenfall AB](../../organisationer/Vattenfall.md)
+- [[Ångpanneföreningen|Ångpanneföreningen AB]]
