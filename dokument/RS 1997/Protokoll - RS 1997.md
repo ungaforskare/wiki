@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> [[Jesper Friis]] väljs till mötesordförande och [Lisa Hagquist](../../personer/Lisa%20Hagqvist.md) väljs till mötessekreterare. <!-- OCR: "Hagquist" här, men "Hagqvist" under namnteckningen. Vilken stavning står i pdf:en? -->
+> [[Jesper Friis]] väljs till mötesordförande och [Lisa Hagquist](../../personer/Lisa%20Hagqvist.md) väljs till mötessekreterare. <!-- Under namnteckningen stavas namnet "Lisa Hagqvist". -->
 
 ## §3 Val av justeringsmän, tillika rösträknare
 
@@ -43,10 +43,12 @@ kategorier:
 
 ## §5 Fråga om stämman är stadgeenligt kallad
 
+>[!beslut]
 > Fastställs att Riksstämman är kallad i enlighet med förbundsstadgan.
 
 ## §6 Justering av röstlängden
 
+>[!beslut]
 > Mötet fastställer röstlängden (bilaga 2).
 
 ## §7 Styrelsens verksamhetsberättelse för 1996
@@ -86,16 +88,14 @@ kategorier:
 
 ## §12 Avregistrering av inaktiva föreningar, samt rapport om nyantagna föreningar
 
-<!-- OCR: rubriken lyder "Avregistrering an inaktiva föreningar". Står "an" i pdf:en? -->
-
 >[!beslut]
 > Beslutas att följande 14 föreningar ska avregistreras:
 >
 > - 249 [[Societas Scientiae Carlstadiensis]] (Karlstad, [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md))
 > - 352 [[Bollnäs Unga Forskare]] (Bollnäs, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
 > - 429 [[Molekylföreningen]] (Ulricehamn, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
-> - 518 [[Föreningen Umeå Naturvetare]] (Umeå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)) <!-- OCR: distriktet läses "UFnON". -->
-> - 521 [[Föreningen Unga Forskare Härnösand]] (Härnösand, [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)) <!-- OCR: distriktet läses "UFnN". -->
+> - 518 [[Föreningen Umeå Naturvetare]] (Umeå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md))
+> - 521 [[Föreningen Unga Forskare Härnösand]] (Härnösand, [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md))
 > - 630 [[Naturvetenskapliga Föreningen Epsilon]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 639 [[Tellus]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 679 [[Sigtuna Kommuns Unga Forskare]] (Sigtuna, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
@@ -109,24 +109,24 @@ kategorier:
 > Sedan Riksstämman 1996 har följande 19 föreningar antagits till Förbundet Unga Forskare:
 >
 > - 254 [[Teknis Äpplen]] (Örebro, [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md))
-> - 362 [[Ars Scientiae Naturae]] (Uppsala, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
-> - 363 [[Norbys Kemiska Förening|Norbys Kemiska Föreningar]] (Uppsala, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)) <!-- OCR: "Föreningar". RS 1999 skriver "Norbys Kemiska Förening". -->
+> - 362 [Ars Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md) (Uppsala, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
+> - 363 [[Norbys Kemiska Förening|Norbys Kemiska Föreningar]] (Uppsala, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
 > - 443 [[Den slutna kretsen|Den slutna Kretsen]] (Mark, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 > - 444 [[Logarithmica]] (Skövde, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 > - 445 [[Lilla Epsilons Allvetarförening]] (Göteborg, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 > - 446 [[Glada Forskares Samfund]] (Laholm, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
-> - 447 [Den Ideella Föreningen Equus Tremis Artus](../../föreningar/Den%20Ideella%20Föreningen%20Equus%20Tremis%20Artys.md) (Härryda, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)) <!-- OCR: "Artus". RS 1998 har "Artrus" i pdf:en, RS 2002 "Artys". -->
+> - 447 [Den Ideella Föreningen Equus Tremis Artus](../../föreningar/Den%20Ideella%20Föreningen%20Equus%20Tremis%20Artys.md) (Härryda, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 > - 689 [[Xplorers - Södertälje Unga Forskare]] (Södertälje, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 690 [Lambda](../../föreningar/Lambda.md) (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
-> - 691 [[Upplands Väsbys Herpetologiska|Upplands Väsby Herpetologiska]] (Sollentuna, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)) <!-- OCR: "Väsby". RS 2002 skriver "Upplands Väsbys Herpetologiska". -->
+> - 691 [[Upplands Väsbys Herpetologiska|Upplands Väsby Herpetologiska]] (Sollentuna, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 775 [[Latins Forskare]] (Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
 > - 776 [[Eureka]] (Landskrona, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
-> - 778 [[Malmö Academica Förening]] (Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
+> - 778 [Malmö Academica Förening](../../föreningar/Malmös%20Akademiska%20Förening.md) (Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
 > - 779 [[Out of Sync Dataförening|Out of Sync dataförening]] (Svedala, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
 > - 780 [[Dataklubben Tangenten]] (Svedala, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
-> - 861 [[Heureka - Unga Forskare på ED]] (Jönköping, [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)) <!-- OCR: distriktet läses "USÖS". -->
-> - 919 [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Luleå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)) <!-- OCR: distriktet läses "UFöN". -->
-> - 920 [[D95B]] (Luleå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)) <!-- OCR: distriktet läses "UFöÖN". -->
+> - 861 [[Heureka - Unga Forskare på ED]] (Jönköping, [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md))
+> - 919 [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Luleå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md))
+> - 920 [[D95B]] (Luleå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md))
 
 ## §13 Motioner
 
@@ -176,24 +176,25 @@ kategorier:
 
 ### FUFs kontakter med omvärlden
 
-<!-- OCR: rubriken läses "EUFs kontakter med omvärlden". -->
-
 > [Kristina Svensson](../../personer/Kristina%20Svensson.md) presenterade motionen.
 
 >[!beslut]
-> Mötet beslutar att dela motionen i två delar: förslag 1 och 4 (utbyte med skolor) och förslag 2, 3 och 5 (utbyte med organisationer). <!-- OCR: "förlag 1 och 4". -->
+> Mötet beslutar att dela motionen i två delar: förslag 1 och 4 (utbyte med skolor) och förslag 2, 3 och 5 (utbyte med organisationer).
 
 >[!yrkande]
-> Förbundsstyrelsen yrkar bifall för förslag 2, 3 och 5 och avslag för förslag 4 samt ett motförslag till förslag 1: <!-- OCR: "motförlag". -->
+> Förbundsstyrelsen yrkar bifall för förslag 2, 3 och 5 och avslag för förslag 4 samt ett motförslag till förslag 1:
 >
-> att ta kontakt med lärare på högstadie- och gymnasieskolan för att utröna hur vi kan samarbeta för att förbundets verksamhet skall utvecklas <!-- OCR: "Alt ta kontakt". -->
+> att ta kontakt med lärare på högstadie- och gymnasieskolan för att utröna hur vi kan samarbeta för att förbundets verksamhet skall utvecklas
 
 >[!beslut]
 > Beslutas att bifalla förslag 2, 3 och 5. Beslutas att avslå förslag 1 och 4.
 
+>[!warning]
+> Protokollet anger inte vad stämman beslutade om förbundsstyrelsens motförslag till förslag 1.
+
 ### Nya intressenter och gamla uvar
 
-<!-- OCR: står det "uvar" i pdf:en? -->
+<!-- Källan skriver "uvar". Det kan vara ett stavfel. -->
 
 > [Kristina Svensson](../../personer/Kristina%20Svensson.md) presenterar motionen och drar tillbaks förslaget om att starta en referensgrupp. Förbundsstyrelsen yrkar bifall.
 
@@ -215,8 +216,6 @@ kategorier:
 > Beslutas att avslå motionen.
 
 ## §14 Fastställande av verksamhetsplan för 1997
-
-<!-- OCR: rubriken läses "Faststälande" och namnet i brödtexten "Lindstöm". -->
 
 > [Anders Lindström](../../personer/Anders%20Lindström.md) presenterar styrelsens förslag på verksamhetsplanen för 1997 (bilaga 8).
 
@@ -252,7 +251,7 @@ kategorier:
 
 ## §19 Val av styrelseledamöter
 
-> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Inga ytterligare förslag presenteras. <!-- OCR: "sitt förlag". -->
+> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på styrelseledamöter. Inga ytterligare förslag presenteras.
 >
 > Följande personer väljs till styrelseledamöter i Förbundet Unga Forskare:
 >
@@ -273,11 +272,11 @@ kategorier:
 >
 > [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm väljs till revisorer för Förbundet Unga Forskare för 1997.
 >
-> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [[Anna Grahn]] väljs till revisorssuppleanter för Förbundet Unga Forskare för 1997. <!-- OCR: "Anders Wingvist". -->
+> [Anders Winqvist](../../personer/Anders%20Winqvist.md), [Öhrlings, Coopers & Lybrand](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [[Anna Grahn]] väljs till revisorssuppleanter för Förbundet Unga Forskare för 1997. <!-- Källan stavar "Anders Wingvist". -->
 
 ## §21 Val av valberedning
 
-> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på ny valberedning. Inga ytterligare förslag presenteras. <!-- OCR: "ytterligar". -->
+> [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på ny valberedning. Inga ytterligare förslag presenteras.
 >
 > [[David Lennartsson]], [[Marcus Reimer]], [[Martin Samuelsson]] och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
 

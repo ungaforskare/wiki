@@ -17,7 +17,7 @@
 - [[Fyrisskolans Local Area Network]]
 - [[Bessemergymnasiets naturvetenskapliga förening]]
 - [[Katedrals fotoförening]]
-- [[ARS Scientiae Naturae]]
+- [ARS Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md)
 - [Chemistry in action](../../föreningar/Chemistry%20in%20Action.md)
 - [Hudiksvalls Unga Forskare](../../föreningar/Hudiksvalls%20Unga%20Forskare.md)
 - [[Datorföreningen DelNet]]
