@@ -11,7 +11,7 @@ namn: Arvodering av sponsoransvarig
 
 Varje år förlorar FUF p.g.a. bristande sponsorstrategi:
 
-- ca 5 kkr p.g.a. uteblivna ränteintäkter p.g.a. sen rekvirering av bidrag eftersom ingen har någon riktig koll på vad som ska rekvireras. <!-- OCR: "5Skkr" -->
+- ca 5 kkr p.g.a. uteblivna ränteintäkter p.g.a. sen rekvirering av bidrag eftersom ingen har någon riktig koll på vad som ska rekvireras.
 - ca 50 kkr eftersom bidragsansökningar "faller mellan stolarna".
 - \> 100 kkr eftersom det inte finns någon fungerande strategi och planering av sponsorarbetet som skulle kunna öka FUFs sponsorintäkter ytterligare.
 
@@ -26,7 +26,7 @@ Jag ser två klara fördelar med arvodering:
 1. Riksstämman markerar allvaret i den sponsoransvariges uppgift.
 2. Förbundsstyrelsen kan ställa klart definierade krav på vad den sponsoransvarige måste klara av. Missköter den sponsoransvarige sitt uppdrag fryser arvodet inne.
 
-En lämplig arvoderingssumma kan var 5 kkr - den summa som årligen slarvas bort p.g.a. sen rekvirering av bidrag vilket leder till ränteförluster. <!-- OCR: "kan var" -->
+En lämplig arvoderingssumma kan vara 5 kkr - den summa som årligen slarvas bort p.g.a. sen rekvirering av bidrag vilket leder till ränteförluster. <!-- Källan: "kan var". -->
 
 >[!yrkande]
 > Därför föreslår jag riksstämman att besluta om arvodering av en sponsoransvarig. Formerna för arvodering och den sponsoransvariges ansvarsområde delegeras till förbundsstyrelsen.

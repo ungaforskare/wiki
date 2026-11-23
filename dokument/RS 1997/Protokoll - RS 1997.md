@@ -278,7 +278,7 @@ kategorier:
 
 > [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på ny valberedning. Inga ytterligare förslag presenteras.
 >
-> [[David Lennartsson]], [[Marcus Reimer]], [[Martin Samuelsson]] och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
+> [[David Lennartsson]], [[Markus Reimer|Marcus Reimer]], [[Martin Samuelsson]] och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
 
 ## §22 Övriga frågor
 

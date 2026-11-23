@@ -6,7 +6,6 @@ mötesordförande:
 mötessekreterare:
   - "[Linda Svenson](../../personer/Linda%20Svenson.md)"
 platser:
-  - "[[Kulturhuset Skövde]]"
   - "[[Högskolan i Skövde]]"
 orter:
   - "[[Skövde]]"
@@ -23,7 +22,7 @@ kategorier:
   - "[[protokoll]]"
 ---
 
-<!-- Källan anger plats "Odeon, Kulturhuset, Skövde samt på Högskolan i Skövde", tid 18 maj 1996 kl. 13.25–22.30 och närvarande "se bilaga 1: närvaro- och ombudslista". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->
+<!-- Källan anger plats "Odeon, Kulturhuset, Skövde samt på Högskolan i Skövde", tid 18 maj 1996 kl. 13.25–22.30 och närvarande "se bilaga 1: närvaro- och ombudslista". Stämman hölls troligen både i Kulturhuset och på Högskolan i Skövde, där mötet återupptogs i sal E105 (§17). Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->
 
 >[!warning]
 > Hänvisningarna till paragrafnummer i §4 och §13 ("§12", "§14", "§22" och "§24") avser den ursprungliga dagordningen, före ändringarna i §4. I det fastställda protokollet behandlas motionerna i §13 och motion 3 i §23.
@@ -64,7 +63,7 @@ kategorier:
 
 ## §8 Resultaträkning och balansräkning
 
-> Förbundskassör [[Kristian Sandberg]] berättar om sina erfarenheter inom Unga Forskare samt om det gångna året och till stämmans stora förtjusning gjordes det på vers (bilaga 4). Därefter föredrar han styrelsens resultat- och balansräkning för 1995, samt kommenterar den ekonomiska berättelsen. <!-- OCR: "förttjusning" -->
+> Förbundskassör [[Kristian Sandberg]] berättar om sina erfarenheter inom Unga Forskare samt om det gångna året och till stämmans stora förtjusning gjordes det på vers (bilaga 4). Därefter föredrar han styrelsens resultat- och balansräkning för 1995, samt kommenterar den ekonomiska berättelsen. <!-- Källan stavar "förttjusning". -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning för 1995 till handlingarna (bilaga 5).
@@ -79,7 +78,7 @@ kategorier:
 ## §10 Fastställande av balansräkningen per 1995-12-31
 
 >[!beslut]
-> Beslutas att balansräkningen per 1995-12-31 (bilaga 7) och lägga till handlingarna. <!-- OCR: Meningen saknar ett verb, troligen "fastställa". Står det så i pdf:en? -->
+> Beslutas att balansräkningen per 1995-12-31 (bilaga 7) och lägga till handlingarna. <!-- Meningen saknar ett verb i källan, troligen "fastställa". -->
 
 ## §11 Fråga om ansvarsfrihet för styrelsen
 
@@ -93,8 +92,8 @@ kategorier:
 >[!beslut]
 > Beslutas att avregistrera följande föreningar:
 >
-> - [[Högre Allm Läroverkets Fotografic Orden]], [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md) <!-- OCR: "Fotografic" -->
-> - [[Föreningen Ävlande Sundsvalls Teknologer]], [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md) <!-- OCR: "Ävlande" -->
+> - [[Högre Allm Läroverkets Fotografic Orden]], [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md) <!-- Stavningen är källans. -->
+> - [[Föreningen Ävlande Sundsvalls Teknologer]], [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md) <!-- Stavningen är källans. -->
 > - [[Datorföreningen Stacken]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[Naturvetenskapliga Föreningen Navet]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[Stockholms Rymdförening]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
@@ -102,11 +101,11 @@ kategorier:
 > - [[Ekebyholms Unga Forskare]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[Saltsjöbadens Unga Forskare]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[Ringsjöbygdens Unga Forskare Förening]], [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
-> - [[Scaania Computer Club]], [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md) <!-- OCR: "Scaania" -->
-> - [[Säve Skolans Data Klubb]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) <!-- OCR: "Säve", distrikt UFÖS -->
+> - [[Scaania Computer Club]], [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md) <!-- Stavningen är källans. -->
+> - [[Säve Skolans Data Klubb]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 > - [[Föreningen Unga Naturvetare-Värnamo]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 
-> Patrik Jonasson rapporterar även om de föreningar som antagits sedan Riksstämman 1995 (bilaga 8), med tillägget [Ars Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md), [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md).
+> Patrik Jonasson rapporterar även om de föreningar som antagits sedan Riksstämman 1995 (bilaga 8), med tillägget [Ars Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md), [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- Ars Scientiae Naturae står också bland de nyantagna föreningarna i RS 1997 (§12). -->
 
 ## §13 Motioner
 
@@ -123,7 +122,7 @@ kategorier:
 
 ### Motion 2 (bilaga 10)
 
-> [[Patrik Jonsson]] föredrar sin och [[Kristian Sandberg|Kristian Sandbergs]] motion angående öppenhet i förbundsstyrelsen. [Kristina Svensson](../../personer/Kristina%20Svensson.md) klarlägger att förbundsstyrelsen yrkar på att motionen lämnas utan åtgärd.
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) föredrar sin och [[Kristian Sandberg|Kristian Sandbergs]] motion angående öppenhet i förbundsstyrelsen. [Kristina Svensson](../../personer/Kristina%20Svensson.md) klarlägger att förbundsstyrelsen yrkar på att motionen lämnas utan åtgärd.
 
 >[!beslut]
 > Mötet bifaller motionen. Därmed uppmanas förbundsstyrelsen att låta hela förbundsstyrelsemötena vara öppna såvida inte ärendena är av rent personlig eller förhandlingsteknisk karaktär.
@@ -141,23 +140,27 @@ kategorier:
 >
 > Under "Internationella gruppen"
 >
+> Ref: [[Internationella gruppen]]
+>
 > - Kontaktperson för Internationella gruppen skall vara [[Susanne Näslund]].
-> - International Science and Engineering Fair hålls i USA och inte i Kanada.
+> - [International Science and Engineering Fair](../../organisationer/Intel%20ISEF.md) hålls i USA och inte i Kanada.
 >
 > Under "IT-gruppen"
+>
+> Ref: [IT-gruppen](../../verksamheter/IT-gruppen.md)
 >
 > - Ändra "IT-gruppen planerar att uppdatera och utöka informationen om förbundet på Internet" till "IT-gruppen planerar att publicera uppdaterad och utökad information om förbundet på Internet".
 
 ## §15 Fastställande av avgifter
 
-> [[Patrik Jonsson]] föredrar styrelsens förslag om att ingen avgift skall tas ut från föreningarna under 1996. <!-- OCR: "Patrik Jonsson" (inte "Jonasson") -->
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) föredrar styrelsens förslag om att ingen avgift skall tas ut från föreningarna under 1996.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
 
 ## §16 Fastställande av budget för 1996
 
-> [Linda Eriksson](../../personer/Linda%20Eriksson.md) föredrar styrelsens förslag till budget och svarar på frågor. Dessutom diskuteras revisorernas arvode. <!-- OCR: "disskuteras" -->
+> [Linda Eriksson](../../personer/Linda%20Eriksson.md) föredrar styrelsens förslag till budget och svarar på frågor. Dessutom diskuteras revisorernas arvode. <!-- Källan stavar "disskuteras". -->
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag till budget för 1996 (bilaga 12).
@@ -232,7 +235,7 @@ kategorier:
 > - [[Terese Holmström]]
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)
 
-> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [[Kristian Sandberg]] och [[Patrik Jonsson]], [[Annette Sjöberg]] (ej närvarande) samt avgående förbundsordförande [[Joakim Byström]] med blomsterbuketter och presenter.
+> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [[Kristian Sandberg]] och [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Annette Sjöberg]] (ej närvarande) samt avgående förbundsordförande [[Joakim Byström]] med blomsterbuketter och presenter.
 
 ## §21 Fråga om stadgeändring
 
@@ -254,7 +257,7 @@ kategorier:
 > Mötet ajournerades för rast mellan 21.15 och 21.25.
 
 >[!beslut]
-> Stämman antog efter diskussion med minst två tredjedelars majoritet de föreslagna stadgeändringarna i punkt 3. <!-- OCR: "den förslagna stadgdeändringarna" -->
+> Stämman antog efter diskussion med minst två tredjedelars majoritet de föreslagna stadgeändringarna i punkt 3. <!-- Källan: "den förslagna stadgdeändringarna". -->
 
 ## §22 Övriga frågor
 
@@ -301,12 +304,15 @@ kategorier:
 13. Stadgeändringsärenden
 14. Motion 3: Arvodering av sponsoransvarig
 
->[!warning]
-> Protokollet har ingen egen bilagelista. Listan ovan är sammanställd utifrån bilagehänvisningarna i protokollets paragrafer, och titlarna är redaktionens. Källan innehåller protokollet och motion 3 (bilaga 14). Verksamhetsberättelsen för 1995 är i stället hämtad ur Internet Archive.
+<!-- Protokollet har ingen egen bilagelista. Listan ovan är sammanställd utifrån bilagehänvisningarna i protokollets paragrafer, och titlarna är redaktionens. Källan innehåller protokollet och motion 2 och 3 (bilaga 10 och 14). Verksamhetsberättelsen för 1995 är i stället hämtad ur Internet Archive. -->
 
 ### Verksamhetsberättelse 1995
 
 Se [Verksamhetsberättelse 1995](Verksamhetsberättelse%201995.md).
+
+### Motion 2: Öppenhet i förbundsstyrelsen
+
+Se [Motion - Öppenhet i förbundsstyrelsen - RS 1996](Motion%20-%20Öppenhet%20i%20förbundsstyrelsen%20-%20RS%201996.md).
 
 ### Motion 3: Arvodering av sponsoransvarig
 
