@@ -122,7 +122,7 @@ Ref: [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Sci
 
 Förbundet Unga Forskare och [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md) i samarbete bjuder varje år in 30 ungdomar från olika länder att deltaga i Nobelevenemangen och studiebesök på vetenskapliga och kulturella institutioner.
 
-Seminariet startade 1976 på initiativ av Nobelstiftelsens dåvarande VD, [[Stig Ramel]].
+Seminariet startade 1976 på initiativ av Nobelstiftelsens dåvarande VD, [Stig Ramel](../../personer/Stig%20Ramel.md).
 
 Syftet med SIYSS är att främja intresset för naturvetenskap och teknik bland unga samt att förmedla något om svensk forskning, kultur, demokrati och historia för att bidra till internationell vänskap och förståelse. Alfred Nobel var en stor vetenskapsman och innovatör, men engagerade sig också för fred och kultur, vilket styrks av hans pris i fred och litteratur. Inspirerade av detta försöker vi genomföra seminariet i Nobels anda.
 

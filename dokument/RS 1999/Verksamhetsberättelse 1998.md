@@ -91,7 +91,7 @@ Ref: [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Sci
 
 Förbundet Unga Forskare bjuder tillsammans med [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md) varje år in 25 utländska ungdomar till SIYSS. De får delta i evenemangen kring Nobelprisutdelningen och besöka vetenskapliga och kulturella institutioner. Det veckolånga seminariet avslutas med Nobelprisutdelningen och Nobelbanketten i statshuset.
 
-SIYSS startade 1976 på initiativ av Nobelstiftelsens dåvarande VD, [[Stig Ramel]], men organiseras nu helt av Förbundet Unga Forskare. Syftet med SIYSS är att förmedla svensk forskning, kultur, demokrati och historia för att bidra till internationell vänskap och förståelse.
+SIYSS startade 1976 på initiativ av Nobelstiftelsens dåvarande VD, [Stig Ramel](../../personer/Stig%20Ramel.md), men organiseras nu helt av Förbundet Unga Forskare. Syftet med SIYSS är att förmedla svensk forskning, kultur, demokrati och historia för att bidra till internationell vänskap och förståelse.
 
 Många deltagare är stipendiater från utländska unga forskare-organisationer som vunnit något av de finare priserna på stora internationella tävlingar för ungdomar inom naturvetenskap och teknik. Några av deltagarna har även fått möjlighet att delta på SIYSS efter att ha visat stor studiebegåvning och har valts ut av sitt universitet eller sin högskola. Följande länder var representerade 1998: Australien, Tyskland, Japan, Luxemburg, Nordirland, Norge, Puerto Rico, Ryssland, Sydafrika, Sydkorea, Spanien, Schweiz, Sverige, Nederländerna, Storbritannien och USA.
 

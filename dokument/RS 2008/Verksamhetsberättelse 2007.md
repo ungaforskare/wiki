@@ -52,7 +52,7 @@ En pott på 150 000 kr avsattes för distrikten att söka till innovativ verksam
 
 Ref: [IK (Introduktionskurserna)](../../verksamheter/IK%20(Introduktionskurserna).md)
 
-[Introduktionskurserna](../../verksamheter/IK%20(Introduktionskurserna).md) genomfördes 2007 på fyra platser i landet: [Göteborg](../../platser/orter/Göteborg.md), [Lund](../../platser/orter/Lund.md), [[Uppsala]] och [Norrköping](../../platser/orter/Norrköping.md). Arrangemangen hölls av distrikten och totalt deltog drygt 200 ungdomar. För året hade kurserna en ny inriktning som var att visa på vad som händer efter gymnasiet, genom att visa exempel på yrken och utbildningar man kan gå vidare till.
+[Introduktionskurserna](../../verksamheter/IK%20(Introduktionskurserna).md) genomfördes 2007 på fyra platser i landet: [Göteborg](../../platser/orter/Göteborg.md), [Lund](../../platser/orter/Lund.md), [Uppsala](../../platser/orter/Uppsala.md) och [Norrköping](../../platser/orter/Norrköping.md). Arrangemangen hölls av distrikten och totalt deltog drygt 200 ungdomar. För året hade kurserna en ny inriktning som var att visa på vad som händer efter gymnasiet, genom att visa exempel på yrken och utbildningar man kan gå vidare till.
 
 ## Projektbanken
 
