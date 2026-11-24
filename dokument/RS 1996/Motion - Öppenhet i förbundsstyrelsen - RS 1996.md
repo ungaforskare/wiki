@@ -1,7 +1,7 @@
 ---
 motionärer:
   - "[Patrik Jonsson](../../personer/Patrik%20Jonsson.md)"
-  - "[[Kristian Sandberg]]"
+  - "[Kristian Sandberg](../../personer/Kristian%20Sandberg.md)"
 kategorier:
   - motion
 år: 1996

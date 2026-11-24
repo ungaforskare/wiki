@@ -128,7 +128,7 @@ Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
 Ansvarig: [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 
-Utbildningsgruppen genomförde under år 2000 en utbildningshelg för förbundsstyrelsen, som fokuserades på gruppdynamik och styrelsearbete. Dessutom fick förbundsaktiva löpande utbildning i ekonomi och kanslirutiner. En utbildningshelg för aktiva på förbunds- och distriktsnivå, [[Frukthelgen]], planerades för genomförande under januari 2001.
+Utbildningsgruppen genomförde under år 2000 en utbildningshelg för förbundsstyrelsen, som fokuserades på gruppdynamik och styrelsearbete. Dessutom fick förbundsaktiva löpande utbildning i ekonomi och kanslirutiner. En utbildningshelg för aktiva på förbunds- och distriktsnivå, [Frukthelgen](../../verksamheter/Frukthelgen.md), planerades för genomförande under januari 2001.
 
 ## Utställningen Unga Forskare (UUF) och jury/stipendier
 

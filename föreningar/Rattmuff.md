@@ -1,0 +1,6 @@
+---
+aliases:
+  - RATTMUFF
+kategorier:
+  - förening
+---

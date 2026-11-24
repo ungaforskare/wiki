@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[[Kristian Sandberg]]"
+  - "[Kristian Sandberg](../../personer/Kristian%20Sandberg.md)"
 kategorier:
   - motion
 år: 1996
@@ -17,7 +17,7 @@ Varje år förlorar FUF p.g.a. bristande sponsorstrategi:
 
 Dessa siffror är uppskattade efter mina år som kassör. De två första posterna har bokstavligen inträffat medan den sista posten naturligtvis är en uppskattning.
 
-Detta är inte acceptabelt! Sponsorarbetet har fungerat (?) på lite olika sätt genom åren. Vi har i flera år haft turen att ha driftiga personer som t.ex. [[Joakim Byström]] som genom personliga kontakter åstadkommit mirakel i sponsorarbetet vilket ett flertal gånger har räddat FUF. På längre sikt kan vi dock inte förlita oss på dessa "mirakelförmågor" för att driva in pengar.
+Detta är inte acceptabelt! Sponsorarbetet har fungerat (?) på lite olika sätt genom åren. Vi har i flera år haft turen att ha driftiga personer som t.ex. [Joakim Byström](../../personer/Joakim%20Byström.md) som genom personliga kontakter åstadkommit mirakel i sponsorarbetet vilket ett flertal gånger har räddat FUF. På längre sikt kan vi dock inte förlita oss på dessa "mirakelförmågor" för att driva in pengar.
 
 Därför måste nu krafttag tas för att åtminstone få en fungerande sponsoradministration. För att inte äventyra FUFs framtida sponsorarbete anser jag nu att vi måste arvodera en sponsoransvarig person på årsbasis.
 

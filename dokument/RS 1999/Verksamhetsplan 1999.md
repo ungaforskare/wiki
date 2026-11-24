@@ -30,7 +30,7 @@ Scientium kommer under 1999 ha som mål att engagera föreningar såväl som pri
 
 ### Infogruppen
 
-Ref: [[Infogruppen]]
+Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
 
 Kontaktperson: [[Anders Frick]]
 

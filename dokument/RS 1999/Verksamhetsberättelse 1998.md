@@ -29,7 +29,7 @@ Nyhetsbladet Spindeln, som vänder sig till nätverkets kontaktlärare och forsk
 
 ### Infogruppen
 
-Ref: [[Infogruppen]]
+Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
 
 Infogruppen representerar Förbundet Unga Forskare gentemot intresserade ungdomar, allmänhet och press genom att exponera budskapet om hur roligt det är med naturvetenskap och teknik. Infogruppen tar fram informations- och mässmaterial som används vid förbundets arrangemang och vid externa tillställningar.
 

@@ -60,7 +60,7 @@ Specialarbetsnätverket står inför en period av intensiv utveckling. Ytterliga
 
 Dessutom ska vi försöka få pengar till några nya verksamhetsområden, bl.a. att kunna erbjuda seminarier för lärare om handledning, att få göra en stor utvärdering av Nätverkets funktion i olika grupper såsom invandrare/svenskfödda och flickor/pojkar samt att utforma en elektronisk mötesplats och kontaktförmedling direkt på Internet.
 
-Kontaktperson: [[Åsa Thulin]]
+Kontaktperson: [Åsa Thulin](../../personer/Åsa%20Thulin.md)
 
 >[!NOTE]
 >
@@ -74,7 +74,7 @@ Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
 Alla inom förbundet och distrikten som har hand om ekonomi kommer att utbildas. Två kurser planeras, en för distriktskassörer och en för de som har attesträtt.
 
-Under senhösten kommer [[Frukthelgen]], en utbildningshelg för aktiva inom distrikt och förbundet. Utbildning i ekonomi, planering av verksamhet, uppföljning och liknande planeras liksom diskussioner kring förenings- och medlemsstöd.
+Under senhösten kommer [Frukthelgen](../../verksamheter/Frukthelgen.md), en utbildningshelg för aktiva inom distrikt och förbundet. Utbildning i ekonomi, planering av verksamhet, uppföljning och liknande planeras liksom diskussioner kring förenings- och medlemsstöd.
 
 Förbundets lilla bibliotek kommer att ses över under året och kompletteras med litteratur om förenings- och förbundskunskap.
 
@@ -132,7 +132,7 @@ Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
 
 1998 års riksstämma kommer att arrangeras av [Unga Forskare Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md).
 
-Kontaktperson: [[Anders Fyhn]]
+Kontaktperson: [Anders Fyhn](../../personer/Anders%20Fyhn.md)
 
 >[!NOTE]
 >

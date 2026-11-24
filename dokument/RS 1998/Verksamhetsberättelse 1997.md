@@ -86,7 +86,7 @@ Under 1997 har Förbundet Unga Forskare delat ut följande större stipendier:
 
 - Fritt deltagande för en person vid International Wildlife Research Week i Zürich, Schweiz.
 
-Förbundet har även sedan 1983 på uppdrag av [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) nominerat en stipendiat inom området vetenskaplig forskning. Det stipendium som delades ut 1997 var på 75 000 kronor och tilldelades [[Per Kangru]].
+Förbundet har även sedan 1983 på uppdrag av [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) nominerat en stipendiat inom området vetenskaplig forskning. Det stipendium som delades ut 1997 var på 75 000 kronor och tilldelades [Per Kangru](../../personer/Per%20Kangru.md).
 
 ## Arrangemang
 
@@ -181,7 +181,7 @@ Förbundets rikstäckande verksamhet bedrivs i huvudsak av verksamhetsgrupper. V
 - [Scientium](../../verksamheter/Scientium.md), [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 - Infogruppen, [Markus Ahlstrand](../../personer/Markus%20Ahlstrand.md)
 - Almanackan, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md)
-- [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [[Åsa Thulin]]
+- [SpecialarbetsNätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md), [Åsa Thulin](../../personer/Åsa%20Thulin.md)
 - Utbildningsansvarig, [Linda Eriksson](../../personer/Linda%20Eriksson.md)
 - Internationell sekreterare, [Kristina Svensson](../../personer/Kristina%20Svensson.md)
 - IT-ansvarig, [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)

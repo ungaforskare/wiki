@@ -26,7 +26,7 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Joakim Byström]] hälsar alla välkomna och förklarar Förbundet Unga Forskares Riksstämma 1995 för öppnad.
+> Förbundsordförande [Joakim Byström](../../personer/Joakim%20Byström.md) hälsar alla välkomna och förklarar Förbundet Unga Forskares Riksstämma 1995 för öppnad.
 
 ## §2 Val av mötesordförande och mötessekreterare
 
@@ -69,7 +69,7 @@ kategorier:
 
 ## §8 Resultaträkning och balansräkning
 
-> Förbundskassör [[Kristian Sandberg]] föredrar styrelsens resultat- och balansräkning för 1994 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar styrelsens resultat- och balansräkning för 1994 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 3).
@@ -131,7 +131,7 @@ kategorier:
 
 ## §13 Motioner
 
-> [[Susanne Näslund]] föredrar motionen angående nya inriktningar inom [[Infogruppen]].
+> [Susanne Näslund](../../personer/Susanne%20Näslund.md) föredrar motionen angående nya inriktningar inom [Infogruppen](../../verksamheter/Infogruppen.md).
 
 >[!beslut]
 > Beslutas att motionen avslås (bilaga 7, 10).
@@ -141,14 +141,14 @@ kategorier:
 >[!beslut]
 > Beslutas att motionen avslås (bilaga 8, 10).
 
-> [[Rebeca Corréa]] föredrar motionen angående tjejnätverk.
+> [Rebeca Corréa](../../personer/Rebeca%20Corréa.md) föredrar motionen angående tjejnätverk.
 
 >[!beslut]
 > Beslutas att motionen avslås (bilaga 9, 10).
 
 ## §14 Fastställande av verksamhetsplan för 1995/96
 
-> [[Joakim Byström]] föredrar styrelsens förslag till verksamhetsplan för 1995/96.
+> [Joakim Byström](../../personer/Joakim%20Byström.md) föredrar styrelsens förslag till verksamhetsplan för 1995/96.
 
 >[!beslut]
 > Mötet fastställer förslaget till verksamhetsplan med följande ändring och tillägg (bilaga 11):
@@ -186,24 +186,24 @@ kategorier:
 > [Jesper Friis](../../personer/Jesper%20Friis.md) presenterar [valberedningens](../../verksamheter/Valberedningen.md) förslag till förbundsordförande.
 
 >[!beslut]
-> Beslutas enhälligt att enligt valberedningens förslag omvälja [[Joakim Byström]] som förbundsordförande fram till riksstämman 1996.
+> Beslutas enhälligt att enligt valberedningens förslag omvälja [Joakim Byström](../../personer/Joakim%20Byström.md) som förbundsordförande fram till riksstämman 1996.
 
 ## §18 Val av tolv styrelseledamöter
 
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, välja följande styrelseledamöter fram till riksstämman 1996:
 >
-> - [[Rebeca Corréa]], omval
+> - [Rebeca Corréa](../../personer/Rebeca%20Corréa.md), omval
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
-> - [[Sven Junkergård]], omval
+> - [Sven Junkergård](../../personer/Sven%20Junkergård.md), omval
 > - [[Annette Johansson]], nyval <!-- Möjligen samma person som Annette Sjöberg, avgående förbundsstyrelseledamot i RS 1996. -->
 > - [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), omval
 > - [Anders Lindström](../../personer/Anders%20Lindström.md), nyval
 > - [Mats Lundin](../../personer/Mats%20Lundin.md), omval
-> - [[Susanne Näslund]], omval
-> - [[Kristian Sandberg]], omval
+> - [Susanne Näslund](../../personer/Susanne%20Näslund.md), omval
+> - [Kristian Sandberg](../../personer/Kristian%20Sandberg.md), omval
 > - [Kristina Svensson](../../personer/Kristina%20Svensson.md), omval
 
 ## §19 Val av två revisorer jämte två revisorssuppleanter
@@ -218,27 +218,27 @@ kategorier:
 >[!beslut]
 > Beslutas att utse fyra ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md):
 >
-> - [[Stefan Bengtsson]], sammankallande
+> - [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md), sammankallande
 > - [[Katrin Lindberg]]
-> - [[Per Kangru]]
+> - [Per Kangru](../../personer/Per%20Kangru.md)
 > - [[Margareta Karlsson]]
 
 ## §21 Övriga frågor
 
 ### Hedersmedlem
 
-> [[Joakim Byström]] presenterar styrelsens förslag till hedersmedlem.
+> [Joakim Byström](../../personer/Joakim%20Byström.md) presenterar styrelsens förslag till hedersmedlem.
 
 >[!beslut]
 > Beslutas att utse [Stig Ramel](../../personer/Stig%20Ramel.md) till hedersmedlem i Förbundet Unga Forskare (bilaga 13).
 
 ## §22 Stämmans avslutande
 
-> Förbundsordförande [[Joakim Byström]] avslutar 1995 års riksstämma.
+> Förbundsordförande [Joakim Byström](../../personer/Joakim%20Byström.md) avslutar 1995 års riksstämma.
 >
 > Mötesordförande [[Curt Ekström]] och mötessekreterare [[Fredrik Svensson]] tackas med var sin blombukett.
 >
-> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) och [[Kristian Sandberg]] framför Unga Forskares varma tack till de avgående ledamöterna: [[Ankin Ljungman]], [[Hugo Wikström]] och [[Khedron Wilk]].
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) och [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) framför Unga Forskares varma tack till de avgående ledamöterna: [[Ankin Ljungman]], [[Hugo Wikström]] och [[Khedron Wilk]].
 >
 > Riksstämmogruppen tackas med blommor.
 

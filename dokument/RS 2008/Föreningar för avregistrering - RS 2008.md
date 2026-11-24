@@ -3,7 +3,7 @@
 ### UFB; Unga Forskare Bergslagen
 
 - [[Arvika Unga Forskare]]
-- [[Creutz]]
+- [Creutz](../../föreningar/Creutz.md)
 - [[Lasius Flavius]]
 - [[Sth axis]]
 - [[Tallrots teknikförening]]
@@ -45,8 +45,8 @@
 
 ### UFSk; Unga Forskare Skåne
 
-- [[Flogiston]]
-- [[Societas Scientiae Naturae]]
+- [Flogiston](../../föreningar/Flogiston.md)
+- [Societas Scientiae Naturae](../../föreningar/Societas%20Scientiae%20Naturae.md)
 - [[EUREKA]]
 - [[Nergagymnasiets unga Forskare]]
 - [[Cogito]] (Karlshamn)

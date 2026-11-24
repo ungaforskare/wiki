@@ -29,7 +29,7 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Joakim Byström]] hälsar alla välkomna och förklarar Förbundet Unga Forskares Riksstämma 1996 för öppnad. Han tackar även för sin tid som förbundsordförande.
+> Förbundsordförande [Joakim Byström](../../personer/Joakim%20Byström.md) hälsar alla välkomna och förklarar Förbundet Unga Forskares Riksstämma 1996 för öppnad. Han tackar även för sin tid som förbundsordförande.
 
 ## §2 Val av mötesordförande och mötessekreterare
 
@@ -63,7 +63,7 @@ kategorier:
 
 ## §8 Resultaträkning och balansräkning
 
-> Förbundskassör [[Kristian Sandberg]] berättar om sina erfarenheter inom Unga Forskare samt om det gångna året och till stämmans stora förtjusning gjordes det på vers (bilaga 4). Därefter föredrar han styrelsens resultat- och balansräkning för 1995, samt kommenterar den ekonomiska berättelsen. <!-- Källan stavar "förttjusning". -->
+> Förbundskassör [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) berättar om sina erfarenheter inom Unga Forskare samt om det gångna året och till stämmans stora förtjusning gjordes det på vers (bilaga 4). Därefter föredrar han styrelsens resultat- och balansräkning för 1995, samt kommenterar den ekonomiska berättelsen. <!-- Källan stavar "förttjusning". -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning för 1995 till handlingarna (bilaga 5).
@@ -122,7 +122,7 @@ kategorier:
 
 ### Motion 2 (bilaga 10)
 
-> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) föredrar sin och [[Kristian Sandberg|Kristian Sandbergs]] motion angående öppenhet i förbundsstyrelsen. [Kristina Svensson](../../personer/Kristina%20Svensson.md) klarlägger att förbundsstyrelsen yrkar på att motionen lämnas utan åtgärd.
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) föredrar sin och [Kristian Sandbergs](../../personer/Kristian%20Sandberg.md) motion angående öppenhet i förbundsstyrelsen. [Kristina Svensson](../../personer/Kristina%20Svensson.md) klarlägger att förbundsstyrelsen yrkar på att motionen lämnas utan åtgärd.
 
 >[!beslut]
 > Mötet bifaller motionen. Därmed uppmanas förbundsstyrelsen att låta hela förbundsstyrelsemötena vara öppna såvida inte ärendena är av rent personlig eller förhandlingsteknisk karaktär.
@@ -142,7 +142,7 @@ kategorier:
 >
 > Ref: [[Internationella gruppen]]
 >
-> - Kontaktperson för Internationella gruppen skall vara [[Susanne Näslund]].
+> - Kontaktperson för Internationella gruppen skall vara [Susanne Näslund](../../personer/Susanne%20Näslund.md).
 > - [International Science and Engineering Fair](../../organisationer/Intel%20ISEF.md) hålls i USA och inte i Kanada.
 >
 > Under "IT-gruppen"
@@ -169,13 +169,13 @@ kategorier:
 
 ## §17 Val av förbundsordförande
 
-> [Valberedningens](../../verksamheter/Valberedningen.md) sammankallande [[Stefan Bengtsson]] presenterar valberedningens förslag till ny förbundsordförande, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), och föreslår att valberedningens förslag bör offentliggöras tidigt.
+> [Valberedningens](../../verksamheter/Valberedningen.md) sammankallande [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md) presenterar valberedningens förslag till ny förbundsordförande, [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), och föreslår att valberedningens förslag bör offentliggöras tidigt.
 >
 > Stämman lägger fram ytterligare ett förslag till förbundsordförande, [Anders Lindström](../../personer/Anders%20Lindström.md).
 >
 > De två presenterar sig och frågeforum vidtar. Mötet ajourneras mellan 16.50 och 17.00. Stämman skickar ut kandidaterna för att överlägga enskilt och därefter genomförs en sluten omröstning.
 >
-> Avgående förbundsstyrelseledamot [[Susanne Näslund]] avtackas med blomsterbukett och present för sina insatser innan mötet ajourneras för middag mellan 18.10 och 19.20.
+> Avgående förbundsstyrelseledamot [Susanne Näslund](../../personer/Susanne%20Näslund.md) avtackas med blomsterbukett och present för sina insatser innan mötet ajourneras för middag mellan 18.10 och 19.20.
 >
 > Mötet återupptas i sal E105, Högskolan i Skövde. Rösträknare [Jesper Friis](../../personer/Jesper%20Friis.md) presenterar resultatet från rösträkningen och meddelar att stämman utsett Patrik Jonasson till förbundsordförande fram till Riksstämman 1997.
 
@@ -185,12 +185,12 @@ kategorier:
 >
 > - [[Michael Andersson]], nyval
 > - [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md), nyval
-> - [[Rebeca Corréa]], omval
+> - [Rebeca Corréa](../../personer/Rebeca%20Corréa.md), omval
 > - [Raffael Dessi](../../personer/Raffael%20Dessi.md), nyval
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
-> - [[Anders Fyhn]], nyval
+> - [Anders Fyhn](../../personer/Anders%20Fyhn.md), nyval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
-> - [[Sven Junkergård]], omval
+> - [Sven Junkergård](../../personer/Sven%20Junkergård.md), omval
 > - [Caroline Larsson](../../personer/Caroline%20Larsson.md), nyval
 > - [Anders Lindström](../../personer/Anders%20Lindström.md), omval
 > - [[Markus Reimer]], nyval
@@ -235,11 +235,11 @@ kategorier:
 > - [[Terese Holmström]]
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)
 
-> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [[Kristian Sandberg]] och [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Annette Sjöberg]] <!-- Möjligen samma person som Annette Johansson, nyvald i förbundsstyrelsen vid RS 1995. --> (ej närvarande) samt avgående förbundsordförande [[Joakim Byström]] med blomsterbuketter och presenter.
+> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) och [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Annette Sjöberg]] <!-- Möjligen samma person som Annette Johansson, nyvald i förbundsstyrelsen vid RS 1995. --> (ej närvarande) samt avgående förbundsordförande [Joakim Byström](../../personer/Joakim%20Byström.md) med blomsterbuketter och presenter.
 
 ## §21 Fråga om stadgeändring
 
-> [[Joakim Byström]] redogör för de föreslagna stadgeändringsärendena (bilaga 13).
+> [Joakim Byström](../../personer/Joakim%20Byström.md) redogör för de föreslagna stadgeändringsärendena (bilaga 13).
 >
 > 1. Kallelse- och motionsförfarande, §25, 27.
 > 2. Antal styrelseledamöter, §26, 31, 32.
@@ -276,7 +276,7 @@ kategorier:
 
 ### Motion 3
 
-> [[Kristian Sandberg]] föreslår riksstämman att arvodera en sponsoransvarig (bilaga 14). Formerna för arvodering och den sponsoransvariges ansvarsområden delegeras till förbundsstyrelsen.
+> [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föreslår riksstämman att arvodera en sponsoransvarig (bilaga 14). Formerna för arvodering och den sponsoransvariges ansvarsområden delegeras till förbundsstyrelsen.
 >
 > [Anders Lindström](../../personer/Anders%20Lindström.md) kommenterar [förbundsstyrelsens](../../verksamheter/FS%20(Förbundsstyrelsen).md) yrkan på avslag av motionen.
 

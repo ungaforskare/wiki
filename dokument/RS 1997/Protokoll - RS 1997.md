@@ -60,28 +60,28 @@ kategorier:
 
 ## §8 Resultaträkning och balansräkning för 1996
 
-> Förbundskassör [[Anders Fyhn]] presenterar resultat- och balansräkning för 1996.
+> Förbundskassör [Anders Fyhn](../../personer/Anders%20Fyhn.md) presenterar resultat- och balansräkning för 1996.
 
 >[!beslut]
 > Beslutas att lägga resultat- och balansräkning 1996 (bilaga 4) till handlingarna. Noteras att enheten i balansräkningen är kronor.
 
 ## §9 Revisorernas berättelse för 1996
 
-> Förbundskassör [[Anders Fyhn]] föredrar revisorernas berättelse för 1996.
+> Förbundskassör [Anders Fyhn](../../personer/Anders%20Fyhn.md) föredrar revisorernas berättelse för 1996.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse för 1996 (bilaga 5) till handlingarna.
 
 ## §10 Fastställande av balansräkning per 1996-12-31
 
-> Förbundskassör [[Anders Fyhn]] föredrar balansräkningen per 1996-12-31.
+> Förbundskassör [Anders Fyhn](../../personer/Anders%20Fyhn.md) föredrar balansräkningen per 1996-12-31.
 
 >[!beslut]
 > Beslutas att fastställa balansräkningen per 1996-12-31 (bilaga 6).
 
 ## §11 Fråga om styrelsens ansvarsfrihet
 
-> Förbundskassör [[Anders Fyhn]] presenterar revisorernas förslag, att låta styrelsen få ansvarsfrihet för 1996.
+> Förbundskassör [Anders Fyhn](../../personer/Anders%20Fyhn.md) presenterar revisorernas förslag, att låta styrelsen få ansvarsfrihet för 1996.
 
 >[!beslut]
 > Beslutas att bevilja styrelsen ansvarsfrihet för 1996.
@@ -155,7 +155,7 @@ kategorier:
 
 ### Förtroendevalda är en dyrbar resurs
 
-> [[Anders Fyhn]] presenterar motionen. Förbundsstyrelsen yrkar bifall.
+> [Anders Fyhn](../../personer/Anders%20Fyhn.md) presenterar motionen. Förbundsstyrelsen yrkar bifall.
 
 >[!beslut]
 > Beslutas att bifalla motionen.
@@ -231,7 +231,7 @@ kategorier:
 
 ## §16 Fastställande av budget för 1997
 
-> Förbundskassör [[Anders Fyhn]] presenterar styrelsens förslag till budget för 1997 (bilaga 9).
+> Förbundskassör [Anders Fyhn](../../personer/Anders%20Fyhn.md) presenterar styrelsens förslag till budget för 1997 (bilaga 9).
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag till budget 1997.
@@ -278,7 +278,7 @@ kategorier:
 
 > [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på ny valberedning. Inga ytterligare förslag presenteras.
 >
-> [[David Lennartsson]], [[Markus Reimer|Marcus Reimer]], [[Martin Samuelsson]] och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
+> [[David Lennartsson]], [[Markus Reimer|Marcus Reimer]], [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
 
 ## §22 Övriga frågor
 

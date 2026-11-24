@@ -21,8 +21,8 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 
 Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
-- [[Rattmuff]] (RATTMUFF)
-- [[Lillån Unga Forskare Förening]] (LUFF)
+- [Rattmuff](../../föreningar/Rattmuff.md) (RATTMUFF)
+- [Lillån Unga Forskare Förening](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (LUFF)
 - [[CPU 2.0]] (CPU 2.0)
 - [[Scyssta Klubben Unga Forskare]] (SKUF)
 - [[Masslösa Bosonerna|Masslösa bosonerna]] (MaBo) <!-- OCR: distrikt "UFY"; föreningen ligger i Göteborg (UFV) enligt RS 2002. -->
