@@ -235,7 +235,7 @@ kategorier:
 > - [[Terese Holmström]]
 > - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md)
 
-> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [[Kristian Sandberg]] och [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Annette Sjöberg]] (ej närvarande) samt avgående förbundsordförande [[Joakim Byström]] med blomsterbuketter och presenter.
+> Mötet ajourneras mellan 20.10 och 20.30 för att avtacka de avgående förbundsstyrelseledamöterna Mats Lundin, [[Kristian Sandberg]] och [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Annette Sjöberg]] <!-- Möjligen samma person som Annette Johansson, nyvald i förbundsstyrelsen vid RS 1995. --> (ej närvarande) samt avgående förbundsordförande [[Joakim Byström]] med blomsterbuketter och presenter.
 
 ## §21 Fråga om stadgeändring
 

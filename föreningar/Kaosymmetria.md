@@ -1,0 +1,6 @@
+---
+aliases:
+  - Delta
+kategorier:
+  - förening
+---

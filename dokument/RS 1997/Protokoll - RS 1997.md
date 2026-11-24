@@ -97,7 +97,7 @@ kategorier:
 > - 518 [[Föreningen Umeå Naturvetare]] (Umeå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md))
 > - 521 [[Föreningen Unga Forskare Härnösand]] (Härnösand, [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md))
 > - 630 [[Naturvetenskapliga Föreningen Epsilon]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
-> - 639 [[Tellus]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
+> - 639 [[Tellus Stockholm|Tellus]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 679 [[Sigtuna Kommuns Unga Forskare]] (Sigtuna, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 681 [[Huddinge Unga Forskare]] (Huddinge, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 682 [[Antisqrutt]] (Ekerö, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))

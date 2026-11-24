@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> Till mötesordförande utses [[Curt Ekström]], från [[Svenska fysikersamfundet|Fysikersamfundet]], och till mötessekreterare utses [[Fredrik Svensson]], [[Nypon]], [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- OCR: "mötesorförande" -->
+> Till mötesordförande utses [[Curt Ekström]], från [[Svenska fysikersamfundet|Fysikersamfundet]], och till mötessekreterare utses [[Fredrik Svensson]], [[Nypon]], [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- Källan stavar "mötesorförande". -->
 
 ## §3 Val av två justeringspersoner, tillika rösträknare
 
@@ -43,7 +43,7 @@ kategorier:
 
 ## §5 Fråga om stämman är stadgeenligt kallad
 
-> Föreningen [[Orion]], [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md), påpekar att kallelsen till riksstämman fungerat dåligt och att föreningen Orion inte fått någon kallelse.
+> Föreningen [[Orion]], [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md), påpekar att kallelsen till riksstämman fungerat dåligt och att föreningen Orion inte fått någon kallelse. <!-- Inte samma förening som Orion Astronomiförening (Kungsbacka, RS 1999) eller Dataklubben Orion (RS 2002–2003). -->
 
 >[!beslut]
 > Trots detta beslutar stämman att godkänna kallelseförfarandet och finner alltså att stämman är stadgeenligt kallad.
@@ -54,7 +54,7 @@ kategorier:
 
 ## §7 Styrelsens verksamhetsberättelse för 1994
 
-> [Kristina Svensson](../../personer/Kristina%20Svensson.md) föredrar styrelsen verksamhetsberättelse. <!-- OCR: "styrelsen" (troligen "styrelsens") -->
+> [Kristina Svensson](../../personer/Kristina%20Svensson.md) föredrar styrelsens verksamhetsberättelse. <!-- Källan: "styrelsen verksamhetsberättelse". -->
 >
 > [Förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) har under året påbörjat en större omorganisation av förbundskansliet.
 >
@@ -116,12 +116,12 @@ kategorier:
 > - 674 [[Strix - Bromma]]
 > - 675 [[Tensta Unga Forskare Förening]]
 > - 712 [[Klippans Unga Forskare]]
-> - 754 [[Kaosymmetria]] (tidigare Delta)
+> - 754 [Kaosymmetria](../../föreningar/Kaosymmetria.md) (tidigare Delta)
 > - 761 [[Tri-Lab Unga Forskare Förening]]
 > - 762 [[Unga Forskare Progress and Communication]]
 > - 823 [[Tellus]]
-> - 828 [[Ataraxi Jönköping]]
-> - 831 [[Viking]] (tidigare Tranås Unga Forskare)
+> - 828 [Ataraxi Jönköping](../../föreningar/Ataraxi.md)
+> - 831 [Viking](../../föreningar/Viking.md) (tidigare Tranås Unga Forskare)
 > - 837 [[Caos Media]]
 > - 846 [[Amiga Public Domain]]
 >
@@ -162,7 +162,7 @@ kategorier:
 > Under förbundets struktur kommer följande tillägg:
 >
 > - Förbundsstyrelsen bör i den fortsatta utvecklingen av förbundskansliet ha en öppen dialog tillsammans med verksamhetsgrupper och distriktsstyrelser.
-> - Förbundsstyrelsen vill i projektet FUFiT samarbeta med [IT-gruppen](../../verksamheter/IT-gruppen.md).
+> - Förbundsstyrelsen vill i projektet [[FUFiT]] samarbeta med [IT-gruppen](../../verksamheter/IT-gruppen.md).
 
 >[!reservation]
 > Under [UUF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) 96 respektive RS 96 reserverade [Kristina Svensson](../../personer/Kristina%20Svensson.md), [[Nypon]], sig med hänvisning till att verksamhetsplanen bör följa ett verksamhetsår för att kunna jämföras med verksamhetsberättelse och budget.
@@ -197,7 +197,7 @@ kategorier:
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
 > - [[Sven Junkergård]], omval
-> - [[Annette Johansson]], nyval
+> - [[Annette Johansson]], nyval <!-- Möjligen samma person som Annette Sjöberg, avgående förbundsstyrelseledamot i RS 1996. -->
 > - [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), omval
 > - [Anders Lindström](../../personer/Anders%20Lindström.md), nyval
