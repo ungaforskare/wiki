@@ -1,0 +1,367 @@
+---
+start: 1990-01-01
+end: 1990-12-31
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[verksamhetsberättelse]]"
+---
+
+Förbundsstyrelsens verksamhetsberättelse för 1990, bilaga 3 till protokollet från riksstämman 1991. Försättsbladet har titeln "Årsberättelse 1990". De ekonomiska bilagorna (bilaga 4–6) finns inte i stämmohandlingarna.
+
+<!-- Konverterad från den inskannade bilagan till RS 1991-protokollet. Bilder och bildbrus i marginalen är borttagna. -->
+
+>[!warning]
+> Två diagram (förbundets medlemsantal 1977–1990 och redovisat SLA) går inte att återge och är borttagna. Bara diagramrubrikerna står kvar.
+
+Förbundet Unga Forskare, FUF, är en ideell statsbidragsberättigad sammanslutning av föreningar som är religiöst och politiskt obunden. I sin nuvarande form bildades FUF 1977, då Stiftelsen Unga Forskare och Unga Forskares Riksförbund gick samman. Förbundets syfte är att genom organiserad fritidsverksamhet främja ungdomars intresse för naturvetenskap och teknik samt dessa ämnens betydelse för samhället i stort. Större delen av verksamheten äger rum i de till FUF anslutna föreningarna. Föreningarna organiserar också våra sju distrikt.
+
+## Styrelse
+
+Ref: [FS (Förbundsstyrelsen)](../../verksamheter/FS%20(Förbundsstyrelsen).md)
+
+På Riksstämman i Härnösand den 24-27 maj valdes följande styrelse:
+
+- [[Ingela Ericsson]], förbundsordförande
+- [[Göran Cronwall]], vice ordförande
+- [[Ragnar Borys]], kassör
+- [[Björn Berg]], vice kassör
+- [[Björn Ehlert]], sekreterare
+
+Övriga ledamöter:
+
+- [[Jonas Buensoz]]
+- [Joakim Byström](../../personer/Joakim%20Byström.md)
+- [Anna Grahn](../../personer/Anna%20Grahn.md)
+- [[Peter Götlind]]
+- [[Anders Lindgren]]
+- [[Mikael Persson]]
+- [[Christer Pettersson]]
+- [[Lars Sundén]]
+
+Styrelsen har sammanträtt nio gånger under året, nämligen den 20 januari, 25 februari, 1 april, 5 maj, 9 juni, 26 augusti, 6 oktober, 11 november och den 9 december. I styrelsens verkställande utskott (VU) har under året ingått: Ingela Ericsson, Björn Berg, Björn Ehlert, Lars Sundén (t o m 11 november), Ragnar Borys, Göran Cronwall (fr o m 11 november). VU har sammanträtt 16 gånger under året, ungefär varannan vecka. <!-- OCR: "25 februari I april". -->
+
+Detta år införde vi förutom det verkställande utskottet ytterligare två utskott, i hopp om att sprida ansvar och engagemang inom styrelsen, nämligen arrangemangsutskottet (AU) och serviceutskottet (SU), ansvariga för Förbundets större arrangemang respektive information, administration och service åt medlemmarna. I AU har ingått: Göran Cronwall (t o m 11 november), Anna Grahn, Peter Götlind och Anders Lindgren. AU har sammanträtt tre gånger under året. I SU har ingått: Jonas Buensoz, Joakim Byström, Mikael Persson och Christer Pettersson. SU har sammanträtt två gånger.
+
+## Verksamhetschefer
+
+Förbundet har under året haft följande ideellt arbetande verksamhetschefer:
+
+- Information: [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md)
+- Internationella kontakter: [[Gun Olsson]]
+- [Riksstämma](../../verksamheter/RS%20(Riksstämman).md): [Joakim Byström](../../personer/Joakim%20Byström.md)
+- [Scientium](../../verksamheter/Scientium.md): ansv. utg., chefredaktör [[Göran Cronwall]]; redaktionschef [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) (fr o m augusti)
+- [Stockholm Intern. Youth Science Seminar](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Anna Jonsson]] och [[Anna Lehander]]
+- Utbildning: [[Dan Kiselman]]
+- [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [[Anders Lindgren]]
+
+## Revisorer
+
+Förbundets revisorer var under året [[Bertil Lindén]], [Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md). Revisorssuppleanter var [[Olle Laestander]], [Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm och [[Richard Palmqvist]].
+
+## Kansli
+
+Kansliet är beläget i Stockholms gamla observatorium, Drottninggatan 120, Stockholm. Kansliet har stått under ledning av styrelse och VU. [[Dan Kiselman]] var kanslichef t o m Riksstämman, och sedan var [[Lars Sundén]] kanslichef t o m den 11 november, då [[Göran Cronwall]] och [[Björn Ehlert]] tillsammans tog över sysslan. [[Cecilia Hardt]] har varit anställd som verksamhetsledare och [[Ann Mari Hjorth|Ann-Mari Hjorth]] som kanslisekreterare.
+
+## Representation
+
+FUF är anslutet till
+
+- [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md).
+- IMLAST/[MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md) — International Movement for Leisure Activities and Technology / Mouvement international pour le loisir scientifique et technique, en internationell ungdomsorganisation med 25 medlemsorganisationer som bildades 1987.
+- [EURYSN](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md) — European Young Scientist Network.
+
+FUF är representerade i
+
+- [[Statens ungdomsråd]] (SUR) — FUF får sitt statliga stöd via Statens ungdomsråd.
+- [[FRN (Forskningsrådsnämnden)|FRN]]:s Nils Gustav Rosénpris — FUF är sedan 1981 representerat i kommittén för Forskningsrådsnämndens pris för framstående populärvetenskaplig insats. Pristagare 1990 blev [[Inger Atterstam]].
+- [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) — FUF har sedan 1983 Anders Walls Stiftelses uppdrag att föreslå en stipendiat inom området forskning. [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) tilldelades årets stipendium om 70 000 kr.
+- Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdomar.
+
+FUF är dessutom delägare i [[Litteratur- och Föreningstjänst|Litteratur- och föreningstjänst]] (LF), ett serviceorgan för Studiefrämjandet och dess medlemsorganisationer.
+
+## Lokal verksamhet
+
+Vid årsskiftet 1990/91 fanns det 155 föreningar anslutna till förbundet. Alla dessa föreningar var dock ej aktiva. Föreningarna var fördelade över 22 län.
+
+Förbundet hade vid årets slut 4600 medlemmar registrerade i föreningarna, de flesta i åldrarna 15-20 år.
+
+>[!figur]
+> Förbundets medlemsantal 1977 - 1990
+
+Totalt 4615 sammankomster berättigade till statligt lokalt aktivitetsstöd (SLA) redovisades under perioden 1989/90 av 69 föreningar. Stödet uppgick till 12 kr per sammankomst. Det fördelades av förbundet till föreningarna och uppgick till totalt 55 380 kr.
+
+>[!figur]
+> Redovisat SLA 79/80 1990 <!-- OCR: diagramrubriken lyder "Redovisat SLA 79/80 1990"; ev. ett tankstreck eller "89/90" har fallit bort. -->
+
+>[!tabell]
+> Föreningarnas verksamhet 1989/90 fördelade på ämnesområden (totalt uppgifter från 123 föreningar).
+
+| Ämnesområde | Förening med ett ämnesområde | Förening med flera ämnesområden | Totalt |
+|---|---|---|---|
+| Astronomi | 1 | 45 | 46 |
+| Biologi | 2 | 43 | 45 |
+| Datorteknik | 15 | … | 96 |
+| Elektronik | … | … | … |
+| Foto | 3 | 4 | … |
+| Fysik | 0 | 46 | 46 |
+| Geologi | 1 | 15 | 16 |
+| Kemi | 1 | … | … |
+| Matematik | … | 3 | 3 |
+| Rymdfart | 0 | 2 | 2 |
+| Exkursioner | 0 | 2 | 2 |
+
+<!-- OCR: tabellen är delvis oläslig. Datorteknik "15 a 96", Elektronik "[ « Cd", Foto "3 4 Ed", Fysik "o 46 46", Kemi "1 EJ so", Matematik "[] 3 3". Tabellen kan också vara ofullständig. -->
+
+## Distrikt
+
+Förbundet har sju distrikt: Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)), Uppsala-Gävleborgsdistriktet ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)), Göteborgsdistriktet ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)), Norrlandsdistriktet ([[UFN (Unga Forskare Norrland)|UFN]]), Stockholmsdistriktet ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)), Skånedistriktet ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)) och Östergötland-Smålandsdistriktet ([UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)). <!-- OCR: "Göteborgsdistriktet (UFOL,  Norandsdistrikter (CLOM Stockholmsdistriktet — (UFS)". -->
+
+| Distrikt | Län | Antal föreningar i respektive län | Säte | Registrerades hos FUF |
+|---|---|---|---|---|
+| UFB | Värmland | 5 | Örebro | 1979 |
+| | Örebro | 5 | | |
+| | Västmanland | 6 | | |
+| | Kopparberg | 1 | | |
+| UFCX | Uppsala | 10 | Uppsala | 1981 |
+| | Gävleborg | 15 | | |
+| UFG | Göteborg och Bohus | 4 | Göteborg | 1980 |
+| | Skaraborg | 2 | | |
+| | Älvsborg | 3 | | |
+| UFN | Västernorrland | … | Umeå | 1984 |
+| | Jämtland | 3 | | |
+| | Västerbotten | 8 | | |
+| | Norrbotten | … | | |
+| UFSk | Blekinge | 2 | Lund | 1977 |
+| | Kristianstad | 4 | | |
+| | Malmöhus | 18 | | |
+| UFS | Stockholm | … | Stockholm | 1976 |
+| UFÖS | Östergötland | 6 | Linköping | 1981 |
+| | Jönköping | … | | |
+| | Kronoberg | 3 | | |
+| | Kalmar | … | | |
+
+<!-- OCR: tabellhuvudet lyder "Distrikt — Antal föreningar i sespektivelln = SMei Registrerades hos FUF"; kolumnen "Län" och rubriken "Säte" är tolkningar. Oläsliga antal: Västernorrland "Lä", Norrbotten "s", Stockholm "Hu", Jönköping '"', Kalmar "Lä v". -->
+
+Vid årets slut fanns det dessutom två föreningar registrerade hos förbundet som ej tillhörde något av de sju distrikten. Det var [[Nyköpings Unga Forskare]] och [[Katrineholmsnejdens Unga Forskare|Katrineholmsnejdens Unga Forskare Förening]], båda i Södermanlands län. Gotlands och Hallands län saknade helt föreningar. <!-- OCR: "Katrineholmsnejdens Unga Forskare. Förening,". -->
+
+Distriktens verksamhetsberättelser kan rekvireras från respektive distrikt.
+
+## Utbildning och konferenser
+
+En stämmoförberedande distriktskonferens genomfördes den 28 april. För att utbilda de förbundsaktiva i kansliets rutiner och utrustning anordnades en kanslikurs den 20-21 oktober. För att de olika verksamhetsgrupperna skulle få lära sig mera om FUF och varandra, och dessutom ges tillfälle att hålla egna fruktsamma diskussioner och planeringsmöten hölls en konferens, kallad [Frukthelgen](../../verksamheter/Frukthelgen.md), den 15-16 september.
+
+Under hösten färdigställdes Steghanes Föreningsledarhandbok, som förhoppningsvis kommer att hjälpa föreningarna med det administrativa arbetet. Kompendiet distribueras till alla distrikt och föreningar under 1991.
+
+## Informationsverksamhet
+
+Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
+
+Informationsgruppen har till uppgift att arbeta med alla former av intern och extern information som behövs inom Unga Forskare.
+
+Under året har en ny informationsbroschyr, främst avsedd för medlemsvärvning, tagits fram och tryckts. FUF-almanackan med vår egen formelsamling har utkommit i sin tredje upplaga i 800 exemplar för försäljning till medlemmarna. Dessutom har arbetet med en ny utställningsmonter påbörjats.
+
+En tredje [skolturné](../../verksamheter/Skolturnén.md) påbörjades under hösten. [[Annika Auvoja]], [[Elisabeth Bäverholt]] och [[Paul Malmheden]], alla tre projektanställda på heltid, har besökt omkring 80 gymnasieskolor i UFG och UFÖS för att informera om vår verksamhet samt stimulera till bildandet av vetenskapligt inriktade föreningar. Turnén startade i Jönköpings län i oktober 1990 och avslutades i mars 1991 i Östergötland. <!-- OCR: "Elisabeth Biverholt". -->
+
+## Föreningsstipendier
+
+Ref: [Bertil Wollerts stipendiefond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
+
+En donation från [Tekniska muséet](../../organisationer/Tekniska%20Museet.md) i Stockholm ur Bertil Wollerts stipendiefond till FUF möjliggjorde att ett antal stipendier om sammanlagt 30 000 kr kunde delas ut till våra medlemsföreningar. Sex av de drygt 20 föreningar som sökte fick 5 000 kr vardera.
+
+Det främsta kriteriet för att få stipendium var att pengarna skulle gå till ett naturvetenskapligt eller tekniskt projekt. Vi värdesatte uppfinningsrika och originella projekt. De föreningar som fick stipendium var (utan inbördes rangordning): [[Ådalskolans Naturvetenskapliga Förening|Ådalsskolans Naturvetenskapliga Förening]] i Kramfors för utvecklande av ett lasermodem, [[Polhems Underground Technical Association]] i Gävle för uppbyggnaden av ett holografilaboratorium, [[Föreningen för Botanik och Zoologi|Föreningen för botanik och zoologi]] i Stockholm för framtagning av recept på säkra pyrotekniska experiment, [[Alingsås Unga Forskare]] för konstruktion och byggnad av en stor svävare, [Omikron 42](../../föreningar/Omikron%2042.md) i Östersund för undersökning av hur elefantfiskar kommunicerar eller orienterar sig med hjälp av elektriska signaler, samt [[Nacka Unga Forskare]] för undersökning av sjön Lundsjöns tillstånd.
+
+## Scientium
+
+Ref: [Scientium](../../verksamheter/Scientium.md)
+
+Redaktionen har strävat efter att göra en riktigt bra medlemstidning — en tidning som innehåller populärvetenskapliga artiklar, reportage från UF-arrangemang och kurser runt om i landet samt en del kåserier.
+
+Under sommaren tog en helt ny redaktion över arbetet med tidningen, med förhoppningen att utgivningstakten skulle följa planerna. Scientium utkom under 1990 med sex nummer — två på våren och fyra på hösten, varav ett dubbelnummer. Upplagan har varierat mellan 1300 och 1600 exemplar. Tidningen har sänts till föreningarna, förbunds- och distriktsaktiva, vissa av föreningarnas förtroendevalda och övriga enskilda medlemmar som anmält sitt intresse, sammanlagt ca 1300. Därtill fanns det vid årets slut 44 betalande prenumeranter.
+
+## Riksstämman
+
+Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
+
+Årets riksstämma arrangerades av [[UFN (Unga Forskare Norrland)|Unga Forskare Norrlandsdistriktet]], och var det största UF-arrangemanget genom tiderna. 160 deltagare samlades 24-27 maj på [[Härnösands folkhögskola|Härnösands Folkhögskola]] för att delta på plenum, träffa likasinnade, göra studiebesök på Sundsvalls företag, dansa på RS-balen, diskutera Förbundet, dess roll och verksamhet samt delta i några av de 17 kurserna, bl a höghastighetsfotografering, kall fusion, Hubble Space telescope, tröjtryckning, laserbearbetning av material och slutna system.
+
+På plenum beslutades, förutom val av styrelse, bl a att förbundsstyrelsen ska utreda ett eventuellt inköp av en kursgård, FUF:s historia ska sammanställas och att en ny förening ska få kosta upp till 500 kr i material och information.
+
+Med anledning av diskussioner på tidigare Riksstämmor provades detta år inkvartering med olika pris beroende på om man sov i säng i dubbelrum eller på golvet i klassrum. De flesta valde det billigare alternativet och var mycket nöjda.
+
+## Utställningen Unga Forskare
+
+Ref: [UUF (Utställningen Unga Forskare)](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md)
+
+Utställningen Unga Forskare (UUF) 1990 ägde rum 7-10 april på [Tekniska Muséet](../../organisationer/Tekniska%20Museet.md) i Stockholm. Denna 28:e upplaga uppvisade allt från studier om orangutanger till konstruktion av en strykjärnsvakt. 89 personer deltog fördelade på 48 projekt och glädjande nog var andelen tjejer hela 45%. <!-- OCR: "stykjärnsvakt" och "4596". -->
+
+Ständige sekreteraren i [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md), professor [[Carl-Olof Jacobson]] var hedersgäst och delade ut stipendier till samtliga utställare under avslutningsdagen. Detta år skickade vi stipendiater till USA, Kanada, Storbritannien, Israel, Schweiz, Tyskland och Danmark.
+
+Förutom själva utställningen bestod programmet för utställarna bland annat av studiebesök på tekniskt och naturvetenskapligt inriktade företag, populärvetenskapliga föreläsningar samt trivselkvällar. <!-- OCR: "triv- vällar". -->
+
+Utställningen fortsätter att vara FUF:s största utåtriktade arrangemang och det som ådrar sig mest uppmärksamhet från massmedia.
+
+## Upptäckarveckan
+
+Ref: [[Upptäckarveckan]]
+
+En gammal idé realiserades äntligen på initiativ av en grupp medlemmar i [Unga Forskare Bergslagen](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md). Resultatet blev ett samarrangemang mellan FUF och UFB — ett sommarläger för barn.
+
+Den 24 juni-30 juni bodde 25 mellanstadieelever på Sixtorp utanför Mullhyttan. De deltog i kurser om foto, energi, slutna system, video, astronomi och såpbubblor, samt tillverkade egen tvål och gick på exkursion.
+
+Lägret var en succé och alla sade sig vilja komma tillbaka sommaren därpå.
+
+## Stockholm International Youth Science Seminar
+
+Ref: [SIYSS (Stockholm International Youth Science Seminar)](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md)
+
+Traditionsenligt arrangerades FUF:s äldsta internationella evenemang, Stockholm International Youth Science Seminar, den 4-11 december. Detta var 15:e året i följd som seminariet genomfördes. Vi tog emot 30 studenter och tre eskorter från 17 länder: Australien, Belgien, Kanada, Estland, Tyskland, Storbritannien, Irland, Japan, Holland, Norge, Puerto Rico, Sydkorea, Schweiz, USA, Vannatu, Jugoslavien och Sverige. Nytt land för i år var Schweiz, och det är vår förhoppning att detta skall resultera i ett utbyte. <!-- OCR: "Vannatu" (Vanuatu). -->
+
+Delar av programmet följde som vanligt [Nobelstiftelsens](../../organisationer/Nobelstiftelsen.md) program för Nobelpristagarna, men därutöver ordnade den femhövdade svenska arrangörsgruppen en rad aktiviteter. Deltagarna besökte bl a [Karolinska Institutet](../../skolor/KI%20(Karolinska%20Institutet).md), [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md), [TV 4](../../organisationer/TV4.md) och fick dessutom audiens hos [[Prins Bertil]] och [[Prinsessan Lilian]] på Kungliga Slottet. Dessutom ordnades en rad middagar hemma hos de svenska värdarna för att få prova på svensk mat och svenska traditioner.
+
+Veckan avslutades med Nobelfesten som utgjorde en värdig avslutning på en mycket intressant och lyckad vecka.
+
+## Internationella gruppen
+
+Ref: [[Internationella gruppen]]
+
+Under året har en grupp tillsatts för att sköta våra internationella kontakter. Nytt för i år var Swedish Science Adventure Week, som genomfördes 29 juli-4 augusti vid Sjöbo Scoutstuga utanför Nässjö. Målet med lägret var att knyta internationella kontakter på föreningsnivå.
+
+25 deltagare (varav fyra ledare) från Norge, Polen, Tjeckoslovakien, Storbritannien, Portugal och Sverige deltog i veckans aktiviteter. Minikurser om data, kemi, och miljö hölls och en dag gjordes studiebesök på Nässjö Tryckeriet och Tabergsgruvan. Under diskussioner försökte vi komma fram till hur vi bäst skulle fortsätta samarbetet mellan de olika riksorganisationerna.
+
+Vi hoppas kunna få kontakt med vänföreningar i andra länder, byta artiklar i medlemstidningarna och hålla ett register över internationella kontakter aktuellt, något som alltså direkt kommer våra medlemmar till godo.
+
+## Slutord
+
+1990 medförde två nya arrangemang i förbundets regi. Upptäckarveckan och Swedish Science Adventure Week, SSAW. Båda blev mycket lyckade, men troligen blir 1990 det enda år som de genomförs på detta sätt. Upptäckarveckan, lägret för mellanstadieelever, kommer 1991 att genomföras helt av Bergslagsdistriktet. Det internationella lägret, SSAW kommer förhoppningsvis anordnas av något annat lands organisation. Det övriga traditionsbundna arrangemangen SIYSS, UUF och RS har på ett beundransvärt sätt genomförts av våra ideella grupper tillsammans med vår ständigt slitande kanslipersonal. <!-- OCR: "Upptickarveckan", "Båda vå blev", "att t ggnomföras helt av Berslagsdistriktet. bet internationella — lägret". -->
+
+Förbundet har alltid haft som ambition att öka servicen till föreningar och distrikt. Samma ambition fanns naturligtvis under 1990 och detta ledde till att det föreningsledarmaterial som kallas "Steghanes" blev klart och kommer under 1991 att distribueras till föreningarna. Vår förhoppning är också att detta material ska stötta distrikten i deras arbete för föreningarna. Ett av våra nya utskott i styrelsen, SU har också försökt hitta på nya saker som kan uppmuntra föreningarna. En ny idé som genomförts är att 300 kr har delats ut till de föreningar som rapporterar in medlemsantal och SLA i tid. Vi har dock inte vågat genomföra några övergripande förändringar i bidragen till föreningarna eftersom statsmakterna håller på att göra precis detta och vi ännu inte vet hur reglerna kommer att se ut 91/92.
+
+För den enskilde medlemmen har Unga Forskare året varit fullt av aktiviteter. Nästan varje helg anordnas det någon kurs i något av våra distrikt. Under längre lov finns det hela kursveckor eller gemensamt organiserade resor utomlands. UF-Sverige lever och frodas och den eftersträvansvärda "vi-känslan" växer sig starkare.
+
+Till alla enskilda personer, företag, myndigheter och organisationer som genom frivilligt arbete, råd, intresse och ekonomiskt bidrag stött och hjälpt oss under det gångna året framför här förbundsstyrelsen sitt varma tack!
+
+Undertecknat av förbundsstyrelsen:
+
+- [[Ingela Ericsson]], förbundsordförande
+- [[Björn Berg]]
+- [[Ragnar Borys]]
+- [[Jonas Buensoz]]
+- [Joakim Byström](../../personer/Joakim%20Byström.md)
+- [[Göran Cronwall]]
+- [[Björn Ehlert]]
+- [Anna Grahn](../../personer/Anna%20Grahn.md)
+- [[Peter Götlind]]
+- [[Anders Lindgren]]
+- [[Mikael Persson]]
+- [[Christer Pettersson]]
+- [[Lars Sundén]]
+
+## Bidragsgivare 1990
+
+<!-- Listan står i två spalter i källan, som OCR har läst rad för rad. Här står vänster spalt först och höger spalt sedan. Källans omvända namnform ("Läkaresällskapet, Svenska") är behållen. -->
+
+- [[ABBA]]
+- [[ACO Läkemedel AB]]
+- [AGA Gas AB](../../organisationer/AGA.md)
+- [Anders Walls stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md)
+- [[ABB (Asea Brown Boveri)|ASEA Brown Boveri AB]]
+- [[Astra|Astra AB]]
+- [[Atlas Copco|Atlas Copco AB]]
+- [Ax:son Johnsons Stift, Axel och Margaret](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
+- [[Banankompaniet]]
+- [Bertil Wollerts stip.fond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
+- [[Bilia AB]]
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
+- [[Stiftelsen Bioteknisk forskning|Bioteknisk forskning IDEON, Stift.]]
+- [[Boliden|Boliden Mineral AB]]
+- [[Cabbe Polkagrisfabrik]]
+- [[Cardo|Cardo, Investment AB]]
+- [[Casco Nobel AB]]
+- [[Cigarrfabriken]] <!-- OCR: raden lyder "Cigarrfabriken Papyrus Nymölla AB"; "Papyrus Nymölla AB" är tolkat som en post i höger spalt. -->
+- [[Civilingenjörsförbundet]]
+- [[CW Communications AB]]
+- [[Esselte]]
+- [Ericsson Radio Systems AB](../../organisationer/Ericsson.md)
+- [[Felix AB]]
+- [[Thomas Fischers stiftelse|Fischers Stiftelse, Thomas]]
+- [[Flygt AB]]
+- [[FOA]]
+- [[Stiftelsen Frimurarebarnhuset i Stockholm|Frimurare Barnhuset i Sthlm, Stift.]]
+- [[FRN (Forskningsrådsnämnden)|FRN, Forskningrådsnämnden]]
+- [[Föreningen för Teknisk Information|FTI, Föreningen Teknisk Information]]
+- [[Svenska fysikersamfundet|Fysikersamfundet, Svenska]]
+- [[GA Metall]]
+- [GCB, Gundel Cornelia Babs Stip.fond](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md)
+- [[Gullfiber AB]]
+- [Göteborgs Universitet](../../skolor/Göteborgs%20universitet.md)
+- [[Hasselfors Garden AB]]
+- [[Hemglass]]
+- [[Hydro Supra]]
+- [[ICA Essve]]
+- [IBM Svenska AB](../../organisationer/IBM.md)
+- [[Illustrerad Vetenskap|Illustrerad Vetenskap, Fogtdals förlag]]
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
+- [Ingenjörssamfundet, Svenska](../../organisationer/Ingenjörssamfundet.md)
+- [[Kabi Vitrum AB]]
+- [Karolinska Institutet](../../skolor/KI%20(Karolinska%20Institutet).md)
+- [Kebo AB](../../organisationer/Kebo%20Lab.md)
+- [[SKR (Svenska kemiingenjörers riksförening)|Kemiingenjörers Riksför, Svenska]]
+- [[KF Frukt]]
+- [[Kemisk Tidskrift]]
+- [[Svenska Kemistsamfundet|Kemistsamfundet, Svenska]]
+- [[Kiviks Musterier]]
+- [[Kodak AB]]
+- [[Kronägg]]
+- [[Könforskningsinstitutet]] <!-- OCR: "Könforskningsinstitutet". Kanske "Konsumentforskningsinstitutet" eller "Kärnforskningsinstitutet"? -->
+- [[Liber AB]]
+- [[LIF (Läkemedelsindustriföreningen)|LIF, Läkemedelsindustriföreningen]]
+- [[Stiftelsen E J Ljungbergs Utbildningsfond|Ljungbergs Utbildn. fond, Erik Johan]] <!-- OCR: "Ljungbergs Utbilda, fond, Erik Johan". -->
+- [[Luftfartsverket]]
+- [[Bengt Lundqvists minne|Lundqvists Minne, Stiftelsen Bengt]]
+- [[Svenska Läkaresällskapet|Läkaresällskapet, Svenska]]
+- [[Ahlgrens Tekniska Fabrik|Läkerol, Ahlgrens Tekniska]]
+- [[Lärarnas Riksförbund]] <!-- OCR: "Läramas Riksförbund". -->
+- [[Marabou AB]]
+- [[Marbodal AB]]
+- [[Mo och Domsjö AB]]
+- [[SNF (Svenska Naturskyddsföreningen)|Naturskyddsföreningen, Svenska]]
+- [[Sveriges Naturvetareförbund|Naturvetareförbund, Sveriges]]
+- [[Naturvårdsverket|Naturvårdsverk, Statens]]
+- [[Neste Polyeten AB]]
+- [[Nobel Industrier|Nobel Industrier Sverige AB]]
+- [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md)
+- [[Nordiska Ministerrådet]]
+- [[Papyrus Nymölla AB]]
+- [Patriotiska Sällskapet, Kungliga](../../organisationer/Kungliga%20Patriotiska%20Sällskapet.md)
+- [[Perstorp AB]]
+- [Pharmacia Leo Therapeutics AB](../../organisationer/Pharmacia.md)
+- [Philips AB](../../organisationer/Philips.md)
+- [Philipssons Stiftelse, G och I](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
+- [[Procordia]]
+- [[Pågens AB]]
+- [[Saab-Ana]] <!-- OCR: "Saab-Ana Nomr". -->
+- [[Saab|Saab-Scania AB]]
+- [[SAF (Svenska Arbetsgivareföreningen)|SAF, Svenska Arbetsgivareföreningen]]
+- [Sandvik AB](../../organisationer/Sandvik.md)
+- [[SCA (Svenska Cellulosa Aktiebolaget)|SCA]]
+- [Skanska AB](../../organisationer/Skanska.md)
+- [[Skolöverstyrelsen]]
+- [[Svenska Sockerfabriks AB|Sockerfabriks AB, Svenska]]
+- [[STU (Styrelsen för Teknisk Utveckling)|STU, Styrelsen för Teknisk Utveckling]]
+- [[Sunds Defibrator]]
+- [[Sundsvalls Verkstäder]]
+- [[Sydkrafts forskningsstiftelse|Sydkraft AB:s Stiftelse för Forskning]]
+- [[Södra Skogsägarna AB]]
+- [[TCO (Tjänstemännens Centralorganisation)|TCO, Tjänstemännens Centralorganisation]]
+- [Tekniska Högskolan, Kungliga](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md)
+- [Tekniska Muséum, Sveriges](../../organisationer/Tekniska%20Museet.md)
+- [Telefon AB LM Ericsson](../../organisationer/Ericsson.md)
+- [[Ingenjörsförbundet TLI|TLI, Ingenjörsförbundet]]
+- [[Sveriges Universitetslärarförbund|Universitetslärarförbund, Sveriges]]
+- [Uppsala Universitet](../../skolor/Uppsala%20universitet.md)
+- [Vattenfall](../../organisationer/Vattenfall.md)
+- [[Sveriges Verkstadsförening|Verkstadsförening, Sveriges]]
+- [[Tidskriften Verkstäderna|Verkstäderna, Tidskriften]] <!-- OCR: "Verkstiderna, Tidskriften". -->
+- [Vetenskapsakademien, Kungliga](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md)
+- [[Volvo|Volvo AB]]
+- [[Wasabröd AB]]
