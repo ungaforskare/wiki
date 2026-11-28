@@ -102,7 +102,7 @@ kategorier:
 > - 241 [[Lindesbergs Naturvetenskapliga & Tekniska förening]] (Lindesberg) <!-- Källan stavar "Lindsberg". -->
 > - 244 [[Aurora]] (Fagersta)
 > - 254 [[Teknis Äpplen]] (Örebro)
-> - 333 [[ANOWA]] (Uppsala)
+> - 333 [ANOWA](../../föreningar/ANOWA.md) (Uppsala)
 > - 334 [[Pulsar]] (Uppsala)
 > - 346 [[Uppsala Universitets Unga Forskare]] (Uppsala)
 > - 350 [[Sveriges Yngre Naturvetares Förening]] (Uppsala)
@@ -113,7 +113,7 @@ kategorier:
 > - 443 [[Den slutna kretsen]] (Mark)
 > - 445 [[Lilla Epsilons Allvetarförening]] (Göteborg)
 > - 446 [[Glada Forskares Samfund]] (Laholm)
-> - 676 [[Society of Science]] (Sollentuna)
+> - 676 [Society of Science](../../föreningar/Society%20of%20Science.md) (Sollentuna)
 > - 755 [[GNU]] (Lund)
 > - 770 [[Eniac]] (Helsingborg)
 > - 774 [[Delta-Pi]] (Skurup)

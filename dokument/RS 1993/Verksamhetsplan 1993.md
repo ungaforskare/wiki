@@ -248,7 +248,7 @@ Genom det internationella arbetet kan vi sprida Unga Forskares idé i världen. 
 
 ### Möte om internationellt samarbete
 
-Flera av Förbundets arbetsgrupper arbetar med internationellt utbyte. Vi föreslår att Nornagruppen, SIYSS-gruppen, Utställningsgruppen, [[Internationella gruppen]] och övriga intresserade träffas till ett möte om vårt internationella arbete varje vår för att samordna och diskutera.
+Flera av Förbundets arbetsgrupper arbetar med internationellt utbyte. Vi föreslår att Nornagruppen, SIYSS-gruppen, Utställningsgruppen, [Internationella gruppen](../../verksamheter/Internationella%20gruppen.md) och övriga intresserade träffas till ett möte om vårt internationella arbete varje vår för att samordna och diskutera.
 
 ### EG-utställningen 1995
 

@@ -270,7 +270,7 @@ Stockholm den 9 maj 2001
 - [[Jernkontoret]]
 - [[Fundia]]
 - [Sandvik](../../organisationer/Sandvik.md)
-- [[SSAB]]
+- [SSAB](../../organisationer/SSAB.md)
 
 ### Obundet stöd/övrigt
 
@@ -299,20 +299,20 @@ Stockholm den 9 maj 2001
 #### NT-Scientium
 
 - [[CSN (Centrala studiestödsnämnden)|CSN]]
-- [[FRN (Forskningsrådsnämnden)|FRN]] ([Vetenskapsrådet](../../organisationer/Vetenskapsrådet.md))
+- [FRN](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md) ([Vetenskapsrådet](../../organisationer/Vetenskapsrådet.md))
 - [[Teknisk Framsyn]]
 
 #### Specialarbetsnätverket
 
 - [MISTRA](../../organisationer/MISTRA.md)
 - [[Skogs- och jordbrukets forskningsråd|Skogs & Jordbruksforskningsrådet]]
-- [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämnden]]
+- [Forskningsrådsnämnden](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md)
 - [[Medicinska forskningsrådet]]
 
 #### Utställningen Unga Forskare
 
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
-- [[Civilingenjörsförbundet]]
+- [Civilingenjörsförbundet](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)
 - [Göteborgs Universitet](../../skolor/Göteborgs%20universitet.md)
 - [Intel](../../organisationer/Intel.md)
 - [IVA](../../organisationer/IVA%20(Kungliga%20Ingenjörsakademien).md)
@@ -321,7 +321,7 @@ Stockholm den 9 maj 2001
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
 - [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
 - [Ny Teknik](../../organisationer/Ny%20Teknik.md)
-- [[Saab]]
+- [Saab](../../organisationer/Saab.md)
 - [Scania](../../organisationer/Scania.md)
 - [Stockholms Universitet](../../skolor/Stockholms%20universitet.md)
 - [Sveriges Lantbruksuniversitet](../../skolor/SLU%20(Sveriges%20lantbruksuniversitet).md)
@@ -344,6 +344,6 @@ Stockholm den 9 maj 2001
 - [NyTeknik](../../organisationer/Ny%20Teknik.md)
 - [Philips AB](../../organisationer/Philips.md)
 - [Skanska AB](../../organisationer/Skanska.md)
-- [[Svenska fysikersamfundet]]
+- [Svenska fysikersamfundet](../../organisationer/Svenska%20fysikersamfundet.md)
 - [[SNF (Svenska Naturskyddsföreningen)|Svenska naturskyddsföreningen]]
 - [[Witec]]

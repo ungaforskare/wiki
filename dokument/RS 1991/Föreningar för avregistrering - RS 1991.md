@@ -36,7 +36,7 @@ Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 
 ### UFN
 
-Ref: [[UFN (Unga Forskare Norrland)|UFN]]
+Ref: [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 
 - 515 [[Anderstorpsskolans Unga Forskare]] (Skellefteå)
 - 520 [[Skellefteå Unga Forskare]] (Skellefteå)

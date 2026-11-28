@@ -27,17 +27,17 @@ Ref: [FS (Förbundsstyrelsen)](../../verksamheter/FS%20(Förbundsstyrelsen).md)
 
 På Riksstämman i Stockholm 1992 valdes följande styrelse:
 
-- Förbundsordförande: [[Ingela Ericsson]]
-- Kassör: [[Björn Berg]]
+- Förbundsordförande: [Ingela Ericsson](../../personer/Ingela%20Ericsson.md)
+- Kassör: [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md)
 - Sekreterare: [Joakim Byström](../../personer/Joakim%20Byström.md)
-- Kanslichef: [[Björn Ehlert]]
-- Övriga ledamöter: [[Annika Auvoja]], [[Anna Boldt]], [[Jonas Buensoz]], [[Jenny Feldhusen]], [[Martin Hallbeck]], [[Marika Johnsson]], [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Ankin Ljungman|Ann-Cristin Ljungman]], [Susanne Näslund](../../personer/Susanne%20Näslund.md)
+- Kanslichef: [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md)
+- Övriga ledamöter: [Annika Auvoja](../../personer/Annika%20Auvoja.md), [Anna Boldt](../../personer/Anna%20Boldt.md), [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), [[Martin Hallbeck]], [Marika Johnsson](../../personer/Marika%20Johnsson.md), [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [Ann-Cristin Ljungman](../../personer/Ankin%20Ljungman.md), [Susanne Näslund](../../personer/Susanne%20Näslund.md)
 
 Styrelsen har under året haft nio möten: 15 januari, 22 februari, 14 april, 10 maj, 13 juni, 30 augusti, 27 september, 7 november samt den 6 december.
 
 Styrelsen är organiserad i tre utskott. I det verkställande utskottet (VU) har under året ingått Ingela Ericsson, Björn Berg, Björn Ehlert och Joakim Byström. VU har sammanträtt 22 gånger under året, ungefär varannan vecka. Arrangemangsutskottet (AU), ansvarigt för förbundets större arrangemang, har bestått av Annika Auvoja, Jenny Feldhusen, Marika Johnsson, Patrik Jonsson och Susanne Näslund. Det sista utskottet, är serviceutskottet (SU), som ansvarar för service åt föreningarna och deras medlemmar. Det har bestått av Jonas Buensoz, Ann-Cristin Ljungman, Anna Boldt och Martin Hallbeck.
 
-[Valberedningen](../../verksamheter/Valberedningen.md) för 1992 var [Anna Grahn](../../personer/Anna%20Grahn.md), [[Anna Beckman]], [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) och [[Ninja Lindquist|Ninja Lindqvist]].
+[Valberedningen](../../verksamheter/Valberedningen.md) för 1992 var [Anna Grahn](../../personer/Anna%20Grahn.md), [Anna Beckman](../../personer/Anna%20Beckman.md), [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) och [Ninja Lindqvist](../../personer/Ninja%20Lindquist.md).
 
 ### Verksamhetsgrupper
 
@@ -45,24 +45,24 @@ Förbundsstyrelsen har delegerat ansvaret för många av de centrala aktiviteter
 
 Under 1992 har Förbundets verksamhetschefer varit:
 
-- [Information](../../verksamheter/Infogruppen.md): [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md), samt [[Jonas Brandén]]
-- Internationellt: [[Gun Olsson]]
-- [Riksstämman](../../verksamheter/RS%20(Riksstämman).md): [[Jan Smith]], samt [[Göran Hallmarken]]
+- [Information](../../verksamheter/Infogruppen.md): [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md), samt [Jonas Brandén](../../personer/Jonas%20Brand%C3%A9n.md)
+- Internationellt: [Gun Olsson](../../personer/Gun%20Olsson.md)
+- [Riksstämman](../../verksamheter/RS%20(Riksstämman).md): [Jan Smith](../../personer/Jan%20Smith.md), samt [[Göran Hallmarken]]
 - [Scientium](../../verksamheter/Scientium.md), chefredaktör och ansvarig utgivare: [Patrik Jonsson](../../personer/Patrik%20Jonsson.md)
 - [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Monika Adsten]], och [[Maria Jonsson]]
-- [Utbildning](../../verksamheter/Utbildningsgruppen.md): [[Björn Ehlert]]
-- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), chef: [[Sven Lidström]]; stipendier: [[Jenny Feldhusen]], samt [Susanne Näslund](../../personer/Susanne%20Näslund.md)
-- [[Almanackan]]: [[Anna Boldt]]
-- [[NT-projektet]]: [[Ewa Wiman]]
-- [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md): [[Kent Engström]]
+- [Utbildning](../../verksamheter/Utbildningsgruppen.md): [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md)
+- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), chef: [[Sven Lidström]]; stipendier: [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), samt [Susanne Näslund](../../personer/Susanne%20Näslund.md)
+- [[Almanackan]]: [Anna Boldt](../../personer/Anna%20Boldt.md)
+- [[NT-projektet]]: [Ewa Wiman](../../personer/Ewa%20Wiman.md)
+- [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md): [Kent Engström](../../personer/Kent%20Engstr%C3%B6m.md)
 
 ### Revisorer
 
-Förbundets revisorer har under året varit [[Bertil Lindén]], [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Sune Hilstad](../../personer/Sune%20Hilstad.md). Revisorssuppleanter var [[Olle Laestander]], [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), och [[Richard Palmquist]].
+Förbundets revisorer har under året varit [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Sune Hilstad](../../personer/Sune%20Hilstad.md). Revisorssuppleanter var [Olle Laestander](../../personer/Olle%20Laestander.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), och [[Richard Palmquist]].
 
 ### Kansli
 
-Förbundet Unga Forskare har sitt kansli mitt i centrala Stockholm. Lokalerna är belägna i Stockholms gamla Observatorium på Drottninggatan 120. Kansliet har stått under ledning av styrelsen och VU med [[Björn Ehlert]] som kanslichef sedan 1991. På kansliet arbetar två anställda, [[Cecilia Hardt]] och [[Ann Mari Hjorth]]. Personalens huvudsakliga uppgift är att ge service åt förbundets ideella arbetare.
+Förbundet Unga Forskare har sitt kansli mitt i centrala Stockholm. Lokalerna är belägna i Stockholms gamla Observatorium på Drottninggatan 120. Kansliet har stått under ledning av styrelsen och VU med [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) som kanslichef sedan 1991. På kansliet arbetar två anställda, [Cecilia Hardt](../../personer/Cecilia%20Hardt.md) och [Ann Mari Hjorth](../../personer/Ann%20Mari%20Hjorth.md). Personalens huvudsakliga uppgift är att ge service åt förbundets ideella arbetare.
 
 På kansliet finns en stor del av den utrustning som används av kanslipersonal och FUF:s verksamhetsgrupper. Förbundets bokföring och adressregister sköts härifrån, och bland utrustningen finns datorutrustning, kopiator och diverse kontorsutrustning. Här finns också förbundets arkiv och mängder av böcker som går att låna.
 
@@ -70,7 +70,7 @@ Förbundet har sedan länge arbetat för att de administrativa kostnaderna (pers
 
 ### Representation
 
-- [[FRN (Forskningsrådsnämnden)|FRN]]:s Nils Gustaf Rosénpris. Förbundet har sedan 1981 representerats i kommittén för Forskningsrådsnämndens pris för framstående populärvetenskapliga insatser, för närvarande av [[Dan Kiselman]]. 1992 års pristagare var [[Bo Mossberg]].
+- [FRN](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md):s Nils Gustaf Rosénpris. Förbundet har sedan 1981 representerats i kommittén för Forskningsrådsnämndens pris för framstående populärvetenskapliga insatser, för närvarande av [Dan Kiselman](../../personer/Dan%20Kiselman.md). 1992 års pristagare var [[Bo Mossberg]].
 - [Anders Walls Stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md). Förbundet har sedan 1983 på uppdrag av Anders Walls Stiftelser föreslagit en stipendiat inom området vetenskaplig forskning. 1992 års stipendium på 75 000 kronor tilldelades [[Ann-Cathrine Karlsson]], som på egen hand konstruerat olika typer av vindkraftverk.
 - Förbundet var också representerat i Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdomar. Referensgruppen är numera nedlagd.
 - På rekommendation av [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md), fick Förbundet i uppdrag att utse tre stipendiater, en vardera inom områdena kemi, fysik och medicin, till [[The Fourth Nobel Laureates Forum]] i Japan. Stipendiaterna var [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Johan Oslob]] och [[Arne Hassler]], och de fick en oförglömlig veckolång vistelse i Japan.
@@ -82,7 +82,7 @@ FUF är anslutet till:
 - [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md), Landsrådet för Sveriges Ungdomsorganisationer.
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md).
 
-FUF är dessutom delägare i [[Litteratur- och Föreningstjänst]] (LF), ett serviceorgan för Studiefrämjandet och dess medlemsorganisationer.
+FUF är dessutom delägare i [Litteratur- och Föreningstjänst](../../organisationer/Litteratur-%20och%20F%C3%B6reningstj%C3%A4nst.md) (LF), ett serviceorgan för Studiefrämjandet och dess medlemsorganisationer.
 
 ## Förbundsverksamhet
 
@@ -140,7 +140,7 @@ För andra året i följd realiserades detta genom att göra ett specialnummer a
 
 14 000 tidningar skickades ut, vilket motsvarar 90% av alla elever som börjar på naturvetenskaplig och teknisk linje. I och med kommunaliseringen av skolorna har det varit svårt att få tillgång till de nyblivna elevernas adresser. Projektet finansierades med annonsintäkter.
 
-Chef under året har varit [[Ewa Wiman]]. Scientiumredaktionen bistod med produktionen.
+Chef under året har varit [Ewa Wiman](../../personer/Ewa%20Wiman.md). Scientiumredaktionen bistod med produktionen.
 
 Uppföljningen av NT-projektet detta år uppsköts till början av 1993 eftersom utgivningen av NT-Scientium försköts från augusti till december.
 
@@ -160,7 +160,7 @@ Ref: [[Almanackan]]
 
 Den 5:e upplagan av Unga Forskares almanacka med formelsamling har även i år sålts till medlemmarna, nu också i en lyxversion i oxblodsläder. Formelsamlingen har ytterligare utvidgats. Upplagan var 800 exemplar.
 
-Almanackan har i år blivit en egen verksamhetsgrupp. Chef för gruppen har varit [[Anna Boldt]].
+Almanackan har i år blivit en egen verksamhetsgrupp. Chef för gruppen har varit [Anna Boldt](../../personer/Anna%20Boldt.md).
 
 ### Stockholm International Youth Science Seminar
 
@@ -172,9 +172,9 @@ Som tidigare bestod stora delar av programmet av [Nobelstiftelsens](../../organi
 
 ### Internationella gruppen
 
-Ref: [[Internationella gruppen]]
+Ref: [Internationella gruppen](../../verksamheter/Internationella%20gruppen.md)
 
-FUF:s representant [[Mikael Källman|Micael Källman]] var en av 35, från 11 länder, som deltog i [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md):s "sommaruniversitet" i Genua, Italien, den 15-23 juli. Sommaruniversitetet ägnades dels åt övergripande diskussioner kring naturvetenskaplig och teknisk ungdomsverksamhet, dels åt ledarutbildning inom organisationerna.
+FUF:s representant [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md) var en av 35, från 11 länder, som deltog i [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md):s "sommaruniversitet" i Genua, Italien, den 15-23 juli. Sommaruniversitetet ägnades dels åt övergripande diskussioner kring naturvetenskaplig och teknisk ungdomsverksamhet, dels åt ledarutbildning inom organisationerna.
 
 Under [[Stockholm Youth Conference]] (SYC), var FUF en av ca. 30 inblandade svenska ungdomsorganisationer, och vi bidrog med ungefär 20 ledare. SYC arrangerades samtidigt med [[Stockholm Water Festival]] den 9-16 augusti och lockade över 900 deltagare från mer än 30 länder. FUF lyckades locka hit deltagare från flera utländska unga forskare organisationer som t.ex. Polen och Tjeckoslovakien, dessutom kom ca. 10 av våra svenska medlemmar.
 
@@ -189,13 +189,13 @@ Som en del i förbundets interna utbildningsverksamhet hölls det under året tv
 - Stämmoförberedande distriktskonferens den 2 maj. Syftet med denna är att distrikten skall informeras om riksstämmoformalian.
 - [Frukthelg](../../verksamheter/Frukthelgen.md) den 25-27 september. Denna konferens är till för att våra verksamhetsgrupper ska få lära sig mer om varandra och om FUF samt ge tillfälle till fruktsamma och utvecklande diskussioner samt korsbefruktningar.
 
-Under året har förbundets egna utbildning diskuterats inom styrelsen, vilket har lett till en ny epok för utbildningsgruppen. Under året valdes [[Björn Ehlert]] till utbildningschef. Bland annat har gruppen hållit kanslikurser där övriga verksamhetsgrupper utbildats i kansliverksamheten, och dessutom hjälpt till vid planeringen av några distriktskurser.
+Under året har förbundets egna utbildning diskuterats inom styrelsen, vilket har lett till en ny epok för utbildningsgruppen. Under året valdes [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) till utbildningschef. Bland annat har gruppen hållit kanslikurser där övriga verksamhetsgrupper utbildats i kansliverksamheten, och dessutom hjälpt till vid planeringen av några distriktskurser.
 
 ## Lokal verksamhet
 
 ### Distrikt
 
-Förbundets föreningar är uppdelade i sju distrikt: Norrlandsdistriktet ([[UFN (Unga Forskare Norrland)|UFN]]), Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)), Uppsala-Gävleborgsdistriktet ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)), Stockholmsdistriktet ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)), Östergötland-Smålandsdistriktet ([UFöS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)), Göteborgsdistriktet ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)) och Skånedistriktet ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)).
+Förbundets föreningar är uppdelade i sju distrikt: Norrlandsdistriktet ([UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)), Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)), Uppsala-Gävleborgsdistriktet ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)), Stockholmsdistriktet ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)), Östergötland-Smålandsdistriktet ([UFöS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)), Göteborgsdistriktet ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)) och Skånedistriktet ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)).
 
 | Distrikt | Län | Antal föreningar i respektive län | Säte | Registrerades hos FUF år |
 |---|---|---|---|---|
@@ -300,18 +300,18 @@ Förbundsstyrelsen vill tacka alla dessa och alla som stött oss genom olika sor
 
 Undertecknat av förbundsstyrelsen:
 
-- [[Ingela Ericsson]], förbundsordförande
-- [[Annika Auvoja]]
-- [[Björn Berg]]
-- [[Anna Boldt]]
-- [[Jonas Buensoz]]
+- [Ingela Ericsson](../../personer/Ingela%20Ericsson.md), förbundsordförande
+- [Annika Auvoja](../../personer/Annika%20Auvoja.md)
+- [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md)
+- [Anna Boldt](../../personer/Anna%20Boldt.md)
+- [Jonas Buensoz](../../personer/Jonas%20Buensoz.md)
 - [Joakim Byström](../../personer/Joakim%20Byström.md)
-- [[Björn Ehlert]]
-- [[Jenny Feldhusen]]
+- [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md)
+- [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md)
 - [[Martin Hallbeck]]
-- [[Marika Johnsson]]
+- [Marika Johnsson](../../personer/Marika%20Johnsson.md)
 - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md)
-- [[Ankin Ljungman|Ann-Cristin Ljungman]]
+- [Ann-Cristin Ljungman](../../personer/Ankin%20Ljungman.md)
 - [Susanne Näslund](../../personer/Susanne%20Näslund.md)
 
 ## Bidragsgivare 1992
@@ -322,7 +322,7 @@ Undertecknat av förbundsstyrelsen:
 - [AGA Gas AB](../../organisationer/AGA.md)
 - [[Alfax AB]]
 - [Anders Walls Stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md)
-- [[ABB (Asea Brown Boveri)|Asea Brown Boveri AB]]
+- [Asea Brown Boveri AB](../../organisationer/ABB%20(Asea%20Brown%20Boveri).md)
 - [[Astra AB]]
 - [[Atlas Copco AB]]
 - [[Awapatent AB]]
@@ -338,7 +338,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Bokförlaget Bra Böcker]]
 - [[Boliden Mineral AB]], Smältverk
 - [[Investment AB Cardo|Cardo, Investment AB]]
-- [[Civilingenjörsförbundet]]
+- [Civilingenjörsförbundet](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)
 - [[CW Communications AB]]
 - [[Duni-Bilå AB]]
 - [[Erik Johan Ljungbergs utbildningsfond|Ljungbergs Utbildn.fond, Erik Johan]] <!-- Står två gånger i källan: här i vänster spalt och överst i höger spalt. -->
@@ -347,7 +347,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Folkuniversitetet]]
 - [Forskning och Framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
 - [[Frilandia]]
-- [[FRN (Forskningsrådsnämnden)|FRN, Forskningrådsnämnden]]
+- [FRN, Forskningrådsnämnden](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md)
 - [[FTI (Föreningen Teknisk Information)|FTI, Föreningen Teknisk Information]]
 - [[Svenska Fysikersamfundet|Fysikersamfundet, Svenska]]
 - [Fältbiologerna](../../organisationer/Fältbiologerna.md)
@@ -369,7 +369,7 @@ Undertecknat av förbundsstyrelsen:
 - [[LIF (Läkemedelsindustriföreningen)|LIF, Läkemedelsindustriföreningen]]
 - [[Erik Johan Ljungbergs utbildningsfond|Ljungbergs Utbildn. fond, Erik Johan]]
 - [[Stiftelsen Bengt Lundqvists Minne|Lundqvists Minne, Stiftelsen Bengt]]
-- [[Svenska Läkaresällskapet|Läkaresällskapet, Svenska]]
+- [Läkaresällskapet, Svenska](../../organisationer/Svenska%20L%C3%A4kares%C3%A4llskapet.md)
 - [[Lärarnas Riksförbund]]
 - [[Marabou AB]]
 - [[Marbodal AB]]
@@ -380,7 +380,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Statens Naturvårdsverk|Naturvårdsverk, Statens]]
 - [[NCC Bygg AB]]
 - [[Neste Polyeten AB]]
-- [[Nobel Industrier|Nobel Industrier Sverige AB]]
+- [Nobel Industrier Sverige AB](../../organisationer/Nobel%20Industrier.md)
 - [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md)
 - [[NUTEK (Närings- och teknikutvecklingsverket)|NUTEK, Närings och Teknikutveckl]]
 - [[Papyrus Nymölla AB]]
@@ -398,10 +398,10 @@ Undertecknat av förbundsstyrelsen:
 - [[SCA]]
 - [[SCA Research AB]]
 - [[Sciencefiction Bokhandel]]
-- [[SJ|SJ Huvudkontor]]
+- [SJ Huvudkontor](../../organisationer/SJ.md)
 - [Skanska AB](../../organisationer/Skanska.md)
 - [[Svenska Sockerfabriks AB|Sockerfabriks AB, Svenska]]
-- [[SSAB|SSAB, Svenskt Stål AB]]
+- [SSAB, Svenskt Stål AB](../../organisationer/SSAB.md)
 - [[Stora AB]]
 - [[Sunds Defibrator AB]]
 - [[Supra AB]]

@@ -18,7 +18,7 @@
 
 9. [Erika Wiberg](../../personer/Erika%20Wiberg.md) ([[Epsilon]])
 
-10. [[Peter Eriksson]] ([[Proxxi]])
+10. [[Peter Eriksson]] ([Proxxi](../../föreningar/Proxxi.md))
 
 11. [[Karin Andersson]] ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 

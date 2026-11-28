@@ -12,8 +12,8 @@
 
 - [[Skrapans naturvetenskapliga förening]]
 - [Celsius](../../föreningar/Celsius%20Naturvetenskapliga%20Förening.md)
-- [[Polhems Underground Technical Association]]
-- [[RELACS]]
+- [Polhems Underground Technical Association](../../föreningar/Polhems%20Underground%20Technical%20Association.md)
+- [RELACS](../../föreningar/RELACS.md)
 - [[Fyrisskolans Local Area Network]]
 - [[Bessemergymnasiets naturvetenskapliga förening]]
 - [[Katedrals fotoförening]]

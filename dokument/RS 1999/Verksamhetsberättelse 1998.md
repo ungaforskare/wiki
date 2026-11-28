@@ -201,18 +201,18 @@ Förbundet Unga Forskare var 1998 anslutet till:
 
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 - [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
-- [[ABB (Asea Brown Boveri)|Asea Brown Boveri AB]]
+- [Asea Brown Boveri AB](../../organisationer/ABB%20(Asea%20Brown%20Boveri).md)
 - [Pharmacia & Upjohn AB](../../organisationer/Pharmacia.md)
 - [[Sparbankernas företagsinstitut]]
-- [[Stiftelsen E J Ljungbergs Utbildningsfond]]
+- [Stiftelsen E J Ljungbergs Utbildningsfond](../../organisationer/Stiftelsen%20E%20J%20Ljungbergs%20Utbildningsfond.md)
 - [[Olle och Signhild Engkvists stiftelser]]
-- [[Volvo|Volvo AB]]
+- [Volvo AB](../../organisationer/Volvo.md)
 - [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
-- [[Boliden|Boliden Mineral AB]]
+- [Boliden Mineral AB](../../organisationer/Boliden.md)
 - [Industriförbundet](../../organisationer/Industriförbundet.md)
-- [[Ingenjörsförbundet TLI]]
+- [Ingenjörsförbundet TLI](../../organisationer/Ingenj%C3%B6rsf%C3%B6rbundet%20TLI.md)
 - [Sandvik AB](../../organisationer/Sandvik.md)
-- [[Stiftelsen Bioteknisk forskning]]
+- [Stiftelsen Bioteknisk forskning](../../organisationer/Stiftelsen%20Bioteknisk%20forskning.md)
 
 ### Projektbundet stöd
 
@@ -272,7 +272,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [[Astra|Astra AB]]
 - [A Bertil Wollerts Stipendiefond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
-- [[Civilingenjörsförbundet]]
+- [Civilingenjörsförbundet](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)
 - [Ericsson](../../organisationer/Ericsson.md)
 - [Intel](../../organisationer/Intel.md)
 - [IVA](../../organisationer/IVA%20(Kungliga%20Ingenjörsakademien).md)
@@ -282,7 +282,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
 - [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
 - [Ny Teknik](../../organisationer/Ny%20Teknik.md)
-- [[Saab]]
+- [Saab](../../organisationer/Saab.md)
 - [Scania](../../organisationer/Scania.md)
 - [Stockholm Universitet](../../skolor/Stockholms%20universitet.md)
 - [Sveriges Lantbruksuniversitet](../../skolor/SLU%20(Sveriges%20lantbruksuniversitet).md)

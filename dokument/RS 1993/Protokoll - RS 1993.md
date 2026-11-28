@@ -26,11 +26,11 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundets ordförande [[Ingela Ericsson]] hälsar alla välkomna och förklarar Förbundet Unga Forskares riksstämma 1993 för öppnad.
+> Förbundets ordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) hälsar alla välkomna och förklarar Förbundet Unga Forskares riksstämma 1993 för öppnad.
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande utses [[Gabriella Norlin]] från [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämnden]]. Till mötessekreterare utses [[Cecilia Holmquist]].
+> Till mötesordförande utses [[Gabriella Norlin]] från [Forskningsrådsnämnden](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md). Till mötessekreterare utses [[Cecilia Holmquist]].
 
 ## §3 Val av justeringspersoner
 
@@ -54,7 +54,7 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Jonas Buensoz]] föredrar verksamhetsberättelsen för 1993. <!-- Så i källan; verksamhetsberättelsen gäller 1992. -->
+> [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) föredrar verksamhetsberättelsen för 1993. <!-- Så i källan; verksamhetsberättelsen gäller 1992. -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna med följande ändring: På sid.8 under rubriken Lokalföreningar skall meningen om stödets storlek ändras till (bilaga 3):
@@ -63,14 +63,14 @@ kategorier:
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1993 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
+> Förbundskassör [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar styrelsens resultat- och balansräkning för 1993 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §9 Revisionsberättelse
 
-> [[Björn Berg]] föredrar revisorernas berättelse för 1993. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar revisorernas berättelse för 1993. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -97,9 +97,9 @@ kategorier:
 > - [[Nisses Stuga]], Karlstad, [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 > - [[Borås Astronomisällskap]], Borås, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 > - [[Fanatiska Unga Forskare]], Göteborg, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
-> - [[Dragonskolans Naturvetenskapliga Förening]], Umeå, [[UFN (Unga Forskare Norrland)|UFN]]
-> - [[HUGA|Unga Forskare Huga]], Sundsvall, [[UFN (Unga Forskare Norrland)|UFN]]
-> - [[Vilhelminas Unga Uppfinnare]], Vilhelmina, [[UFN (Unga Forskare Norrland)|UFN]]
+> - [[Dragonskolans Naturvetenskapliga Förening]], Umeå, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
+> - [[HUGA|Unga Forskare Huga]], Sundsvall, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
+> - [[Vilhelminas Unga Uppfinnare]], Vilhelmina, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 > - [[Lidingö Unga Forskare]], Lidingö, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[LUFT]], Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 > - [[Österlens dataklubb]], Hammenhög, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
@@ -145,14 +145,14 @@ kategorier:
 
 ## §15 Fastställande av avgift för 1993
 
-> [[Björn Ehlert]] föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1993.
+> [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1993.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
 
 ## §16 Budget 1993
 
-> [[Björn Berg]] föredrar styrelsens förslag till budget 1993.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar styrelsens förslag till budget 1993.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1993 (bilaga 10).
@@ -169,39 +169,39 @@ kategorier:
 >[!beslut]
 > Beslutas att i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag välja fram till riksstämman 1994, följande styrelseledamöter:
 >
-> - [[Annika Auvoja]], omval
-> - [[Björn Berg]], omval
+> - [Annika Auvoja](../../personer/Annika%20Auvoja.md), omval
+> - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), nyval
-> - [[Jenny Feldhusen]], omval
+> - [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), omval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), omval
-> - [[Ankin Ljungman|Ann-Christin Ljungman]], omval
+> - [Ann-Christin Ljungman](../../personer/Ankin%20Ljungman.md), omval
 > - [Mats Lundin](../../personer/Mats%20Lundin.md), nyval
 > - [Susanne Näslund](../../personer/Susanne%20Näslund.md), omval
 > - [Kristian Sandberg](../../personer/Kristian%20Sandberg.md), nyval
 > - [Kristina Svensson](../../personer/Kristina%20Svensson.md), nyval
-> - [[Hugo Wikström]], nyval
+> - [Hugo Wikström](../../personer/Hugo%20Wikstr%C3%B6m.md), nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm till ordinarie revisorer för 1993.
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm till ordinarie revisorer för 1993.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1993.
+> Vidare beslutas att enligt valberedningens förslag välja [Olle Laestander](../../personer/Olle%20Laestander.md), [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1993.
 
 ## §20 Val av valberedning
 
 >[!beslut]
 > Beslutas att utse fyra ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md):
 >
-> - [[Björn Ehlert]] (sammankallande)
-> - [[Benjamin Bakall]]
+> - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) (sammankallande)
+> - [Benjamin Bakall](../../personer/Benjamin%20Bakall.md)
 > - [Anders Fyhn](../../personer/Anders%20Fyhn.md)
-> - [[Magnus Ossiansson]]
+> - [Magnus Ossiansson](../../personer/Magnus%20Ossiansson.md)
 
 ## §21 Övriga frågor
 
-> [[Björn Berg]] rapporterar med anledning av uppdraget från RS 90 angående införskaffande av kursgård om kursgårdsutredningens slutsatser: Det finns idag inte människor som vill arbeta med att ordna en kursgård och i den rådande lågkonjunkturen små finansieringsmöjligheter. Utredningen har därför nedlagts.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) rapporterar med anledning av uppdraget från RS 90 angående införskaffande av kursgård om kursgårdsutredningens slutsatser: Det finns idag inte människor som vill arbeta med att ordna en kursgård och i den rådande lågkonjunkturen små finansieringsmöjligheter. Utredningen har därför nedlagts.
 
 ## §22 Avslutning
 
@@ -209,7 +209,7 @@ kategorier:
 >
 > Mötesordförande [[Gabriella Norlin]] och mötessekreterare [[Cecilia Holmquist]] tackades med var sin blombukett.
 >
-> Joakim Byström framför Unga Forskares varma tack till de avgående ledamöterna [[Björn Ehlert]] och [[Jonas Buensoz]] och framför allt till avgående ordförande [[Ingela Ericsson]]. Hon och Jonas avtackades med var sin Unga Forskare-solstol, medan Björn fick en hängmatta.
+> Joakim Byström framför Unga Forskares varma tack till de avgående ledamöterna [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) och [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) och framför allt till avgående ordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md). Hon och Jonas avtackades med var sin Unga Forskare-solstol, medan Björn fick en hängmatta.
 
 ## BILAGOR TILL PROTOKOLLET
 

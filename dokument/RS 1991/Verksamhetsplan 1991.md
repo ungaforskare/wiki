@@ -77,9 +77,9 @@ Förbundet försöker ha en kontaktlärare på varje gymnasieskola med N- eller 
 
 ### 2.6 Representation
 
-Förbundet är medlemsorganisation i [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md) och delägare i dess serviceorgan [[Litteratur- och Föreningstjänst|Litteratur- och föreningstjänst]].
+Förbundet är medlemsorganisation i [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md) och delägare i dess serviceorgan [Litteratur- och föreningstjänst](../../organisationer/Litteratur-%20och%20F%C3%B6reningstj%C3%A4nst.md).
 
-FUF är representerat i kommittén för Nils Gustav Rosén-priset som är [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämndens]] pris för framstående populärvetenskaplig insats. Förbundsstyrelsen har varje år i uppdrag att föreslå en stipendiat inom området forskning till [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md), stipendiet var 1991 på 100 000 kr.
+FUF är representerat i kommittén för Nils Gustav Rosén-priset som är [Forskningsrådsnämndens](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md) pris för framstående populärvetenskaplig insats. Förbundsstyrelsen har varje år i uppdrag att föreslå en stipendiat inom området forskning till [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md), stipendiet var 1991 på 100 000 kr.
 
 FUF är även representerat i Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdom.
 
@@ -152,7 +152,7 @@ Det här är förbundets stora utåtriktade tillställning, den del av vår verk
 
 ### 3.8 Internationella kontakter
 
-Ref: [[Internationella gruppen]]
+Ref: [Internationella gruppen](../../verksamheter/Internationella%20gruppen.md)
 
 Sommaren 1991 arrangeras den internationella UF-organisationen MILSET:s stora kongress i Prag. Förbundet kommer att vara representerat där och vi kommer att anstränga oss för att så många medlemmar som möjligt ska kunna åka dit. Vi skickar för övrigt många personer utomlands för att besöka läger och utställningar. De flesta reser dock som stipendiater från utställningen.
 

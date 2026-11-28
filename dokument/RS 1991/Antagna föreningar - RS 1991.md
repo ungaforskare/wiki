@@ -28,14 +28,14 @@ Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 
 Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 
-- 426 [[CPU 2.0]] (Skövde)
+- 426 [CPU 2.0](../../föreningar/CPU%202.0.md) (Skövde)
 - 427 [[Lidköpings Unga Forskare]] (Lidköping)
 - 428 [[Fanatiska Forskares Förening]] (Göteborg)
 - 429 [[Molekylföreningen]] (Ulricehamn)
 
 ### UFN
 
-Ref: [[UFN (Unga Forskare Norrland)|UFN]]
+Ref: [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 
 - 534 [[Dataklubben Orion|Orion]] (Boden)
 - 535 [[Jokkmokks Unga Forskares Förening|Jokkmokks Unga Forskare]] (Jokkmokk)

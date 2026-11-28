@@ -190,7 +190,7 @@ Ref: [SAN (SpecialarbetsNätverket)](../../verksamheter/SAN%20(SpecialarbetsNät
 
 Specialarbetsprojektets första projektperiod samlade cirka 160 elever som skrivit specialarbeten inom miljöområdet i ett nationellt nätverk. Eleverna fick hjälp med adresser till andra som arbetade inom samma område och till forskare vid universitet och högskolor. Projektet kommer under 94/95 att drivas under namnet Specialarbetsnätverket.
 
-Projektet finansierades 93/94 helt av [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämnden]]. En målsättning är att 94/95 söka en bredare finansiering.
+Projektet finansierades 93/94 helt av [Forskningsrådsnämnden](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md). En målsättning är att 94/95 söka en bredare finansiering.
 
 >[!yrkande]
 > Förbundsstyrelsen föreslår Riksstämman att:
@@ -212,7 +212,7 @@ Målsättningen är att samtliga verksamhetsgrupper ska vara representerade på 
 
 ### Internationella gruppen
 
-Ref: [[Internationella gruppen]]
+Ref: [Internationella gruppen](../../verksamheter/Internationella%20gruppen.md)
 
 Det tillkommer hela tiden nya organisationer i den internationella Unga Forskare-familjen, särskilt från öststaterna. Internationella gruppen ser det som sin uppgift att sprida FUFs Unga Forskare-anda och hjälpa ungdomarna att som i Sverige själva styra sina organisationer.
 

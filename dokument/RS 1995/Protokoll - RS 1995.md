@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> Till mötesordförande utses [[Curt Ekström]], från [[Svenska fysikersamfundet|Fysikersamfundet]], och till mötessekreterare utses [[Fredrik Svensson]], [[Nypon]], [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- Källan stavar "mötesorförande". -->
+> Till mötesordförande utses [[Curt Ekström]], från [Fysikersamfundet](../../organisationer/Svenska%20fysikersamfundet.md), och till mötessekreterare utses [[Fredrik Svensson]], [[Nypon]], [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- Källan stavar "mötesorförande". -->
 
 ## §3 Val av två justeringspersoner, tillika rösträknare
 
@@ -211,7 +211,7 @@ kategorier:
 >[!beslut]
 > Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm, till ordinarie revisorer för 1995.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Bertil Lindén]], [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1995.
+> Vidare beslutas att enligt valberedningens förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1995.
 
 ## §20 Val av valberedning
 
@@ -221,7 +221,7 @@ kategorier:
 > - [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md), sammankallande
 > - [[Katrin Lindberg]]
 > - [Per Kangru](../../personer/Per%20Kangru.md)
-> - [[Margareta Karlsson]]
+> - [Margareta Karlsson](../../personer/Margareta%20Karlsson.md)
 
 ## §21 Övriga frågor
 
@@ -238,7 +238,7 @@ kategorier:
 >
 > Mötesordförande [[Curt Ekström]] och mötessekreterare [[Fredrik Svensson]] tackas med var sin blombukett.
 >
-> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) och [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) framför Unga Forskares varma tack till de avgående ledamöterna: [[Ankin Ljungman]], [[Hugo Wikström]] och [[Khedron Wilk]].
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) och [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) framför Unga Forskares varma tack till de avgående ledamöterna: [Ankin Ljungman](../../personer/Ankin%20Ljungman.md), [Hugo Wikström](../../personer/Hugo%20Wikstr%C3%B6m.md) och [[Khedron Wilk]].
 >
 > Riksstämmogruppen tackas med blommor.
 

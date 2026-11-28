@@ -40,7 +40,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 
 - 663 [[Cul De Sac]] (Stockholm)
 - 668 [[Thorildsplans UF]] (Stockholm)
-- 676 ~~[[Society of Science]] (Stockholm)~~
+- 676 ~~[Society of Science](../../föreningar/Society%20of%20Science.md) (Stockholm)~~
 
 ### UFSk
 

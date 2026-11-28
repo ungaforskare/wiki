@@ -122,7 +122,7 @@ kategorier:
 > - 344 [[Datoranvändarföreningen i Gävle]]
 > - 347 [[Ainstains Lärjungar]]
 > - 364 [[Unix Computing Society]]
-> - 425 [[Alingsås Unga Forskare]]
+> - 425 [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md)
 > - 436 [Bertils Brutala Biologer](../../föreningar/Bertils%20Brutala%20Biologer.md)
 > - 441 [Kattegattgymnasiets Unga Forskare](../../föreningar/Kattegattgymnasiets%20Unga%20Forskare.md)
 > - 444 [[Logarithmica]]
@@ -145,7 +145,7 @@ kategorier:
 > - 717 [Svalövs Astronomiklubb](../../föreningar/Svalövs%20Astronomiklubb.md)
 > - 726 [Gullstrandsskolans Naturvetarförening](../../föreningar/Gullstrandsskolans%20Naturvetarförening.md)
 > - 738 [[Vellinge Data Förening]]
-> - 753 [[Sigma]]
+> - 753 [Sigma](../../föreningar/Sigma.md)
 > - 763 [Cercatores](../../föreningar/Cercatores.md)
 > - 769 [[Internat Interactive Communication Society]]
 > - 773 [Pi](../../föreningar/Pi.md) <!-- OCR: "173", rättat efter pdf:en. -->

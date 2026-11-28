@@ -27,7 +27,7 @@ kategorier:
 16. [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) ([Lysator](../../föreningar/Lysator.md))
 17. [[Essa Hedbor]] ([Matematisk Naturvetenskapliga Föreningen](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 18. [Rickard Strömmer](../../personer/Rikard%20Strömmer.md) ([Omikron 42](../../föreningar/Omikron%2042.md))
-19. [[Sigrid Hedbor]] ([[RELACS]])
+19. [[Sigrid Hedbor]] ([RELACS](../../föreningar/RELACS.md))
 20. [Raffael Dessi](../../personer/Raffael%20Dessi.md) ([Täby Unga Forskare](../../föreningar/Täby%20Unga%20Forskare.md))
 21. [[Martin Norbäck]] ([Udda Forskare](../../föreningar/Udda%20Forskare.md))
 22. [Karin Stenback](../../personer/Karin%20Stenback.md) ([Unga Forskare Göteborgsdistriktet](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)) <!-- Källan stavar "Unga Forsare Göteborgsdistriktet". -->

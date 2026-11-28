@@ -23,7 +23,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
 - [Rattmuff](../../föreningar/Rattmuff.md) (RATTMUFF)
 - [Lillån Unga Forskare Förening](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (LUFF)
-- [[CPU 2.0]] (CPU 2.0)
+- [CPU 2.0](../../föreningar/CPU%202.0.md) (CPU 2.0)
 - [[Scyssta Klubben Unga Forskare]] (SKUF)
 - [[Masslösa Bosonerna|Masslösa bosonerna]] (MaBo) <!-- OCR: distrikt "UFY"; föreningen ligger i Göteborg (UFV) enligt RS 2002. -->
 - [Udda Forskare](../../föreningar/Udda%20Forskare.md) (krfsm)
@@ -57,7 +57,7 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - [Psientists](../../föreningar/Psientists.md) (Psi)
 - [Codex Unga Forskare](../../föreningar/Codex%20Unga%20Forskare.md) (CODEX)
 - [Puh](../../föreningar/Puh.md) (Puh)
-- [[Gislaveds Unga Forskare]] (GUF)
+- [Gislaveds Unga Forskare](../../föreningar/Gislaveds%20Unga%20Forskare.md) (GUF)
 
 ### UFÖN
 

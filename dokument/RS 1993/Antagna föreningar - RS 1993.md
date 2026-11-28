@@ -35,7 +35,7 @@ Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 
 ### UFN
 
-Ref: [[UFN (Unga Forskare Norrland)|UFN]]
+Ref: [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 
 - [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Gammelstad)
 - [[Rigel Computer Club]] (Övertorneå)
@@ -47,7 +47,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 - [[Jakobsbergs Unga Forskareförening]] (Järfälla)
 - [[Naturvetarföreningen PSI]] (Tumba)
 - [[Sigtuna kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]] (Rosersberg)
-- [[Society of Science]] (Sollentuna)
+- [Society of Science](../../föreningar/Society%20of%20Science.md) (Sollentuna)
 - [[Strix - Bromma]] (Bromma)
 - [[Tensta Unga Forskare Förening]] (Kista)
 - [[Titan|Tyresö Unga Forskare Förening Titan]] (Tyresö)

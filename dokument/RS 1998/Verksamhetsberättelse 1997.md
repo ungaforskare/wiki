@@ -243,20 +243,20 @@ Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året 
 ### Obundet stöd
 
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
-- [[ABB (Asea Brown Boveri)|ASEA Brown Boveri AB]]
+- [ASEA Brown Boveri AB](../../organisationer/ABB%20(Asea%20Brown%20Boveri).md)
 - [[Atlas Copco|Atlas Copco AB]]
 - [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
 - [Pharmacia & Upjohn AB](../../organisationer/Pharmacia.md)
-- [[Volvo|Volvo AB]]
+- [Volvo AB](../../organisationer/Volvo.md)
 - [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
 - [Industriförbundet](../../organisationer/Industriförbundet.md)
 - [[Kraft Freia Marabou|Kraft Freia Marabou AB]]
-- [[Stiftelsen E J Ljungbergs Utbildningsfond|Stiftelsen Erik Johan Ljungbergs Utbildningsfond]]
+- [Stiftelsen Erik Johan Ljungbergs Utbildningsfond](../../organisationer/Stiftelsen%20E%20J%20Ljungbergs%20Utbildningsfond.md)
 - [[Sydkrafts forskningsstiftelse]]
-- [[Boliden|Boliden Mineral AB]]
-- [[Ingenjörsförbundet TLI]]
+- [Boliden Mineral AB](../../organisationer/Boliden.md)
+- [Ingenjörsförbundet TLI](../../organisationer/Ingenj%C3%B6rsf%C3%B6rbundet%20TLI.md)
 - [Sandvik AB](../../organisationer/Sandvik.md)
-- [[Stiftelsen Bioteknisk forskning]]
+- [Stiftelsen Bioteknisk forskning](../../organisationer/Stiftelsen%20Bioteknisk%20forskning.md)
 - [[Volvo Aero Corporation]]
 
 ### Projektbundet stöd
@@ -305,8 +305,8 @@ Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året 
 - [Philips Norden AB](../../organisationer/Philips.md)
 - [Skanska AB](../../organisationer/Skanska.md)
 - [[SKF|SKF AB]]
-- [[Stiftelsen Bioteknisk forskning]]
-- [[Svenska Läkaresällskapet]]
+- [Stiftelsen Bioteknisk forskning](../../organisationer/Stiftelsen%20Bioteknisk%20forskning.md)
+- [Svenska Läkaresällskapet](../../organisationer/Svenska%20L%C3%A4kares%C3%A4llskapet.md)
 - [Tidningen Ny Teknik](../../organisationer/Ny%20Teknik.md)
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 
@@ -321,7 +321,7 @@ Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året 
 - [[Lunds universitet|Lunds Universitet]]
 - [[Naturhistoriska riksmuseet]]
 - [[Nya Skogsindustrin]]
-- [[SSAB]]
+- [SSAB](../../organisationer/SSAB.md)
 - [Stockholms Universitet](../../skolor/Stockholms%20universitet.md)
 - [[Sven och Dagmar Saléns stiftelse]]
 - [[Svenska Dagbladet]]

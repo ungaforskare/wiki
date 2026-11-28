@@ -26,15 +26,15 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Ingela Ericsson]] hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1992 för öppnad.
+> Förbundsordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1992 för öppnad.
 
 ## §2 Val av mötesordförande
 
-> Till mötesordföranden utses förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [[Ulf Ergander]]. Till mötessekreterare utses [[Caroline Jansson]].
+> Till mötesordföranden utses förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [Ulf Ergander](../../personer/Ulf%20Ergander.md). Till mötessekreterare utses [[Caroline Jansson]].
 
 ## §3 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare utses [[Jonas Brandén]] och [[Fredrik Jönsson]].
+> Till justeringspersoner tillika rösträknare utses [Jonas Brandén](../../personer/Jonas%20Brand%C3%A9n.md) och [[Fredrik Jönsson]].
 
 ## §4 Fastställande av dagordningen
 
@@ -52,21 +52,21 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Göran Cronwall]] föredrar styrelsens verksamhetsberättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
+> [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) föredrar styrelsens verksamhetsberättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
-> Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna med följande tillägg: Förutom de kanslianställda har [[Björn Ehlert]], och de som arbetat med [skolturnén](../../verksamheter/Skolturnén.md) varit projektanställda. Ett fel hade också smugit sig in, UF-shopens ansvarige meddelar att man låtit tusen kulspetspennor med tryck göras (bilaga 3).
+> Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna med följande tillägg: Förutom de kanslianställda har [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), och de som arbetat med [skolturnén](../../verksamheter/Skolturnén.md) varit projektanställda. Ett fel hade också smugit sig in, UF-shopens ansvarige meddelar att man låtit tusen kulspetspennor med tryck göras (bilaga 3).
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1992 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
+> Förbundskassör [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar styrelsens resultat- och balansräkning för 1992 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §9 Revisionsberättelse
 
-> [[Björn Berg]] föredrar revisorernas berättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar revisorernas berättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -83,7 +83,7 @@ kategorier:
 
 ## §12 Avregistrering av inaktiva föreningar
 
-> [[Anna Boldt]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Anna refererar till stadgans §39.
+> [Anna Boldt](../../personer/Anna%20Boldt.md) föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Anna refererar till stadgans §39.
 
 >[!beslut]
 > Beslutas att föreningarna i bilaga 7 avregistreras.
@@ -120,56 +120,56 @@ kategorier:
 
 ## §14 Verksamhetsplan
 
-> [[Ingela Ericsson]] föredrar styrelsens förslag till verksamhetsplan för 1992/93.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) föredrar styrelsens förslag till verksamhetsplan för 1992/93.
 
 >[!beslut]
 > Beslutas att fastställa förslaget till verksamhetsplan 1992/93 enligt styrelsens förslag (bilaga 9).
 
 ## §15 Fastställande av avgift för 1992
 
-> [[Jonas Buensoz]] föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1992.
+> [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1992.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
 
 ## §16 Budget 1992
 
-> [[Björn Berg]] föredrar styrelsens förslag till budget 1992.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar styrelsens förslag till budget 1992.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1992 (bilaga 10).
 
 ## §17 Val av förbundsordförande
 
-> [Valberedningens](../../verksamheter/Valberedningen.md) föredragande, [[Anna Beckman]] och [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), presenterar valberedningens förslag till förbundsordförande.
+> [Valberedningens](../../verksamheter/Valberedningen.md) föredragande, [Anna Beckman](../../personer/Anna%20Beckman.md) och [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), presenterar valberedningens förslag till förbundsordförande.
 
 >[!beslut]
-> Beslutas enhälligt att enligt valberedningens förslag välja [[Ingela Ericsson]] till förbundsordförande.
+> Beslutas enhälligt att enligt valberedningens förslag välja [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) till förbundsordförande.
 
 ## §18 Val av förbundsstyrelse
 
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag välja, fram till riksstämman 1993, följande styrelseledamöter:
 >
-> - [[Annika Auvoja]], nyval
-> - [[Björn Berg]], omval
-> - [[Anna Boldt]], omval
-> - [[Jonas Buensoz]], omval
+> - [Annika Auvoja](../../personer/Annika%20Auvoja.md), nyval
+> - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
+> - [Anna Boldt](../../personer/Anna%20Boldt.md), omval
+> - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), omval
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), omval
-> - [[Björn Ehlert]], omval
-> - [[Jenny Feldhusen]], omval
+> - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), omval
+> - [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), omval
 > - [[Martin Hallbeck|Martin Hallbäck]], nyval
-> - [[Marika Johnsson]], nyval
+> - [Marika Johnsson](../../personer/Marika%20Johnsson.md), nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), nyval
-> - [[Ankin Ljungman|Ann-Christin Ljungman]], omval
+> - [Ann-Christin Ljungman](../../personer/Ankin%20Ljungman.md), omval
 > - [Susanne Näslund](../../personer/Susanne%20Näslund.md), nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1992.
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1992.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1992.
+> Vidare beslutas att enligt valberedningens förslag välja [Olle Laestander](../../personer/Olle%20Laestander.md), [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) till suppleanter för 1992.
 
 ## §20 Val av valberedning
 
@@ -177,7 +177,7 @@ kategorier:
 > Beslutas att utse fyra ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md):
 >
 > - [[Hanna Ashby]]
-> - [[Göran Cronwall]] (sammankallande)
+> - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) (sammankallande)
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md)
 > - [[Annette Johansson]]
 
@@ -187,21 +187,21 @@ kategorier:
 
 ## §22 Tack till mötesordföranden och mötessekreteraren
 
-> [[Ingela Ericsson]] framför stämmans tack till mötesordföranden [[Ulf Ergander]] och mötessekreteraren [[Caroline Jansson]].
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till mötesordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md) och mötessekreteraren [[Caroline Jansson]].
 
 ## §23 Tack till avgående ledamöter
 
-> [[Ingela Ericsson]] och [[Björn Ehlert]] framför Unga Forskares varma tack till avgående ledamöterna [[Jacob Broms]], [[Anders Lindgren]], [[Mikael Persson]], [[Mikael Källman|Micael Källman]].
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [[Jacob Broms]], [[Anders Lindgren]], [Mikael Persson](../../personer/Mikael%20Persson.md), [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md).
 >
-> [[Göran Cronwall]] avtackades med en låda "spännande saker". Vad sägs om en statyett, av en man i helfigur med UF-logo på eller en "nopp-plockare" med samma eminenta logo samt ett extra nummer av [Scientium](../../verksamheter/Scientium.md).
+> [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) avtackades med en låda "spännande saker". Vad sägs om en statyett, av en man i helfigur med UF-logo på eller en "nopp-plockare" med samma eminenta logo samt ett extra nummer av [Scientium](../../verksamheter/Scientium.md).
 
 ## §24 Tack till värddistriktet
 
-> [[Ingela Ericsson]] framför stämmans tack till årets värddistrikt [Unga Forskare Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) för deras arbete med Riksstämman-92.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till årets värddistrikt [Unga Forskare Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) för deras arbete med Riksstämman-92.
 
 ## §25 Avslutning
 
-> Förbundsordförande [[Ingela Ericsson]] avslutar 1992 års riksstämma.
+> Förbundsordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) avslutar 1992 års riksstämma.
 >
 > FÖLJ FUF FRAMÅT!
 

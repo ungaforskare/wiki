@@ -23,7 +23,7 @@ kategorier:
 9. [[Seydon Allsadoy]] ([[Stockholms Unga Naturvetare]]) <!-- OCR: "Allsadoy = Seydon"; namnet är osäkert. -->
 10. [Marcus Andersson](../../personer/Marcus%20Andersson.md)
 11. [Johan Andréasson](../../personer/Johan%20Andréasson.md)
-12. [[Stefan Barth|Stefan Bart]] ([[Gislaveds Unga Forskare]]) <!-- Protokollet §6 stavar "Stefan Barth". -->
+12. [[Stefan Barth|Stefan Bart]] ([Gislaveds Unga Forskare](../../föreningar/Gislaveds%20Unga%20Forskare.md)) <!-- Protokollet §6 stavar "Stefan Barth". -->
 13. [[Gunilla Beckholmen]] ([Unga Forskare Uppsala Gävleborg](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
 14. [[Jonas Bengtsson]]
 15. [Tobias Bladini](../../personer/Tobias%20Bladini.md)

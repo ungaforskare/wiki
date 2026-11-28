@@ -26,11 +26,11 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Ingela Ericsson]] hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1991 för öppnad. Detta är förbundets tionde riksstämma.
+> Förbundsordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1991 för öppnad. Detta är förbundets tionde riksstämma.
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> Till mötesordföranden utses Förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [[Ulf Ergander]]. Till mötessekreterare utses [[Monika Adsten]].
+> Till mötesordföranden utses Förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [Ulf Ergander](../../personer/Ulf%20Ergander.md). Till mötessekreterare utses [[Monika Adsten]].
 
 ## §3 Val av justeringspersoner
 
@@ -66,7 +66,7 @@ kategorier:
 
 ## §9 Revisionsberättelse
 
-> [[Björn Berg]] föredrar revisorernas berättelse för 1990.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar revisorernas berättelse för 1990.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (se bilaga 5).
@@ -83,7 +83,7 @@ kategorier:
 
 ## §12 Avregistrering av inaktiva föreningar, Rapport om nyantagna föreningar
 
-> [[Björn Ehlert]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Björn refererar till stadgans §39.
+> [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Björn refererar till stadgans §39.
 
 >[!beslut]
 > Beslutas att avregistrera 16 föreningar enligt bilaga 7.
@@ -96,21 +96,21 @@ kategorier:
 
 ## §14 Verksamhetsplan 1991
 
-> [[Ingela Ericsson]] föredrar styrelsens förslag till verksamhetsplan för 1991/92.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) föredrar styrelsens förslag till verksamhetsplan för 1991/92.
 
 >[!beslut]
 > Beslutas att fastställa förslaget till verksamhetsplan 1991/92 enligt styrelsens förslag (se bilaga 8).
 
 ## §15 Fastställande av avgift för 1991
 
-> [[Mikael Persson]] föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1991.
+> [Mikael Persson](../../personer/Mikael%20Persson.md) föredrar styrelsens förslag att inga avgifter ska uttas från föreningarna 1991.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
 
 ## §16 Budget 1991
 
-> [[Björn Berg]] föredrar styrelsens förslag till budget 1991.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar styrelsens förslag till budget 1991.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1991 med ett beräknat överskott på 18.000 kronor (se bilaga 9).
@@ -122,30 +122,30 @@ kategorier:
 > [Valberedningens](../../verksamheter/Valberedningen.md) föredragande, [[Stefan Norberg]], presenterar valberedningens förslag till förbundsordförande.
 
 >[!beslut]
-> Beslutas enhälligt att enligt valberedningens förslag välja [[Ingela Ericsson]] till förbundsordförande fram till riksstämman 1992.
+> Beslutas enhälligt att enligt valberedningens förslag välja [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) till förbundsordförande fram till riksstämman 1992.
 
 ## §18 Val av förbundsstyrelse
 
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, fram till riksstämman 1992, välja följande styrelseledamöter:
 >
-> - [[Björn Berg]], omval
-> - [[Anna Boldt]], nyval
+> - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
+> - [Anna Boldt](../../personer/Anna%20Boldt.md), nyval
 > - [[Jacob Broms]], nyval
-> - [[Jonas Buensoz]], omval
+> - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), omval
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), omval
-> - [[Göran Cronwall]], omval
-> - [[Björn Ehlert]], omval
-> - [[Jenny Feldhusen]], nyval
-> - [[Mikael Källman|Micael Källman]], nyval
+> - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md), omval
+> - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), omval
+> - [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), nyval
+> - [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md), nyval
 > - [[Anders Lindgren]], omval
-> - [[Ankin Ljungman|Ann-Christin Ljungman]], nyval
-> - [[Mikael Persson]], omval
+> - [Ann-Christin Ljungman](../../personer/Ankin%20Ljungman.md), nyval
+> - [Mikael Persson](../../personer/Mikael%20Persson.md), omval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [ÖHRLINGS/REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1991. Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [ÖHRLINGS/REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1991.
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [ÖHRLINGS/REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1991. Vidare beslutas att enligt valberedningens förslag välja [Olle Laestander](../../personer/Olle%20Laestander.md), [ÖHRLINGS/REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) till suppleanter för 1991.
 
 ## §20 Val av valberedning
 
@@ -153,9 +153,9 @@ kategorier:
 > Beslutas att utse följande fyra personer att ingå i [valberedningen](../../verksamheter/Valberedningen.md):
 >
 > - [Anna Grahn](../../personer/Anna%20Grahn.md) (sammankallande)
-> - [[Anna Beckman]]
+> - [Anna Beckman](../../personer/Anna%20Beckman.md)
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md)
-> - [[Ninja Lindquist|Ninja Lindqvist]]
+> - [Ninja Lindqvist](../../personer/Ninja%20Lindquist.md)
 
 ## §21 Övriga frågor
 
@@ -163,19 +163,19 @@ kategorier:
 
 ## §22 Tack till mötesordförande och mötessekreterare
 
-> [[Ingela Ericsson]] framför stämmans tack till mötesordföranden [[Ulf Ergander]] och mötessekreteraren [[Monika Adsten]].
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till mötesordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md) och mötessekreteraren [[Monika Adsten]].
 
 ## §23 Tack till avgående ledamöter
 
-> [[Ingela Ericsson]] och [[Björn Ehlert]] framför Unga Forskares varma tack till avgående ledamöterna [[Christer Pettersson]], [[Peter Götlind]], [[Lars Sundén]], [Anna Grahn](../../personer/Anna%20Grahn.md) och [[Ragnar Borys]]. Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. [[Dan Kiselman]] och [[Ulf Ergander]] håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [[Christer Pettersson]], [[Peter Götlind]], [[Lars Sundén]], [Anna Grahn](../../personer/Anna%20Grahn.md) och [[Ragnar Borys]]. Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. [Dan Kiselman](../../personer/Dan%20Kiselman.md) och [Ulf Ergander](../../personer/Ulf%20Ergander.md) håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
 
 ## §24 Tack till värddistriktet
 
-> [[Ingela Ericsson]] framför stämmans tack till årets värddistrikt [Unga Forskare Skåne](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md), för dess arbete kring den största riksstämman som hittills hållits i Förbundet Unga Forskares regi.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till årets värddistrikt [Unga Forskare Skåne](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md), för dess arbete kring den största riksstämman som hittills hållits i Förbundet Unga Forskares regi.
 
 ## §25 Avslutning
 
-> Förbundsordförande [[Ingela Ericsson]] avslutar 1991 års riksstämma.
+> Förbundsordförande [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) avslutar 1991 års riksstämma.
 >
 > FÖLJ FUF FRAMÅT!
 

@@ -113,7 +113,7 @@ kategorier:
 
 ### Motion 1 (bilaga 9)
 
-> [[Ewa Wiman]] föredrar motionen angående information till nya föreningsstyrelser. [Linda Eriksson](../../personer/Linda%20Eriksson.md) klarlägger att [förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) yrkar bifall.
+> [Ewa Wiman](../../personer/Ewa%20Wiman.md) föredrar motionen angående information till nya föreningsstyrelser. [Linda Eriksson](../../personer/Linda%20Eriksson.md) klarlägger att [förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) yrkar bifall.
 
 >[!beslut]
 > Mötet bifaller motionen och beslutar därigenom att skicka ut Unga Forskare-information till de enskilda ledamöterna i de nya föreningsstyrelserna i redan befintliga föreningar.
@@ -140,7 +140,7 @@ kategorier:
 >
 > Under "Internationella gruppen"
 >
-> Ref: [[Internationella gruppen]]
+> Ref: [Internationella gruppen](../../verksamheter/Internationella%20gruppen.md)
 >
 > - Kontaktperson för Internationella gruppen skall vara [Susanne Näslund](../../personer/Susanne%20Näslund.md).
 > - [International Science and Engineering Fair](../../organisationer/Intel%20ISEF.md) hålls i USA och inte i Kanada.

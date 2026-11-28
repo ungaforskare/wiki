@@ -52,7 +52,7 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Björn Berg]] föredrar verksamhetsberättelsen för 1994. <!-- Så i källan; verksamhetsberättelsen gäller 1993. -->
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar verksamhetsberättelsen för 1994. <!-- Så i källan; verksamhetsberättelsen gäller 1993. -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen till handlingarna (bilaga 3).
@@ -90,7 +90,7 @@ kategorier:
 > [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) rapporterar om de föreningar som har upplösts sedan Riksstämman 93 (bilaga 8), samt föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar (bilaga 9). Annika refererar till stadgans §39.
 
 >[!beslut]
-> Beslutas att avregistrera de föredragna föreningarna med undantag av [[Society of Science]], Stockholm.
+> Beslutas att avregistrera de föredragna föreningarna med undantag av [Society of Science](../../föreningar/Society%20of%20Science.md), Stockholm.
 
 > Annika rapporterar om de föreningar som antagits sedan Riksstämman 93 (bilaga 10).
 
@@ -109,7 +109,7 @@ kategorier:
 
 ### Motion 2 (bilaga 12)
 
-> [[Kent Engström]] föredrar motionen angående elektronisk post.
+> [Kent Engström](../../personer/Kent%20Engstr%C3%B6m.md) föredrar motionen angående elektronisk post.
 
 >[!beslut]
 > Mötet avslog motionen. Styrelsens motförslag till motionen bifölls.
@@ -153,7 +153,7 @@ kategorier:
 
 ## §17 Val av förbundsordförande
 
-> [Valberedningens](../../verksamheter/Valberedningen.md) föredragande, [[Björn Ehlert]], presenterar valberedningens förslag till förbundsordförande.
+> [Valberedningens](../../verksamheter/Valberedningen.md) föredragande, [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), presenterar valberedningens förslag till förbundsordförande.
 
 >[!beslut]
 > Beslutas enhälligt att enligt valberedningens förslag omvälja [Joakim Byström](../../personer/Joakim%20Byström.md) som förbundsordförande fram till Riksstämman 95.
@@ -168,12 +168,12 @@ kategorier:
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md), nyval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), omval
-> - [[Ankin Ljungman]], omval
+> - [Ankin Ljungman](../../personer/Ankin%20Ljungman.md), omval
 > - [Mats Lundin](../../personer/Mats%20Lundin.md), omval
 > - [Susanne Näslund](../../personer/Susanne%20Näslund.md), omval
 > - [Kristian Sandberg](../../personer/Kristian%20Sandberg.md), omval
 > - [Kristina Svensson](../../personer/Kristina%20Svensson.md), omval
-> - [[Hugo Wikström]], omval
+> - [Hugo Wikström](../../personer/Hugo%20Wikstr%C3%B6m.md), omval
 > - [[Khedron Wilk]], nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
@@ -181,14 +181,14 @@ kategorier:
 >[!beslut]
 > Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm till ordinarie revisorer för 1994. <!-- Källan stavar "Sune Jonsson"; han heter Sune Johnson i RS 1995–2013. -->
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Bertil Lindén]], [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1994.
+> Vidare beslutas att enligt valberedningens förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1994.
 
 ## §20 Val av valberedning
 
 >[!beslut]
 > Beslutas att utse fyra ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md):
 >
-> - [[Jonas Brandén]] (sammankallande)
+> - [Jonas Brandén](../../personer/Jonas%20Brand%C3%A9n.md) (sammankallande)
 > - [[Cecilia Holmquist]]
 > - [[Fredrik Jonasson]] <!-- Så i källan. Kan vara [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), förbundsstyrelsen 1995–1998, som annars inte förekommer 1994. -->
 > - [Jesper Friis](../../personer/Jesper%20Friis.md)
@@ -209,7 +209,7 @@ kategorier:
 
 > Mötesordförande [[Ellerth Ericsson]] och mötessekreterare [[Mikaela Nilsson]] tackas med var sin blombukett.
 >
-> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) framför Unga Forskares varma tack till de avgående ledamöterna [[Annika Auvoja]], [[Jenny Feldhusen]] och [[Björn Berg]]. Björn genomgick dessutom offentlig späkning iförd praktiska kassörstights.
+> [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) framför Unga Forskares varma tack till de avgående ledamöterna [Annika Auvoja](../../personer/Annika%20Auvoja.md), [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md) och [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md). Björn genomgick dessutom offentlig späkning iförd praktiska kassörstights.
 >
 > [Kristina Svensson](../../personer/Kristina%20Svensson.md) tackar [[Riksstämmogruppen]] och Riksstämmochefen för en väl genomförd riksstämma.
 >

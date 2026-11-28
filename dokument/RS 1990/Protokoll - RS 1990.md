@@ -26,11 +26,11 @@ kategorier:
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Dan Kiselman]] hälsar deltagarna varmt och hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1990 öppnad.
+> Förbundsordförande [Dan Kiselman](../../personer/Dan%20Kiselman.md) hälsar deltagarna varmt och hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1990 öppnad.
 
 ## §2 Val av mötesordförande och mötessekreterare
 
-> Till mötesordförande utses Förbundets första [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [[Ulf Ergander]]. Till mötessekreterare utses [[Björn Ehlert]].
+> Till mötesordförande utses Förbundets första [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [Ulf Ergander](../../personer/Ulf%20Ergander.md). Till mötessekreterare utses [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md).
 
 ## §3 Val av justeringspersoner
 
@@ -52,7 +52,7 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Dan Kiselman]] föredrar styrelsens verksamhetsberättelse för 1989.
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) föredrar styrelsens verksamhetsberättelse för 1989.
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen, till handlingarna (bilaga 3).
@@ -85,7 +85,7 @@ kategorier:
 
 ## §12 Avregistrering av inaktiva föreningar, rapport om nyantagna föreningar
 
-> [[Dan Kiselman]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Dan refererar till stadgans §39.
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Dan refererar till stadgans §39.
 
 >[!beslut]
 > Beslutas att avregistrera följande föreningar:
@@ -107,13 +107,13 @@ kategorier:
 > - [[Unga Fotogruppen]] (748)
 > - [[VRAK (Växjö Rymd- och Astronomiklubb)|Växjö Rymd- och Astronomiklubb, VRAK]] (825)
 
-> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [[RELACS]] (Uppsala), [[Alingsås Unga Forskare]], [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [[Sigma]] (Lund), [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
+> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [RELACS](../../föreningar/RELACS.md) (Uppsala), [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md), [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [Sigma](../../föreningar/Sigma.md) (Lund), [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
 
 ## §13 Motioner
 
 ### Motion nr 1
 
-> [[Dan Kiselman]] föredrar motion nr 1 angående antagandet av uttalandet "KOSMOS FINNS INTE" som bör följa FUF som motto för dess aktiviteter.
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) föredrar motion nr 1 angående antagandet av uttalandet "KOSMOS FINNS INTE" som bör följa FUF som motto för dess aktiviteter.
 
 >[!beslut]
 > Beslutas att avslå motionen.
@@ -148,7 +148,7 @@ kategorier:
 
 ### Motion nr 6
 
-> [[Björn Berg]] föredrar motion nr 6 om att ge förbundsstyrelsen i uppdrag att utreda och eventuellt inköpa en kursgård till Förbundet Unga Forskare. Efter diskussion lade [[Marika Johnsson]] fram ett motförslag om att låta förbundsstyrelsen utreda frågan om en kursgård, samt att låta denna framlägga ett eventuellt förslag till inköp till kommande riksstämma.
+> [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) föredrar motion nr 6 om att ge förbundsstyrelsen i uppdrag att utreda och eventuellt inköpa en kursgård till Förbundet Unga Forskare. Efter diskussion lade [Marika Johnsson](../../personer/Marika%20Johnsson.md) fram ett motförslag om att låta förbundsstyrelsen utreda frågan om en kursgård, samt att låta denna framlägga ett eventuellt förslag till inköp till kommande riksstämma.
 
 >[!beslut]
 > Efter omröstning beslutas att bifalla förslaget enligt motionen.
@@ -157,14 +157,14 @@ kategorier:
 
 ## §14 Verksamhetsplan
 
-> [[Ingela Ericsson|Ingela Eriksson]] föredrar styrelsens förslag till verksamhetsplan för 1990/91.
+> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) föredrar styrelsens förslag till verksamhetsplan för 1990/91.
 
 >[!beslut]
 > Beslutas att fastställa förslaget till verksamhetsplan 1990/91 enligt styrelsens förslag (bilaga 8).
 
 ## §15 Fastställande av avgift
 
-> [[Göran Cronwall]] föredrar styrelsens förslag att inga avgifter ska uttas 1990.
+> [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) föredrar styrelsens förslag att inga avgifter ska uttas 1990.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
@@ -180,35 +180,35 @@ kategorier:
 
 ## §17 Val av förbundsordförande
 
-> [Valberedningens](../../verksamheter/Valberedningen.md) sammankallande [[Anna Boldt]] presenterar valberedningens förslag till förbundsordförande, förbundsstyrelse, revisorer samt valberedning.
+> [Valberedningens](../../verksamheter/Valberedningen.md) sammankallande [Anna Boldt](../../personer/Anna%20Boldt.md) presenterar valberedningens förslag till förbundsordförande, förbundsstyrelse, revisorer samt valberedning.
 
 >[!beslut]
-> Beslutas enhälligt att enligt valberedningens förslag välja [[Ingela Ericsson|Ingela Eriksson]] till förbundsordförande fram till riksstämman 1991.
+> Beslutas enhälligt att enligt valberedningens förslag välja [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) till förbundsordförande fram till riksstämman 1991.
 
 ## §18 Val av förbundsstyrelse
 
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter jämte ordföranden fram till riksstämman 1991 välja:
 >
-> - [[Björn Berg]], omval
+> - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
 > - [[Ragnar Borys]], omval
-> - [[Jonas Buensoz]], omval
+> - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), omval
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), nyval
-> - [[Göran Cronwall]], omval
-> - [[Björn Ehlert]], nyval
+> - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md), omval
+> - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), nyval
 > - [Anna Grahn](../../personer/Anna%20Grahn.md), omval
 > - [[Peter Götlind]], omval
 > - [[Anders Lindgren]], omval
-> - [[Mikael Persson]], omval
+> - [Mikael Persson](../../personer/Mikael%20Persson.md), omval
 > - [[Christer Pettersson|Christer Petterson]], omval
 > - [[Lars Sundén]], nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1990.
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1990.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander|Olle Leastander]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1990. <!-- "Olle Leastander" i källan; heter Olle Laestander i RS 1993–1994. -->
+> Vidare beslutas att enligt valberedningens förslag välja [Olle Leastander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) till suppleanter för 1990. <!-- "Olle Leastander" i källan; heter Olle Laestander i RS 1993–1994. -->
 
 ## §20 Val av valberedning
 
@@ -226,34 +226,34 @@ kategorier:
 
 ### §22a Datorgrupp
 
-> [[Ewa Wiman|Eva Wiman]] föreslår att förbundsstyrelsen återinrättar en datorgrupp för att samla intresserade föreningar inom Förbundet. [[Björn Berg]] svarar att förbundsstyrelsen gärna inrättar en sådan grupp om tillräckligt många personer anmäler sitt intresse. Eva Wiman är nöjd med svaret.
+> [Eva Wiman](../../personer/Ewa%20Wiman.md) föreslår att förbundsstyrelsen återinrättar en datorgrupp för att samla intresserade föreningar inom Förbundet. [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) svarar att förbundsstyrelsen gärna inrättar en sådan grupp om tillräckligt många personer anmäler sitt intresse. Eva Wiman är nöjd med svaret.
 
 ### §22b Informationssystem för UF
 
-> [[Petter Edin]] vill skapa ett system för utbyte av UF-information. [[Björn Berg]] hänvisar till tidigare diskussion kring motion nr 2 med tillägg att all verksamhet är baserad på ideell basis och att alla nya initiativ är välkomna.
+> [[Petter Edin]] vill skapa ett system för utbyte av UF-information. [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) hänvisar till tidigare diskussion kring motion nr 2 med tillägg att all verksamhet är baserad på ideell basis och att alla nya initiativ är välkomna.
 
 ### §22c Samarbete med andra intresseorganisationer
 
-> [[Björn Ehlert]] vill att förbundsstyrelsen tar reda på vilka intresseorganisationer det finns i landet som har liknande verksamhetsområden som FUF, och att förbundsstyrelsen ökar utbytet med dessa. Det konstaterades att förbundsstyrelsen kommer att ta upp frågan under året.
+> [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) vill att förbundsstyrelsen tar reda på vilka intresseorganisationer det finns i landet som har liknande verksamhetsområden som FUF, och att förbundsstyrelsen ökar utbytet med dessa. Det konstaterades att förbundsstyrelsen kommer att ta upp frågan under året.
 
 ## §23 Tack till mötesordföranden och mötessekreteraren
 
-> [[Ingela Ericsson|Ingela Eriksson]] framför stämmans tack till mötesordföranden [[Ulf Ergander]] och mötessekreteraren [[Björn Ehlert]].
+> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till mötesordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md) och mötessekreteraren [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md).
 
 ## §24 Tack till avgående ledamöter och avgående förbundsordförande
 
-> [[Ingela Ericsson|Ingela Eriksson]] och [[Göran Cronwall]] framför Förbundet Unga Forskares varma tack till avgående ledamöterna [[Gun Olsson]] och [[Anders Berg]] (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [[Dan Kiselman]], samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, brylcréme, ett par solglasögon och en kramgo panda.
+> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) och [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) framför Förbundet Unga Forskares varma tack till avgående ledamöterna [Gun Olsson](../../personer/Gun%20Olsson.md) och [[Anders Berg]] (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [Dan Kiselman](../../personer/Dan%20Kiselman.md), samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, brylcréme, ett par solglasögon och en kramgo panda.
 
 ## §26 Tack till värddistriktet
 
 >[!warning]
 > Källan hoppar över §25. Paragraferna har källans numrering.
 
-> [[Ingela Ericsson|Ingela Eriksson]] framför stämmans tack till årets värddistrikt [[UFN (Unga Forskare Norrland)|Unga Forskare Norrland]], för dess arbete kring den största, nordligaste och allmöjligaste riksstämma som hållits i Förbundets regi.
+> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) framför stämmans tack till årets värddistrikt [Unga Forskare Norrland](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md), för dess arbete kring den största, nordligaste och allmöjligaste riksstämma som hållits i Förbundets regi.
 
 ## §27 Avslutning
 
-> Förbundsordförande [[Ingela Ericsson|Ingela Eriksson]] avslutar 1990 års riksstämma.
+> Förbundsordförande [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) avslutar 1990 års riksstämma.
 
 ## BILAGOR TILL PROTOKOLLET
 
