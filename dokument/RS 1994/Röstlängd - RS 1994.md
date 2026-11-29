@@ -7,7 +7,7 @@ kategorier:
 
 ## Röstlängd
 
-<!-- Bilaga 1 till protokollet, "Närvarolista, plenum 1994-05-22", med kolumnerna namn, föreningsnamn och ombud. Här återges bara de som står som ombud ("Ja"), i källans ordning. Föreningsnamnen står som i källan. Numreringen är redaktionens. Källan har också en separat röstlängd (bilaga 2) med samma namn. -->
+<!-- Bilaga 2 till protokollet, "Närvarolista, plenum 1994-05-22", med kolumnerna namn, föreningsnamn och ombud. Här återges bara de som står som ombud ("Ja"), i källans ordning. Bilaga 2 har samma 63 ombud som Ja-raderna i närvarolistan (bilaga 1), plus Magnus Ossiansson (ufös), som står med "Nej" i båda och därför inte är med. Föreningsnamnen står som i källan. Numreringen är redaktionens. -->
 
 1. [[Jens Andersson]] ([[ComUn]])
 2. [[Benjamin Bakall]] ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
@@ -40,10 +40,10 @@ kategorier:
 29. [[Maria Hilden]] ([[UFH]])
 30. [[Michael Hooper]] ([[SHF]])
 31. [[Mikael Hultgren]] ([[ComUn]])
-32. [[Hans Hård]] ([[Strix]])
+32. [[Hans Hård]] ([[Strix - Bromma|Strix]])
 33. [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) ([[Uppsala Amatörastronomer|Uppsala Amatör]])
 34. [[Anders Kallin]] ([ELEMENTA](../../föreningar/Elementa.md))
-35. [Per Kangru](../../personer/Per%20Kangru.md) ([[Phoenix Unga Forskare|Phoenix]])
+35. [Per Kangru](../../personer/Per%20Kangru.md) ([Phoenix](../../föreningar/Phoenix%20Unga%20Forskare.md))
 36. [[Margareta Karlsson]] ([[EKOT]])
 37. [[Younis Khalid]] ([[CNF]])
 38. [[Tomas Klockar]] ([[ComUn]])
@@ -52,23 +52,23 @@ kategorier:
 41. [[Phoebe Lewander]] ([[BOZ]])
 42. [[Katrin Lindberg]] ([[UFN (Unga Forskare Norrland)|UFN]])
 43. [Anders Lindström](../../personer/Anders%20Lindström.md) ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md))
-44. [[Martin Lord]] ([[Lasius Flavus]])
-45. [[Erik Lundgren]] ([[SecS]])
+44. [[Martin Lord]] ([Lasius Flavus](../../föreningar/Lasius%20Flavus.md))
+45. [[Erik Lundgren]] ([SCS](../../föreningar/Sundsvalls%20Commsoft.md))
 46. [[Maja Löwgren]] ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
-47. [[Hans Möller]] ([[Porthälla Unga Forskares Förening|Porthälla UF]])
+47. [[Hans Möller]] ([Porthälla UF](../../föreningar/Porthälla%20Unga%20Forskares%20Förening.md))
 48. [[Joakim Nordlander]] ([[ComUn]])
 49. [[Mark Oskarsson]] ([RATTMUFF](../../föreningar/Rattmuff.md))
 50. [[Anna Petersson]] ([[Origo Unga Forskare|ORIGO UF]])
 51. [[Stefan Rapp]] ([[Proxxi|proxxi]])
-52. [[Simon Sahlberg]] ([[WUF]])
+52. [[Simon Sahlberg]] ([[Wexiö Unga Forskare|WUF]])
 53. [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) ([ELEMENTA](../../föreningar/Elementa.md))
 54. [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) ([[UUUF]])
 55. [[Jan Smith]] ([[NF Epsilon]])
 56. [Rikard Strömmer](../../personer/Rikard%20Strömmer.md) ([Omikron 42](../../föreningar/Omikron%2042.md))
 57. [[Mårten Svantesson]] ([[NUF]])
-58. [[Fredrik Svensson]] ([[TäUF]])
+58. [[Fredrik Svensson]] ([TäUF](../../föreningar/Täby%20Unga%20Forskare.md)) <!-- Täby Unga Forskare hör till UFS. Mötessekreteraren Fredrik Svensson i RS 1995 kom från Nypon, UFCX. Bilaga 1 har också en Fredrik Svensson från UFO Ragad som inte var ombud. Se Möjliga dubbletter. -->
 59. [[Stefan Tran]] ([Ataraxi](../../föreningar/Ataraxi.md))
 60. [[Jonas Wallinder]] ([[UFH]])
 61. [[Khedron Wilk]] ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 62. [[Ewa Wiman]] ([[Proxxi|proxxi]])
-63. [[Simon Zonabend]] ([[TäUF|TÄUF]])
+63. [[Simon Zonabend]] ([TÄUF](../../föreningar/Täby%20Unga%20Forskare.md))

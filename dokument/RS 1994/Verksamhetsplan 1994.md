@@ -30,7 +30,7 @@ Intresset för naturvetenskap och teknik är vår gemensamma drivkraft. Den är 
 
 ### Förbundet Unga Forskares historia
 
-De första Unga Forskare-föreningarna bildades spontant i slutet av 1800-talet. På sextiotalet slöt föreningarna i Stockholmsområdet sig samman i Unga Forskares Riksorganisation, UFR. [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) anordnades första gången 1963 av Stiftelsen Unga Forskare efter mönster från USA. UFoR och Stiftelsen gick samman 1977 och bildade Förbundet Unga Forskare, FUF, med 2500 medlemmar. <!-- OCR: "i slutet av 1800-talet" (troligen 1950-talet) och både "UFR" och "UFoR". Står det så i pdf:en? -->
+De första Unga Forskare-föreningarna bildades spontant i slutet av 1800-talet. På sextiotalet slöt föreningarna i Stockholmsområdet sig samman i Unga Forskares Riksorganisation, UFoR. [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) anordnades första gången 1963 av Stiftelsen Unga Forskare efter mönster från USA. UFoR och Stiftelsen gick samman 1977 och bildade Förbundet Unga Forskare, FUF, med 2500 medlemmar.
 
 Förbundet Unga Forskare är med sin långa tradition av självständighet och ungdomsdominans unik som riksorganisation.
 
@@ -72,7 +72,7 @@ På Riksstämman, förbundets högsta beslutande organ, träffas föreningarna f
 
 Ref: [FS (Förbundsstyrelsen)](../../verksamheter/FS%20(Förbundsstyrelsen).md)
 
-Förbundsstyrelsen består av tretton personer som Riksstämman givit förtroendet att leda förbundet under året. Förbundsstyrelsen har delat in sig i tre utskott med olika ansvarsområden: Verkställande utskottet ansvarar för det löpande arbetet och kansliet. Arrangemangsutskottet assisterar förbundets rikstäckande arrangemang. Serviceutskottet assisterar de servicegivande verksamhetsgrupperna och ger service åt föreningar och distrikt. <!-- OCR: "består av-trettori-personer", tolkat som "tretton". -->
+Förbundsstyrelsen består av tretton personer som Riksstämman givit förtroendet att leda förbundet under året. Förbundsstyrelsen har delat in sig i tre utskott med olika ansvarsområden: Verkställande utskottet ansvarar för det löpande arbetet och kansliet. Arrangemangsutskottet assisterar förbundets rikstäckande arrangemang. Serviceutskottet assisterar de servicegivande verksamhetsgrupperna och ger service åt föreningar och distrikt.
 
 - Förbundsstyrelsen ska under året driva ett särskilt mål som fastlagts av Riksstämman.
 
@@ -133,17 +133,17 @@ På grund av det kärva ekonomiska läget kommer Scientium under 1994 att komma 
 
 Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
 
-Förbundets infogrupp arbetar med att öka kunskapen om Unga Forskare. De sprider förbundets interna och externa information genom att ta fram trycksaker, driva UF-shopen samt ställa ut på mässor och utställningar.
+Förbundets infogrupp arbetar med att öka kunskapen om Unga Forskare. De sprider förbundets interna och externa information genom att ta fram trycksaker, driva [[UF-shopen]] samt ställa ut på mässor och utställningar.
 
 [Aktivitetsboken](../../verksamheter/Aktivitetsboken.md), som innehåller tips om roliga och lärorika experiment, ska tryckas under 1994 och distribueras till föreningarna.
 
 Förbundet Unga Forskare har tusentals bilder som infogruppen kommer att sortera och lägga in i ett datoriserat bildarkiv.
 
-Gruppen har som målsättning att trycka färgaffischer med tre olika motiv och en slagkraftig slogan. Affischerna ska delas ut till föreningarna. En färgaffisch för försäljning i UF-shopens ska också produceras. Nya tröjor och klistermärken kommer att tryckas och säljas via UF-shopen. <!-- OCR: "i UF-shopens". OCR-fel eller pdf:ens? -->
+Gruppen har som målsättning att trycka färgaffischer med tre olika motiv och en slagkraftig slogan. Affischerna ska delas ut till föreningarna. En färgaffisch för försäljning i UF-shopen ska också produceras. Nya tröjor och klistermärken kommer att tryckas och säljas via UF-shopen.
 
 Infogruppen vill presentera Förbundet Unga Forskare på Stockholm Water Festival 94, [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) samt [[Saco-mässan|SACO:s Välja yrke-mässa]]. Till dessa evenemang kommer en monter med information om Unga Forskare samt en låda med spännande och fascinerande experiment att tillverkas.
 
-Infogruppen ämnar under året att bilda ämnesgrupper inom exempelvis data och kemi. Ämnesgrupperna ska kunna föreslå aktiviteter och kunniga föreläsare inom området för de föreningar som behöver hjälp med sin verksamhet. <!-- OCR: "bilda Senna", tolkat som "bilda ämnesgrupper" utifrån nästa mening. -->
+Infogruppen ämnar under året att bilda ämnesgrupper inom exempelvis data och kemi. Ämnesgrupperna ska kunna föreslå aktiviteter och kunniga föreläsare inom området för de föreningar som behöver hjälp med sin verksamhet.
 
 >[!yrkande]
 > Förbundsstyrelsen föreslår Riksstämman att:
@@ -162,18 +162,20 @@ Utbildningsgruppen har som målsättning att genomföra åtminstone tre kurser u
 
 Under Riksstämman 94 planeras en Layout-stuga för att öka kunnandet kring layout och trycksaker inom Förbundet Unga Forskare. Deltagarna ska sedan kunna skapa egna affischer och broschyrer i föreningen.
 
-Under hösten kommer en Orienteringshelg att genomföras. Deltagarna kommer att få lära sig hur FUF är uppbyggt och fungerar idag, förbundets historia samt hur de kan planera sitt och gruppens arbete. <!-- OCR: "Orgentssrlönehelg", tolkat som "Orienteringshelg". Vad står i pdf:en? -->
+Under hösten kommer en Organisationshelg att genomföras. Deltagarna kommer att få lära sig hur FUF är uppbyggt och fungerar idag, förbundets historia samt hur de kan planera sitt och gruppens arbete.
 
 >[!yrkande]
-> Förbundsstyrelsen föreslår Rikstämman att:
+> Förbundsstyrelsen föreslår Riksstämman att:
 >
 > tilldela Utbildningsgruppen 17,5 kkr av de obundna medlen för att ge utbildning till förbundets ideella medarbetare.
 
 ### Almanackan
 
+Ref: [[Almanackan]]
+
 Under 94/95 kommer den almanacka med formelsamling som produceras våren 1994 att distribueras och säljas.
 
-Almanacksgruppen har som målsättning att revidera och utöka Unga Forskares formelsamling inför studieåret 94/95. Deras förhoppning är att formelsamlingen kommer att godkännas av [Skolverket](../../organisationer/Skolverket.md) för användning vid gymnasieskolans centrala prov. <!-- OCR: "miälstraing" och "gindiedrer", tolkade som "målsättning" och "studieåret". -->
+Almanacksgruppen har som målsättning att revidera och utöka Unga Forskares formelsamling inför studieåret 94/95. Deras förhoppning är att formelsamlingen kommer att godkännas av [Skolverket](../../organisationer/Skolverket.md) för användning vid gymnasieskolans centrala prov.
 
 Gruppens målsättning är att sälja almanackan 94/95 med nollresultat. För att den inte skall bli för dyr kommer de att försöka öka annonsintäkterna.
 
@@ -186,7 +188,7 @@ Gruppens målsättning är att sälja almanackan 94/95 med nollresultat. För at
 
 Ref: [SAN (SpecialarbetsNätverket)](../../verksamheter/SAN%20(SpecialarbetsNätverket).md)
 
-Specialarbetsprojektets första projektperiod samlade cirka 160 elever som skrivit specialarbeten inom … i ett nationellt nätverk. Eleverna fick hjälp med adresser till andra som arbetade inom samma område och till forskare vid universitet och högskolor. Projektet kommer under 94/95 att drivas under namnet Specialarbetsnätverket. <!-- OCR: oläsligt efter "specialarbeten inom" ("fyr spe"), troligen "miljöområdet". -->
+Specialarbetsprojektets första projektperiod samlade cirka 160 elever som skrivit specialarbeten inom miljöområdet i ett nationellt nätverk. Eleverna fick hjälp med adresser till andra som arbetade inom samma område och till forskare vid universitet och högskolor. Projektet kommer under 94/95 att drivas under namnet Specialarbetsnätverket.
 
 Projektet finansierades 93/94 helt av [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämnden]]. En målsättning är att 94/95 söka en bredare finansiering.
 
@@ -204,7 +206,7 @@ Under hösten planeras en verksamhetskonferens, kallad Frukthelg, för att disku
 Målsättningen är att samtliga verksamhetsgrupper ska vara representerade på konferensen för att förbättra kommunikationen mellan de aktiva inom förbundet.
 
 >[!yrkande]
-> Förbundsstyrelsen föreslår Rikstämman att:
+> Förbundsstyrelsen föreslår Riksstämman att:
 >
 > tilldela Utbildningsgruppen 14,5 kkr av de obundna medlen för att genom Frukthelgen stimulera samarbetet mellan förbundets ideella.
 
@@ -221,6 +223,8 @@ Genom kontakter med olika internationella Unga Forskare-nätverk som [EURYSN](..
 Ett tiotal av förbundets föreningar avsomnar varje år och nya föds istället. Föreningarnas problem är att medlemmarna vanligtvis är aktiva endast under sin gymnasietid. Vår målsättning är därför att kontinuerligt informera alla nyblivna gymnasister om Unga Forskare och det fascinerande med naturvetenskap och teknik.
 
 ### NT-projektet
+
+Ref: [[NT-projektet]]
 
 De senaste tre åren har de flesta elever som börjat läsa de teoretiska naturvetenskapliga och tekniska utbildningarna på gymnasiet fått ett nummer av [Scientium](../../verksamheter/Scientium.md) hemskickat, kallat NT-Scientium. Tidningen har anpassats för målgruppen genom att innehålla information om Unga Forskare och dess arrangemang samt adresser till kontaktpersoner i föreningar och distrikt och till kontaktlärare på gymnasieskolorna. NT-Scientium innehåller naturligtvis också naturvetenskapliga och tekniska artiklar samt reportage från Unga Forskares arrangemang.
 
@@ -265,7 +269,7 @@ Efter sedvanlig utlysning har förbundsstyrelsen uppdragit åt [Unga Forskare Up
 >[!yrkande]
 > Förbundsstyrelsen föreslår Riksstämman att:
 >
-> tilldela Riksstämmogruppen 94 21,3 kkr av de obundna medlen 1994 med målsättning att få många deltagare som uppmuntras att fortsätta arbeta inom Unga Forskare.
+> tilldela [[Riksstämmogruppen]] 94 21,3 kkr av de obundna medlen 1994 med målsättning att få många deltagare som uppmuntras att fortsätta arbeta inom Unga Forskare.
 
 >[!yrkande]
 > Förbundsstyrelsen föreslår Riksstämman att:
@@ -285,7 +289,7 @@ Gruppens målsättning är att hälften av de fasta kostnaderna för UUF 95 skal
 >[!yrkande]
 > Förbundsstyrelsen föreslår Riksstämman att:
 >
-> tilldela Utställningsgruppen 95 ca 20 kkr av de obundna medlen 1995 för att arrangera UUF 95 med många besökare både från Unga Forskare, allmänhet och sponsorer. <!-- OCR: "tilldela birpppped Og", tolkat som "Utställningsgruppen 95". Vad står i pdf:en? -->
+> tilldela Utställningsgruppen ca 20 kkr av de obundna medlen 1995 för att arrangera UUF 95 med många besökare både från Unga Forskare, allmänhet och sponsorer.
 
 ### Nordiska Naturvetenskapliga Ungdomsveckan, NORNA
 

@@ -1,6 +1,6 @@
 ---
 år: 1994
-antal_föreningar: 14
+antal_föreningar: 13
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"
@@ -25,14 +25,14 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 
 - 318 [[Kristineberg Computer Club]] (Kristineberg)
-- 335 [[Uppsala Amiga Soc]] (Uppsala) <!-- OCR: "Uppsala Amiga $oc". -->
-- 338 [[Skuggspel]], Fotoförening (Gävle)
+- 335 [[Uppsala Amiga Soc]] (Uppsala)
+- 338 [[Skuggspel Fotoförening|Skuggspel, Fotoförening]] (Gävle)
 
 ### UFG
 
 Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 
-- 433 [[Mark-Svenljunga UF]] (Skene) <!-- OCR: "Mark-Svenljumga UF". -->
+- 433 [[Mark-Svenljunga UF]] (Skene) <!-- Källan stavar "Mark-Svenljumga UF". -->
 
 ### UFS
 

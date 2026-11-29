@@ -63,17 +63,17 @@ Under 1993 har förbundets elva verksamhetsgrupper haft följande verksamhetsche
 - [Scientium](../../verksamheter/Scientium.md), chefredaktör: [Patrik Jonsson](../../personer/Patrik%20Jonsson.md); därefter [[Ankin Ljungman]]
 - Ansvarig utgivare: [Patrik Jonsson](../../personer/Patrik%20Jonsson.md)
 - [Infogruppen](../../verksamheter/Infogruppen.md): [[Jonas Brandén]]
-- UF-shopen: [Per Kangru](../../personer/Per%20Kangru.md)
+- [[UF-shopen]]: [Per Kangru](../../personer/Per%20Kangru.md)
 - [Skolturnén](../../verksamheter/Skolturnén.md): [Patrik Jonsson](../../personer/Patrik%20Jonsson.md)
 - [Utbildning](../../verksamheter/Utbildningsgruppen.md): [[Björn Ehlert]]
-- Almanackan: [[Anna Boldt]]
-- [Specialarbetsprojektet](../../verksamheter/SAN%20(SpecialarbetsNätverket).md): [Joakim Byström](../../personer/Joakim%20Byström.md) <!-- OCR: "Ioakim Byström". -->
+- [[Almanackan]]: [[Anna Boldt]]
+- [Specialarbetsprojektet](../../verksamheter/SAN%20(SpecialarbetsNätverket).md): [Joakim Byström](../../personer/Joakim%20Byström.md)
 - [[Internationella gruppen]]: [Susanne Näslund](../../personer/Susanne%20Näslund.md)
-- NT-projektet 93: [[Ewa Wiman]]
+- [[NT-projektet]] 93: [[Ewa Wiman]]
 - NT-projektet 94: [Anders Lindström](../../personer/Anders%20Lindström.md)
 - [Riksstämman](../../verksamheter/RS%20(Riksstämman).md) 93: [[Ninja Lindquist]]; därefter [[Ann-Catrine Hörnlund]]
 - Riksstämman 94: [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md)
-- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [[Annette Johansson]] <!-- OCR: "Annette Johausson". -->
+- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [[Annette Johansson]] <!-- Kan vara samma person som Annette Sjöberg (RS 1996). Se Möjliga dubbletter. -->
 - Stipendieansvariga: [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) och [Susanne Näslund](../../personer/Susanne%20Näslund.md)
 - [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md): [[Kent Engström]]
 - [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Maria Jonsson]] och [[Pär Myrelid]]
@@ -97,7 +97,7 @@ Sedan oktober 1993 har även [Åsa Thulin](../../personer/Åsa%20Thulin.md), Spe
 
 FUF är anslutet till:
 
-- [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), Mouvement International pour le Loisir Scientifique et Technique, en ungdomsorganisation med 25 medlemsorganisationer som bildades 87. <!-- OCR: "som bildades / 87." Troligen "1987". -->
+- [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), Mouvement International pour le Loisir Scientifique et Technique, en ungdomsorganisation med 25 medlemsorganisationer som bildades 1987.
 - [[EFYSO (The European Federation of Youth Science Organisations)|EFYSO]], The European Federation of Youth Science Organisations.
 - [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md), Landsrådet för Sveriges Ungdomsorganisationer.
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md).
@@ -118,7 +118,7 @@ Under året antogs 24 nya föreningar. På Riksstämman 93 avregistrerades 12 f�
 
 År 1992 samlade föreningarna 4826 medlemmar varav 3683 var 7 - 25 år. Vid denna verksamhetsberättelses pressläggning hade föreningarna rapporterat cirka 2750 medlemmar för 1993.
 
-Föreningarna redovisade 92/93 inte mindre än 4003 aktiviteter. Av dessa rapporterades 34 aktiviteter från föreningar som ej uppnådde tio aktiviteter. 31 föreningar uppfyllde kraven för grundbidrag. Totalt betalades drygt 80 kkr ut till föreningarna. <!-- OCR: "4003 aktiviteter" och "34 aktiviteter". Stämmer siffrorna med pdf:en? -->
+Föreningarna redovisade 92/93 inte mindre än 4003 aktiviteter. Av dessa rapporterades 34 aktiviteter från föreningar som ej uppnådde tio aktiviteter. 31 föreningar uppfyllde kraven för grundbidrag. Totalt betalades drygt 80 kkr ut till föreningarna.
 
 ### Bertil Wollerts stipendiefond
 
@@ -128,9 +128,9 @@ Ref: [Bertil Wollerts stipendiefond](../../organisationer/Bertil%20Wollerts%20st
 
 - [Ataraxi](../../föreningar/Ataraxi.md), Nässjö: Laserstyrning
 - [[UFH|Unga Forskare Härnösand]], Härnösand: Supraledare
-- [[OMNI|Omni]], Lund: K-mätare <!-- OCR: "Omni; Lund = 0 oc K-mätare". -->
-- [[Phoenix Unga Forskare]], Jönköping: Elektronaccelerator
-- [[Progressiva Unga Forskares Förening|Progressiva Unga Forskare]], Karlskrona: Laserbygge <!-- OCR: "Progressiva de Forskare". -->
+- [[OMNI|Omni]], Lund: π-mätare
+- [Phoenix Unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md), Jönköping: Elektronaccelerator
+- [[Progressiva Unga Forskares Förening|Progressiva Unga Forskare]], Karlskrona: Laserbygge
 - [RATTMUFF](../../föreningar/Rattmuff.md), Göteborg: Laserfuffens
 
 ## Service
@@ -141,7 +141,7 @@ Målsättningen med vår interna service är att upprätthålla en god kommunika
 
 Ref: [Scientium](../../verksamheter/Scientium.md)
 
-Scientium är Förbundet Unga Forskares medlemstidning. Den innehåller faktaartiklar om naturvetenskap och teknik samt reportage från Unga Forskares arrangemang runt om i landet. Tidningen innehåller också information om kommande aktiviteter. Scientium delas ut gratis till alla i föreningsstyrelser och alla medlemmar som så önskar. De som inte är medlemmar kan prenumerera för 150 kr per år. <!-- OCR: "Tidningen Fsg också information", tolkat som "innehåller också". -->
+Scientium är Förbundet Unga Forskares medlemstidning. Den innehåller faktaartiklar om naturvetenskap och teknik samt reportage från Unga Forskares arrangemang runt om i landet. Tidningen sprider också information om kommande aktiviteter. Scientium delas ut gratis till alla i föreningsstyrelser och alla medlemmar som så önskar. De som inte är medlemmar kan prenumerera för 150 kr per år.
 
 Under 1993 utkom sex nummer av Scientium, varav ett dubbelnummer och ett nummer NT-Scientium. Upplagan har ökat kraftigt under 1993 och var vid årets slut 1800 exemplar. Det är främst betalande prenumeranter som tillkommit under året. Tidningen har dessutom delats ut till intresserade under skolturnén samt vid olika arrangemang.
 
@@ -157,7 +157,7 @@ Infogruppen har omstrukturerat sig under året för att effektivisera sin verksa
 
 I enlighet med 1993 års riksstämmobeslut att öka förbundets profilering utåt har Infogruppen under hösten representerat förbundet på två mässor. [Tekniska mässan](../../organisationer/Tekniska%20Mässan.md) i Älvsjö var främst inriktad mot företag, men besöktes också av teknikintresserade ungdomar. Till [[Saco-mässan|SACO:s Välja yrke-mässa]] kom 30 000 gymnasieelever från mellersta Sverige. Båda mässorna gav värdefulla kontakter med näringslivet, intresserade till [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) och [Specialarbetsprojektet](../../verksamheter/SAN%20(SpecialarbetsNätverket).md) samt prenumeranter till [Scientium](../../verksamheter/Scientium.md).
 
-Infogruppen har under året fram ett flertal svart-vita affischer för att hjälpa föreningarna att profilera sig utåt. [Aktivitetsboken](../../verksamheter/Aktivitetsboken.md) med tips till föreningarna om roliga experiment har utökats och gjorts klar för tryckning. Även UF-kartan, en sverigekarta med alla föreningar utsatta, har uppdaterats. <!-- OCR: "har under året fram" (ordet "tagit" saknas). OCR-fel eller pdf:ens? -->
+Infogruppen har under året tagit fram ett flertal svart-vita affischer för att hjälpa föreningarna att profilera sig utåt. [Aktivitetsboken](../../verksamheter/Aktivitetsboken.md) med tips till föreningarna om roliga experiment har utökats och gjorts klar för tryckning. Även UF-kartan, en sverigekarta med alla föreningar utsatta, har uppdaterats.
 
 UF-shopens försäljning ökade under hösten, mycket tack vare många beställningar från NT-Scientiums läsare.
 
@@ -167,7 +167,7 @@ Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
 Förbundet Unga Forskare har många medlemmar som är aktiva på distrikts- och riksnivå. Utbildningsgruppens målsättning är att upprätthålla kontinuitet och skapa ett stimulerande och kreativt samarbete.
 
-… finansierade 1993 flera utbildningar. Under maj månad hölls en riksstämmoförberedande distriktskonferens. Tillsammans med förbundsstyrelsen diskuterades och förbereddes de ämnen som skulle behandlas på stämman. I oktober arrangerades en distriktskassörskurs med ekonomiansvariga från sex av sju distrikt som under ledning av förbundskassören kompletterade sina kunskaper i bokföring och budgetering. Kursen syftade också till att stimulera deltagarna att utbilda föreningskassörerna. <!-- OCR: meningens början är oläslig ("FO rd 13 LG finansierade 1993"). -->
+Utbildningsgruppen finansierade 1993 flera utbildningar. Under maj månad hölls en riksstämmoförberedande distriktskonferens. Tillsammans med förbundsstyrelsen diskuterades och förbereddes de ämnen som skulle behandlas på stämman. I oktober arrangerades en distriktskassörskurs med ekonomiansvariga från sex av sju distrikt som under ledning av förbundskassören kompletterade sina kunskaper i bokföring och budgetering. Kursen syftade också till att stimulera deltagarna att utbilda föreningskassörerna.
 
 Gruppen har kontinuerligt under året visat nya ideella medarbetare hur vårt förbundskansli är uppbyggt och beskrivit våra arbetsrutiner.
 
@@ -175,11 +175,13 @@ Gruppen har kontinuerligt under året visat nya ideella medarbetare hur vårt f�
 
 Ref: [Frukthelgen](../../verksamheter/Frukthelgen.md)
 
-Under veckoslutet 24 - 26 september 1993 samlades ett trettiotal ideella från … och förbundsstyrelse för att lära känna varandra och diskutera hur förbundet skall utvecklas. Årets diskussionstema var "FUF i kris?". Förbundets verksamhet har under de senaste åren expanderat kraftigt utan att arbetsrutinerna förbättrats i samma takt. <!-- OCR: oläsligt mellan "från" och "och förbundsstyrelse" ("R / Fm rg TA"), troligen "verksamhetsgrupper". -->
+Under veckoslutet 24 - 26 september 1993 samlades ett trettiotal ideella från verksamhetsgrupper och förbundsstyrelse för att lära känna varandra och diskutera hur förbundet skall utvecklas. Årets diskussionstema var "FUF i kris?". Förbundets verksamhet har under de senaste åren expanderat kraftigt utan att arbetsrutinerna förbättrats i samma takt.
 
 Förbundets framtida utveckling diskuterades med utgångspunkt från de beslut som togs av Riksstämman. Verksamhetsgrupper och utskott diskuterade sina samarbetsmöjligheter för att förbättra kommunikationen mellan grupperna och förbundsstyrelsen. Resultatet blev att alla grupper fick en kontaktperson i utskotten och att utskottsarbetet anpassats mer efter gruppernas önskemål. Verksamhetsgrupperna utarbetade också mer detaljerade årsarbetsplaner för att undvika onödiga belastningar på våra förbundsadministratörer.
 
 ### Almanacksgruppen
+
+Ref: [[Almanackan]]
 
 Unga Forskares almanacka med formelsamling för studieåret 93/94 har distribuerats och sålts till medlemmar och intresserade från bland annat NT-Scientium. Upplagan 1993 var 409 almanackor som kompletterades med formelsamlingar från 92/93. Då det fanns tillräckligt många formelsamlingar kvar behövde inga nya tryckas.
 
@@ -203,13 +205,15 @@ Under sommaren 1993 anordnades i Internationella gruppens regi en europaresa fö
 
 Under [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) 1993 stod FUF som värd för ett besök av [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md)s verkställande utskott. FUFs verksamhet presenterades och framtida samarbete diskuterades.
 
-Under [[Expo-Sciences International|Exposcience Internationale (ESI)]] i Amarillo, Texas, deltog förutom svenska utställare även [[Mikael Källman]] som FUFs representant. <!-- OCR: "(EST)", tolkat som ESI. -->
+Under [[ESI (Expo-Sciences International)|Exposcience Internationale (ESI)]] i Amarillo, Texas, deltog förutom svenska utställare även [[Mikael Källman]] som FUFs representant.
 
 ## Information till gymnasier
 
 En femtedel av förbundets föreningar avsomnar varje år, och lika många nya föds. Föreningarnas problem är att medlemmarna vanligtvis är aktiva endast under sin gymnasietid. Vår målsättning är därför att kontinuerligt informera alla nyblivna gymnasister om Unga Forskare och det fascinerande med naturvetenskap och teknik.
 
 ### NT-projektet
+
+Ref: [[NT-projektet]]
 
 De senaste tre åren har de flesta elever som börjat läsa teoretiska naturvetenskapliga och tekniska utbildningar på gymnasiet fått ett nummer av Scientium hemskickat, kallat NT-Scientium. Tidningen har anpassats till målgruppen genom att innehålla information om Unga Forskare och dess arrangemang samt adresser till kontaktpersoner i föreningar och distrikt och kontaktlärare på gymnasieskolorna. NT-Scientium innehåller också naturvetenskapliga och tekniska artiklar samt reportage från Unga Forskares arrangemang.
 
@@ -237,7 +241,7 @@ Förbundets arrangemang samlar många ungdomar som deltar i kurser och studiebes
 
 Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
 
-Riksstämman 1993 arrangerades av Unga Forskare … den 21 - 23 maj på [[Vialundskolan]] i Kumla. 86 Unga Forskare deltog på kurser, diskussioner, plenum och sociala aktiviteter under stämman. <!-- OCR: arrangören är oläslig ("Unga Forskare kd, fra rr"). -->
+Riksstämman 1993 arrangerades av [Unga Forskare Bergslagsdistriktet](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md) den 21 - 23 maj på [[Vialundskolan]] i Kumla. 86 Unga Forskare deltog på kurser, diskussioner, plenum och sociala aktiviteter under stämman.
 
 För att öka deltagarnas möjlighet att påverka sin organisation är diskussionerna kring FUFs verksamhet en viktig del av stämman. Deltagarna diskuterade vilket beslut som borde fattas om förbundets särskilda mål samt vad de själva ville arbeta med inom förbundet under det kommande året.
 
@@ -311,13 +315,32 @@ Undertecknat av förbundsstyrelsen:
 
 ## Utåtriktad verksamhet
 
-<!-- OCR: sista sidan i bilagan, utan sidhuvud. Raderna ser ut att vara en tidslinje eller grafik; ev. månader eller datum har inte kommit med i OCR:n. -->
+<!-- Sista sidan i bilagan, utan sidhuvud. -->
 
 - Specialarbetsprojektet startas upp.
 - [Joakim Byström](../../personer/Joakim%20Byström.md) och [Susanne Näslund](../../personer/Susanne%20Näslund.md) talar med ansvariga för EG-utställningen.
 - FUF ställer ut på tekniska mässan.
-- FUF representerat vid invigningen av "European Science Week". [Joakim Byström](../../personer/Joakim%20Byström.md) och [[Per Unckel]] prisutdelare till vinnarna i FRN:s uppsatstävling. <!-- OCR: "European Sience Week". OCR-fel eller pdf:ens? -->
+- FUF representerat vid invigningen av "European Science Week". [Joakim Byström](../../personer/Joakim%20Byström.md) och [[Per Unckel]] prisutdelare till vinnarna i FRN:s uppsatstävling. <!-- Källan stavar "European Sience Week". -->
 - Flera personer från Unga Forskare har medverkat i [Vattenfalls](../../organisationer/Vattenfall.md) Ungdomsråd under våren.
 - Joakim talar på Vattenfallsymposiet.
 - Reportage från Utställningen Unga Forskare sändes i TV.
 - Tidningen [Ny teknik](../../organisationer/Ny%20Teknik.md) har upprepade gånger under året skrivit om hur viktigt vårt arbete i Unga Forskare är.
+
+## Sammanställning
+
+>[!warning]
+> Det här avsnittet är redaktionens sammanställning av uppgifter i verksamhetsberättelsen, inte en del av källan.
+
+### Nyckeltal 1993
+
+- Cirka 160 föreningar i 21 län, organiserade i sju distrikt (Norrland var ännu odelat).
+- 4 826 medlemmar 1992, varav 3 683 i åldern 7–25 år.
+- Cirka 2 750 medlemmar inrapporterade för 1993 vid pressläggningen. Siffran är preliminär och kan inte jämföras rakt av med 1992.
+- 4 003 aktiviteter redovisade för verksamhetsåret 92/93.
+- 24 nya föreningar antogs under året, och 12 avregistrerades på Riksstämman 93.
+- UUF 1993 var den 31:a utställningen, vilket ger 1963 som första år.
+- SIYSS arrangerades för 18:e året i rad, vilket ger 1976 som första år (uträknat).
+
+### Observationer
+
+- [Frukthelgen](../../verksamheter/Frukthelgen.md) 1993 hade temat "FUF i kris?". Krisen bestod då i att verksamheten hade vuxit snabbare än arbetsrutinerna, alltså motsatsen till medlemstappet som diskuterades 2002.

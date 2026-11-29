@@ -15,7 +15,7 @@ kategorier:
 Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 
 - 242 [Creutz](../../föreningar/Creutz.md) (Falun)
-- 243 [[Lasius Flavus]] (Nyköping)
+- 243 [Lasius Flavus](../../föreningar/Lasius%20Flavus.md) (Nyköping)
 - 244 [[Aurora]] (Fagersta)
 - 245 [Lillån UFF](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (Örebro)
 - 246 [[Borlänge Intelligence Group]] (Borlänge)
@@ -71,4 +71,4 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - 851 [[Hybris]] (Eksjö)
 - 852 [[Amiga User Group Sweden]] (Linköping)
 - 853 [[Origo Unga Forskare|Origo UF]] (Växjö)
-- 854 [[Utopia Unga Forskare|Utopia UF]] (Jönköping)
+- 854 [Utopia UF](../../föreningar/Utopia%20Unga%20Forskare.md) (Jönköping)

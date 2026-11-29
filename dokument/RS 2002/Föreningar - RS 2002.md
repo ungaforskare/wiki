@@ -18,7 +18,7 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 - [Elementa](../../föreningar/Elementa.md) (Örebro)
 - [[Naturvetenskapliga Föreningen Dum Spiro Spero]] (Sala)
 - [Creutz](../../föreningar/Creutz.md) (Falun)
-- [[Lasius Flavus]] (Nyköping)
+- [Lasius Flavus](../../föreningar/Lasius%20Flavus.md) (Nyköping)
 - [Lillån Unga Forskare Förening](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (Örebro)
 - [[Borlänge Intelligence Group]]
 - [[Organization of Zivilization 42]] (Karlstad)
@@ -65,7 +65,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 - [[Den Naturvetenskapliga Föreningen Hjärnverket]] (Borås)
 - [[Bore]] (Skara)
 - [[CPU 2.0]] (Skövde)
-- [[Porthälla Unga Forskares Förening]] (Partille)
+- [Porthälla Unga Forskares Förening](../../föreningar/Porthälla%20Unga%20Forskares%20Förening.md) (Partille)
 - [Rattmuff](../../föreningar/Rattmuff.md) (Göteborg)
 - verksam: [Fuffens](../../föreningar/FUFFENS.md) (Trollhättan)
 - [[Schyssta Klubben Unga Forskare]] (Vänersborg)
@@ -142,13 +142,13 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - [[Gislaveds Unga Forskare]]
 - [[Gamleby Astronomiska Förening]] (Västervik)
 - [[Atari St User Group]] (Linköping)
-- [[Phoenix Unga Forskare]] (Jönköping)
+- [Phoenix Unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md) (Jönköping)
 - verksam: [[Kalmar Dator Klubb]]
 - verksam: [[Westerviks Ortens Ugna Forskare Förening]]
 - [[Fossilia]] (Gislaved)
 - [[Hagas unga Forskare]] (Norrköping)
 - [[Unigor]] (Eksjö)
-- [[Utopia Unga Forskare]] (Jönköping)
+- [Utopia Unga Forskare](../../föreningar/Utopia%20Unga%20Forskare.md) (Jönköping)
 - [Elektronikföreningen Admittansen](../../föreningar/Elektronikföreningen%20Admittansen.md) (Linköping)
 - [[Linköpings Naturvetare-förening]]
 - [[Vitastjerna]] (Visby)

@@ -52,7 +52,7 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Björn Berg]] föredrar verksamhetsberättelsen för 1994. <!-- OCR: "för 1994"; verksamhetsberättelsen gäller 1993. Står det så i pdf:en? -->
+> [[Björn Berg]] föredrar verksamhetsberättelsen för 1994. <!-- Så i källan; verksamhetsberättelsen gäller 1993. -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen till handlingarna (bilaga 3).
@@ -61,14 +61,14 @@ kategorier:
 
 ## §8 Resultat- och balansräkning
 
-> Vice förbundskassör [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar styrelsens resultat- och balansräkning för 1994 samt kommentaren till den ekonomiska berättelsen. <!-- OCR: "för 1994" (räkenskapsåret är 1993). -->
+> Vice förbundskassör [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar styrelsens resultat- och balansräkning för 1994 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1994" i källan; räkenskapsåret är 1993. -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 5).
 
 ## §9 Revisionsberättelse
 
-> [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar revisorernas berättelse för 1994. <!-- OCR: "för 1994" (räkenskapsåret är 1993). -->
+> [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar revisorernas berättelse för 1994. <!-- "för 1994" i källan; räkenskapsåret är 1993. -->
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 6).
@@ -128,16 +128,18 @@ kategorier:
 >
 > Specialarbetsnätverket: Stämman ger i uppdrag åt förbundsstyrelsen att söka medel för att driva [Specialarbetsnätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md) även 94/95 med syfte att knyta samman elever som skriver specialarbeten inom miljöområdet med varandra och med forskare vid universitet och högskolor samt dokumentera projekten i en databas.
 >
-> Riksstämman föreslår att det ska bildas en Datorgrupp som ska utveckla och driva Unga Forskares informationsteknologiska verksamhet under 1994.
+> Riksstämman föreslår att det ska bildas en [[Datorgruppen|Datorgrupp]] som ska utveckla och driva Unga Forskares informationsteknologiska verksamhet under 1994.
 
 > [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) föredrar styrelsens två förslag till särskilt mål. Under diskussionen framkom ytterligare två alternativ till särskilt mål (förslag 3 respektive 4). Förslag 3 handlade om utbildning och förslag 4 var identiskt med förslag 2 med tillägget att uppmana distrikten att genomföra förslag 1.
 
 >[!beslut]
 > Efter diskussion beslutas att anta förslag 1, högstadiet, som det särskilda mål Förbundet Unga Forskare ska arbeta för under kommande år.
 
-## §15 Fastställande av avgift för 1993
+## §15 Fastställande av avgift för 1994
 
-> [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar styrelsens förslag att ingen avgift ska uttas från föreningarna under 1994. <!-- OCR: rubriken står i marginalen som "Fastställande av / avgift för 1993"; "för 1993" kan också höra till brödtexten. -->
+<!-- Rubriken lyder "Fastställande av avgift för 1993" i källan, troligen kvar från förra årets mall. Förslaget gäller 1994. -->
+
+> [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) föredrar styrelsens förslag att ingen avgift ska uttas från föreningarna under 1994.
 
 >[!beslut]
 > Beslutas att anta styrelsens förslag.
@@ -161,7 +163,7 @@ kategorier:
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, välja följande styrelseledamöter fram till Riksstämman 95:
 >
-> - [Rebeca Corréa](../../personer/Rebeca%20Corréa.md), nyval
+> - [Rebeca Corrêa](../../personer/Rebeca%20Corréa.md), nyval
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md), nyval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
@@ -177,7 +179,7 @@ kategorier:
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Sune Jonsson](../../personer/Sune%20Johnson.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm till ordinarie revisorer för 1994. <!-- OCR: "Sune Jonsson"; heter Sune Johnson i RS 1995–2013. Står det "Jonsson" i pdf:en? -->
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm till ordinarie revisorer för 1994. <!-- Källan stavar "Sune Jonsson"; han heter Sune Johnson i RS 1995–2013. -->
 >
 > Vidare beslutas att enligt valberedningens förslag välja [[Bertil Lindén]], [Öhrlings Reveko AB](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Anna Grahn](../../personer/Anna%20Grahn.md) till suppleanter för 1994.
 
@@ -188,7 +190,7 @@ kategorier:
 >
 > - [[Jonas Brandén]] (sammankallande)
 > - [[Cecilia Holmquist]]
-> - [[Fredrik Jonasson]] <!-- OCR: "Fredrik Jonasson". Kan det vara Patrik Jonasson (förbundsstyrelsen 1995–1998)? -->
+> - [[Fredrik Jonasson]] <!-- Så i källan. Kan vara [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), förbundsstyrelsen 1995–1998, som annars inte förekommer 1994. -->
 > - [Jesper Friis](../../personer/Jesper%20Friis.md)
 
 > Det framkom synpunkter på att valberedningens förslag bör innehålla en före detta styrelseledamot. Dessa synpunkter överensstämmer med de diskussioner som fördes på Riksstämman 92.
@@ -209,7 +211,7 @@ kategorier:
 >
 > [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) framför Unga Forskares varma tack till de avgående ledamöterna [[Annika Auvoja]], [[Jenny Feldhusen]] och [[Björn Berg]]. Björn genomgick dessutom offentlig späkning iförd praktiska kassörstights.
 >
-> [Kristina Svensson](../../personer/Kristina%20Svensson.md) tackar Riksstämmogruppen och Riksstämmochefen för en väl genomförd riksstämma.
+> [Kristina Svensson](../../personer/Kristina%20Svensson.md) tackar [[Riksstämmogruppen]] och Riksstämmochefen för en väl genomförd riksstämma.
 >
 > Mötesordförande [[Ellerth Ericsson]] avslutar 1994 års riksstämma.
 
@@ -231,7 +233,7 @@ kategorier:
 14. Förslag till budget
 
 >[!warning]
-> Protokollet har ingen egen bilagelista. Listan ovan kommer från en checklista för bilagorna ("Krysslista för bilagor till RS 94 protokollet", daterad 940526) som ligger efter protokollet i källan. Den stämmer med bilagehänvisningarna i protokollets paragrafer. Källan innehåller bilaga 1–3, 8–10 och 13. Närvarolistan (bilaga 1) återges bara som röstlängd.
+> Protokollet har ingen egen bilagelista. Listan ovan kommer från en checklista för bilagorna ("Krysslista för bilagor till RS 94 protokollet", daterad 940526) som ligger efter protokollet i källan. Den stämmer med bilagehänvisningarna i protokollets paragrafer. Källan innehåller bilaga 1–3, 8–10 och 13. Närvarolistan (bilaga 1) återges inte, eftersom röstlängden (bilaga 2) finns.
 
 ### Röstlängd
 

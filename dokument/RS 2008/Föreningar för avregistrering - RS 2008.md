@@ -4,7 +4,7 @@
 
 - [[Arvika Unga Forskare]]
 - [Creutz](../../föreningar/Creutz.md)
-- [[Lasius Flavius]]
+- [Lasius Flavius](../../föreningar/Lasius%20Flavus.md)
 - [[Sth axis]]
 - [[Tallrots teknikförening]]
 
@@ -26,7 +26,7 @@
 
 ### UFV; Unga Forskare Väst
 
-- [[Porthälla unga forskare]]
+- [Porthälla unga forskare](../../föreningar/Porthälla%20Unga%20Forskares%20Förening.md)
 - [[Hvitfeldska akademien]]
 - [[Naturungdomarnas forskarförening]]
 
@@ -55,10 +55,10 @@
 
 - [[EDEF]]
 - [[Atari ST user group]]
-- [[Phoenix unga Forskare]]
+- [Phoenix unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md)
 - [WOUFF](../../föreningar/WOUFF.md)
 - [[Unigor]]
-- [[Utopia]]
+- [Utopia](../../föreningar/Utopia%20Unga%20Forskare.md)
 - [[Linköpings naturvetareförening]]
 - [Datasektionen](../../föreningar/Datasektionen%20i%20Linköping.md)
 - [Det slutna kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md)

@@ -15,6 +15,8 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Oscar och Maria Ekmans Donationsfond](../organisationer/Oscar%20och%20Maria%20Ekmans%20Donationsfond.md) | "Ekmans Stiftelserna" (RS 2023, 2024) | Kan vara samma stiftelse eller en paraplyorganisation. |
 | [ÄFÄFÄF](../föreningar/ÄFÄFÄF.md) | "Fel Funtade Forskare" (RS 1998, 1999) | Svårläst föreningsnamn i Anders Fricks motion till RS 1998. Han står under Fel Funtade Forskare i närvarolistan. |
 | [AstraZenecas Sommarforskarskola](../verksamheter/AstraZenecas%20Sommarforskarskola.md) | "Sommarforskarskolan" (RS 2016, 2024), "Sommarforskarskolan - Göteborg" och "- Södertälje", "Sommarforskarskolan teknik", "Scania Sommarforskarskola Teknik", "Borealis-Unga Forskare Sommarforskarskola" | Olika sommarforskarskolor. I RS 2015 är "Sommarforskarskolan" (1178) en förening. |
+| [[Annette Johansson]] (RS 1994, 1995) | "Annette Sjöberg" (RS 1996) | Annette Johansson valdes in i förbundsstyrelsen 1995 och Annette Sjöberg avgick 1996. Ingen annan Annette valdes in däremellan, men det är inte bekräftat att det är samma person. |
+| [[Fredrik Jonasson]] (RS 1994, valberedningen) | [Patrik Jonasson](../personer/Patrik%20Jonasson.md) (förbundsstyrelsen 1995–1998) | Källan har "Fredrik Jonasson", som inte förekommer något annat år. |
 
 ## Olika, men lätta att förväxla
 
@@ -35,3 +37,5 @@ Vanliga namn som förekommer under lång tid. Noten kan i själva verket gälla 
 - [Gustav Johansson](../personer/Gustav%20Johansson.md) (RS 2009, 2012–2014)
 - [Moa Larsson](../personer/Moa%20Larsson.md) (RS 2009, 2012, 2018)
 - [Emma Petersson](../personer/Emma%20Petersson.md) (RS 2018–2020, 2023)
+- [Martin Samuelsson](../personer/Martin%20Samuelsson.md) (RS 1994 Elementa, RS 1997, RS 1998 Lysator)
+- [[Fredrik Svensson]] (RS 1994 TäUF i UFS, ombud; RS 1994 UFO Ragad, ej ombud; RS 1995 mötessekreterare, Nypon i UFCX)
