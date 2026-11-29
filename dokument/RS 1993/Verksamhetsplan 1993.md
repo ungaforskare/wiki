@@ -258,7 +258,7 @@ EG-utställningen kommer helt att finansieras av EG-kommissionen.
 
 ### ESI -97
 
-Det finns en speciell arbetsgrupp som undersökt förutsättningarna för att arrangera MILSET:s stora utställning [[Expo-Sciences International|ESI]] i Sverige 1997. Detta kommer i så fall att kräva en stor insats av ideellt arbete och en ordentlig satsning av olika sponsorer.
+Det finns en speciell arbetsgrupp som undersökt förutsättningarna för att arrangera MILSET:s stora utställning [[ESI (Expo-Sciences International)|ESI]] i Sverige 1997. Detta kommer i så fall att kräva en stor insats av ideellt arbete och en ordentlig satsning av olika sponsorer.
 
 ### Övrigt utbyte
 
