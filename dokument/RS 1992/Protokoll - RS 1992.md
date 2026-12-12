@@ -8,6 +8,7 @@ mötessekreterare:
 platser:
   - "[[Tollare folkhögskola]]"
 orter:
+  - "[[Boo]]"
 justerare:
   - "[[Jonas Brandén]]"
   - "[[Fredrik Jönsson]]"
@@ -21,15 +22,15 @@ kategorier:
   - "[[protokoll]]"
 ---
 
-<!-- Källan anger "Beslutande möte Riksstämma 1992", tid 1992-05-30, lördag, kl. 14.30–18.15, plats "Tollare folkhögskola" och närvarande "se bilaga 1". Bredvid står en handskriven anteckning om att en komplett närvarolista (bilaga 1) saknas men att det finns en förteckning över ombuden; anteckningen är delvis oläslig i OCR-texten. Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) och "Vid protokollet" är borttagna. -->
+<!-- Källan anger "Beslutande möte Riksstämma 1992", tid 1992-05-30, lördag, kl. 14.30–18.15, plats "Tollare folkhögskola" och närvarande "se bilaga 1". Bredvid står en handskriven anteckning: "En komplett närvarolista (bilaga 1) saknas. Dock finns en förteckning över ombuden." Förteckningen finns inte i källan. Källan anger ingen ort; Tollare folkhögskola ligger i Boo. Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) och "Vid protokollet" är borttagna. -->
 
 ## §1 Stämmans öppnande
 
-> Förbundsordförande [[Ingela Ericsson]] hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1992 för öppnad. <!-- OCR: "Ingela Erics dok drife aka vallaberare Unstenac)d" – resten av namnet och "hälsar" är sammanflätade med den handskrivna anteckningen. -->
+> Förbundsordförande [[Ingela Ericsson]] hälsar deltagarna hjärtligt välkomna och förklarar Förbundet Unga Forskares riksstämma 1992 för öppnad.
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande utses förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [[Ulf Ergander]]. Till mötessekreterare utses [[Caroline Jansson]].
+> Till mötesordföranden utses förbundets första ordförande och [hedersmedlem](../../verksamheter/Hedersmedlemmar.md) [[Ulf Ergander]]. Till mötessekreterare utses [[Caroline Jansson]].
 
 ## §3 Val av justeringspersoner
 
@@ -51,21 +52,21 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [[Göran Cronwall]] föredrar styrelsens verksamhetsberättelse för 1992. <!-- OCR: "för 1992"; verksamhetsberättelsen gäller 1991 (jfr §11). Står det så i pdf:en? -->
+> [[Göran Cronwall]] föredrar styrelsens verksamhetsberättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna med följande tillägg: Förutom de kanslianställda har [[Björn Ehlert]], och de som arbetat med [skolturnén](../../verksamheter/Skolturnén.md) varit projektanställda. Ett fel hade också smugit sig in, UF-shopens ansvarige meddelar att man låtit tusen kulspetspennor med tryck göras (bilaga 3).
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1992 samt kommentaren till den ekonomiska berättelsen. <!-- OCR: "för 1992" (räkenskapsåret är 1991). -->
+> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1992 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §9 Revisionsberättelse
 
-> [[Björn Berg]] föredrar revisorernas berättelse för 1992. <!-- OCR: "för 1992" (räkenskapsåret är 1991). -->
+> [[Björn Berg]] föredrar revisorernas berättelse för 1992. <!-- "för 1992" i källan; räkenskapsåret är 1991 (jfr §10–§11). -->
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -98,7 +99,7 @@ kategorier:
 >[!beslut]
 > Beslutas att avslå motionen.
 
-> [[David Bergqvist]] föredrar motion nr 2 enligt vilken det föreslås att [skolturnen](../../verksamheter/Skolturnén.md) och NT-utskicket ska vara ett permanent rullande projekt.
+> [[David Bergqvist]] föredrar motion nr 2 enligt vilken det föreslås att [skolturnén](../../verksamheter/Skolturnén.md) och NT-utskicket ska vara ett permanent rullande projekt.
 
 >[!beslut]
 > Beslutas att bifalla motionen.
@@ -111,7 +112,7 @@ kategorier:
 > [[Göran Hallmarken]] föredrar motion nr 4 enligt vilken:
 >
 > 1. den sk sponsorlistan föreslås att revideras varje år
-> 2. FUF uppmanas att söka pengar från de sponsorer och bidragsgivare som man reserverar <!-- OCR: "reserverar". Står det så i pdf:en (t.ex. "registrerar")? -->
+> 2. FUF uppmanas att söka pengar från de sponsorer och bidragsgivare som man reserverar
 > 3. FUF uppmanas att hjälpa föreningar och distrikt att söka pengar.
 
 >[!beslut]
@@ -119,7 +120,7 @@ kategorier:
 
 ## §14 Verksamhetsplan
 
-> [[Ingela Ericsson]] föredrar styrelsens förslag till verksamhetsplan för 1992/93
+> [[Ingela Ericsson]] föredrar styrelsens förslag till verksamhetsplan för 1992/93.
 
 >[!beslut]
 > Beslutas att fastställa förslaget till verksamhetsplan 1992/93 enligt styrelsens förslag (bilaga 9).
@@ -157,7 +158,7 @@ kategorier:
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), omval
 > - [[Björn Ehlert]], omval
 > - [[Jenny Feldhusen]], omval
-> - [[Martin Hallbäck]], nyval
+> - [[Martin Hallbeck|Martin Hallbäck]], nyval
 > - [[Marika Johnsson]], nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), nyval
 > - [[Ankin Ljungman|Ann-Christin Ljungman]], omval
@@ -166,9 +167,9 @@ kategorier:
 ## §19 Val av revisorer samt revisorsuppleanter
 
 >[!beslut]
-> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [ÖHRLINGS/REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1992.
+> Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1992.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [ÖHRLINGS/ REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1992.
+> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [Öhrlings/Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1992.
 
 ## §20 Val av valberedning
 
@@ -178,7 +179,7 @@ kategorier:
 > - [[Hanna Ashby]]
 > - [[Göran Cronwall]] (sammankallande)
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md)
-> - [[Annette Johansson]] <!-- Möjligen samma person som Annette Sjöberg, avgående förbundsstyrelseledamot i RS 1996. -->
+> - [[Annette Johansson]]
 
 ## §21 Övriga frågor
 
