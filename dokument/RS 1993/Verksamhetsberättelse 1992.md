@@ -6,12 +6,12 @@ kategorier:
   - "[[verksamhetsberättelse]]"
 ---
 
-Förbundsstyrelsens verksamhetsberättelse för 1992, bilaga 3 till protokollet från riksstämman 1993. Försättsbladet har titeln "Årsberättelse 1992" och första sidan "Verksamhetsberättelse 1992/93". Stämman lade textdelen till handlingarna med en ändring under rubriken Lokalföreningar (se §7 i [protokollet](Protokoll%20-%20RS%201993.md)).
+Förbundsstyrelsens verksamhetsberättelse för 1992, bilaga 3, 4, 5 och 6 till protokollet från riksstämman 1993. Försättsbladet har titeln "Årsberättelse 1992" och första sidan "Verksamhetsberättelse 1992/93". Stämman lade textdelen till handlingarna med en ändring under rubriken Lokalföreningar (se §7 i [protokollet](Protokoll%20-%20RS%201993.md)).
 
-<!-- Konverterad från den inskannade bilagan till RS 1993-protokollet. Innehållsförteckningen (oläslig i OCR:n) är borttagen, liksom illustrationer och bildtexter i marginalen. -->
+<!-- Konverterad från den inskannade bilagan till RS 1993-protokollet. Innehållsförteckningen (oläslig i OCR:n) är borttagen, liksom illustrationer. De ekonomiska bilagorna (4–6) är inte med i den inskannade källan. -->
 
 >[!warning]
-> Två diagram ("Förbundets medlemsantal 1977-1992" och "Redovisade aktiviteter 1979-1992") går inte att återge och är borttagna; bara diagramrubrikerna står kvar.
+> De två stapeldiagrammen ("Förbundets medlemsantal 1977-1992" och "Redovisade aktiviteter 1979-1992") är återskapade av redaktionen utifrån pdf:en. Värdena är avlästa ur diagrammen och ungefärliga, utom de sista staplarna, som är hämtade ur texten (3 369 medlemmar och 3 972 sammankomster).
 
 Detta är Förbundet Unga Forskares verksamhetsberättelse för verksamhetsåret 1992/93.
 
@@ -52,8 +52,8 @@ Under 1992 har Förbundets verksamhetschefer varit:
 - [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Monika Adsten]], och [[Maria Jonsson]]
 - [Utbildning](../../verksamheter/Utbildningsgruppen.md): [[Björn Ehlert]]
 - [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md), chef: [[Sven Lidström]]; stipendier: [[Jenny Feldhusen]], samt [Susanne Näslund](../../personer/Susanne%20Näslund.md)
-- Almanackan: [[Anna Boldt]]
-- NT-projektet: [[Ewa Wiman]]
+- [[Almanackan]]: [[Anna Boldt]]
+- [[NT-projektet]]: [[Ewa Wiman]]
 - [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md): [[Kent Engström]]
 
 ### Revisorer
@@ -70,7 +70,7 @@ Förbundet har sedan länge arbetat för att de administrativa kostnaderna (pers
 
 ### Representation
 
-- [[FRN (Forskningsrådsnämnden)|FRN]]:s Nils Gustaf Rosénpris. Förbundet har sedan 1981 representerats i kommittéen för Forskningsrådsnämndens pris för framstående populärvetenskapliga insatser, för närvarande av [[Dan Kiselman]]. 1992 års pristagare var [[Bo Mossberg]].
+- [[FRN (Forskningsrådsnämnden)|FRN]]:s Nils Gustaf Rosénpris. Förbundet har sedan 1981 representerats i kommittén för Forskningsrådsnämndens pris för framstående populärvetenskapliga insatser, för närvarande av [[Dan Kiselman]]. 1992 års pristagare var [[Bo Mossberg]].
 - [Anders Walls Stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md). Förbundet har sedan 1983 på uppdrag av Anders Walls Stiftelser föreslagit en stipendiat inom området vetenskaplig forskning. 1992 års stipendium på 75 000 kronor tilldelades [[Ann-Cathrine Karlsson]], som på egen hand konstruerat olika typer av vindkraftverk.
 - Förbundet var också representerat i Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdomar. Referensgruppen är numera nedlagd.
 - På rekommendation av [Nobelstiftelsen](../../organisationer/Nobelstiftelsen.md), fick Förbundet i uppdrag att utse tre stipendiater, en vardera inom områdena kemi, fysik och medicin, till [[The Fourth Nobel Laureates Forum]] i Japan. Stipendiaterna var [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), [[Johan Oslob]] och [[Arne Hassler]], och de fick en oförglömlig veckolång vistelse i Japan.
@@ -102,7 +102,7 @@ Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
 
 Detta års Riksstämma (RS) arrangerades av [Unga Forskare Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) och samlade som mest 144 deltagare.
 
-RS hölls den 28-31 maj på [[Tollare folkhögskola|Tollare Folkhögskola]], som ligger i ett lummigt område i stockholmsförorten Nacka. Under evenemangets tre dagar kunde deltagarna från olika föreningar i Sverige roa sig med studiebesök på t.ex. Värtaverken och Postgirot, och kurser om ex. foto och framtidens datakommunikation. Till plenum hade motioner inkommit för första gången på flera år, och dessa diskuterades livligt. På RS förekom det dessutom livliga diskussioner om förbundets verksamhet och social samvaro mellan medlemmar från olika föreningar.
+RS hölls den 28-31 maj på [[Tollare folkhögskola|Tollare Folkhögskola]], som ligger i ett lummigt område i stockholmsförorten Nacka. Under evenemangets tre dagar kunde deltagarna från olika föreningar i Sverige roa sig med studiebesök på t.ex. [[Värtaverken]] och [[Postgirot]], och kurser om ex. foto och framtidens datakommunikation. Till plenum hade motioner inkommit för första gången på flera år, och dessa diskuterades livligt. På RS förekom det dessutom livliga diskussioner om förbundets verksamhet och social samvaro mellan medlemmar från olika föreningar.
 
 Under stämman var [[Göran Hallmarken]] chef för gruppen.
 
@@ -112,7 +112,7 @@ Ref: [Skolturnén](../../verksamheter/Skolturnén.md)
 
 Skolturnén är ett sätt för förbundet att komma ut och visa vad FUF står för på olika skolor. Turnégruppen åker till skolor där det inte finns någon förening eller där föreningen, som redan finns, behöver hjälp att värva nya medlemmar.
 
-Turnégrupperna har till största delen bestått av personer som har arbetat inom olika UF-föreningar tidigare och som vet mycket om förbundet fungerar. I år var [[Annika Strömberg]], [[Annika Tranæus]] och [Ronnie Andersson](../../personer/Ronnie%20Andersson.md) projektanställda som informatörer. <!-- OCR: "Annika Tran&us". -->
+Turnégrupperna har till största delen bestått av personer som har arbetat inom olika UF-föreningar tidigare och som vet mycket om hur förbundet fungerar. I år var [[Annika Strömberg]], [[Annika Tranæus]] och [Ronnie Andersson](../../personer/Ronnie%20Andersson.md) projektanställda som informatörer.
 
 Årets turné, som var den femte i raden, besökte under hösten olika Stockholmsskolor och även en del andra skolor ute i landet, t.ex. på Gotland. Totalt genomfördes 58 föreställningar på 32 skolor. Dessutom var gruppen med på flera helgkurser som distrikten arrangerade.
 
@@ -132,11 +132,13 @@ Chefredaktör och ansvarig utgivare har under 1992 varit [Patrik Jonsson](../../
 
 ### NT-projektet
 
+Ref: [[NT-projektet]]
+
 Syftet med detta projekt är att nå alla elever som börjar på naturvetenskaplig (N) och teknisk (T) linje med information om Unga Forskare och stimulera dem att starta egna föreningar eller söka upp redan befintliga.
 
 För andra året i följd realiserades detta genom att göra ett specialnummer av Scientium, som utöver intressanta artiklar innehöll information om föreningar, distrikt och verksamheterna inom Unga Forskare. Detta specialnummer av Scientium kallas för NT-Scientium.
 
-14 000 tidningar skickades ut, vilket motsvarar 90% av alla elever som börjar på naturvetenskaplig och teknisk linje. I och med kommunaliseringen av skolorna har det varit svårt att få tillgång till de nyblivna elevernas adresser. Projektet finansierades med annonsintäkter. <!-- OCR: "9096". -->
+14 000 tidningar skickades ut, vilket motsvarar 90% av alla elever som börjar på naturvetenskaplig och teknisk linje. I och med kommunaliseringen av skolorna har det varit svårt att få tillgång till de nyblivna elevernas adresser. Projektet finansierades med annonsintäkter.
 
 Chef under året har varit [[Ewa Wiman]]. Scientiumredaktionen bistod med produktionen.
 
@@ -146,13 +148,15 @@ Uppföljningen av NT-projektet detta år uppsköts till början av 1993 eftersom
 
 Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
 
-UF-shopen, som arbetar med att ta fram saker med FUF-tryck till ett rimligt pris, utökade sitt sortiment.
+[[UF-shopen]], som arbetar med att ta fram saker med FUF-tryck till ett rimligt pris, utökade sitt sortiment.
 
 Ett första försök att samla intressanta aktivitetstips till ett häfte, den s.k. [aktivitetsboken](../../verksamheter/Aktivitetsboken.md), gjordes under 1992. För närvarande skickas den ut till nystartade föreningar, men ska i en förbättrad version delas ut till alla föreningar.
 
 Under 1992 påbörjades arbetet med en UF-karta, där alla Sveriges UF-föreningar är markerade. Kartan ska göra det lättare för intresserade att finna lämpliga föreningar i sina hemtrakter.
 
 ### Almanackan
+
+Ref: [[Almanackan]]
 
 Den 5:e upplagan av Unga Forskares almanacka med formelsamling har även i år sålts till medlemmarna, nu också i en lyxversion i oxblodsläder. Formelsamlingen har ytterligare utvidgats. Upplagan var 800 exemplar.
 
@@ -164,7 +168,7 @@ Ref: [SIYSS (Stockholm International Youth Science Seminar)](../../verksamheter/
 
 För 17:e året i rad arrangerades Stockholm International Youth Science Seminar (SIYSS). I år deltog 31 personer varav fem var svenska ledare. Representerade länder var [Australien](../../platser/länder/Australien.md), [Danmark](../../platser/länder/Danmark.md), Hongkong, Irland, Japan, [Kanada](../../platser/länder/Kanada.md), Nederländerna, [Norge](../../platser/länder/Norge.md), Puerto Rico, Ryssland, Schweiz, Spanien, Storbritannien, Sverige, [Tyskland](../../platser/länder/Tyskland.md) och USA.
 
-Som tidigare bestod stora delar av programmet av [Nobelstiftelsens](../../organisationer/Nobelstiftelsen.md) arrangemang för nobelpristagarna. En annan huvudattraktion var den sedvanliga guidade rundvandringen på kungliga slottet som i år avslutades med en audiens hos drottning Silvia. Nytt för i år var ett studiebesök på Nobelstiftelsen, en rundvandring på DN/Expressen och planetariet [Cosmonova](../../organisationer/Cosmonova.md). I övrigt fick deltagarna även besöka [Karolinska Institutet](../../skolor/KI%20(Karolinska%20Institutet).md), [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md), [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md) och [Uppsala universitet](../../skolor/Uppsala%20universitet.md). Under veckan fick de också uppleva en hel del julmat, svenska traditioner och skridskoåkning. Chefer var [[Monika Adsten]] och [[Maria Jonsson]].
+Som tidigare bestod stora delar av programmet av [Nobelstiftelsens](../../organisationer/Nobelstiftelsen.md) arrangemang för nobelpristagarna. En annan huvudattraktion var den sedvanliga guidade rundvandringen på kungliga slottet som i år avslutades med en audiens hos drottning Silvia. Nytt för i år var ett studiebesök på Nobelstiftelsen, en rundvandring på [[DN (Dagens Nyheter)|DN]]/[[Expressen]] och planetariet [Cosmonova](../../organisationer/Cosmonova.md). I övrigt fick deltagarna även besöka [Karolinska Institutet](../../skolor/KI%20(Karolinska%20Institutet).md), [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md), [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md) och [Uppsala universitet](../../skolor/Uppsala%20universitet.md). Under veckan fick de också uppleva en hel del julmat, svenska traditioner och skridskoåkning. Chefer var [[Monika Adsten]] och [[Maria Jonsson]].
 
 ### Internationella gruppen
 
@@ -197,7 +201,7 @@ Förbundets föreningar är uppdelade i sju distrikt: Norrlandsdistriktet ([[UFN
 |---|---|---|---|---|
 | UFB | Värmland | 4 | Örebro | 1979 |
 | | Örebro | 5 | | |
-| | Västmanland | ? <!-- OCR: "vå" --> | | |
+| | Västmanland | 2 | | |
 | | Kopparberg | 3 | | |
 | | Södermanland | 0 | | |
 | UFCX | Uppsala | 13 | Uppsala | 1981 |
@@ -207,18 +211,18 @@ Förbundets föreningar är uppdelade i sju distrikt: Norrlandsdistriktet ([[UFN
 | | Älvsborg | 6 | | |
 | | Halland | 1 | | |
 | UFN | Västernorrland | 8 | Umeå | 1984 |
-| | Jämtland | ? <!-- OCR: "i" --> | | |
+| | Jämtland | 1 | | |
 | | Västerbotten | 4 | | |
 | | Norrbotten | 6 | | |
 | UFS | Stockholm | 34 | Stockholm | 1976 |
 | UFSk | Blekinge | 3 | Lund | 1977 |
 | | Kristianstad | 2 | | |
 | | Malmöhus | 20 | | |
-| UFÖS | Östergötland | ? <!-- OCR: "u" --> | Linköping | 1981 |
-| | Jönköping | 1 <!-- OCR: "1"; osäkert --> | | |
+| UFÖS | Östergötland | 11 | Linköping | 1981 |
+| | Jönköping | 11 | | |
 | | Kronoberg | 1 | | |
 | | Kalmar | 5 | | |
-| | Gotland | ? <!-- OCR: "[Ht" --> | | |
+| | Gotland | 0 | | |
 
 >[!tabell]
 > Föreningarnas fördelning över Sverige.
@@ -231,6 +235,14 @@ Vid årsskiftet 1992/93 fanns det 160 föreningar anslutna till förbundet. En d
 
 Under året antogs 26 nya föreningar till Förbundet Unga Forskare. Dessutom avregistrerades 18 föreningar. Vid årets slut hade Förbundet 3 369 medlemmar registrerade i föreningarna, varav 2 950 mellan 7-25 år.
 
+```mermaid
+xychart-beta
+	title "Förbundets medlemsantal 1977-1992"
+	x-axis ["77", "78", "79", "80", "81", "82", "83", "84", "85", "86", "87", "88", "89", "90", "91", "92"]
+	y-axis 0 --> 6000
+	bar [2400, 3350, 4000, 5500, 5600, 5300, 5400, 5100, 5000, 4700, 4650, 4550, 4350, 5150, 4600, 3369]
+```
+
 >[!figur]
 > Förbundets medlemsantal 1977-1992
 
@@ -239,15 +251,23 @@ Totalt 3 972 sammankomster berättigade till aktivitetsstöd redovisades under p
 >[!warning]
 > Riksstämman 1993 beslutade att meningen om stödets storlek under rubriken Lokalföreningar skulle ändras till: "Stödets storlek är baserat på antalet medlemmar och antalet aktiviteter enligt en trappstegsmodell." (§7 i [protokollet](Protokoll%20-%20RS%201993.md)). Texten ovan är den ursprungliga.
 
+```mermaid
+xychart-beta
+	title "Redovisade aktiviteter 1979-1992"
+	x-axis ["79/80", "80/81", "81/82", "82/83", "83/84", "84/85", "85/86", "86/87", "87/88", "88/89", "89/90", "90/91", "91/92"]
+	y-axis 0 --> 5000
+	bar [2300, 2500, 2900, 2600, 2700, 2950, 2850, 3600, 3950, 4000, 4350, 4650, 3972]
+```
+
 >[!figur]
 > Redovisade aktiviteter 1979-1992
 
 | Ämnesområde | Förening med ett ämnesområde | Förening med flera ämnesområden | Totalt |
 |---|---|---|---|
-| Astronomi | 0 | ? <!-- OCR: "so" --> | ? <!-- OCR: "RR" --> |
-| Biologi | 3 | 55 <!-- OCR: "böj"; 55 räknat ur totalen --> | 58 |
-| Datorteknik | 18 | 92 <!-- OCR: "92”"; 18 + 92 ≠ 107 --> | 107 |
-| Elektronik | 0 | 79 | 73 <!-- OCR: "73 Up"; 0 + 79 ≠ 73 --> |
+| Astronomi | 0 | 54 | 54 |
+| Biologi | 3 | 55 | 58 |
+| Datorteknik | 15 | 92 | 107 |
+| Elektronik | 0 | 75 | 75 |
 | Foto | 4 | 48 | 52 |
 | Fysik | 0 | 62 | 62 |
 | Geologi | 1 | 19 | 20 |
@@ -307,7 +327,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Atlas Copco AB]]
 - [[Awapatent AB]]
 - [Ax:son Johnsons Stift., Axel och Margaret](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
-- [[Helge Ax:son Johnsons stiftelse|Ax:son Johnsons Stift., Helge]] <!-- OCR: "Ax:son Johnsons Suft., Helge". -->
+- [[Helge Ax:son Johnsons stiftelse|Ax:son Johnsons Stift., Helge]]
 - [Babs Stip.fond, Gundel Cornelia (GCB)](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md)
 - [[Banankompaniet]]
 - [Bertil Wollerts Stipendiefond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
@@ -321,7 +341,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Civilingenjörsförbundet]]
 - [[CW Communications AB]]
 - [[Duni-Bilå AB]]
-- [[Erik Johan Ljungbergs utbildningsfond|Ljungbergs Utbildn.fond, Erik Johan]] <!-- OCR: står mellan "Duni-Bilå AB" och "Flygt AB" i vänster spalt och en gång till överst i höger spalt. Dubblett i källan eller felläsning? -->
+- [[Erik Johan Ljungbergs utbildningsfond|Ljungbergs Utbildn.fond, Erik Johan]] <!-- Står två gånger i källan: här i vänster spalt och överst i höger spalt. -->
 - [[Flygt AB]]
 - [[FOA]]
 - [[Folkuniversitetet]]
@@ -372,7 +392,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Procordia AB]]
 - [[Saab-Ana Norr]]
 - [[Saab-Scania AB]]
-- [[SACO/SR|SACO/SR Centralorganisation]] <!-- OCR: "SACOY/SR". -->
+- [[SACO/SR|SACO/SR Centralorganisation]]
 - [[SAF (Svenska Arbetsgivareföreningen)|SAF, Svenska Arbetsgivareföreningen]]
 - [Sandvik AB](../../organisationer/Sandvik.md)
 - [[SCA]]

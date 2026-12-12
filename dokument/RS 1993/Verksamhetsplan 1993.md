@@ -6,9 +6,9 @@ kategorier:
   - "[[verksamhetsplan]]"
 ---
 
-Förbundsstyrelsens förslag till verksamhetsplan för 1993/94, bilaga 9 till protokollet från riksstämman 1993. Stämman antog verksamhetsplanen med alternativ 2, profilering utåt, som särskilt mål, och antog ett tillägg om förenings- och distriktsstöd (bilaga 10, sist i den här filen). Se §14 i [protokollet](Protokoll%20-%20RS%201993.md).
+Förbundsstyrelsens förslag till verksamhetsplan för 1993/94, bilaga 9 och 10 till protokollet från riksstämman 1993. Stämman antog verksamhetsplanen med alternativ 2, profilering utåt, som särskilt mål, och antog ett tillägg om förenings- och distriktsstöd (bilaga 10, före avsnittet Stora arrangemang i den här filen). Se §14 i [protokollet](Protokoll%20-%20RS%201993.md).
 
-<!-- Konverterad från den inskannade bilagan till RS 1993-protokollet. Försättsbladet och innehållsförteckningen (oläslig i OCR:n) är borttagna, liksom illustrationer, bildtexter i marginalen och sidhuvudet "Förbundet Unga Forskares Verksamhetsplan 93/94". -->
+<!-- Konverterad från den inskannade bilagan till RS 1993-protokollet. Försättsbladet och innehållsförteckningen (oläslig i OCR:n) är borttagna, liksom sidhuvudet "Förbundet Unga Forskares Verksamhetsplan 93/94". -->
 
 Planen är förbundsstyrelsens förslag på hur Förbundet Unga Forskare skall arbeta under det kommande verksamhetsåret. Förslaget är utarbetat i samråd med arbetsgrupperna.
 
@@ -32,6 +32,9 @@ Som tidigare nämnts består Förbundet Unga Forskare av cirka 160 föreningar �
 
 Föreningarna har organiserat sig i sju distrikt med var sin distriktsstyrelse. Distriktens uppgift är att öka samhörigheten mellan distriktets föreningar och att hjälpa dem med utbildning i föreningskunskap. Distrikten arrangerar dessutom kurser i naturvetenskap och teknik.
 
+>[!todo]
+> Figur i marginalen, läggs till som svg. Bildtext: "Föreningarna har organiserat sig i sju distrikt."
+
 Eftersom en stor del av förbundets verksamhet äger rum på gymnasieskolor har förbundet sedan länge ett kontaktnät på de skolor i Sverige som har naturvetenskapliga och tekniska utbildningsprogram. Det finns minst en kontaktlärare på varje sådan skola. Dessa kan sprida information till elever som inte känner till Unga Forskare och som inte är med i någon förening.
 
 Förbundet svarar för de verksamheter som görs för alla unga forskare i Sverige. Högsta beslutande organ för detta är [riksstämman](../../verksamheter/RS%20(Riksstämman).md), men mellan riksstämmorna fungerar [förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) som företrädare för förbundet och ansvarar för att verksamhetsplanen genomförs.
@@ -42,7 +45,10 @@ Förbundsstyrelsens ledamöter har delat in sig i tre utskott: verkställande ut
 
 Förbundskansliet är till för att underlätta det ideella arbetet, och är beläget i Stockholms Gamla Observatorium. Där finns datorer, laserskrivare och övrig kontorsutrustning.
 
-För att sköta de dagliga rutinerna har förbundet två anställda förbundsadminstratörer. På så sätt kan kansliet effektivt stödja den rikstäckande verksamheten. I övrigt sköts allt arbete ideellt, med undantag för tillfälliga projektanställningar.
+För att sköta de dagliga rutinerna har förbundet två anställda förbundsadministratörer. På så sätt kan kansliet effektivt stödja den rikstäckande verksamheten. I övrigt sköts allt arbete ideellt, med undantag för tillfälliga projektanställningar.
+
+>[!todo]
+> Figur i marginalen, läggs till som svg. Bildtext: "Förbundskansliet ligger i Stockholms g:a observatorium"
 
 ### FUF:s medlemskap i andra organisationer
 
@@ -56,13 +62,13 @@ Förbundet är en av medlemsorganisationerna i [Studiefrämjandet](../../organis
 
 ### Förutsättningar
 
-Förbundsstyrelsens huvudsakliga uppgift är att administrera de gemensamma resurserna. För verksamheten är förbundsstyrelsen helt beroende av att det finns verksamhetsgrupper som vill arbeta med de olika projekten. Verksamhetsplanen är därför skrivna i enlighet med gruppernas idéer.
+Förbundsstyrelsens huvudsakliga uppgift är att administrera de gemensamma resurserna. För verksamheten är förbundsstyrelsen helt beroende av att det finns verksamhetsgrupper som vill arbeta med de olika projekten. Verksamhetsplanen är därför skriven i enlighet med gruppernas idéer.
 
 Varje verksamhetsgrupp har en egen budget och de flesta söker själva pengar från sponsorer. Pengar som en sponsor ger med ett bestämt ändamål kallas bundna, och går till det speciella projektets budget. Vi räknar med att få 730 kkr i bundna medel 1993.
 
-Men förbundet får även pengar att använda där de behövs bäst, de obundna bidragen. Merparten kommer från några få stora sponsorer. Totalt räknar vi med att 1993 få in 315 kkr i obunda medel. I denna plan beskrivs hur förbundsstyrelsen vill använda pengarna.
+Men förbundet får även pengar att använda där de behövs bäst, de obundna bidragen. Merparten kommer från några få stora sponsorer. Totalt räknar vi med att 1993 få in 315 kkr i obundna medel. I denna plan beskrivs hur förbundsstyrelsen vill använda pengarna.
 
-Statsbidraget går till kostnaderna för fast anställda och administation.
+Statsbidraget går till kostnaderna för fast anställda och administration.
 
 ## Intern verksamhet
 
@@ -85,12 +91,14 @@ På grund av det kärva ekonomiska läget kommer Scientium under 1993 endast att
 
 Ref: [Infogruppen](../../verksamheter/Infogruppen.md)
 
-För att öka vi-känslan inom organisationen kommer UF-shopen att fortsätta att sälja tröjor, pennor, miniräknare och annat som medlemmarna vill köpa. Informationsgruppen kommer att arbeta vidare med att ta fram nya UF-affischer samt att säkra Unga Forskares historia genom att sammanställa ett bildregister med de bilder som finns från arrangemang genom tiderna.
+För att öka vi-känslan inom organisationen kommer [[UF-shopen]] att fortsätta att sälja tröjor, pennor, miniräknare och annat som medlemmarna vill köpa. Informationsgruppen kommer att arbeta vidare med att ta fram nya UF-affischer samt att säkra Unga Forskares historia genom att sammanställa ett bildregister med de bilder som finns från arrangemang genom tiderna.
 
 >[!yrkande]
 > Förbundsstyrelsens förslag är att UF-shopen skall uppvisa nollresultat samt att infogruppen tillförs 10 kkr av de obundna medlen.
 
 ### Almanackan
+
+Ref: [[Almanackan]]
 
 Unga Forskares almanacka med formelsamling, som nu görs av en självständig arbetsgrupp, kommer återigen att revideras, utökas och säljas.
 
@@ -109,6 +117,9 @@ Vi vill även lägga upp en nationell databas för specialarbetena. Idag arkiver
 
 Projektet skall vara helt självfinansierat.
 
+>[!todo]
+> Figur i marginalen, läggs till som svg. Bildtext: "Vetenskapligt arbetssätt."
+
 ### Frukthelgen
 
 Ref: [Frukthelgen](../../verksamheter/Frukthelgen.md)
@@ -122,7 +133,7 @@ För att samordna och diskutera Unga Forskares verksamhet på riks- och eventuel
 
 Ref: [Bertil Wollerts stipendiefond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
 
-Förbundsstyrelsen har ett antal år fördelat sex stipendier à 5000 kr till projekt i föreningarna. För 1993/94 vill Förbundsstyrelsen utöka med ett resestipendium à 1000 kr som skall användas för att förbättra kontakten mellan föreningarna. <!-- OCR: "sex stipendier & 5000 kr" och "resestipendium 4 1000 kr". -->
+Förbundsstyrelsen har ett antal år fördelat sex stipendier à 5000 kr till projekt i föreningarna. För 1993/94 vill Förbundsstyrelsen utöka med ett resestipendium à 1000 kr som skall användas för att förbättra kontakten mellan föreningarna.
 
 Pengarna kommer från Bertil Wollerts stipendiefond på [Tekniska museet](../../organisationer/Tekniska%20Museet.md) och sponsorer.
 
@@ -152,9 +163,40 @@ Under 1993/94 planerar förbundet att genomföra ytterligare minst en skolturné
 
 ### NT-Scientium
 
+Ref: [[NT-projektet]]
+
 De två senaste åren har samtliga elever som påbörjat naturvetenskapliga eller tekniska gymnasiestudier fått ett speciellt informationsnummer av Scientium i sin brevlåda. Detta är en enormt viktig del i informationsstrategin och kommer att genomföras även under 1993/94.
 
 NT-Scientium finansieras helt med annonsintäkter.
+
+## Förenings- och distriktstöd
+
+>[!warning]
+> Det här avsnittet är bilaga 10 till protokollet, förbundsstyrelsens tillägg till verksamhetsplanen som stämman antog under §14. Det ligger som ett eget blad efter verksamhetsplanen i källan, men enligt en handskriven anteckning hör det till sid 4, före rubriken "Stora arrangemang", och står därför här.
+
+Tack vare att vi är så många i förbundet kan vi ha centrala resurser som stöder distrikt och föreningar. Men man måste komma ihåg att både distrikten och föreningarna är självständiga enheter som måste klara sig själva.
+
+### Distriktstöd
+
+En stor och viktig del av verksamheten inom Unga Forskare sker i distrikten. Distrikten har ofta egna sponsorer men finansierar sin verksamhet främst med landstingsbidrag. När föreningarna i ett län tillsammans kommit upp i 300 medlemmar får distriktet bidrag av landstinget.
+
+Förbundsstyrelsen vill 1993 fördela 15 kkr bland de distrikt som ej får landstingsbidrag.
+
+### Distriktrepresentation
+
+För att distrikten skall kunna delta i förbundsstyrelsens arbete betalar FUF för att en representant från varje distrikt skall kunna delta på varje förbundsstyrelsemöte. Tyvärr har distrikten hittills utnyttjat denna möjlighet dåligt.
+
+### Föreningsstöd
+
+Till skillnad från de flesta andra riksorganisationer går i FUF pengar ut till föreningarna och medlemmarna. När föreningarna rapporterat adresser, aktiviteter och antal medlemmar till kansliet sammanställs dessa uppgifter och rapporteras till staten som grund för statsbidraget.
+
+Före 1991 hade staten bestämt hur det statliga aktivitetsbidraget skulle föras tillbaka till föreningarna. När statens anvisningar togs bort beslutade styrelsen om ett nytt (bättre!) bidragssystem där pengarna fördelas enligt ett trappstegssystem där föreningarna får bidrag både för antalet aktiviteter och antalet medlemmar.
+
+Förbundsstyrelsen tror att vårt bidragssystem i år kommer att leda till att 84 kkr betalas ut till föreningarna.
+
+### Serviceutskottet
+
+Förbundsstyrelsens serviceutskott ordnade -91 nya medlemskort och arbetar nu med att förbättra den föreningsstartarlåda som skickas ut till nya föreningar.
 
 ## Stora arrangemang
 
@@ -189,6 +231,9 @@ SIYSS är ett led i förbundets internationella utbyte och ungdomarna är ofta s
 
 SIYSS finansieras helt med deltagaravgifter.
 
+>[!todo]
+> Figur i marginalen, läggs till som svg. Bildtext: "25 stipendiater från hela världen..."
+
 ### NORNA, Nordiska naturvetenskapliga ungdomsveckan
 
 Ref: [NORNA (Nordiska naturvetenskapliga ungdomsveckan)](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md)
@@ -207,7 +252,7 @@ Flera av Förbundets arbetsgrupper arbetar med internationellt utbyte. Vi föres
 
 ### EG-utställningen 1995
 
-Förbundet har under 1992 att ansökt om att stå som värd för [EG-utställningen](../../organisationer/EU%20Contest.md) 1995, vilken är EG:s motsvarighet till Utställningen Unga Forskare.
+Förbundet har under 1992 ansökt om att stå som värd för [[EG-utställningen]] 1995, vilken är EG:s motsvarighet till Utställningen Unga Forskare.
 
 EG-utställningen kommer helt att finansieras av EG-kommissionen.
 
@@ -247,32 +292,3 @@ Förbundets verksamhet bara ökar. Allt fler arbetsgrupper och projekt startar o
 Samtidigt märker vi att allt fler i samhället inser hur viktigt ungdomars intresse för naturvetenskap och teknik är. Det är underbart att få lyfta blicken från asfalten och försöka förstå sambanden i universum eller humuslagret. Det finns en glädje i att utforska sin omvärld som vi under 1993/94 vill förmedla till ännu fler!
 
 Med FUF mot stjärnorna!
-
-## Förenings- och distriktstöd
-
->[!warning]
-> Det här avsnittet är bilaga 10 till protokollet, förbundsstyrelsens tillägg till verksamhetsplanen som stämman antog under §14. Det ligger som ett eget blad efter verksamhetsplanen i källan.
-
-Tack vare att vi är så många i förbundet kan vi ha centrala resurser som stöder distrikt och föreningar. Men man måste komma ihåg att både distrikten och föreningarna är självständiga enheter som måste klara sig själva.
-
-### Distriktstöd
-
-En stor och viktig del av verksamheten inom Unga Forskare sker i distrikten. Distrikten har ofta egna sponsorer men finansierar sin verksamhet främst med landstingsbidrag. När föreningarna i ett län tillsammans kommit upp i 300 medlemmar får distriktet bidrag av landstinget.
-
-Förbundsstyrelsen vill 1993 fördela 15 kkr bland de distrikt som ej får landstingsbidrag.
-
-### Distriktrepresentation
-
-För att distrikten skall kunna delta i förbundsstyrelsens arbete betalar FUF för att en representant från varje distrikt skall kunna delta på varje förbunsstyrelse möte. Tyvärr har distrikten hittills utnyttjat denna möjlighet dåligt. <!-- OCR: raden "distriken" står ensam före "denna möjlighet dåligt"; tolkad som en rest av radbrytningen. -->
-
-### Föreningsstöd
-
-Till skillnad från de flesta andra riksorgansationer går i FUF pengar ut till föreningarna och medlemmarna. När föreningarna rapporterat adresser, aktiviteter och antal medlemmar till kansliet sammanställs dessa uppgifter och rapporteras till staten som grund för statsbidraget.
-
-Före 1991 hade staten bestämt hur det statliga aktivitetsbidraget skulle föras tillbaka till föreningarna. När statens anvisningarna togs bort beslutade styrelsen om ett nytt (bättre!) bidragssystem där pengarna fördelas enligt ett trappstegssystem där föreningarna får bidrag både för antalet aktiviteter och antalet medlemmar.
-
-Förbundsstyrelsen tror att vårt bidragssystem i år kommer att leda till att 84 kkr betalas ut till föreningarna.
-
-### Serviceutskottet
-
-Förbundsstyrelsens serviceutskott ordnade -91 nya medlemskort och arbetar nu med att förbättra den föreningsstartarlåda som skickas ut till nya föreningar.

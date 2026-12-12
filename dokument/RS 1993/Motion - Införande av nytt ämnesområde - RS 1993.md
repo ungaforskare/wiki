@@ -27,7 +27,7 @@ Joakim Byström, Patrik Jonsson
 
 ## Motionssvar
 
-<!-- Rubrik i källan: "Förbundsstyrelsens yttrande över den motion som inkommit till Förbundet Unga Forskares Riksstämma". Namnteckningarna under yttrandet är borttagna. --> <!-- OCR: rubrikens slut är delvis oläsligt ("örbun nga Forskares Riksstämm i"); ev. följer ett årtal. -->
+<!-- Rubrik i källan: "Förbundsstyrelsens yttrande över den motion som inkommit till Förbundet Unga Forskares Riksstämma 1993". Namnteckningarna under yttrandet är borttagna. -->
 
 Motion om införande av ett nytt ämnesområde.
 

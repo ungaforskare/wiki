@@ -50,11 +50,11 @@ kategorier:
 >[!beslut]
 > Mötet beslutar att bordlägga frågan om justering av röstlängd till dess att behov av justering uppkommer.
 
-> Röstlängden justerades under punkt 14 Verksamhetsberättelse vid omröstningen om Förbundsstyrelsens särskilda mål. <!-- OCR: "punkt 14 Verksamhetsberättelse"; §14 är Verksamhetsplan (omröstningen om särskilt mål står där). Står det så i pdf:en? -->
+> Röstlängden justerades under punkt 14 Verksamhetsberättelse vid omröstningen om Förbundsstyrelsens särskilda mål. <!-- "punkt 14 Verksamhetsberättelse" i källan; omröstningen om det särskilda målet hölls under §14 Verksamhetsplan. -->
 
 ## §7 Verksamhetsberättelse
 
-> [[Jonas Buensoz]] föredrar verksamhetsberättelsen för 1993. <!-- OCR: "för 1993"; verksamhetsberättelsen (bilaga 3) gäller 1992 ("Årsberättelse 1992", "Verksamhetsberättelse 1992/93"). Står det så i pdf:en? -->
+> [[Jonas Buensoz]] föredrar verksamhetsberättelsen för 1993. <!-- Så i källan; verksamhetsberättelsen gäller 1992. -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna med följande ändring: På sid.8 under rubriken Lokalföreningar skall meningen om stödets storlek ändras till (bilaga 3):
@@ -63,14 +63,14 @@ kategorier:
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1993 samt kommentaren till den ekonomiska berättelsen. <!-- OCR: paragrafnumret läses "88"; "för 1993" (räkenskapsåret är 1992, jfr §10–§11). -->
+> Förbundskassör [[Björn Berg]] föredrar styrelsens resultat- och balansräkning för 1993 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §9 Revisionsberättelse
 
-> [[Björn Berg]] föredrar revisorernas berättelse för 1993. <!-- OCR: "för 1993" (räkenskapsåret är 1992). -->
+> [[Björn Berg]] föredrar revisorernas berättelse för 1993. <!-- "för 1993" i källan; räkenskapsåret är 1992. -->
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -101,7 +101,7 @@ kategorier:
 > - [[HUGA|Unga Forskare Huga]], Sundsvall, [[UFN (Unga Forskare Norrland)|UFN]]
 > - [[Vilhelminas Unga Uppfinnare]], Vilhelmina, [[UFN (Unga Forskare Norrland)|UFN]]
 > - [[Lidingö Unga Forskare]], Lidingö, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
-> - [[LUF]], Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
+> - [[LUFT]], Malmö, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 > - [[Österlens dataklubb]], Hammenhög, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 > - [[KAD]], Linköping, [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 
@@ -155,7 +155,7 @@ kategorier:
 > [[Björn Berg]] föredrar styrelsens förslag till budget 1993.
 
 >[!beslut]
-> Beslutas att fastställa styrelsens förslag till budget 1993 (bilaga 10). <!-- OCR: "bilaga 10", samma nummer som tillägget till verksamhetsplanen i §14. Står det så i pdf:en? -->
+> Beslutas att fastställa styrelsens förslag till budget 1993 (bilaga 10).
 
 ## §17 Val av förbundsordförande
 
@@ -225,7 +225,7 @@ kategorier:
 10. Tillägg till verksamhetsplanen (och budget 1993)
 
 >[!warning]
-> Protokollet har ingen egen bilagelista. Listan ovan är redaktionens och bygger på bilagehänvisningarna i protokollets paragrafer; titlarna är hämtade från paragraferna. Bilaga 10 hänvisas till två gånger: för tillägget till verksamhetsplanen (§14) och för budgeten (§16). Källan innehåller bilaga 1, 3, 7, 8, 9 och tillägget till verksamhetsplanen (bilaga 10, "Förenings- och distriktstöd"). Dagordningen, de ekonomiska bilagorna och budgeten finns inte i källan. Närvarolistan (bilaga 1) återges bara som röstlängd.
+> Protokollet har ingen egen bilagelista. Listan ovan är redaktionens och bygger på bilagehänvisningarna i protokollets paragrafer; titlarna är hämtade från paragraferna. Bilaga 10 hänvisas till två gånger: för tillägget till verksamhetsplanen (§14) och för budgeten (§16), som hör till verksamhetsplanen. Verksamhetsberättelsens försättsblad är märkt bilaga 3, 4, 5 och 6, och verksamhetsplanens bilaga 9 och 10. Dagordningen saknas i källan, och de ekonomiska bilagorna och budgeten är inte med i den inskannade källan. Närvarolistan (bilaga 1) återges bara som röstlängd. Avregistreringarna står direkt i §12 och inte i någon bilaga, men återges också i en egen fil.
 
 ### Röstlängd
 
@@ -234,6 +234,10 @@ Se [Röstlängd - RS 1993](Röstlängd%20-%20RS%201993.md).
 ### Verksamhetsberättelse 1992
 
 Se [Verksamhetsberättelse 1992](Verksamhetsberättelse%201992.md).
+
+### Föreningar för avregistrering
+
+Se [Föreningar för avregistrering - RS 1993](Föreningar%20för%20avregistrering%20-%20RS%201993.md).
 
 ### Antagna föreningar
 
