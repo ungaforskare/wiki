@@ -96,7 +96,7 @@ kategorier:
 >[!reservation]
 > Följande personer väljer att reservera sig mot beslutet:
 >
-> [[Stefan Barth]] från [[Gislaveds Unga Forskare|GUF]], [Martin Lennartsson](../../personer/Martin%20Lennartsson.md) från [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md), [[Erik Druid]] från [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) <!-- GUF tolkat som Gislaveds Unga Forskare, som Stefan Bart är ombud för enligt närvarolistan. -->
+> [[Stefan Barth]] från [GUF](../../föreningar/Gislaveds%20Unga%20Forskare.md), [Martin Lennartsson](../../personer/Martin%20Lennartsson.md) från [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md), [[Erik Druid]] från [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) <!-- GUF tolkat som Gislaveds Unga Forskare, som Stefan Bart är ombud för enligt närvarolistan. -->
 
 >[!beslut]
 > RS beslutar
@@ -481,7 +481,7 @@ Omval:
 Nyval:
 
 - [Linus Gustafsson](../../personer/Linus%20Gustafsson.md) <!-- Källan stavar "Linus Gustavsson". -->
-- [[Linda Johansson]]
+- [Linda Johansson](../../personer/Linda%20Johansson.md)
 
 >[!yrkande]
 > [Martin Lennartsson](../../personer/Martin%20Lennartsson.md) yrkar

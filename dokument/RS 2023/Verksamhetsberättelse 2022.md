@@ -496,7 +496,7 @@ Unga Forskare samarbetar med många olika organisationer, företag och stiftelse
 - [[Linnéuniversitetet]]
 - [Lunds universitet](../../skolor/Lunds%20universitet.md)
 - [Lunds universitet](../../skolor/Lunds%20universitet.md) naturvetenskapliga fakulteten
-- [[Lunds tekniska högskola]]
+- [Lunds tekniska högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
 - [Luleå tekniska universitet](../../skolor/Luleå%20tekniska%20universitet.md)
 - [Malmö universitet](../../skolor/Malmö%20universitet.md)
 - [Mälardalens universitet](../../skolor/Mälardalens%20universitet.md)

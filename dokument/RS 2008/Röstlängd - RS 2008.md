@@ -18,13 +18,13 @@
 
 9. [Erika Wiberg](../../personer/Erika%20Wiberg.md) ([[Epsilon]])
 
-10. [[Peter Eriksson]] ([[Proxxi]])
+10. [[Peter Eriksson]] ([Proxxi](../../föreningar/Proxxi.md))
 
-11. [[Karin Andersson]] ([MNF](../../föreningar/MNF.md))
+11. [[Karin Andersson]] ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 
-12. [Martin Norlin](../../personer/Martin%20Norlin.md) ([MNF](../../föreningar/MNF.md))
+12. [Martin Norlin](../../personer/Martin%20Norlin.md) ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 
-13. [Aleksander Lundqvist](../../personer/Aleksander%20Lundqvist.md) ([MNF](../../föreningar/MNF.md))
+13. [Aleksander Lundqvist](../../personer/Aleksander%20Lundqvist.md) ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 
 14. [[Ansari Haji Chefeh]] ([[Malmö Latinskolas Unga Forskare Förening]])
 

@@ -48,7 +48,7 @@ Ref: [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdoms
 
 Ansvarig: [Mikael Nilsson](../../personer/Mikael%20Nilsson.md)
 
-NORNA är ett veckolångt sommarläger för gymnasieungdomar som har arrangerats varje år sedan 1983. Syftet med NORNA är att skapa möjligheter för intresserade ungdomar från hela Norden att träffa varandra, samt ge dem ett roligt och annorlunda komplement till skolundervisningen. NORNA 2000 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [[Helgö]] i Mälaren strax utanför Stockholm, mellan den 24 och den 29 juli.
+NORNA är ett veckolångt sommarläger för gymnasieungdomar som har arrangerats varje år sedan 1983. Syftet med NORNA är att skapa möjligheter för intresserade ungdomar från hela Norden att träffa varandra, samt ge dem ett roligt och annorlunda komplement till skolundervisningen. NORNA 2000 arrangerades tillsammans med [Kaggeholms folkhögskola](../../skolor/Kaggeholms%20folkhögskola.md) på [Helgö](../../platser/orter/Helgö.md) i Mälaren strax utanför Stockholm, mellan den 24 och den 29 juli.
 
 Årets NORNA samlade 40 deltagare, varav två danska och sju norska. Andelen skolstipendiater var 80% medan övriga deltagare kom från Unga Forskare-föreningar i Sverige, Norge och Danmark. <!-- OCR: "8090", tolkat som 80%. -->
 
@@ -84,13 +84,13 @@ Ansvarig: [Jens Ekengren](../../personer/Jens%20Ekengren.md)
 
 På Riksstämman, det högsta beslutande organet för förbundet, väljer medlemmarna den styrelse som under året ska förvalta och leda förbundet. Riksstämman är ett bra tillfälle att påverka förbundets verksamhet och att träffa andra unga forskare från hela Sverige.
 
-År 2000 anordnade [Östergötland-Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) Riksstämman i [[Norrköping]]. Stämman samlade ett 50-tal deltagare från hela Sverige. I de plenumförberedande diskussionerna lades mycket tid på att diskutera förbundets framtida inriktning och vem förbundet är till för. Förutom själva årsmötet och diskussionerna hölls ett studiebesök på Campus Norrköping där lärare från [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md) höll föreläsningar.
+År 2000 anordnade [Östergötland-Smålandsdistriktet](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) Riksstämman i [Norrköping](../../platser/orter/Norrköping.md). Stämman samlade ett 50-tal deltagare från hela Sverige. I de plenumförberedande diskussionerna lades mycket tid på att diskutera förbundets framtida inriktning och vem förbundet är till för. Förutom själva årsmötet och diskussionerna hölls ett studiebesök på Campus Norrköping där lärare från [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md) höll föreläsningar.
 
 ## Scientium
 
 Ref: [Scientium](../../verksamheter/Scientium.md)
 
-Ansvarig: [[Karin Stenback]]
+Ansvarig: [Karin Stenback](../../personer/Karin%20Stenback.md)
 
 Scientium är förbundets medlemstidning och innehåller information om vad som sker i förbundet samt naturvetenskapliga och tekniska artiklar. Scientium har under år 2000 kommit ut med fyra nummer. Nummer ett kom ut under våren och de tre sista under hösten och vintern. Nummer tre av tidningen var "NT-guiden" som gavs ut av NT-guide gruppen i samarbete med Scientiumredaktionen. Detta nummer kom ut under oktober månad.
 
@@ -128,7 +128,7 @@ Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
 Ansvarig: [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 
-Utbildningsgruppen genomförde under år 2000 en utbildningshelg för förbundsstyrelsen, som fokuserades på gruppdynamik och styrelsearbete. Dessutom fick förbundsaktiva löpande utbildning i ekonomi och kanslirutiner. En utbildningshelg för aktiva på förbunds- och distriktsnivå, [[Frukthelgen]], planerades för genomförande under januari 2001.
+Utbildningsgruppen genomförde under år 2000 en utbildningshelg för förbundsstyrelsen, som fokuserades på gruppdynamik och styrelsearbete. Dessutom fick förbundsaktiva löpande utbildning i ekonomi och kanslirutiner. En utbildningshelg för aktiva på förbunds- och distriktsnivå, [Frukthelgen](../../verksamheter/Frukthelgen.md), planerades för genomförande under januari 2001.
 
 ## Utställningen Unga Forskare (UUF) och jury/stipendier
 
@@ -182,7 +182,7 @@ Förbundsstyrelsen bestod 2000 av tretton ungdomar, jämngamla med eller något 
 - [Sara Karlsson](../../personer/Sara%20Karlsson.md) (sekreterare). Ledamot sedan 1999.
 - [Joakim Karlsson](../../personer/Joakim%20Karlsson.md). Ledamot sedan 1997.
 - [Martin Olsson](../../personer/Martin%20Olsson.md). Ledamot sedan 2000.
-- [[Helena Persson]] (kassör). Ledamot sedan 2000.
+- [Helena Persson](../../personer/Helena%20Persson.md) (kassör). Ledamot sedan 2000.
 - [Anders Sahlman](../../personer/Anders%20Sahlman.md). Ledamot sedan 2000.
 - [José-Gabriel Sato Folatre](../../personer/José-Gabriel%20Sato%20Folatre.md). Ledamot sedan 1997.
 - [[Patrick Schooner]]. Ledamot sedan 2000.
@@ -197,7 +197,7 @@ Det är i huvudsak verksamhetsgrupper som driver verksamheten på förbundsnivå
 
 Under 2000 har följande verksamhetsgrupper varit aktiva:
 
-- [Scientium](../../verksamheter/Scientium.md): [[Karin Stenback]]
+- [Scientium](../../verksamheter/Scientium.md): [Karin Stenback](../../personer/Karin%20Stenback.md)
 - [Specialarbetsnätverket](../../verksamheter/SAN%20(SpecialarbetsNätverket).md): [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
 - Utbildningsansvarig: [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 - Internationell sekreterare: [Kristina Svensson](../../personer/Kristina%20Svensson.md)
@@ -217,7 +217,7 @@ Det är glädjande att så många företag, högskolor, universitet, stiftelser 
 
 ## Revisorer
 
-Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouseCoopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Svenska Ingenjörssamfundet]], Stockholm. Revisorssuppleanter var [[Ronnie Andersson]], Stockholm och [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings PriceWaterHouseCoopers, Stockholm
+Förbundets revisorer har under året varit [Sune Johnson](../../personer/Sune%20Johnson.md), [Öhrlings PriceWaterHouseCoopers](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Svenska Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md), Stockholm. Revisorssuppleanter var [Ronnie Andersson](../../personer/Ronnie%20Andersson.md) och [Anders Winqvist](../../personer/Anders%20Winqvist.md), Öhrlings PriceWaterHouseCoopers, Stockholm
 
 ## GCB-fonden
 
@@ -249,7 +249,7 @@ Stockholm den 9 maj 2001
 - [Kristofer Hallén](../../personer/Kristofer%20Hallén.md), ordförande
 - [Torbjörn Blixt](../../personer/Torbjörn%20Blixt.md)
 - [[Patrick Schooner]]
-- [[Helena Persson]]
+- [Helena Persson](../../personer/Helena%20Persson.md)
 - [Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)
 - [Martin Olsson](../../personer/Martin%20Olsson.md)
 - [Sara Karlsson](../../personer/Sara%20Karlsson.md)
@@ -269,13 +269,13 @@ Stockholm den 9 maj 2001
 - [Vattenfall AB](../../organisationer/Vattenfall.md)
 - [[Jernkontoret]]
 - [[Fundia]]
-- [[Sandvik]]
-- [[SSAB]]
+- [Sandvik](../../organisationer/Sandvik.md)
+- [SSAB](../../organisationer/SSAB.md)
 
 ### Obundet stöd/övrigt
 
-- [[Crafoordska stiftelsen]]
-- [[Pharmacia]]
+- [Crafoordska stiftelsen](../../organisationer/Crafoordska%20stiftelsen.md)
+- [Pharmacia](../../organisationer/Pharmacia.md)
 
 ### Projektbundet stöd
 
@@ -291,37 +291,37 @@ Stockholm den 9 maj 2001
 
 #### Skolturnén
 
-- [[A&M Ax:son Johnsons stiftelse]]
-- [[AGA|AGA Gas AB]]
+- [A&M Ax:son Johnsons stiftelse](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
+- [AGA Gas AB](../../organisationer/AGA.md)
 - [[Elfa|Elfa AB]]
-- [[Kebo Lab|Kebo Lab AB]]
+- [Kebo Lab AB](../../organisationer/Kebo%20Lab.md)
 
 #### NT-Scientium
 
 - [[CSN (Centrala studiestödsnämnden)|CSN]]
-- [[FRN (Forskningsrådsnämnden)|FRN]] ([Vetenskapsrådet](../../organisationer/Vetenskapsrådet.md))
+- [FRN](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md) ([Vetenskapsrådet](../../organisationer/Vetenskapsrådet.md))
 - [[Teknisk Framsyn]]
 
 #### Specialarbetsnätverket
 
 - [MISTRA](../../organisationer/MISTRA.md)
 - [[Skogs- och jordbrukets forskningsråd|Skogs & Jordbruksforskningsrådet]]
-- [[FRN (Forskningsrådsnämnden)|Forskningsrådsnämnden]]
+- [Forskningsrådsnämnden](../../organisationer/FRN%20(Forskningsr%C3%A5dsn%C3%A4mnden).md)
 - [[Medicinska forskningsrådet]]
 
 #### Utställningen Unga Forskare
 
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
-- [[Civilingenjörsförbundet]]
+- [Civilingenjörsförbundet](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)
 - [Göteborgs Universitet](../../skolor/Göteborgs%20universitet.md)
 - [Intel](../../organisationer/Intel.md)
 - [IVA](../../organisationer/IVA%20(Kungliga%20Ingenjörsakademien).md)
 - [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md)
 - [Linköpings Universitet](../../skolor/LiU%20(Linköpings%20Universitet).md)
 - [Luleå Tekniska Universitet](../../skolor/Luleå%20tekniska%20universitet.md)
-- [[Lunds tekniska högskola|Lunds Tekniska Högskola]]
-- [[Ny Teknik]]
-- [[Saab]]
+- [Lunds Tekniska Högskola](../../skolor/LTH%20(Lunds%20tekniska%20högskola).md)
+- [Ny Teknik](../../organisationer/Ny%20Teknik.md)
+- [Saab](../../organisationer/Saab.md)
 - [Scania](../../organisationer/Scania.md)
 - [Stockholms Universitet](../../skolor/Stockholms%20universitet.md)
 - [Sveriges Lantbruksuniversitet](../../skolor/SLU%20(Sveriges%20lantbruksuniversitet).md)
@@ -331,19 +331,19 @@ Stockholm den 9 maj 2001
 ### Stipendier
 
 - [Anders Walls stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md)
-- [[Biologilärarnas förening]]
+- [Biologilärarnas förening](../../organisationer/Biologilärarnas%20förening.md)
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
 - [Forskning och framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
-- [[Gertrude och Ivar Philipsons stiftelse]]
+- [Gertrude och Ivar Philipsons stiftelse](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
 - [Gundel Cornelias Stipendiefond för Unga Forskare](../../verksamheter/GCB%20(Gundel%20Cornelia%20Babs%20stipendiefond).md)
 - [[IAR Systems]]
-- [[Industriförbundet]]
+- [Industriförbundet](../../organisationer/Industriförbundet.md)
 - [Ingenjörssamfundet](../../organisationer/Ingenjörssamfundet.md)
 - [[International Data Group]]
 - [IVA](../../organisationer/IVA%20(Kungliga%20Ingenjörsakademien).md)
-- [[Ny Teknik|NyTeknik]]
-- [[Philips|Philips AB]]
-- [[Skanska|Skanska AB]]
-- [[Svenska fysikersamfundet]]
-- [[SNF (Svenska Naturskyddsföreningen)|Svenska naturskyddsföreningen]]
+- [NyTeknik](../../organisationer/Ny%20Teknik.md)
+- [Philips AB](../../organisationer/Philips.md)
+- [Skanska AB](../../organisationer/Skanska.md)
+- [Svenska fysikersamfundet](../../organisationer/Svenska%20fysikersamfundet.md)
+- [Svenska naturskyddsföreningen](../../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md)
 - [[Witec]]

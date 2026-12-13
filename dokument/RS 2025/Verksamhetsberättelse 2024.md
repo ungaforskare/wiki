@@ -95,7 +95,7 @@ Vi kunde under 2024 dela ut totalt 595 060 kr i bidrag till föreningarna.
 - Stöd och deltagande i påverkansarbete lokalt, regionalt och nationellt
 - Möjlighet att nominera till uppdrag hos [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md)
 - Rabatt på tidningen [Forskning & Framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
-- Rabatt på resor hos [[SJ]]
+- Rabatt på resor hos [SJ](../../organisationer/SJ.md)
 - Möjlighet att ta del av stipendier
 - Boken Medlemsmodellen
 

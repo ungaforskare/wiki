@@ -20,7 +20,7 @@ Ref: [Scientium](../../verksamheter/Scientium.md)
 
 En målsättning för det kommande året är att utöka upplagan för att nå fler av förbundets medlemmar. Scientiumgruppen hoppas även med en större upplaga kunna locka fler annonsörer till tidningen. De skall även söka nya former för tidningens distribution. Fler medlemmar kommer att behövas till redaktionen under det kommande året.
 
-Kontaktperson: [[Hans Lindqvist]]
+Kontaktperson: [Hans Lindqvist](../../personer/Hans%20Lindqvist.md)
 
 >[!NOTE]
 >
@@ -30,9 +30,9 @@ Kontaktperson: [[Hans Lindqvist]]
 
 ### Infogruppen
 
-Den utrustning som i dag finns för att representera förbundet börjar bli sliten. En ny monter med tillhörande utrustning skall därför skaffas till förbundet. Nya broschyrer och affischer skall sättas samman och tryckas. I mitten av oktober kommer infogruppen att representera förbundet på [[Tekniska Mässan]] i Stockholm.
+Den utrustning som i dag finns för att representera förbundet börjar bli sliten. En ny monter med tillhörande utrustning skall därför skaffas till förbundet. Nya broschyrer och affischer skall sättas samman och tryckas. I mitten av oktober kommer infogruppen att representera förbundet på [Tekniska Mässan](../../organisationer/Tekniska%20Mässan.md) i Stockholm.
 
-Kontaktperson: [[Markus Ahlstrand]]
+Kontaktperson: [Markus Ahlstrand](../../personer/Markus%20Ahlstrand.md)
 
 >[!NOTE]
 >
@@ -60,7 +60,7 @@ Specialarbetsnätverket står inför en period av intensiv utveckling. Ytterliga
 
 Dessutom ska vi försöka få pengar till några nya verksamhetsområden, bl.a. att kunna erbjuda seminarier för lärare om handledning, att få göra en stor utvärdering av Nätverkets funktion i olika grupper såsom invandrare/svenskfödda och flickor/pojkar samt att utforma en elektronisk mötesplats och kontaktförmedling direkt på Internet.
 
-Kontaktperson: [[Åsa Thulin]]
+Kontaktperson: [Åsa Thulin](../../personer/Åsa%20Thulin.md)
 
 >[!NOTE]
 >
@@ -74,7 +74,7 @@ Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
 Alla inom förbundet och distrikten som har hand om ekonomi kommer att utbildas. Två kurser planeras, en för distriktskassörer och en för de som har attesträtt.
 
-Under senhösten kommer [[Frukthelgen]], en utbildningshelg för aktiva inom distrikt och förbundet. Utbildning i ekonomi, planering av verksamhet, uppföljning och liknande planeras liksom diskussioner kring förenings- och medlemsstöd.
+Under senhösten kommer [Frukthelgen](../../verksamheter/Frukthelgen.md), en utbildningshelg för aktiva inom distrikt och förbundet. Utbildning i ekonomi, planering av verksamhet, uppföljning och liknande planeras liksom diskussioner kring förenings- och medlemsstöd.
 
 Förbundets lilla bibliotek kommer att ses över under året och kompletteras med litteratur om förenings- och förbundskunskap.
 
@@ -132,7 +132,7 @@ Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
 
 1998 års riksstämma kommer att arrangeras av [Unga Forskare Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md).
 
-Kontaktperson: [[Anders Fyhn]]
+Kontaktperson: [Anders Fyhn](../../personer/Anders%20Fyhn.md)
 
 >[!NOTE]
 >

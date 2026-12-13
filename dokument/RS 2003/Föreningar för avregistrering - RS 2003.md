@@ -21,12 +21,12 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 
 Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
-- [[Rattmuff]] (RATTMUFF)
-- [[Lillån Unga Forskare Förening]] (LUFF)
-- [[CPU 2.0]] (CPU 2.0)
+- [Rattmuff](../../föreningar/Rattmuff.md) (RATTMUFF)
+- [Lillån Unga Forskare Förening](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (LUFF)
+- [CPU 2.0](../../föreningar/CPU%202.0.md) (CPU 2.0)
 - [[Scyssta Klubben Unga Forskare]] (SKUF)
 - [[Masslösa Bosonerna|Masslösa bosonerna]] (MaBo) <!-- OCR: distrikt "UFY"; föreningen ligger i Göteborg (UFV) enligt RS 2002. -->
-- [[Udda Forskare]] (krfsm)
+- [Udda Forskare](../../föreningar/Udda%20Forskare.md) (krfsm)
 
 <!-- Lillån Unga Forskare Förening står under UFV i källan men i Örebro (UFB) i förteckningen i RS 2002. -->
 
@@ -40,7 +40,7 @@ Ref: [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 
 Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 
-- [[Spånga Unga Forskare]] (SPUF)
+- [Spånga Unga Forskare](../../föreningar/Spånga%20Unga%20Forskare.md) (SPUF)
 - [[Danderyds Unga Forskare]] (DUF)
 
 ### UFSk
@@ -53,15 +53,15 @@ Ref: [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 
 Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 
-- [[Herkules Amatörastronomiska Sällskap]] (HAAS)
-- [[Psientists]] (Psi)
-- [[Codex Unga Forskare]] (CODEX)
-- [[Puh]] (Puh)
-- [[Gislaveds Unga Forskare]] (GUF)
+- [Herkules Amatörastronomiska Sällskap](../../föreningar/Herkules%20Amatörastronomiska%20Sällskap.md) (HAAS)
+- [Psientists](../../föreningar/Psientists.md) (Psi)
+- [Codex Unga Forskare](../../föreningar/Codex%20Unga%20Forskare.md) (CODEX)
+- [Puh](../../föreningar/Puh.md) (Puh)
+- [Gislaveds Unga Forskare](../../föreningar/Gislaveds%20Unga%20Forskare.md) (GUF)
 
 ### UFÖN
 
 Ref: [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 
 - [[Piteå Young Scientists]] (PYS)
-- [[Dataklubben Orion]] (ORION)
+- [Dataklubben Orion](../../föreningar/Dataklubben%20Orion.md) (ORION)

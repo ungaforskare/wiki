@@ -18,7 +18,7 @@ Förbundsstyrelsens sida på [Lysator-webben](Lysator%20(Unga%20Forskares%20webb
 | --- | --- |
 | Ordförande | [Anders Lindström](../personer/Anders%20Lindström.md) |
 | Vice ordförande | [Patrik Jonasson](../personer/Patrik%20Jonasson.md) |
-| Kassör | [[Ronnie Andersson]] |
+| Kassör | [Ronnie Andersson](../personer/Ronnie%20Andersson.md) |
 | Sekreterare | [[Caroline Larsson]] |
 | Ledamot | [Linda Eriksson](../personer/Linda%20Eriksson.md) |
 | Ledamot | [Rikard Gothäll](../personer/Rikard%20Gothäll.md) |

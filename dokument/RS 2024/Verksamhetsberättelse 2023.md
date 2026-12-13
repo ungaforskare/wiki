@@ -50,7 +50,7 @@ Det togs flera beslut, bland annat klubbades åsiktsprofilen och fokustema för 
 
 Till fokustema valdes "Ge rätt förutsättningar till ideellt aktiva inom Unga Forskare: För att kunna vara ideellt aktiv- både inom föreningar och centralt i Unga Forskare - krävs det att man får rätt förutsättningar för sitt engagemang. Med förutsättning menas allt från stöd att starta och bibehålla föreningar, verktyg för hållbart engagemang, utbildningar inom ledarskapsfrågor och mycket mer. Unga Forskare bör därför arbeta extra med att se över förutsättningarna som ges till aktiva inom förbundet."
 
-Fokustemat är en fråga eller ett utvecklingsområde som både föreningar, förbundets verksamheter, personal och förbundsstyrelse uppmuntras att arbeta med under det kommande året. [Hjernverket Science Club](../../föreningar/Hjernverket%20Science%20Club.md) utsågs till årets förening och [[Jenny Lindgren|Jenny]] och [[Anders Lindgren]] fick motta Unga Forskares hedersmedlemskap. Anders och Jenny var aktiva inom Unga Forskare på 90-talet och har genom sitt engagemang i förbundsstyrelsen, [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md) och [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) under många år bidragit till förbundets utveckling. På senare år är de aktiva inom Unga Forskares [alumniverksamhet](../../verksamheter/Alumniverksamhet.md).
+Fokustemat är en fråga eller ett utvecklingsområde som både föreningar, förbundets verksamheter, personal och förbundsstyrelse uppmuntras att arbeta med under det kommande året. [Hjernverket Science Club](../../föreningar/Hjernverket%20Science%20Club.md) utsågs till årets förening och [[Jenny Lindgren|Jenny]] och [Anders Lindgren](../../personer/Anders%20Lindgren.md) fick motta Unga Forskares hedersmedlemskap. Anders och Jenny var aktiva inom Unga Forskare på 90-talet och har genom sitt engagemang i förbundsstyrelsen, [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md) och [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md) under många år bidragit till förbundets utveckling. På senare år är de aktiva inom Unga Forskares [alumniverksamhet](../../verksamheter/Alumniverksamhet.md).
 
 Även Unga Forskares förtjänstmedalj delades ut på Riksstämman. Det är en medalj med ett tunt yttre lager av silver. Medaljen tilldelas alla ideellt aktiva efter ett första år av engagemang inom Unga Forskare centralt på förbundsnivå. Medaljer delas löpande ut under året i samband med att verksamhetsgrupperna avslutar sina uppdrag samt vid den årliga Riksstämman.
 
@@ -94,7 +94,7 @@ Medlemsförmåner
 - Stöd i påverkansarbete
 - Möjlighet att nominera till uppdrag hos [LSU](../../organisationer/LSU%20(Landsrådet%20för%20Sveriges%20Ungdomsorganisationer).md)
 - Rabatt på tidningen [Forskning & Framsteg](../../organisationer/Forskning%20&%20Framsteg.md)
-- Rabatt på resor hos [[SJ]]
+- Rabatt på resor hos [SJ](../../organisationer/SJ.md)
 - Möjlighet att ta del av stipendier
 - Boken medlemsmodellen
 

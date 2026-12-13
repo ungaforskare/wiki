@@ -1,0 +1,6 @@
+---
+aliases:
+  - Frukthelg
+kategorier:
+  - verksamheter
+---

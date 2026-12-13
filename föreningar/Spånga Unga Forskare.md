@@ -1,0 +1,6 @@
+---
+aliases:
+  - SPUF
+kategorier:
+  - förening
+---

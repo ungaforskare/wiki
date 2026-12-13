@@ -1,0 +1,6 @@
+---
+aliases:
+  - HAAS
+kategorier:
+  - förening
+---

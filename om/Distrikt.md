@@ -6,7 +6,7 @@ källor:
 
 ## 1993
 
-Sju distrikt: Norrlandsdistriktet, Bergslagsdistriktet, Uppsala-Gävleborgsdistriktet, Stockholmsdistriktet, Östergötland-Smålandsdistriktet, Göteborgsdistriktet och Skånedistriktet. ([Verksamhetsberättelse 1993](../källor/Verksamhetsberättelse%201993.md))
+Sju distrikt: Norrlandsdistriktet, Bergslagsdistriktet, Uppsala-Gävleborgsdistriktet, Stockholmsdistriktet, Östergötland-Smålandsdistriktet, Göteborgsdistriktet och Skånedistriktet. ([Verksamhetsberättelse 1993](../dokument/RS%201994/Verksamhetsberättelse%201993.md))
 
 ## 1997
 

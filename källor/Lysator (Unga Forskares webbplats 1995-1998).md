@@ -22,7 +22,7 @@ Varje sida bär en egen signatur med månad och ansvarig person; använd den som
 
 Innehållet är uppdelat i en källnot per sida eller sidgrupp, så att varje uppgift går att kontrollera mot sin egen sida:
 
-- [Verksamhetsberättelse 1993](Verksamhetsberättelse%201993.md) — förbundets verksamhetsberättelse i sex delar
+- [Verksamhetsberättelse 1993](../dokument/RS%201994/Verksamhetsberättelse%201993.md) — förbundets verksamhetsberättelse i sex delar
 - [Lysator - Förbundsstyrelsen 1997](Lysator%20-%20Förbundsstyrelsen%201997.md)
 - [Lysator - Verksamhetsgrupperna 1997](Lysator%20-%20Verksamhetsgrupperna%201997.md) — med riksstämmogruppen
 - [Lysator - IT-gruppen 1997](Lysator%20-%20IT-gruppen%201997.md)

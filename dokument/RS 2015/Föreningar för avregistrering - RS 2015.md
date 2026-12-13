@@ -30,7 +30,7 @@ Föreningar för avregistrering under Riksstämman 2015.
 - [[TENDföreningen]] (60)
 - [[Bergslagens Unga Forskare Förening]] (BUFF) (267)
 - [[Unga Forskares Iphone förening]] (UFIF) (274)
-- [[Uppsala Amatörastronomer]] (315)
+- [Uppsala Amatörastronomer](../../föreningar/Uppsala%20Amat%C3%B6rastronomer.md) (315)
 - [Föreningen Unga Forskare Uppsala Gävleborg](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md) (FUFCX) (395)
 - [[Ulricehamns Relativt Allvetande Naturare]] (URAN) (474)
 - [[Ix]] (627)

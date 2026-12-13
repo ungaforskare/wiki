@@ -1,0 +1,6 @@
+---
+aliases:
+  - ELEMENTA
+kategorier:
+  - förening
+---

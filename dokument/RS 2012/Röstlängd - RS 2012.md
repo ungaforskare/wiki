@@ -34,7 +34,7 @@ kategorier:
 
 <!-- Röstkort 20 saknas i källan. -->
 
-21. [[Julia Andersson]] ([MNF](../../föreningar/MNF.md))
+21. [[Julia Andersson]] ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 22. [[John Åkerhielm]] ([[Föreningen Unga Forskare Lidingö]])
 23. [Therese de Haan](../../personer/Therese%20de%20Haan.md) ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
 24. [[Monika Thulin]] ([[Biokemi&bioteknikföreningen]])

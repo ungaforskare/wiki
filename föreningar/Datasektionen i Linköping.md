@@ -1,0 +1,6 @@
+---
+aliases:
+  - Datasektionen
+kategorier:
+  - förening
+---

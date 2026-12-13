@@ -3,8 +3,8 @@
 ### UFB; Unga Forskare Bergslagen
 
 - [[Arvika Unga Forskare]]
-- [[Creutz]]
-- [[Lasius Flavius]]
+- [Creutz](../../föreningar/Creutz.md)
+- [Lasius Flavius](../../föreningar/Lasius%20Flavus.md)
 - [[Sth axis]]
 - [[Tallrots teknikförening]]
 
@@ -12,41 +12,41 @@
 
 - [[Skrapans naturvetenskapliga förening]]
 - [Celsius](../../föreningar/Celsius%20Naturvetenskapliga%20Förening.md)
-- [[Polhems Underground Technical Association]]
-- [[RELACS]]
+- [Polhems Underground Technical Association](../../föreningar/Polhems%20Underground%20Technical%20Association.md)
+- [RELACS](../../föreningar/RELACS.md)
 - [[Fyrisskolans Local Area Network]]
 - [[Bessemergymnasiets naturvetenskapliga förening]]
 - [[Katedrals fotoförening]]
-- [[ARS Scientiae Naturae]]
-- [[Chemistry in action]]
-- [[Hudiksvalls Unga Forskare]]
+- [ARS Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md)
+- [Chemistry in action](../../föreningar/Chemistry%20in%20Action.md)
+- [Hudiksvalls Unga Forskare](../../föreningar/Hudiksvalls%20Unga%20Forskare.md)
 - [[Datorföreningen DelNet]]
 - [[StarWars föreningen]]
 - [[Rosendals unga forskare]]
 
 ### UFV; Unga Forskare Väst
 
-- [[Porthälla unga forskare]]
+- [Porthälla unga forskare](../../föreningar/Porthälla%20Unga%20Forskares%20Förening.md)
 - [[Hvitfeldska akademien]]
 - [[Naturungdomarnas forskarförening]]
 
 ### UFNN; Unga Forskare Nedre Norrland
 
-- [[Sundsvalls commsoft]]
+- [Sundsvalls commsoft](../../föreningar/Sundsvalls%20Commsoft.md)
 
 ### UFS; Unga Forskare Stockholm
 
 - [[Södertälje dataförening]]
 - [[Stockholms unga naturvetare]]
-- [[Unga forskare på Matteusskolan]]
+- [Unga forskare på Matteusskolan](../../föreningar/Unga%20Forskare%20på%20Matteusskolan.md)
 - [[Hagalundskolans unga teknikforskare]]
 - [[Existimo]]
 - [[Fuffar i Österåker]]
 
 ### UFSk; Unga Forskare Skåne
 
-- [[Flogiston]]
-- [[Societas Scientiae Naturae]]
+- [Flogiston](../../föreningar/Flogiston.md)
+- [Societas Scientiae Naturae](../../föreningar/Societas%20Scientiae%20Naturae.md)
 - [[EUREKA]]
 - [[Nergagymnasiets unga Forskare]]
 - [[Cogito]] (Karlshamn)
@@ -55,13 +55,13 @@
 
 - [[EDEF]]
 - [[Atari ST user group]]
-- [[Phoenix unga Forskare]]
+- [Phoenix unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md)
 - [WOUFF](../../föreningar/WOUFF.md)
 - [[Unigor]]
-- [[Utopia]]
+- [Utopia](../../föreningar/Utopia%20Unga%20Forskare.md)
 - [[Linköpings naturvetareförening]]
-- [[Datasektionen]]
-- [[Det slutna kretsloppet]]
+- [Datasektionen](../../föreningar/Datasektionen%20i%20Linköping.md)
+- [Det slutna kretsloppet](../../föreningar/Det%20slutna%20kretsloppet.md)
 - [[Mullegruppen]]
 - [[Radio "S"]]
 - [[H2O]]
@@ -70,8 +70,8 @@
 
 ### UFÖN; Unga Forskare Övre Norrland
 
-- [[Datorföreningen Cygnus]]
-- [[Gällivares Unga datorförening]]
+- [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md)
+- [Gällivares Unga datorförening](../../föreningar/Gällivares%20Unga%20Datorförening.md)
 - [[Proxima dataförening]]
 - [[Strömbacka dataförening]]
 - [[Föreningen internationella miljögruppen]]
