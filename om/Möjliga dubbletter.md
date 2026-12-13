@@ -15,7 +15,9 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Oscar och Maria Ekmans Donationsfond](../organisationer/Oscar%20och%20Maria%20Ekmans%20Donationsfond.md) | "Ekmans Stiftelserna" (RS 2023, 2024) | Kan vara samma stiftelse eller en paraplyorganisation. |
 | [ÄFÄFÄF](../föreningar/ÄFÄFÄF.md) | "Fel Funtade Forskare" (RS 1998, 1999) | Svårläst föreningsnamn i Anders Fricks motion till RS 1998. Han står under Fel Funtade Forskare i närvarolistan. |
 | [AstraZenecas Sommarforskarskola](../verksamheter/AstraZenecas%20Sommarforskarskola.md) | "Sommarforskarskolan" (RS 2016, 2024), "Sommarforskarskolan - Göteborg" och "- Södertälje", "Sommarforskarskolan teknik", "Scania Sommarforskarskola Teknik", "Borealis-Unga Forskare Sommarforskarskola" | Olika sommarforskarskolor. I RS 2015 är "Sommarforskarskolan" (1178) en förening. |
-| [[Annette Johansson]] (RS 1994, 1995) | "Annette Sjöberg" (RS 1996) | Annette Johansson valdes in i förbundsstyrelsen 1995 och Annette Sjöberg avgick 1996. Ingen annan Annette valdes in däremellan, men det är inte bekräftat att det är samma person. |
+| [Annette Johansson](../personer/Annette%20Johansson.md) (RS 1992, 1994, 1995) | "Annette Sjöberg" (RS 1996) | Annette Johansson valdes in i förbundsstyrelsen 1995 och Annette Sjöberg avgick 1996. Ingen annan Annette valdes in däremellan, men det är inte bekräftat att det är samma person. |
+| [Molekulföreningen](../föreningar/Molekulföreningen.md) | "Molekylföreningen" (RS 1991, nr 429, Ulricehamn) | Behandlas som olika föreningar tills vidare. |
+| [Dataklubben Orion](../föreningar/Dataklubben%20Orion.md) (Boden, RS 2002–2003) | "Orion" (nr 534, Boden, RS 1991); "Orion" (UFÖN, RS 1995) | Orion 1991 är samma förening som Dataklubben Orion. Orion 1995 kan vara det, eftersom Boden ligger i UFÖN. Det finns också en Orion Astronomiförening (Kungsbacka, RS 1999). |
 | [[Fredrik Jonasson]] (RS 1994, valberedningen) | [Patrik Jonasson](../personer/Patrik%20Jonasson.md) (förbundsstyrelsen 1995–1998) | Källan har "Fredrik Jonasson", som inte förekommer något annat år. |
 
 ## Olika, men lätta att förväxla
@@ -28,6 +30,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Ung Vetenskapssport](../föreningar/Ung%20Vetenskapssport.md) | "Ung Vetenskapssport Lund" (RS 2018, 2019) | Lundaföreningen är en del av den nationella. |
 | [Borealis](../organisationer/Borealis.md) | "Borealis Science Week" | Företaget respektive ett evenemang. |
 | [UFÖS](../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) | [FUFÖS](../föreningar/FUFÖS%20(Föreningen%20Unga%20Forskare%20Östra%20Götaland).md) | Distriktet respektive föreningen. |
+| [SNF (Svenska Naturskyddsföreningen)](../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md) | [[SNF]] (RS 1991, 1993, 1994, Benjamin Bakall) | Organisationen respektive en förening, troligen 664 Stockholms Naturvetenskapliga och Intellektuella Forskarförening (RS 1991 review 1.30). Därför är SNF inte alias i organisationens not. |
 
 ## Samma namn, kanske olika personer
 

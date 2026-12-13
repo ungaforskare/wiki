@@ -34,7 +34,7 @@ kategorier:
 
 ## §3 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare utses [[Elisabet Bäverholt]] och [[Jakob Broms]].
+> Till justeringspersoner tillika rösträknare utses [[Elisabet Bäverholt]] och [Jakob Broms](../../personer/Jacob%20Broms.md).
 
 ## §4 Fastställande av dagordningen
 
@@ -198,7 +198,7 @@ kategorier:
 > - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), nyval
 > - [Anna Grahn](../../personer/Anna%20Grahn.md), omval
 > - [[Peter Götlind]], omval
-> - [[Anders Lindgren]], omval
+> - [Anders Lindgren](../../personer/Anders%20Lindgren.md), omval
 > - [Mikael Persson](../../personer/Mikael%20Persson.md), omval
 > - [[Christer Pettersson|Christer Petterson]], omval
 > - [[Lars Sundén]], nyval

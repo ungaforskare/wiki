@@ -218,7 +218,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 
 #### NORNA
 
-- [[Astra|Astra AB]]
+- [Astra AB](../../organisationer/AstraZeneca.md)
 - [[Stiftelsen Längmanska Kulturfonden]]
 - [Studiefrämjandet](../../organisationer/SFR%20(Studiefrämjandet).md)
 
@@ -269,7 +269,7 @@ Förbundet Unga Forskare var 1998 anslutet till:
 
 #### Utställningen Unga Forskare
 
-- [[Astra|Astra AB]]
+- [Astra AB](../../organisationer/AstraZeneca.md)
 - [A Bertil Wollerts Stipendiefond](../../organisationer/Bertil%20Wollerts%20stipendiefond.md)
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
 - [Civilingenjörsförbundet](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)

@@ -10,7 +10,7 @@ namn: Införande av nytt ämnesområde
 
 <!-- Bilaga 8 till protokollet. Rubrik i källan: "Motion till Förbundet Unga Forskares riksstämma 1993". -->
 
-I många år har det inom Unga Forskare kunnat skönjas ett gryende miljöintresse, och många kurser har hållits just om miljöfrågor. Många av Unga Forskare-föreningarna, t ex [[UFH|Unga Forskare Härnösand]], har aktiviteter inom miljöområdet.
+I många år har det inom Unga Forskare kunnat skönjas ett gryende miljöintresse, och många kurser har hållits just om miljöfrågor. Många av Unga Forskare-föreningarna, t ex [Unga Forskare Härnösand](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md), har aktiviteter inom miljöområdet.
 
 Förbundet Unga Forskares syfte är att främja kunskapen om och intresset för naturvetenskap och teknik och dessas roller i samhället. Miljöfrågorna rör i allra högsta grad både naturvetenskap och teknik, och bör därmed falla under FUF:s syfte.
 

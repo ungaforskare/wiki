@@ -1,6 +1,7 @@
 ---
 aliases:
   - Naturvetenskapliga föreningen
+  - NF
 kategorier:
   - förening
 ---

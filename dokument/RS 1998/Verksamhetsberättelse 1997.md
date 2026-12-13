@@ -314,7 +314,7 @@ Förbundsstyrelsen vill rikta ett tack till alla Er som under det gångna året 
 
 - [[Akzo Nobel|Akzo Nobel AB]]
 - [[Timrå kommun]]
-- [[Astra|Astra AB]]
+- [Astra AB](../../organisationer/AstraZeneca.md)
 - [[Atle Miljöteknik|Atle Miljöteknik AB]]
 - [Chalmers Tekniska Högskola](../../skolor/Chalmers%20tekniska%20högskola.md)
 - [Kungliga Tekniska Högskolan](../../skolor/KTH%20(Kungliga%20Tekniska%20Högskolan).md)

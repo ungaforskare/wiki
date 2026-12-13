@@ -64,4 +64,4 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 Ref: [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 
 - [[Piteå Young Scientists]] (PYS)
-- [[Dataklubben Orion]] (ORION)
+- [Dataklubben Orion](../../föreningar/Dataklubben%20Orion.md) (ORION)

@@ -33,7 +33,7 @@ På Riksstämman i Härnösand den 24-27 maj valdes följande styrelse:
 - [Joakim Byström](../../personer/Joakim%20Byström.md)
 - [Anna Grahn](../../personer/Anna%20Grahn.md)
 - [[Peter Götlind]]
-- [[Anders Lindgren]]
+- [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 - [Mikael Persson](../../personer/Mikael%20Persson.md)
 - [[Christer Pettersson]]
 - [[Lars Sundén]]
@@ -52,7 +52,7 @@ Förbundet har under året haft följande ideellt arbetande verksamhetschefer:
 - [Scientium](../../verksamheter/Scientium.md): ansv. utg., chefredaktör [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md); redaktionschef [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) (fr o m augusti)
 - [Stockholm Intern. Youth Science Seminar](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Anna Jonsson]] och [[Anna Lehander]]
 - Utbildning: [Dan Kiselman](../../personer/Dan%20Kiselman.md)
-- [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [[Anders Lindgren]]
+- [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 
 ## Revisorer
 
@@ -269,7 +269,7 @@ Undertecknat av förbundsstyrelsen:
 - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md)
 - [Anna Grahn](../../personer/Anna%20Grahn.md)
 - [[Peter Götlind]]
-- [[Anders Lindgren]]
+- [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 - [Mikael Persson](../../personer/Mikael%20Persson.md)
 - [[Christer Pettersson]]
 - [[Lars Sundén]]
@@ -283,7 +283,7 @@ Undertecknat av förbundsstyrelsen:
 - [AGA Gas AB](../../organisationer/AGA.md)
 - [Anders Walls stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md)
 - [ASEA Brown Boveri AB](../../organisationer/ABB%20(Asea%20Brown%20Boveri).md)
-- [[Astra|Astra AB]]
+- [Astra AB](../../organisationer/AstraZeneca.md)
 - [[Atlas Copco|Atlas Copco AB]]
 - [Ax:son Johnsons Stift, Axel och Margaret](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
 - [[Banankompaniet]]
@@ -342,7 +342,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Marabou AB]]
 - [[Marbodal AB]]
 - [[Mo och Domsjö AB]]
-- [[SNF (Svenska Naturskyddsföreningen)|Naturskyddsföreningen, Svenska]]
+- [Naturskyddsföreningen, Svenska](../../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md)
 - [[Sveriges Naturvetareförbund|Naturvetareförbund, Sveriges]]
 - [[Naturvårdsverket|Naturvårdsverk, Statens]]
 - [[Neste Polyeten AB]]

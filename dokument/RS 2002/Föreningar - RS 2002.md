@@ -35,7 +35,7 @@ Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 - [[Skrapans Naturvetenskapliga Förening]] (Uppsala)
 - [Matematisk- Naturvetenskapliga Föreningen](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md) (Uppsala)
 - [Celsius Naturvetenskapliga Förening](../../föreningar/Celsius%20Naturvetenskapliga%20Förening.md) (Uppsala)
-- [[Uppsala Amatörastronomer]]
+- [Uppsala Amatörastronomer](../../föreningar/Uppsala%20Amat%C3%B6rastronomer.md)
 - verksam: [[Föreningen för Astronomi och Astronautik]] (Gävle)
 - [Polhems Underground Technical Association](../../föreningar/Polhems%20Underground%20Technical%20Association.md) (Gävle)
 - [[Vasaskolans Dataförening]] (Gävle)
@@ -172,7 +172,7 @@ Ref: [UföN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 
 - [[Älvsby Dataklubb]]
 - [[Piteå Young Scientists]]
-- [[Dataklubben Orion]] (Boden)
+- [Dataklubben Orion](../../föreningar/Dataklubben%20Orion.md) (Boden)
 - [[Rigel Computor Club]] (Övertorneå)
 - verksam: [[Dead Deckers Society]] (Piteå)
 - [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Luleå)

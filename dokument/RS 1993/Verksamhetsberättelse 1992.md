@@ -323,7 +323,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Alfax AB]]
 - [Anders Walls Stiftelser](../../organisationer/Anders%20Walls%20stiftelse.md)
 - [Asea Brown Boveri AB](../../organisationer/ABB%20(Asea%20Brown%20Boveri).md)
-- [[Astra AB]]
+- [Astra AB](../../organisationer/AstraZeneca.md)
 - [[Atlas Copco AB]]
 - [[Awapatent AB]]
 - [Ax:son Johnsons Stift., Axel och Margaret](../../organisationer/Axel%20och%20Margaret%20Axson%20Johnsons%20stiftelse.md)
@@ -375,7 +375,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Marbodal AB]]
 - [[Mo och Domsjö AB]]
 - [[Nacka kommun|Nacka Kommun]]
-- [[SNF (Svenska Naturskyddsföreningen)|Naturskyddsföreningen, Svenska]]
+- [Naturskyddsföreningen, Svenska](../../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md)
 - [[Sveriges Naturvetareförbund|Naturvetareförbund, Sveriges]]
 - [[Statens Naturvårdsverk|Naturvårdsverk, Statens]]
 - [[NCC Bygg AB]]
@@ -412,7 +412,7 @@ Undertecknat av förbundsstyrelsen:
 - [Telefonaktiebolaget LM Ericsson](../../organisationer/Ericsson.md)
 - [[Tetrapak AB]]
 - [[Sveriges Universitetslärarförbund|Universitetslärarförbund, Sveriges]]
-- [[Utvecklingsfonden]]
+- Utvecklingsfonden
 - [Vattenfall](../../organisationer/Vattenfall.md)
 - [[Sveriges Verkstadsförening|Verkstadsförening, Sveriges]]
 - [[Volvo AB]]

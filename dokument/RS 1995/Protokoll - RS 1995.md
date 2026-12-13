@@ -43,7 +43,7 @@ kategorier:
 
 ## §5 Fråga om stämman är stadgeenligt kallad
 
-> Föreningen [[Orion]], [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md), påpekar att kallelsen till riksstämman fungerat dåligt och att föreningen Orion inte fått någon kallelse. <!-- Inte samma förening som Orion Astronomiförening (Kungsbacka, RS 1999) eller Dataklubben Orion (RS 2002–2003). -->
+> Föreningen [[Orion]], [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md), påpekar att kallelsen till riksstämman fungerat dåligt och att föreningen Orion inte fått någon kallelse. <!-- Inte samma förening som Orion Astronomiförening (Kungsbacka, RS 1999). Kan vara Dataklubben Orion (Boden, RS 1991 och 2002–2003), eftersom Boden ligger i UFÖN. Se Möjliga dubbletter. -->
 
 >[!beslut]
 > Trots detta beslutar stämman att godkänna kallelseförfarandet och finner alltså att stämman är stadgeenligt kallad.
@@ -113,7 +113,7 @@ kategorier:
 > - 644 [[Naturvetenskapliga Föreningen Omega]]
 > - 672 [[Unga Forskare Älvsjö]]
 > - 673 [[Tyresö Unga Forskare Förening Titan]]
-> - 674 [[Strix - Bromma]]
+> - 674 [Strix - Bromma](../../föreningar/Strix%20-%20Bromma.md)
 > - 675 [[Tensta Unga Forskare Förening]]
 > - 712 [[Klippans Unga Forskare]]
 > - 754 [Kaosymmetria](../../föreningar/Kaosymmetria.md) (tidigare Delta)
@@ -197,7 +197,7 @@ kategorier:
 > - [Linda Eriksson](../../personer/Linda%20Eriksson.md), omval
 > - [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md), omval
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md), omval
-> - [[Annette Johansson]], nyval <!-- Möjligen samma person som Annette Sjöberg, avgående förbundsstyrelseledamot i RS 1996. -->
+> - [Annette Johansson](../../personer/Annette%20Johansson.md), nyval <!-- Möjligen samma person som Annette Sjöberg, avgående förbundsstyrelseledamot i RS 1996. -->
 > - [Patrik Jonasson](../../personer/Patrik%20Jonasson.md), nyval
 > - [Patrik Jonsson](../../personer/Patrik%20Jonsson.md), omval
 > - [Anders Lindström](../../personer/Anders%20Lindström.md), nyval

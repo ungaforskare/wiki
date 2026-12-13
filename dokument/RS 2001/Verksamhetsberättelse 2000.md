@@ -345,5 +345,5 @@ Stockholm den 9 maj 2001
 - [Philips AB](../../organisationer/Philips.md)
 - [Skanska AB](../../organisationer/Skanska.md)
 - [Svenska fysikersamfundet](../../organisationer/Svenska%20fysikersamfundet.md)
-- [[SNF (Svenska Naturskyddsföreningen)|Svenska naturskyddsföreningen]]
+- [Svenska naturskyddsföreningen](../../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md)
 - [[Witec]]

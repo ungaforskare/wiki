@@ -179,7 +179,7 @@ kategorier:
 > - [[Hanna Ashby]]
 > - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) (sammankallande)
 > - [Sven Junkergård](../../personer/Sven%20Junkergård.md)
-> - [[Annette Johansson]]
+> - [Annette Johansson](../../personer/Annette%20Johansson.md)
 
 ## §21 Övriga frågor
 
@@ -191,7 +191,7 @@ kategorier:
 
 ## §23 Tack till avgående ledamöter
 
-> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [[Jacob Broms]], [[Anders Lindgren]], [Mikael Persson](../../personer/Mikael%20Persson.md), [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md).
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [Jacob Broms](../../personer/Jacob%20Broms.md), [Anders Lindgren](../../personer/Anders%20Lindgren.md), [Mikael Persson](../../personer/Mikael%20Persson.md), [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md).
 >
 > [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) avtackades med en låda "spännande saker". Vad sägs om en statyett, av en man i helfigur med UF-logo på eller en "nopp-plockare" med samma eminenta logo samt ett extra nummer av [Scientium](../../verksamheter/Scientium.md).
 

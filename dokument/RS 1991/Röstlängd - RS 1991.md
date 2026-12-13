@@ -15,16 +15,16 @@ kategorier:
 4. [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) (FS/[NF](../../föreningar/Naturvetenskapliga%20Föreningen.md)) <!-- Vilken "Naturvetenskapliga förening" som avses med NF är oklart; länkad till Naturvetenskapliga Föreningen. -->
 5. [[Stefan Norberg]] ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)/[PUTA](../../föreningar/Polhems%20Underground%20Technical%20Association.md))
 6. [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) ([Sci](../../verksamheter/Scientium.md), [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md), [[TUFF]])
-7. [[Jacob Broms]] ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)/[[ÖNF]]) <!-- I ombudskolumnen står en tecknad fågel, som här tolkas som ett jakande svar. -->
+7. [Jacob Broms](../../personer/Jacob%20Broms.md) ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)/[[ÖNF]]) <!-- I ombudskolumnen står en tecknad fågel, som här tolkas som ett jakande svar. -->
 8. [[Ann-Catrine Hörnlund]] ([[Arboga Unga Forskare|AUF]]/[[KAOS]]) <!-- AUF tolkat som Arboga Unga Forskare (review 1.28). -->
 9. [Ninja Lindqvist](../../personer/Ninja%20Lindquist.md) ([[Arboga Unga Forskare|AUF]]/[[KAOS]])
 10. [Sven Junkergård](../../personer/Sven%20Junkergård.md) ([CPU 2.0](../../föreningar/CPU%202.0.md))
 11. [Mats Lundin](../../personer/Mats%20Lundin.md) ([CPU 2.0](../../föreningar/CPU%202.0.md))
-12. [[Joakim Nordlander]] ([[UFH|UF Härnösand]])
-13. [[Jim van Asperen]] ([[UFH|UF Härnösand]])
+12. [[Joakim Nordlander]] ([UF Härnösand](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md))
+13. [[Jim van Asperen]] ([UF Härnösand](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md))
 14. [[Mikael Lindmark]] ([[DNF]])
 15. [[Per-Olof Lötöms]] ([[DNF]]) <!-- Efternamnet är en oläslig namnteckning. -->
-16. [[Niklas Forslund]] ([[UFH]])
+16. [[Niklas Forslund]] ([UFH](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md))
 17. [[Maria Ekholm]] ([[PYS]])
 18. [[Lars Bergquist]] ([Omikron 42](../../föreningar/Omikron%2042.md))
 19. [[Jonas Emell]] ([[Ådalskolans Naturvetenskapliga Förening|ÅNF]])
@@ -50,12 +50,12 @@ kategorier:
 39. [[Mats Olsson]] ([[Vellinge Data Förening|Vellinge Dataförening]])
 40. [[Filip Sebek]] ([Sigma](../../föreningar/Sigma.md) (Σ))
 41. [Marika Johnsson](../../personer/Marika%20Johnsson.md) ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
-42. [Dan Kiselman](../../personer/Dan%20Kiselman.md) ([[Uppsala Amatörastronomer|Uppsala Am Astron.]])
+42. [Dan Kiselman](../../personer/Dan%20Kiselman.md) ([Uppsala Am Astron.](../../föreningar/Uppsala%20Amat%C3%B6rastronomer.md))
 43. [[Johan Sikström]] ([[Nacka Unga Forskare]])
 44. [[Herman Ofenböck]] ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 45. [[Helena Nyman]] ([[Tellus|Tellus - Bromma]])
 46. [[Daniel Hegner]] ([[Tellus|Tellus - Bromma]])
-47. [[Hans Hård]] ([[Tellus]]/[[BOZ]])
+47. [[Hans Hård]] ([[Tellus]]/[BOZ](../../föreningar/BOZ.md))
 48. [[Anna-Mia Johansson]] ([[Hjärnverket]])
 49. [[Mai-Lie Timonen]] ([[Hjärnverket]]) <!-- Förnamnet är svårläst. -->
 50. [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
@@ -76,4 +76,4 @@ kategorier:
 65. [[Fredrik Lönn]] ([[GNUF]])
 66. [[Katrin Johansson]] ([[ArUF]])
 67. [Ewa Wiman](../../personer/Ewa%20Wiman.md) ([Proxxi](../../föreningar/Proxxi.md))
-68. [Hugo Wikström](../../personer/Hugo%20Wikstr%C3%B6m.md) ([[UFH|UFHä]], [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md))
+68. [Hugo Wikström](../../personer/Hugo%20Wikstr%C3%B6m.md) ([UFHä](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md), [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md))

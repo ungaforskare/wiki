@@ -131,14 +131,14 @@ kategorier:
 >
 > - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
 > - [Anna Boldt](../../personer/Anna%20Boldt.md), nyval
-> - [[Jacob Broms]], nyval
+> - [Jacob Broms](../../personer/Jacob%20Broms.md), nyval
 > - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), omval
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), omval
 > - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md), omval
 > - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), omval
 > - [Jenny Feldhusen](../../personer/Jenny%20Feldhusen.md), nyval
 > - [Micael Källman](../../personer/Mikael%20K%C3%A4llman.md), nyval
-> - [[Anders Lindgren]], omval
+> - [Anders Lindgren](../../personer/Anders%20Lindgren.md), omval
 > - [Ann-Christin Ljungman](../../personer/Ankin%20Ljungman.md), nyval
 > - [Mikael Persson](../../personer/Mikael%20Persson.md), omval
 

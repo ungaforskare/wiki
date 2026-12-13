@@ -73,7 +73,7 @@ Under 1993 har förbundets elva verksamhetsgrupper haft följande verksamhetsche
 - NT-projektet 94: [Anders Lindström](../../personer/Anders%20Lindström.md)
 - [Riksstämman](../../verksamheter/RS%20(Riksstämman).md) 93: [Ninja Lindquist](../../personer/Ninja%20Lindquist.md); därefter [[Ann-Catrine Hörnlund]]
 - Riksstämman 94: [Stefan Bengtsson](../../personer/Stefan%20Bengtsson.md)
-- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [[Annette Johansson]] <!-- Kan vara samma person som Annette Sjöberg (RS 1996). Se Möjliga dubbletter. -->
+- [Utställningen UF](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md): [Annette Johansson](../../personer/Annette%20Johansson.md) <!-- Kan vara samma person som Annette Sjöberg (RS 1996). Se Möjliga dubbletter. -->
 - Stipendieansvariga: [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) och [Susanne Näslund](../../personer/Susanne%20Näslund.md)
 - [NORNA](../../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md): [Kent Engström](../../personer/Kent%20Engstr%C3%B6m.md)
 - [SIYSS](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md): [[Maria Jonsson]] och [[Pär Myrelid]]
@@ -127,7 +127,7 @@ Ref: [Bertil Wollerts stipendiefond](../../organisationer/Bertil%20Wollerts%20st
 1993 tilldelades följande föreningar vardera 5000 kr i projektstöd:
 
 - [Ataraxi](../../föreningar/Ataraxi.md), Nässjö: Laserstyrning
-- [[UFH|Unga Forskare Härnösand]], Härnösand: Supraledare
+- [Unga Forskare Härnösand](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md), Härnösand: Supraledare
 - [[OMNI|Omni]], Lund: π-mätare
 - [Phoenix Unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md), Jönköping: Elektronaccelerator
 - [[Progressiva Unga Forskares Förening|Progressiva Unga Forskare]], Karlskrona: Laserbygge
