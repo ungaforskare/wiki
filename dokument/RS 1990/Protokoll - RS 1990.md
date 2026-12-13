@@ -47,8 +47,6 @@ kategorier:
 
 ## §6 Röstlängd
 
-<!-- OCR: paragrafnumret läses "36"; tolkat som §6. -->
-
 >[!beslut]
 > Beslutas att bordlägga frågan om justering av röstlängd tills dess att behov av röstlängd uppstår.
 
@@ -82,21 +80,17 @@ kategorier:
 
 ## §11 Ansvarsfrihet
 
-<!-- OCR: paragrafnumret läses "su"; tolkat som §11. -->
-
 >[!beslut]
 > Beslutas enhälligt att bevilja styrelsen ansvarsfrihet för verksamhetsåret 1989.
 
 ## §12 Avregistrering av inaktiva föreningar, rapport om nyantagna föreningar
-
-<!-- OCR: paragrafnumret läses "sv"; tolkat som §12. -->
 
 > [[Dan Kiselman]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Dan refererar till stadgans §39.
 
 >[!beslut]
 > Beslutas att avregistrera följande föreningar:
 >
-> - [[Aves Sundstagymnasiets Naturvetenskapliga förening]] (UNR 212) <!-- OCR: "Aves Sundstagymnasiets"; Sundstagymnasiet ligger i Karlstad. Vad står i pdf:en? -->
+> - [[Aves Sundstagymnasiets Naturvetenskapliga förening]] (UNR 212)
 > - [[Wenströmskas Unga Forskare]] (224)
 > - [[Klarälvdalens Unga Forskare]] (227)
 > - [[Nordanstigs datorförening]] (330)
@@ -113,11 +107,9 @@ kategorier:
 > - [[Unga Fotogruppen]] (748)
 > - [[VRAK (Växjö Rymd- och Astronomiklubb)|Växjö Rymd- och Astronomiklubb, VRAK]] (825)
 
-> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [[RELACS]] (Uppsala), [[Alingsås Unga Forskare]], [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [[Sigma]] (Lund) [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö).
+> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [[RELACS]] (Uppsala), [[Alingsås Unga Forskare]], [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [[Sigma]] (Lund), [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
 
 ## §13 Motioner
-
-<!-- OCR: paragrafnumret läses "813"; tolkat som §13. Underrubrikerna står i marginalen som "nr 1" (OCR "ör I"), "nr2", "nr3", "nr4" (OCR "nd"), "nr5" och "nr6". -->
 
 ### Motion nr 1
 
@@ -208,17 +200,15 @@ kategorier:
 > - [[Peter Götlind]], omval
 > - [[Anders Lindgren]], omval
 > - [[Mikael Persson]], omval
-> - [[Christer Petterson]], omval
+> - [[Christer Pettersson|Christer Petterson]], omval
 > - [[Lars Sundén]], nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
-<!-- OCR: paragrafnumret läses "319"; tolkat som §19. -->
-
 >[!beslut]
 > Beslutas att enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag välja [[Bertil Lindén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer för 1990.
 >
-> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1990. <!-- OCR: "Olle Leastander"; heter Olle Laestander i RS 1994. -->
+> Vidare beslutas att enligt valberedningens förslag välja [[Olle Laestander|Olle Leastander]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [[Richard Palmqvist]] till suppleanter för 1990. <!-- "Olle Leastander" i källan; heter Olle Laestander i RS 1993–1994. -->
 
 ## §20 Val av valberedning
 
@@ -234,19 +224,15 @@ kategorier:
 
 ## §22 Övriga frågor
 
-<!-- OCR: paragrafnumret läses "$£22"; tolkat som §22. -->
-
 ### §22a Datorgrupp
 
 > [[Ewa Wiman|Eva Wiman]] föreslår att förbundsstyrelsen återinrättar en datorgrupp för att samla intresserade föreningar inom Förbundet. [[Björn Berg]] svarar att förbundsstyrelsen gärna inrättar en sådan grupp om tillräckligt många personer anmäler sitt intresse. Eva Wiman är nöjd med svaret.
 
 ### §22b Informationssystem för UF
 
-<!-- OCR: marginalrubriken läses "Informatios- / system för UF". -->
+> [[Petter Edin]] vill skapa ett system för utbyte av UF-information. [[Björn Berg]] hänvisar till tidigare diskussion kring motion nr 2 med tillägg att all verksamhet är baserad på ideell basis och att alla nya initiativ är välkomna.
 
-> [[Petter Edin]] vill skapa ett system för utbyte av UF-information. [[Björn Berg]] hänvisar till tidigare diskussion kring motion nr 2 med tillägg att all verksamhet är baserad på ideell basis och att alla nya initativ är välkomna.
-
-### §22c samarbete med andra intresseorganisationer
+### §22c Samarbete med andra intresseorganisationer
 
 > [[Björn Ehlert]] vill att förbundsstyrelsen tar reda på vilka intresseorganisationer det finns i landet som har liknande verksamhetsområden som FUF, och att förbundsstyrelsen ökar utbytet med dessa. Det konstaterades att förbundsstyrelsen kommer att ta upp frågan under året.
 
@@ -256,11 +242,12 @@ kategorier:
 
 ## §24 Tack till avgående ledamöter och avgående förbundsordförande
 
-> [[Ingela Ericsson|Ingela Eriksson]] och [[Göran Cronwall]] framför Förbundet Unga Forskares varma tack till avgående ledamöterna [[Gun Olsson]] och [[Anders Berg]] (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [[Dan Kiselman]], samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, bryleréme, ett par solglasögon och en kramgo panda. <!-- OCR: "bryleréme" (brylcreme?). -->
+> [[Ingela Ericsson|Ingela Eriksson]] och [[Göran Cronwall]] framför Förbundet Unga Forskares varma tack till avgående ledamöterna [[Gun Olsson]] och [[Anders Berg]] (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [[Dan Kiselman]], samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, brylcréme, ett par solglasögon och en kramgo panda.
 
 ## §26 Tack till värddistriktet
 
-<!-- OCR: numreringen hoppar från §24 till §26 (§25 saknas). Källans fel eller OCR:ns? -->
+>[!warning]
+> Källan hoppar över §25. Paragraferna har källans numrering.
 
 > [[Ingela Ericsson|Ingela Eriksson]] framför stämmans tack till årets värddistrikt [[UFN (Unga Forskare Norrland)|Unga Forskare Norrland]], för dess arbete kring den största, nordligaste och allmöjligaste riksstämma som hållits i Förbundets regi.
 
