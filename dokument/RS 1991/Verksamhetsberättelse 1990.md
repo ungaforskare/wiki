@@ -11,7 +11,7 @@ Förbundsstyrelsens verksamhetsberättelse för 1990, bilaga 3 till protokollet 
 <!-- Konverterad från den inskannade bilagan till RS 1991-protokollet. Bilder och bildbrus i marginalen är borttagna. -->
 
 >[!warning]
-> Två diagram (förbundets medlemsantal 1977–1990 och redovisat SLA) går inte att återge och är borttagna. Bara diagramrubrikerna står kvar.
+> De två stapeldiagrammen ("Förbundets medlemsantal 1977 - 1990" och "Redovisat SLA 79/80 - 1990") är återskapade av redaktionen utifrån pdf:en. Värdena är avlästa ur diagrammen och ungefärliga, utom de sista staplarna, som är hämtade ur texten (4600 medlemmar och 4615 sammankomster).
 
 Förbundet Unga Forskare, FUF, är en ideell statsbidragsberättigad sammanslutning av föreningar som är religiöst och politiskt obunden. I sin nuvarande form bildades FUF 1977, då Stiftelsen Unga Forskare och Unga Forskares Riksförbund gick samman. Förbundets syfte är att genom organiserad fritidsverksamhet främja ungdomars intresse för naturvetenskap och teknik samt dessa ämnens betydelse för samhället i stort. Större delen av verksamheten äger rum i de till FUF anslutna föreningarna. Föreningarna organiserar också våra sju distrikt.
 
@@ -38,7 +38,7 @@ På Riksstämman i Härnösand den 24-27 maj valdes följande styrelse:
 - [[Christer Pettersson]]
 - [[Lars Sundén]]
 
-Styrelsen har sammanträtt nio gånger under året, nämligen den 20 januari, 25 februari, 1 april, 5 maj, 9 juni, 26 augusti, 6 oktober, 11 november och den 9 december. I styrelsens verkställande utskott (VU) har under året ingått: Ingela Ericsson, Björn Berg, Björn Ehlert, Lars Sundén (t o m 11 november), Ragnar Borys, Göran Cronwall (fr o m 11 november). VU har sammanträtt 16 gånger under året, ungefär varannan vecka. <!-- OCR: "25 februari I april". -->
+Styrelsen har sammanträtt nio gånger under året, nämligen den 20 januari, 25 februari, 1 april, 5 maj, 9 juni, 26 augusti, 6 oktober, 11 november och den 9 december. I styrelsens verkställande utskott (VU) har under året ingått: Ingela Ericsson, Björn Berg, Björn Ehlert, Lars Sundén (t o m 11 november), Ragnar Borys, Göran Cronwall (fr o m 11 november). VU har sammanträtt 16 gånger under året, ungefär varannan vecka.
 
 Detta år införde vi förutom det verkställande utskottet ytterligare två utskott, i hopp om att sprida ansvar och engagemang inom styrelsen, nämligen arrangemangsutskottet (AU) och serviceutskottet (SU), ansvariga för Förbundets större arrangemang respektive information, administration och service åt medlemmarna. I AU har ingått: Göran Cronwall (t o m 11 november), Anna Grahn, Peter Götlind och Anders Lindgren. AU har sammanträtt tre gånger under året. I SU har ingått: Jonas Buensoz, Joakim Byström, Mikael Persson och Christer Pettersson. SU har sammanträtt två gånger.
 
@@ -72,7 +72,7 @@ FUF är anslutet till
 
 FUF är representerade i
 
-- [[Statens ungdomsråd]] (SUR) — FUF får sitt statliga stöd via Statens ungdomsråd.
+- [Statens ungdomsråd](../../organisationer/MUCF%20(Myndigheten%20för%20ungdoms-%20och%20civilsamhällesfrågor).md) (SUR) — FUF får sitt statliga stöd via Statens ungdomsråd.
 - [[FRN (Forskningsrådsnämnden)|FRN]]:s Nils Gustav Rosénpris — FUF är sedan 1981 representerat i kommittén för Forskningsrådsnämndens pris för framstående populärvetenskaplig insats. Pristagare 1990 blev [[Inger Atterstam]].
 - [Anders Walls Stiftelse](../../organisationer/Anders%20Walls%20stiftelse.md) — FUF har sedan 1983 Anders Walls Stiftelses uppdrag att föreslå en stipendiat inom området forskning. [Patrik Jonsson](../../personer/Patrik%20Jonsson.md) tilldelades årets stipendium om 70 000 kr.
 - Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdomar.
@@ -85,13 +85,33 @@ Vid årsskiftet 1990/91 fanns det 155 föreningar anslutna till förbundet. Alla
 
 Förbundet hade vid årets slut 4600 medlemmar registrerade i föreningarna, de flesta i åldrarna 15-20 år.
 
+<!-- Sista året i diagrammet är 1990. Värdena stämmer inte helt med motsvarande diagram i RS 1993 (Verksamhetsberättelse 1992), där 1990 är ungefär 5150 och 1991 ungefär 4600 medlemmar. Enligt texten här fanns det 4600 medlemmar vid slutet av 1990. -->
+
+```mermaid
+xychart-beta
+	title "Förbundets medlemsantal 1977 - 1990"
+	x-axis ["77", "78", "79", "80", "81", "82", "83", "84", "85", "86", "87", "88", "89", "90"]
+	y-axis "Antal medlemmar" 0 --> 6000
+	bar [2400, 3400, 4000, 5500, 5600, 5350, 5600, 5450, 5200, 5050, 5100, 5100, 4600, 4600]
+```
+
 >[!figur]
 > Förbundets medlemsantal 1977 - 1990
 
 Totalt 4615 sammankomster berättigade till statligt lokalt aktivitetsstöd (SLA) redovisades under perioden 1989/90 av 69 föreningar. Stödet uppgick till 12 kr per sammankomst. Det fördelades av förbundet till föreningarna och uppgick till totalt 55 380 kr.
 
+<!-- Sista stapeln i diagrammet heter "90" och avser perioden 1989/90. Värdena stämmer inte helt med motsvarande diagram i RS 1993 (Verksamhetsberättelse 1992), där 89/90 är ungefär 4350 och 90/91 ungefär 4650 sammankomster. Enligt texten här redovisades 4615 sammankomster under 1989/90. -->
+
+```mermaid
+xychart-beta
+	title "Redovisat SLA 79/80 - 1990"
+	x-axis ["79/80", "80/81", "81/82", "82/83", "83/84", "84/85", "85/86", "86/87", "87/88", "88/89", "90"]
+	y-axis "SLA-sammankomster" 0 --> 5000
+	bar [2300, 2550, 2900, 2600, 2450, 2950, 2850, 3650, 4050, 4050, 4615]
+```
+
 >[!figur]
-> Redovisat SLA 79/80 1990 <!-- OCR: diagramrubriken lyder "Redovisat SLA 79/80 1990"; ev. ett tankstreck eller "89/90" har fallit bort. -->
+> Redovisat SLA 79/80 - 1990
 
 >[!tabell]
 > Föreningarnas verksamhet 1989/90 fördelade på ämnesområden (totalt uppgifter från 123 föreningar).
@@ -100,23 +120,23 @@ Totalt 4615 sammankomster berättigade till statligt lokalt aktivitetsstöd (SLA
 |---|---|---|---|
 | Astronomi | 1 | 45 | 46 |
 | Biologi | 2 | 43 | 45 |
-| Datorteknik | 15 | … | 96 |
-| Elektronik | … | … | … |
-| Foto | 3 | 4 | … |
+| Datorteknik | 15 | 81 | 96 |
+| Elektronik | 0 | 60 | 60 |
+| Foto | 3 | 41 | 44 |
 | Fysik | 0 | 46 | 46 |
 | Geologi | 1 | 15 | 16 |
-| Kemi | 1 | … | … |
-| Matematik | … | 3 | 3 |
-| Rymdfart | 0 | 2 | 2 |
-| Exkursioner | 0 | 2 | 2 |
+| Kemi | 1 | 49 | 60 |
+| Matematik | 0 | 31 | 31 |
+| Rymdfart | 0 | 22 | 22 |
+| Exkursioner | 0 | 28 | 28 |
 
-<!-- OCR: tabellen är delvis oläslig. Datorteknik "15 a 96", Elektronik "[ « Cd", Foto "3 4 Ed", Fysik "o 46 46", Kemi "1 EJ so", Matematik "[] 3 3". Tabellen kan också vara ofullständig. -->
+<!-- Kemi: 1 + 49 ger inte 60. Det är oklart om det är antalet med flera ämnesområden eller totalen som är fel. -->
 
 ## Distrikt
 
-Förbundet har sju distrikt: Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)), Uppsala-Gävleborgsdistriktet ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)), Göteborgsdistriktet ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)), Norrlandsdistriktet ([[UFN (Unga Forskare Norrland)|UFN]]), Stockholmsdistriktet ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)), Skånedistriktet ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)) och Östergötland-Smålandsdistriktet ([UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)). <!-- OCR: "Göteborgsdistriktet (UFOL,  Norandsdistrikter (CLOM Stockholmsdistriktet — (UFS)". -->
+Förbundet har sju distrikt: Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)), Uppsala-Gävleborgsdistriktet ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)), Göteborgsdistriktet ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)), Norrlandsdistriktet ([[UFN (Unga Forskare Norrland)|UFN]]), Stockholmsdistriktet ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)), Skånedistriktet ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)) och Östergötland-Smålandsdistriktet ([UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)).
 
-| Distrikt | Län | Antal föreningar i respektive län | Säte | Registrerades hos FUF |
+| Distrikt | Län | Antal föreningar i respektive län | Säte i | Registrerades hos FUF |
 |---|---|---|---|---|
 | UFB | Värmland | 5 | Örebro | 1979 |
 | | Örebro | 5 | | |
@@ -127,22 +147,20 @@ Förbundet har sju distrikt: Bergslagsdistriktet ([UFB](../../distrikt/UFB%20(Un
 | UFG | Göteborg och Bohus | 4 | Göteborg | 1980 |
 | | Skaraborg | 2 | | |
 | | Älvsborg | 3 | | |
-| UFN | Västernorrland | … | Umeå | 1984 |
-| | Jämtland | 3 | | |
+| UFN | Västernorrland | 9 | Umeå | 1984 |
+| | Jämtland | 2 | | |
 | | Västerbotten | 8 | | |
-| | Norrbotten | … | | |
+| | Norrbotten | 5 | | |
 | UFSk | Blekinge | 2 | Lund | 1977 |
 | | Kristianstad | 4 | | |
 | | Malmöhus | 18 | | |
-| UFS | Stockholm | … | Stockholm | 1976 |
+| UFS | Stockholm | 34 | Stockholm | 1976 |
 | UFÖS | Östergötland | 6 | Linköping | 1981 |
-| | Jönköping | … | | |
-| | Kronoberg | 3 | | |
-| | Kalmar | … | | |
+| | Jönköping | 11 | | |
+| | Kronoberg | 1 | | |
+| | Kalmar | 3 | | |
 
-<!-- OCR: tabellhuvudet lyder "Distrikt — Antal föreningar i sespektivelln = SMei Registrerades hos FUF"; kolumnen "Län" och rubriken "Säte" är tolkningar. Oläsliga antal: Västernorrland "Lä", Norrbotten "s", Stockholm "Hu", Jönköping '"', Kalmar "Lä v". -->
-
-Vid årets slut fanns det dessutom två föreningar registrerade hos förbundet som ej tillhörde något av de sju distrikten. Det var [[Nyköpings Unga Forskare]] och [[Katrineholmsnejdens Unga Forskare|Katrineholmsnejdens Unga Forskare Förening]], båda i Södermanlands län. Gotlands och Hallands län saknade helt föreningar. <!-- OCR: "Katrineholmsnejdens Unga Forskare. Förening,". -->
+Vid årets slut fanns det dessutom två föreningar registrerade hos förbundet som ej tillhörde något av de sju distrikten. Det var [[Nyköpings Unga Forskare]] och [[Katrineholmsnejdens Unga Forskare|Katrineholmsnejdens Unga Forskare Förening]], båda i Södermanlands län. Gotlands och Hallands län saknade helt föreningar.
 
 Distriktens verksamhetsberättelser kan rekvireras från respektive distrikt.
 
@@ -150,7 +168,7 @@ Distriktens verksamhetsberättelser kan rekvireras från respektive distrikt.
 
 En stämmoförberedande distriktskonferens genomfördes den 28 april. För att utbilda de förbundsaktiva i kansliets rutiner och utrustning anordnades en kanslikurs den 20-21 oktober. För att de olika verksamhetsgrupperna skulle få lära sig mera om FUF och varandra, och dessutom ges tillfälle att hålla egna fruktsamma diskussioner och planeringsmöten hölls en konferens, kallad [Frukthelgen](../../verksamheter/Frukthelgen.md), den 15-16 september.
 
-Under hösten färdigställdes Steghanes Föreningsledarhandbok, som förhoppningsvis kommer att hjälpa föreningarna med det administrativa arbetet. Kompendiet distribueras till alla distrikt och föreningar under 1991.
+Under hösten färdigställdes [Steghanes Föreningsledarhandbok](../../verksamheter/Föreningshandboken.md), som förhoppningsvis kommer att hjälpa föreningarna med det administrativa arbetet. Kompendiet distribueras till alla distrikt och föreningar under 1991.
 
 ## Informationsverksamhet
 
@@ -160,7 +178,7 @@ Informationsgruppen har till uppgift att arbeta med alla former av intern och ex
 
 Under året har en ny informationsbroschyr, främst avsedd för medlemsvärvning, tagits fram och tryckts. FUF-almanackan med vår egen formelsamling har utkommit i sin tredje upplaga i 800 exemplar för försäljning till medlemmarna. Dessutom har arbetet med en ny utställningsmonter påbörjats.
 
-En tredje [skolturné](../../verksamheter/Skolturnén.md) påbörjades under hösten. [[Annika Auvoja]], [[Elisabeth Bäverholt]] och [[Paul Malmheden]], alla tre projektanställda på heltid, har besökt omkring 80 gymnasieskolor i UFG och UFÖS för att informera om vår verksamhet samt stimulera till bildandet av vetenskapligt inriktade föreningar. Turnén startade i Jönköpings län i oktober 1990 och avslutades i mars 1991 i Östergötland. <!-- OCR: "Elisabeth Biverholt". -->
+En tredje [skolturné](../../verksamheter/Skolturnén.md) påbörjades under hösten. [[Annika Auvoja]], [[Elisabeth Bäverholt]] och [[Paul Malmheden]], alla tre projektanställda på heltid, har besökt omkring 80 gymnasieskolor i UFG och UFÖS för att informera om vår verksamhet samt stimulera till bildandet av vetenskapligt inriktade föreningar. Turnén startade i Jönköpings län i oktober 1990 och avslutades i mars 1991 i Östergötland.
 
 ## Föreningsstipendier
 
@@ -192,11 +210,11 @@ Med anledning av diskussioner på tidigare Riksstämmor provades detta år inkva
 
 Ref: [UUF (Utställningen Unga Forskare)](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md)
 
-Utställningen Unga Forskare (UUF) 1990 ägde rum 7-10 april på [Tekniska Muséet](../../organisationer/Tekniska%20Museet.md) i Stockholm. Denna 28:e upplaga uppvisade allt från studier om orangutanger till konstruktion av en strykjärnsvakt. 89 personer deltog fördelade på 48 projekt och glädjande nog var andelen tjejer hela 45%. <!-- OCR: "stykjärnsvakt" och "4596". -->
+Utställningen Unga Forskare (UUF) 1990 ägde rum 7-10 april på [Tekniska Muséet](../../organisationer/Tekniska%20Museet.md) i Stockholm. Denna 28:e upplaga uppvisade allt från studier om orangutanger till konstruktion av en strykjärnsvakt. 89 personer deltog fördelade på 48 projekt och glädjande nog var andelen tjejer hela 45%.
 
 Ständige sekreteraren i [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md), professor [[Carl-Olof Jacobson]] var hedersgäst och delade ut stipendier till samtliga utställare under avslutningsdagen. Detta år skickade vi stipendiater till USA, Kanada, Storbritannien, Israel, Schweiz, Tyskland och Danmark.
 
-Förutom själva utställningen bestod programmet för utställarna bland annat av studiebesök på tekniskt och naturvetenskapligt inriktade företag, populärvetenskapliga föreläsningar samt trivselkvällar. <!-- OCR: "triv- vällar". -->
+Förutom själva utställningen bestod programmet för utställarna bland annat av studiebesök på tekniskt och naturvetenskapligt inriktade företag, populärvetenskapliga föreläsningar samt trivselkvällar.
 
 Utställningen fortsätter att vara FUF:s största utåtriktade arrangemang och det som ådrar sig mest uppmärksamhet från massmedia.
 
@@ -214,7 +232,7 @@ Lägret var en succé och alla sade sig vilja komma tillbaka sommaren därpå.
 
 Ref: [SIYSS (Stockholm International Youth Science Seminar)](../../verksamheter/SIYSS%20(Stockholm%20International%20Youth%20Science%20Seminar).md)
 
-Traditionsenligt arrangerades FUF:s äldsta internationella evenemang, Stockholm International Youth Science Seminar, den 4-11 december. Detta var 15:e året i följd som seminariet genomfördes. Vi tog emot 30 studenter och tre eskorter från 17 länder: Australien, Belgien, Kanada, Estland, Tyskland, Storbritannien, Irland, Japan, Holland, Norge, Puerto Rico, Sydkorea, Schweiz, USA, Vannatu, Jugoslavien och Sverige. Nytt land för i år var Schweiz, och det är vår förhoppning att detta skall resultera i ett utbyte. <!-- OCR: "Vannatu" (Vanuatu). -->
+Traditionsenligt arrangerades FUF:s äldsta internationella evenemang, Stockholm International Youth Science Seminar, den 4-11 december. Detta var 15:e året i följd som seminariet genomfördes. Vi tog emot 30 studenter och tre eskorter från 17 länder: Australien, Belgien, Kanada, Estland, Tyskland, Storbritannien, Irland, Japan, Holland, Norge, Puerto Rico, Sydkorea, Schweiz, USA, Vanuatu, Jugoslavien och Sverige. Nytt land för i år var Schweiz, och det är vår förhoppning att detta skall resultera i ett utbyte.
 
 Delar av programmet följde som vanligt [Nobelstiftelsens](../../organisationer/Nobelstiftelsen.md) program för Nobelpristagarna, men därutöver ordnade den femhövdade svenska arrangörsgruppen en rad aktiviteter. Deltagarna besökte bl a [Karolinska Institutet](../../skolor/KI%20(Karolinska%20Institutet).md), [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md), [TV 4](../../organisationer/TV4.md) och fick dessutom audiens hos [[Prins Bertil]] och [[Prinsessan Lilian]] på Kungliga Slottet. Dessutom ordnades en rad middagar hemma hos de svenska värdarna för att få prova på svensk mat och svenska traditioner.
 
@@ -232,9 +250,9 @@ Vi hoppas kunna få kontakt med vänföreningar i andra länder, byta artiklar i
 
 ## Slutord
 
-1990 medförde två nya arrangemang i förbundets regi. Upptäckarveckan och Swedish Science Adventure Week, SSAW. Båda blev mycket lyckade, men troligen blir 1990 det enda år som de genomförs på detta sätt. Upptäckarveckan, lägret för mellanstadieelever, kommer 1991 att genomföras helt av Bergslagsdistriktet. Det internationella lägret, SSAW kommer förhoppningsvis anordnas av något annat lands organisation. Det övriga traditionsbundna arrangemangen SIYSS, UUF och RS har på ett beundransvärt sätt genomförts av våra ideella grupper tillsammans med vår ständigt slitande kanslipersonal. <!-- OCR: "Upptickarveckan", "Båda vå blev", "att t ggnomföras helt av Berslagsdistriktet. bet internationella — lägret". -->
+1990 medförde två nya arrangemang i förbundets regi. Upptäckarveckan och Swedish Science Adventure Week, SSAW. Båda två blev mycket lyckade, men troligen blir 1990 det enda år som de genomförs på detta sätt. [[Upptäckarveckan]], lägret för mellanstadieelever, kommer 1991 att genomföras helt av [Bergslagsdistriktet](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md). Det internationella lägret, SSAW kommer förhoppningsvis anordnas av något annat lands organisation. De övriga traditionsbundna arrangemangen SIYSS, UUF och RS har på ett beundransvärt sätt genomförts av våra ideella grupper tillsammans med vår ständigt slitande kanslipersonal.
 
-Förbundet har alltid haft som ambition att öka servicen till föreningar och distrikt. Samma ambition fanns naturligtvis under 1990 och detta ledde till att det föreningsledarmaterial som kallas "Steghanes" blev klart och kommer under 1991 att distribueras till föreningarna. Vår förhoppning är också att detta material ska stötta distrikten i deras arbete för föreningarna. Ett av våra nya utskott i styrelsen, SU har också försökt hitta på nya saker som kan uppmuntra föreningarna. En ny idé som genomförts är att 300 kr har delats ut till de föreningar som rapporterar in medlemsantal och SLA i tid. Vi har dock inte vågat genomföra några övergripande förändringar i bidragen till föreningarna eftersom statsmakterna håller på att göra precis detta och vi ännu inte vet hur reglerna kommer att se ut 91/92.
+Förbundet har alltid haft som ambition att öka servicen till föreningar och distrikt. Samma ambition fanns naturligtvis under 1990 och detta ledde till att det föreningsledarmaterial som kallas "[Steghanes](../../verksamheter/Föreningshandboken.md)" blev klart och kommer under 1991 att distribueras till föreningarna. Vår förhoppning är också att detta material ska stötta distrikten i deras arbete för föreningarna. Ett av våra nya utskott i styrelsen, SU har också försökt hitta på nya saker som kan uppmuntra föreningarna. En ny idé som genomförts är att 300 kr har delats ut till de föreningar som rapporterar in medlemsantal och SLA i tid. Vi har dock inte vågat genomföra några övergripande förändringar i bidragen till föreningarna eftersom statsmakterna håller på att göra precis detta och vi ännu inte vet hur reglerna kommer att se ut 91/92.
 
 För den enskilde medlemmen har Unga Forskare året varit fullt av aktiviteter. Nästan varje helg anordnas det någon kurs i något av våra distrikt. Under längre lov finns det hela kursveckor eller gemensamt organiserade resor utomlands. UF-Sverige lever och frodas och den eftersträvansvärda "vi-känslan" växer sig starkare.
 
@@ -258,7 +276,7 @@ Undertecknat av förbundsstyrelsen:
 
 ## Bidragsgivare 1990
 
-<!-- Listan står i två spalter i källan, som OCR har läst rad för rad. Här står vänster spalt först och höger spalt sedan. Källans omvända namnform ("Läkaresällskapet, Svenska") är behållen. -->
+<!-- Listan står i två spalter i källan. Här står vänster spalt först och höger spalt sedan. Källans omvända namnform ("Läkaresällskapet, Svenska") är behållen. -->
 
 - [[ABBA]]
 - [[ACO Läkemedel AB]]
@@ -277,7 +295,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Cabbe Polkagrisfabrik]]
 - [[Cardo|Cardo, Investment AB]]
 - [[Casco Nobel AB]]
-- [[Cigarrfabriken]] <!-- OCR: raden lyder "Cigarrfabriken Papyrus Nymölla AB"; "Papyrus Nymölla AB" är tolkat som en post i höger spalt. -->
+- [[Cigarrfabriken]]
 - [[Civilingenjörsförbundet]]
 - [[CW Communications AB]]
 - [[Esselte]]
@@ -312,15 +330,15 @@ Undertecknat av förbundsstyrelsen:
 - [[Kiviks Musterier]]
 - [[Kodak AB]]
 - [[Kronägg]]
-- [[Könforskningsinstitutet]] <!-- OCR: "Könforskningsinstitutet". Kanske "Konsumentforskningsinstitutet" eller "Kärnforskningsinstitutet"? -->
+- [[Köttforskningsinstitutet]]
 - [[Liber AB]]
 - [[LIF (Läkemedelsindustriföreningen)|LIF, Läkemedelsindustriföreningen]]
-- [[Stiftelsen E J Ljungbergs Utbildningsfond|Ljungbergs Utbildn. fond, Erik Johan]] <!-- OCR: "Ljungbergs Utbilda, fond, Erik Johan". -->
+- [[Stiftelsen E J Ljungbergs Utbildningsfond|Ljungbergs Utbildn. fond, Erik Johan]]
 - [[Luftfartsverket]]
 - [[Bengt Lundqvists minne|Lundqvists Minne, Stiftelsen Bengt]]
 - [[Svenska Läkaresällskapet|Läkaresällskapet, Svenska]]
 - [[Ahlgrens Tekniska Fabrik|Läkerol, Ahlgrens Tekniska]]
-- [[Lärarnas Riksförbund]] <!-- OCR: "Läramas Riksförbund". -->
+- [[Lärarnas Riksförbund]]
 - [[Marabou AB]]
 - [[Marbodal AB]]
 - [[Mo och Domsjö AB]]
@@ -339,7 +357,7 @@ Undertecknat av förbundsstyrelsen:
 - [Philipssons Stiftelse, G och I](../../organisationer/Gertrude%20och%20Ivar%20Philipsons%20stiftelse.md)
 - [[Procordia]]
 - [[Pågens AB]]
-- [[Saab-Ana]] <!-- OCR: "Saab-Ana Nomr". -->
+- [[Saab-Ana Norr]]
 - [[Saab|Saab-Scania AB]]
 - [[SAF (Svenska Arbetsgivareföreningen)|SAF, Svenska Arbetsgivareföreningen]]
 - [Sandvik AB](../../organisationer/Sandvik.md)
@@ -361,7 +379,7 @@ Undertecknat av förbundsstyrelsen:
 - [Uppsala Universitet](../../skolor/Uppsala%20universitet.md)
 - [Vattenfall](../../organisationer/Vattenfall.md)
 - [[Sveriges Verkstadsförening|Verkstadsförening, Sveriges]]
-- [[Tidskriften Verkstäderna|Verkstäderna, Tidskriften]] <!-- OCR: "Verkstiderna, Tidskriften". -->
+- [[Tidskriften Verkstäderna|Verkstäderna, Tidskriften]]
 - [Vetenskapsakademien, Kungliga](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md)
 - [[Volvo|Volvo AB]]
 - [[Wasabröd AB]]

@@ -52,14 +52,14 @@ kategorier:
 
 ## §7 Verksamhetsberättelse
 
-> [Anna Grahn](../../personer/Anna%20Grahn.md) föredrar styrelsens verksamhetsberättelse för 1991. <!-- OCR: "för 1991"; verksamhetsberättelsen i bilaga 3 gäller 1990 (dagordningen: "Styrelsens verksamhetsberättelse för 1990"). Står det så i pdf:en? -->
+> [Anna Grahn](../../personer/Anna%20Grahn.md) föredrar styrelsens verksamhetsberättelse för 1991. <!-- "för 1991" i källan; räkenskapsåret är 1990 (jfr §9–§11 och dagordningen). -->
 
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen till handlingarna (se bilaga 3).
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1991 samt kommentaren till den ekonomiska berättelsen. <!-- OCR: "för 1991" (räkenskapsåret är 1990, se §9–§11). -->
+> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1991 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1991" i källan; räkenskapsåret är 1990 (jfr §9–§11). -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (se bilaga 4).
@@ -167,7 +167,7 @@ kategorier:
 
 ## §23 Tack till avgående ledamöter
 
-> [[Ingela Ericsson]] och [[Björn Ehlert]] framför Unga Forskares varma tack till avgående ledamöterna [[Christer Pettersson]], [[Peter Götlind]], [[Lars Sundén]], [Anna Grahn](../../personer/Anna%20Grahn.md) och [[Ragnar Borys]]. Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. <!-- OCR: bara det avslutande citattecknet finns ('slående” visitkort'). --> [[Dan Kiselman]] och [[Ulf Ergander]] håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
+> [[Ingela Ericsson]] och [[Björn Ehlert]] framför Unga Forskares varma tack till avgående ledamöterna [[Christer Pettersson]], [[Peter Götlind]], [[Lars Sundén]], [Anna Grahn](../../personer/Anna%20Grahn.md) och [[Ragnar Borys]]. Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. [[Dan Kiselman]] och [[Ulf Ergander]] håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
 
 ## §24 Tack till värddistriktet
 
@@ -181,8 +181,8 @@ kategorier:
 
 ## BILAGOR TILL PROTOKOLLET
 
-1. Närvarolista
-2. Dagordning
+1. Dagordning
+2. Närvarolista
 3. Verksamhetsberättelse
 4. Resultaträkning
 5. Revisionsberättelse
@@ -190,10 +190,10 @@ kategorier:
 7. Avregistrering och antagning av nya föreningar
 8. Verksamhetsplan
 9. Budget
-10. Visitkorten <!-- OCR: "Wisttvogten"; tolkat som "Visitkorten" (jämför §23). -->
+10. Visitkorten
 
 >[!warning]
-> Protokollet har ingen egen bilagelista. Listan ovan kommer från en handskriven checklista för bilagorna som ligger efter protokollet i källan. Den stämmer med bilagehänvisningarna i protokollets paragrafer. Källan innehåller bilaga 1–3, 7 och 8. Närvarolistan (bilaga 1) återges bara som röstlängd, och dagordningen (bilaga 2) konverteras inte. De ekonomiska bilagorna (4–6), budgeten (9) och visitkorten (10) finns inte i källan.
+> Protokollet har ingen egen bilagelista. Listan ovan kommer från en handskriven checklista för bilagorna som ligger efter protokollet i källan. I checklistan är numren för närvarolistan och dagordningen överstrukna och ändrade, så att dagordningen är bilaga 1 och närvarolistan bilaga 2. Protokollet hänvisar tvärtom till närvarolistan som bilaga 1 och dagordningen som bilaga 2. I övrigt stämmer listan med bilagehänvisningarna i protokollets paragrafer. Källan innehåller bilaga 1–3, 7 och 8. Närvarolistan återges bara som röstlängd, och dagordningen konverteras inte. De ekonomiska bilagorna (4–6), budgeten (9) och visitkorten (10) finns inte i källan.
 
 ### Röstlängd
 

@@ -28,7 +28,7 @@ De viktigaste uppgifterna för den centrala förbundsorganisationen, anser vi va
 
 ### 2.1 Förbundets ekonomi
 
-Som det framgår av budgeten för 1991 är förbundets grundläggande inkomstkälla det statliga bidraget till ungdomsorganisationer. Detta står för mer än hälften av våra obundna inkomster. Statsbidragets storlek har bestämts av antalet medlemmar och antalet föreningar. När detta skrivs vet vi att reglerna för statsbidraget kommer att ändras. Från och med budgetåret 1991/92 kommer staten att slå ihop statsbidrag till föreningarna och statsbidraget till riksorganisationen till ett stöd, som riksorganisationen sedan får fördela mellan sig och föreningarna. Dessutom kommer det centrala stödet att baseras på antalet medlemmar, antalet aktiva föreningar — och nytt för i år, — antalet lokala aktiviteter. Vi har ännu inte fått veta de exakta reglerna, varför vi inte med säkerhet kan säga någonting om storleken på vårt statsbidrag. <!-- OCR: "199192", "av slå ihop", "som anisationen sedan". -->
+Som det framgår av budgeten för 1991 är förbundets grundläggande inkomstkälla det statliga bidraget till ungdomsorganisationer. Detta står för mer än hälften av våra obundna inkomster. Statsbidragets storlek har bestämts av antalet medlemmar och antalet föreningar. När detta skrivs vet vi att reglerna för statsbidraget kommer att ändras. Från och med budgetåret 1991/92 kommer staten att slå ihop statsbidrag till föreningarna och statsbidraget till riksorganisationen till ett stöd, som riksorganisationen sedan får fördela mellan sig och föreningarna. Dessutom kommer det centrala stödet att baseras på antalet medlemmar, antalet aktiva föreningar — och nytt för i år, — antalet lokala aktiviteter. Vi har ännu inte fått veta de exakta reglerna, varför vi inte med säkerhet kan säga någonting om storleken på vårt statsbidrag.
 
 Den resterande halvan av de obundna inkomsterna kommer från en mängd olika bidragsgivare. FUF har genom åren lyckats bygga upp ett anseende och förtroende hos olika företag, stiftelser och liknande. Detta har fordrat en hel del, ofta krävande, arbete.
 
@@ -63,7 +63,7 @@ Arbetsgrupperna är:
 
 [Förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) övervakar arbetet och är ytterst ansvarig för vad alla grupper gör. För att detta arbete ska fördela sig på hela styrelsen arbetar styrelsen i tre utskott.
 
-Verkställande utskottet, VU, ansvarar för allt löpande arbete liksom tidigare år. VU är det som är närmast ansvarigt för kansligöromålen och står på så sätt bakom kanslichefen. <!-- OCR: "och frå a så sätt bakom kanslichefen". -->
+Verkställande utskottet, VU, ansvarar för allt löpande arbete liksom tidigare år. VU är det som är närmast ansvarigt för kansligöromålen och står på så sätt bakom kanslichefen.
 
 Arrangemangsutskottet, AU, har kontakt med cheferna i NORNA-, SIYSS-, utställnings- och RS-gruppen. Det ser till att verksamhetsplanen följs av grupperna och hjälper till och stödjer dem. Slutligen serviceutskottet, SU, som håller ihop den verksamhet som på något sätt kan betraktas som en service till våra föreningar och medlemmar, hit hör Scientium redaktionen, internationella-, utbildnings- och informationsgruppen. SU försöker dessutom hitta på nya saker som kan stötta föreningarna.
 
@@ -83,7 +83,7 @@ FUF är representerat i kommittén för Nils Gustav Rosén-priset som är [[FRN 
 
 FUF är även representerat i Forskningsrådsnämndens referensgrupp för forskningsinformation till barn och ungdom.
 
-Sedan 1987 är FUF medlem i den internationella organisationen [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), bildad av organisationer med syften liknande våra. FUF har kommit med i en europeisk organisation [EURYSN](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md) som är ett kontaktnät i Europa. Vi kommer dessutom att gå med i ytterligare en europeisk organisation som heter [[EFYSO (The European Federation of Youth Science Organisations)|EFYSO]]. EFYSO är en förening av organisationer med liknande syften som oss. <!-- OCR: "Sodan 1987 är FUP medlem den internationella", "FUF har kommit med en europeisk", "Vi kommer dessutom att få med i ytterligar". -->
+Sedan 1987 är FUF medlem i den internationella organisationen [MILSET](../../organisationer/MILSET%20(Mouvement%20International%20pour%20le%20Loisir%20Scientifique%20et%20Technique).md), bildad av organisationer med syften liknande våra. FUF har kommit med i en europeisk organisation [EURYSN](../../organisationer/EURYSN%20(European%20Youth%20Science%20Network).md) som är ett kontaktnät i Europa. Vi kommer dessutom att gå med i ytterligare en europeisk organisation som heter [[EFYSO (The European Federation of Youth Science Organisations)|EFYSO]]. EFYSO är en förening av organisationer med liknande syften som oss.
 
 ## 3. Verksamhet
 
@@ -103,11 +103,11 @@ Förbundet har sju distrikt. Vi anser att distrikten står för en viktig del av
 
 Ref: [Utbildningsgruppen](../../verksamheter/Utbildningsgruppen.md)
 
-… fått hjälpa föreningar och distrikt med utbildning i deras intresseämnen och föreningskunskap borde vara en viktig del i såväl förbundets som distriktens verksamhet. Dessvärre har det visat sig svårt att få detta att fungera, i varje fall på förbundsnivå. Vi vill göra ett försök att få igång en utbildningsgrupp som ska ta hand om de här sakerna. <!-- OCR: meningens början saknas ("fått hjälpa föreningar …"); kanske "Att få hjälpa"? -->
+Att hjälpa föreningar och distrikt med utbildning i deras intresseämnen och föreningskunskap borde vara en viktig del i såväl förbundets som distriktens verksamhet. Dessvärre har det visat sig svårt att få detta att fungera, i varje fall på förbundsnivå. Vi vill göra ett försök att få igång en utbildningsgrupp som ska ta hand om de här sakerna.
 
 Vi tänker främst dra nytta av lite äldre FUF:ares erfarenheter och kontaktnät. Gruppens ansvarsområde kan indelas i två delar:
 
-- Utbildning i föreningskunskap för föreningar och distrikt. Vårt föreningsledarmaterial, "Steghanes föreningsledarhandbok", är äntligen klart och under distribution. Detta bör utnyttjas i föreningsledarkurser för distriktare så att det kan användas optimalt. Till att börja med torde dock denna utbildning främst ske i form av rådgivning och punktinsatser.
+- Utbildning i föreningskunskap för föreningar och distrikt. Vårt föreningsledarmaterial, "[Steghanes föreningsledarhandbok](../../verksamheter/Föreningshandboken.md)", är äntligen klart och under distribution. Detta bör utnyttjas i föreningsledarkurser för distriktare så att det kan användas optimalt. Till att börja med torde dock denna utbildning främst ske i form av rådgivning och punktinsatser.
 - Ämnesinriktad hjälp till föreningar och distrikt. Främst vill vi stå till tjänst med rådgivning om kurser, litteratur, föredragshållare, studiebesöksmål och laborationstips. Viktigt är att knyta kontakter mellan medlemmar med specialintressen.
 
 ### 3.4 Scientium
@@ -140,21 +140,21 @@ Ref: [RS (Riksstämman)](../../verksamheter/RS%20(Riksstämman).md)
 
 Riksstämman är det stora evenemang som samlar UF:are från landets alla delar på ett och samma ställe. Varje år brukar ett distrikt få i uppdrag att stå som värd för riksstämman. Stämmovärd 1992 blir [Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md). Förutom riksstämmans plenum med tillhörande aktiviteter innehåller riksstämman arrangemang i form av kurser och föredrag. Alla UF:are ska kunna komma till stämman och få med sig aktivitetstips och nya idéer hem till sina föreningar.
 
-Formerna för riksstämman har varierat något beroende på vilket distrikt som håller i arrangemanget. 1991 varar RS på samma sätt som i fjol fyra dagar mot tidigare tre. En nyhet för året blir dock att vi kommer att hålla till på en gymnasieskola och inte på en skola som normalt har elever boende där. <!-- OCR: "som ifpli fyra dagar". -->
+Formerna för riksstämman har varierat något beroende på vilket distrikt som håller i arrangemanget. 1991 varar RS på samma sätt som i fjol i fyra dagar mot tidigare tre. En nyhet för året blir dock att vi kommer att hålla till på en gymnasieskola och inte på en skola som normalt har elever boende där.
 
 ### 3.7 Utställningen Unga Forskare
 
 Ref: [UUF (Utställningen Unga Forskare)](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md)
 
-Utställningen riktar sig till skolungdomar, UF:are så väl som andra, som genomfört ett projektarbete och vill visa upp det för en större publik och få det bedömt av sakkunnig expertis. En rad företag och organisationer ger oss … att vi kan dela ut … till utställarna. Utställningen brukar äga rum i april på [Tekniska museet](../../organisationer/Tekniska%20Museet.md) i Stockholm. För utställarna inkluderar arrangemangen kring utställningen även studiebesök och föreläsningar. Vi hoppas också kunna göra mer för de av våra medlemmar som besöker utställningen. <!-- OCR: "ger oss rp de att vi kan dela ut eng till utställarna" (kanske "bidrag så att vi kan dela ut stipendier"?) och "liven studiebesök". -->
+Utställningen riktar sig till skolungdomar, UF:are så väl som andra, som genomfört ett projektarbete och vill visa upp det för en större publik och få det bedömt av sakkunnig expertis. En rad företag och organisationer ger oss bidrag så att vi kan dela ut stipendier till utställarna. Utställningen brukar äga rum i april på [Tekniska museet](../../organisationer/Tekniska%20Museet.md) i Stockholm. För utställarna inkluderar arrangemangen kring utställningen även studiebesök och föreläsningar. Vi hoppas också kunna göra mer för de av våra medlemmar som besöker utställningen.
 
-Det här är förbundets stora utåtriktade arrangemang, den del av vår verksamhet som får den ojämförligt största uppmärksamheten i massmedia och som är mest känd bland allmänheten. Det är viktigt att vi kan utnyttja detta tillfälle för att informera om vår övriga verksamhet bland allmänhet, massmedier och beslutsfattare. <!-- OCR: "förbundets stora utåtriktade. oral den del". -->
+Det här är förbundets stora utåtriktade tillställning, den del av vår verksamhet som får den ojämförligt största uppmärksamheten i massmedia och som är mest känd bland allmänheten. Det är viktigt att vi kan utnyttja detta tillfälle för att informera om vår övriga verksamhet bland allmänhet, massmedier och beslutsfattare.
 
 ### 3.8 Internationella kontakter
 
 Ref: [[Internationella gruppen]]
 
-Sommaren 1991 … internationella UF-organisationen MILSET:s stora kongress i Prag. Förbundet kommer att vara representerat där och vi kommer att anstränga oss för att så många medlemmar som möjligt ska kunna åka dit. Vi skickar för övrigt många personer utomlands för att besöka läger och utställningar. De flesta reser dock som stipendiater från utställningen. <!-- OCR: "Sommaren 1991 SR internationella UF-organisationen MILSET:s stora kdng- tess i Prag" (kanske "håller den"?). -->
+Sommaren 1991 arrangeras den internationella UF-organisationen MILSET:s stora kongress i Prag. Förbundet kommer att vara representerat där och vi kommer att anstränga oss för att så många medlemmar som möjligt ska kunna åka dit. Vi skickar för övrigt många personer utomlands för att besöka läger och utställningar. De flesta reser dock som stipendiater från utställningen.
 
 Vår internationella grupp som bildades 1990 kommer att fortsätta sitt arbete. Vi vill gärna se ett utbyte mellan våra lokala föreningar i Sverige och föreningar i andra länder. Under 1991 hoppas vi att åtminstone någon förening kan skaffa sig en vänförening så kommer förhoppningsvis andra efter.
 
@@ -166,6 +166,6 @@ Stockholm International Youth Science Seminar, SIYSS arrangeras i Stockholm varj
 
 ## 4. Slutligen
 
-Slutligen kan tilläggas att vi försöker hålla organisationen så flexibel att vi kan ta hand om bra idéer när de dyker upp. Styrelsen vill alltså lägga in en brasklapp om att ytterligare bra … för de flesta av oss. Ett nytt projekt kan ofta genomföras om det finns någon som är villig att hugga i. Alla måste vara medvetna om att ingenting i vår verksamhet har skapat sig självt. <!-- OCR: "dyker yn" och den oläsliga raden "sktivliorer imyckes vil Ka komna ost ponocnitöres efersom om Ir är 0 Mag Ia för de". -->
+Slutligen kan tilläggas att vi försöker hålla organisationen så flexibel att vi kan ta hand om bra idéer när de dyker upp. Styrelsen vill alltså lägga in en brasklapp om att ytterligare bra aktiviteter mycket väl kan komma att genomföras eftersom ett år är en lång tid för de flesta av oss. Ett nytt projekt kan ofta genomföras om det finns någon som är villig att hugga i. Alla måste vara medvetna om att ingenting i vår verksamhet har skapat sig självt.
 
 Följ FUF framåt!

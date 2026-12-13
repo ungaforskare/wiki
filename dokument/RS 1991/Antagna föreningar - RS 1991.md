@@ -37,7 +37,7 @@ Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 
 Ref: [[UFN (Unga Forskare Norrland)|UFN]]
 
-- 534 [[Orion]] (Boden)
+- 534 [[Dataklubben Orion|Orion]] (Boden)
 - 535 [[Jokkmokks Unga Forskares Förening|Jokkmokks Unga Forskare]] (Jokkmokk)
 - 536 [[MIPS]] (Örnsköldsvik)
 
