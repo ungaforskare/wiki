@@ -30,11 +30,11 @@ kategorier:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande utses värddistriktets kassör, [[Lars Peterson]].
+> Till mötesordförande utses värddistriktets kassör, [Lars Peterson](../../personer/Lars%20Peterson.md).
 
 ## §3 Mötessekreterare
 
-> Till mötessekreterare utses [[Per Etz]].
+> Till mötessekreterare utses [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
@@ -61,18 +61,18 @@ kategorier:
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad avser textdelen, för 1987 till handlingarna (bilaga 3).
 
-> [[Christer Pettersson]] påpekar att förteckningen över bidragsgivare bör kompletteras med företaget [[Innovativ Vision AB]], Linköping.
+> [Christer Pettersson](../../personer/Christer%20Pettersson.md) påpekar att förteckningen över bidragsgivare bör kompletteras med företaget [[Innovativ Vision AB]], Linköping.
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1987 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens resultat- och balansräkning för 1987 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> [[Ragnar Borys]] föredrar revisorernas berättelse för 1987.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar revisorernas berättelse för 1987.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -89,7 +89,7 @@ kategorier:
 
 ## §13 Avregistrering av inaktiva föreningar
 
-> [[Sergio Lidsell]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Sergio refererar till stadgans paragraf 39.
+> [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar. Sergio refererar till stadgans paragraf 39.
 
 >[!beslut]
 > Riksstämman beslutar att avregistrera [[Hultsbergs Unga Forskare]], Karlstad (UNR 211), [[Söderhamns Science Society]], Söderhamn (316), [[Gävle Unga Forskare]], Gävle (320), [[Sätra Unga Forskare]], Gävle (322), [[Kristinebergs Fotoklubb]], Hudiksvall (328), [[Unga Forskare Sandviken]], Sandviken (332), [[Astronomiföreningen NOVA]], Halmstad (410), [[Naturkrafterna]], Göteborg (415), [[Unga Forskare Chalmerska gymnasiet]], Göteborg (416), [[Fristad Computer Association]], Borås (422), [[Kungsholmens Gymnasiums Astronomiska Sällskap]], Stockholm (623), [[Ene Dator Förening]], Södertälje (640), [[Simrishamns Unga Forskare]], Delta, Simrishamn (714), [[Ängelholms Naturvetenskapliga Förening]], KSI, Ängelholm (715), [[Rikki Tikki Tavi]], Landskrona (727), [[Explorers]], Norrköping (815) och [[Jönköpings Astronomiska Förening]], Jönköping (818).
@@ -116,7 +116,7 @@ kategorier:
 
 ## §17 Budget 1988
 
-> [[Ragnar Borys]] föredrar styrelsens förslag till budget för 1988.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens förslag till budget för 1988.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1988 med ett beräknat underskott om 5 000 kronor (bilaga 7).
@@ -131,30 +131,30 @@ kategorier:
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter för Förbundet Unga Forskare jämte ordförande fram till riksstämman 1989 välja:
 >
-> - [[Anders Berg]] (omval)
-> - [[Ragnar Borys]] (omval)
+> - [Anders Berg](../../personer/Anders%20Berg.md) (omval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
 > - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) (nyval)
 > - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) (omval)
 > - [Anna Grahn](../../personer/Anna%20Grahn.md) (nyval)
-> - [[Kerstin Granström]] (omval)
-> - [[Peter Götlind]] (omval)
-> - [[Sergio Lidsell]] (omval)
+> - [Kerstin Granström](../../personer/Kerstin%20Granstr%C3%B6m.md) (omval)
+> - [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md) (omval)
+> - [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) (omval)
 > - [Anders Lindgren](../../personer/Anders%20Lindgren.md) (nyval)
 > - [Gun Olsson](../../personer/Gun%20Olsson.md) (omval)
 > - [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) (omval)
-> - [[Christer Pettersson]] (omval)
+> - [Christer Pettersson](../../personer/Christer%20Pettersson.md) (omval)
 
 ## §20 Val av revisorer jämte suppleanter
 
 >[!beslut]
 > Beslutas enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer 1988.
 >
-> Vidare beslutas enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [[Jonas Rengård]] till suppleanter för 1988.
+> Vidare beslutas enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) till suppleanter för 1988.
 
 ## §21 Val av valberedning
 
 >[!beslut]
-> Beslutas att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [[Martin Krucinski]], [Anna Boldt](../../personer/Anna%20Boldt.md) och [[Lars Peterson]] utses.
+> Beslutas att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [[Martin Krucinski]], [Anna Boldt](../../personer/Anna%20Boldt.md) och [Lars Peterson](../../personer/Lars%20Peterson.md) utses.
 >
 > Till sammankallande utses Lars Peterson.
 
@@ -174,11 +174,11 @@ kategorier:
 
 ## §24 Tack till mötesordförande
 
-> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför sitt och Unga Forskares tack till mötesordföranden, [[Lars Peterson]].
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför sitt och Unga Forskares tack till mötesordföranden, [Lars Peterson](../../personer/Lars%20Peterson.md).
 
 ## §25 Tack till avgående ledamöter
 
-> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför på Unga Forskares vägnar sitt varma tack till avgående styrelseledamöterna [[Christer Gustafsson]], [[Michael Mandahl]] och [[Lars Sundén]].
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför på Unga Forskares vägnar sitt varma tack till avgående styrelseledamöterna [[Christer Gustafsson]], [Michael Mandahl](../../personer/Michael%20Mandahl.md) och [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md).
 
 ## §26 Tack till värddistrikt
 

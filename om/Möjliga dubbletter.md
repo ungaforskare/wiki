@@ -19,6 +19,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Molekulföreningen](../föreningar/Molekulföreningen.md) | "Molekylföreningen" (RS 1991, nr 429, Ulricehamn) | Behandlas som olika föreningar tills vidare. |
 | [Dataklubben Orion](../föreningar/Dataklubben%20Orion.md) (Boden, RS 2002–2003) | "Orion" (nr 534, Boden, RS 1991); "Orion" (UFÖN, RS 1995) | Orion 1991 är samma förening som Dataklubben Orion. Orion 1995 kan vara det, eftersom Boden ligger i UFÖN. Det finns också en Orion Astronomiförening (Kungsbacka, RS 1999). |
 | [[Fredrik Jonasson]] (RS 1994, valberedningen) | [Patrik Jonasson](../personer/Patrik%20Jonasson.md) (förbundsstyrelsen 1995–1998) | Källan har "Fredrik Jonasson", som inte förekommer något annat år. |
+| [Björn Berg](../personer/Björn%20Berg.md) (FS 1990–1991) | Björn Berg, VADA (RS 1985) | Samma namn; okänt om det är samma person. |
 
 ## Olika, men lätta att förväxla
 

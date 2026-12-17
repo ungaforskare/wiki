@@ -110,7 +110,7 @@ kategorier:
 > - 527 [[Luleå Unga Forskares Förening]]
 > - 535 [[Jokkmokks Unga Forskares Förening]]
 > - 539 [Datorföreningen CYGNUS](../../föreningar/Datorföreningen%20Cygnus.md)
-> - 644 [[Naturvetenskapliga Föreningen Omega]]
+> - 644 [Naturvetenskapliga Föreningen Omega](../../föreningar/Naturvetenskapliga%20F%C3%B6reningen%20Omega.md)
 > - 672 [[Unga Forskare Älvsjö]]
 > - 673 [[Tyresö Unga Forskare Förening Titan]]
 > - 674 [Strix - Bromma](../../föreningar/Strix%20-%20Bromma.md)

@@ -30,7 +30,7 @@ kategorier:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande föreslås 1) [[Lars Peterson]] (sammankallande i [valberedningen](../../verksamheter/Valberedningen.md)) och 2) [[Jon Wätte]]. Även delat ordförandeskap föreslås.
+> Till mötesordförande föreslås 1) [Lars Peterson](../../personer/Lars%20Peterson.md) (sammankallande i [valberedningen](../../verksamheter/Valberedningen.md)) och 2) [[Jon Wätte]]. Även delat ordförandeskap föreslås.
 
 >[!beslut]
 > Beslutas att ordförandeskapet ska vara enhetligt.
@@ -67,14 +67,14 @@ kategorier:
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1988 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens resultat- och balansräkning för 1988 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> [[Ragnar Borys]] föredrar revisorernas berättelse för 1988.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar revisorernas berättelse för 1988.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -91,7 +91,7 @@ kategorier:
 
 ## §13 Avregistrering av inaktiva föreningar, rapport om nyantagna föreningar
 
-> [[Sergio Lidsell]] föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar samt rapport om nyantagna föreningar.
+> [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) föredrar förbundsstyrelsens förslag till avregistrering av inaktiva föreningar samt rapport om nyantagna föreningar.
 
 >[!beslut]
 > Beslutas att avregistrera följande föreningar:
@@ -111,9 +111,9 @@ kategorier:
 > - [[Simrishamns förening VETA]] (749)
 > - [[Linköping Gymnasii Naturvetenskapliga och Tekniska Förening]] (829)
 
-> Noteras att [Flogiston](../../föreningar/Flogiston.md), Helsingborg (729) och [[Wenströmskas Unga Forskare]], Västerås (224) ej ska avregistreras.
+> Noteras att [Flogiston](../../föreningar/Flogiston.md), Helsingborg (729) och [Wenströmskas Unga Forskare](../../föreningar/Wenstr%C3%B6mskas%20Unga%20Forskare.md), Västerås (224) ej ska avregistreras.
 >
-> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Fotikum]] (Uppsala), [[Naturvetenskapliga Föreningen Delta]] (Uppsala), [Timrå Unga Forskare](../../föreningar/Timrå%20Unga%20Forskare.md), [[HUGA|Unga Forskare-föreningen HUGA]] (Sundsvall), [Sundsvalls Commsoft](../../föreningar/Sundsvalls%20Commsoft.md), [[Östersunds Förening Unga Forskare]], [[Unit Unga Forskare|UNIT-Unga Forskare]] (Ånge), [[Piteå Young Scientists]], [Lycksele Unga Forskare](../../föreningar/Lycksele%20Unga%20Forskare.md), [[Nolas Unga Forskare - IQ]] (Örnsköldsvik), [[Ådalskolans Naturvetenskapliga Förening|Ådalsskolans Naturvetenskapliga Förening]] (Kramfors), [[Vilhelminas Unga Uppfinnare|Vilhelmina Unga Uppfinnare]], [[Luleå Unga Forskares Förening]], [[Farsta Unga Forskare]], [Stockholms Amatörastronomer](../../föreningar/Föreningen%20Stockholms%20Amatörastronomer.md), [[Sollentuna Public Computer Association]].
+> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Fotikum]] (Uppsala), [[Naturvetenskapliga Föreningen Delta]] (Uppsala), [Timrå Unga Forskare](../../föreningar/Timrå%20Unga%20Forskare.md), [Unga Forskare-föreningen HUGA](../../föreningar/HUGA.md) (Sundsvall), [Sundsvalls Commsoft](../../föreningar/Sundsvalls%20Commsoft.md), [[Östersunds Förening Unga Forskare]], [[Unit Unga Forskare|UNIT-Unga Forskare]] (Ånge), [Piteå Young Scientists](../../föreningar/Pite%C3%A5%20Young%20Scientists.md), [Lycksele Unga Forskare](../../föreningar/Lycksele%20Unga%20Forskare.md), [[Nolas Unga Forskare - IQ]] (Örnsköldsvik), [Ådalsskolans Naturvetenskapliga Förening](../../föreningar/%C3%85dalskolans%20Naturvetenskapliga%20F%C3%B6rening.md) (Kramfors), [[Vilhelminas Unga Uppfinnare|Vilhelmina Unga Uppfinnare]], [[Luleå Unga Forskares Förening]], [Farsta Unga Forskare](../../föreningar/Farsta%20Unga%20Forskare.md), [Stockholms Amatörastronomer](../../föreningar/Föreningen%20Stockholms%20Amatörastronomer.md), [[Sollentuna Public Computer Association]].
 
 ## §14 Motioner
 
@@ -142,14 +142,14 @@ kategorier:
 
 ## §18 Budget 1989
 
-> [[Ragnar Borys]] föredrar styrelsens förslag till budget för 1989. Noteras att posten "övriga verksamhetskostnader" ska vara -2.000 kronor och posten "resekostnader utland" -10.000 kronor.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens förslag till budget för 1989. Noteras att posten "övriga verksamhetskostnader" ska vara -2.000 kronor och posten "resekostnader utland" -10.000 kronor.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1989 med ovanstående ändringar, med ett beräknat överskott om 30.000 kronor (bilaga 8).
 
 ## §19 Val av förbundsordförande
 
-> [[Lars Sundén]] presenterar [valberedningens](../../verksamheter/Valberedningen.md) förslag till förbundsordförande, förbundsstyrelse, revisorer samt valberedning.
+> [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) presenterar [valberedningens](../../verksamheter/Valberedningen.md) förslag till förbundsordförande, förbundsstyrelse, revisorer samt valberedning.
 
 >[!beslut]
 > Beslutas enhälligt att enligt valberedningens förslag omvälja [Dan Kiselman](../../personer/Dan%20Kiselman.md) till förbundsordförande fram till riksstämman 1990.
@@ -159,18 +159,18 @@ kategorier:
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter jämte ordföranden fram till riksstämman 1990 välja:
 >
-> - [[Anders Berg]] (omval)
+> - [Anders Berg](../../personer/Anders%20Berg.md) (omval)
 > - [Björn Berg](../../personer/Björn%20Berg.md) (nyval)
-> - [[Ragnar Borys]] (omval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
 > - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) (omval)
 > - [Göran Cronwall](../../personer/Göran%20Cronwall.md) (omval)
 > - [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) (nyval)
 > - [Anna Grahn](../../personer/Anna%20Grahn.md) (omval)
-> - [[Peter Götlind]] (omval)
+> - [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md) (omval)
 > - [Anders Lindgren](../../personer/Anders%20Lindgren.md) (omval)
 > - [Gun Olsson](../../personer/Gun%20Olsson.md) (omval)
 > - [Mikael Persson](../../personer/Mikael%20Persson.md) (nyval)
-> - [[Christer Pettersson]] (omval)
+> - [Christer Pettersson](../../personer/Christer%20Pettersson.md) (omval)
 
 ## §21 Val av revisorer jämte suppleanter
 
@@ -182,7 +182,7 @@ kategorier:
 ## §22 Val av valberedning
 
 >[!beslut]
-> Beslutas att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [Anna Boldt](../../personer/Anna%20Boldt.md), [[Martin Krucinski|Martin Krucinsky]] och [[Sergio Lidsell]] utses.
+> Beslutas att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [Anna Boldt](../../personer/Anna%20Boldt.md), [[Martin Krucinski|Martin Krucinsky]] och [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) utses.
 >
 > Till sammankallande utses Anna Boldt.
 
@@ -195,11 +195,11 @@ kategorier:
 
 ## §24 Tack till mötesordförande och mötessekreterare
 
-> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför stämmans tack till mötesordföranden [[Lars Peterson]] och mötessekreteraren [[Karin Fagerlund]].
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför stämmans tack till mötesordföranden [Lars Peterson](../../personer/Lars%20Peterson.md) och mötessekreteraren [[Karin Fagerlund]].
 
 ## §25 Tack till avgående ledamöter
 
-> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför Förbundet Unga Forskares varma tack till avgående ledamöterna [[Sergio Lidsell|Sergio (Sigge) Lidsell]], [[Kerstin Granström]] (ej närvarande), och [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) (ej närvarande). [[Lars Sundén]] håller avgångstal till Sigge.
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framför Förbundet Unga Forskares varma tack till avgående ledamöterna [Sergio (Sigge) Lidsell](../../personer/Sergio%20Lidsell.md), [Kerstin Granström](../../personer/Kerstin%20Granstr%C3%B6m.md) (ej närvarande), och [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) (ej närvarande). [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) håller avgångstal till Sigge.
 
 ## §26 Tack till värddistriktet
 

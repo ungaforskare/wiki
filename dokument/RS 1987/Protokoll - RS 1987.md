@@ -34,11 +34,11 @@ kategorier:
 
 ## §3 Mötessekreterare
 
-> Till mötessekreterare utses [[Per Etz]].
+> Till mötessekreterare utses [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare utses [[Peter Röstin]] och [[Jesper Näsström]].
+> Till justeringspersoner tillika rösträknare utses [Peter Röstin](../../personer/Peter%20R%C3%B6stin.md) och [Jesper Näsström](../../personer/Jesper%20N%C3%A4sstr%C3%B6m.md).
 
 ## §5 Dagordningen
 
@@ -63,14 +63,14 @@ kategorier:
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1986 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens resultat- och balansräkning för 1986 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> [[Ragnar Borys]] föredrar revisorernas berättelse för 1986.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar revisorernas berättelse för 1986.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -94,7 +94,7 @@ kategorier:
 
 ## §14 Motioner
 
-> [[Anders Berg]] föredrar motion angående borttagande av suppleanterna ur förbundets styrelse (bilaga 7).
+> [Anders Berg](../../personer/Anders%20Berg.md) föredrar motion angående borttagande av suppleanterna ur förbundets styrelse (bilaga 7).
 
 >[!beslut]
 > Stämman beslutar bifalla förbundsstyrelsens förslag att stryka sista meningen i förbundsstadgans § 31, vilket medför att suppleanterna tas bort ur förbundsstyrelsen.
@@ -108,14 +108,14 @@ kategorier:
 
 ## §16 Fastställande av avgifter
 
-> [[Ragnar Borys]] föredrar styrelsens förslag att inga avgifter skall uttas 1987.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens förslag att inga avgifter skall uttas 1987.
 
 >[!beslut]
 > Beslutas, efter föredragning av budget, att anta styrelsens förslag.
 
 ## §17 Budget 1987
 
-> [[Ragnar Borys]] föredrar styrelsens förslag till budget för 1987.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens förslag till budget för 1987.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1987 med ett beräknat underskott om 24 000 kronor (bilaga 8).
@@ -130,25 +130,25 @@ kategorier:
 >[!beslut]
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter för Förbundet Unga Forskare jämte ordförande fram till riksstämman 1988 välja:
 >
-> - [[Anders Berg]] (nyval)
-> - [[Ragnar Borys]] (omval)
+> - [Anders Berg](../../personer/Anders%20Berg.md) (nyval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
 > - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) (nyval)
-> - [[Kerstin Granström]] (nyval)
+> - [Kerstin Granström](../../personer/Kerstin%20Granstr%C3%B6m.md) (nyval)
 > - [[Christer Gustafsson]] (nyval)
-> - [[Peter Götlind]] (nyval)
-> - [[Sergio Lidsell]] (omval)
-> - [[Michael Mandahl]] (omval)
+> - [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md) (nyval)
+> - [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) (omval)
+> - [Michael Mandahl](../../personer/Michael%20Mandahl.md) (omval)
 > - [Gun Olsson](../../personer/Gun%20Olsson.md) (omval)
 > - [Richard Palmqvist](../../personer/Richard%20Palmqvist.md) (nyval)
-> - [[Christer Pettersson]] (nyval)
-> - [[Lars Sundén]] (nyval)
+> - [Christer Pettersson](../../personer/Christer%20Pettersson.md) (nyval)
+> - [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) (nyval)
 
 ## §20 Val av revisorer jämte suppleanter
 
 >[!beslut]
 > Beslutas enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer 1987.
 >
-> Vidare beslutas enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [[Jonas Rengård]] till suppleanter för 1987.
+> Vidare beslutas enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) till suppleanter för 1987.
 
 ## §21 Val av valberedning
 
@@ -170,7 +170,7 @@ kategorier:
 
 ## §24 Tack till avgående ledamöter och suppleanter
 
-> [Gun Olsson](../../personer/Gun%20Olsson.md) framför på Unga Forskares vägnar sitt varma tack till övriga avgående ledamöterna [[Jonas H. Andersson]], [[Sven Andersson]], [[Birgitta Högstedt]], [[Carl-Johan Rasch]], [[Jonas Rengård]], [[Tomas Steiner]] och [[Yngve Westerdahl]]. Vidare avtackas också avgående suppleanterna [[Ann Thorén]] och [[Claes Tegenfeldt]].
+> [Gun Olsson](../../personer/Gun%20Olsson.md) framför på Unga Forskares vägnar sitt varma tack till övriga avgående ledamöterna [Jonas H. Andersson](../../personer/Jonas%20H.%20Andersson.md), [Sven Andersson](../../personer/Sven%20Andersson.md), [Birgitta Högstedt](../../personer/Birgitta%20H%C3%B6gstedt.md), [Carl-Johan Rasch](../../personer/Carl-Johan%20Rasch.md), [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [[Tomas Steiner]] och [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md). Vidare avtackas också avgående suppleanterna [[Ann Thorén]] och [Claes Tegenfeldt](../../personer/Claes%20Tegenfeldt.md).
 
 ## §25 Tack till mötesordförande och värddistrikt
 
@@ -178,7 +178,7 @@ kategorier:
 
 ## §26 Tack till Ulf Ergander
 
-> [[Lars Sundén]] framför på Unga Forskares vägnar sitt högst personligt framförda tack till [Ulf Ergander](../../personer/Ulf%20Ergander.md) där han speciellt framhåller Ulf Erganders oförtröttliga arbete genom åren, vilket kommit att präglas av alla hans många idéer och stora ärlighet. Hans arbete har resulterat i att FUF nu har en stadig grund att arbeta vidare på. Lars deklarerar också sin åsikt att Ulf Ergander hädanefter bör tituleras öfverguhru emeritus. Ulf erhåller därefter blommor och en "makalös manick" i form av en "Roll-o-clock".
+> [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) framför på Unga Forskares vägnar sitt högst personligt framförda tack till [Ulf Ergander](../../personer/Ulf%20Ergander.md) där han speciellt framhåller Ulf Erganders oförtröttliga arbete genom åren, vilket kommit att präglas av alla hans många idéer och stora ärlighet. Hans arbete har resulterat i att FUF nu har en stadig grund att arbeta vidare på. Lars deklarerar också sin åsikt att Ulf Ergander hädanefter bör tituleras öfverguhru emeritus. Ulf erhåller därefter blommor och en "makalös manick" i form av en "Roll-o-clock".
 
 ## §27 Avslutning
 

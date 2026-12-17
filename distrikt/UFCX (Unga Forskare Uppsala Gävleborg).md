@@ -2,6 +2,7 @@
 aliases:
   - UFCX
   - Unga Forskare Uppsala Gävleborg
+  - Unga Forskare Uppsala-Gävleborgsdistriktet
 kategorier:
   - distrikt
 web_archive:

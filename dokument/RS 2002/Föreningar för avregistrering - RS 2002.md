@@ -34,7 +34,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
 Ref: [UfnN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 
-- [[Ådalskolans Naturvetenskapliga Förening]] (ANF)
+- [Ådalskolans Naturvetenskapliga Förening](../../föreningar/%C3%85dalskolans%20Naturvetenskapliga%20F%C3%B6rening.md) (ANF)
 - [[Sundsvall AnvändarGrupp för Amiga]] (SAGA)
 
 ### UFS; Unga Forskare Stockholm

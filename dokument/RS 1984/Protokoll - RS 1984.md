@@ -30,15 +30,15 @@ kategorier:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande valdes [[Torgny Karlsson]].
+> Till mötesordförande valdes [Torgny Karlsson](../../personer/Torgny%20Karlsson.md).
 
 ## §3 Val av mötessekreterare
 
-> Till mötessekreterare valdes [[Per Etz]].
+> Till mötessekreterare valdes [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare valdes [[Anders Berg]] och [[Eva Ekstig]].
+> Till justeringspersoner tillika rösträknare valdes [Anders Berg](../../personer/Anders%20Berg.md) och [[Eva Ekstig]].
 
 ## §5 Föredragningslistan
 
@@ -56,21 +56,21 @@ kategorier:
 
 ## §8 Verksamhetsberättelse 1983
 
-> Förbundssekreterare [[Yngve Westerdahl]] föredrog styrelsens verksamhetsberättelse för 1983.
+> Förbundssekreterare [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) föredrog styrelsens verksamhetsberättelse för 1983.
 
 >[!beslut]
 > Beslutades att lägga verksamhetsberättelsen till handlingarna (bilaga 3).
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrog styrelsens resultat- och balansräkning för 1983 samt kommentaren till den ekonomiska berättelsen. Noterades att utskriften blivit felaktig genom att raden "Redovisat resultat" 12.794:88 kronor saknades.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens resultat- och balansräkning för 1983 samt kommentaren till den ekonomiska berättelsen. Noterades att utskriften blivit felaktig genom att raden "Redovisat resultat" 12.794:88 kronor saknades.
 
 >[!beslut]
 > Beslutades att lägga styrelsens resultaträkning till handlingarna med angiven komplettering (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> Stämmosekreterare [[Per Etz]] föredrog revisorernas berättelse för 1983.
+> Stämmosekreterare [Per Etz](../../personer/Per%20Etz.md) föredrog revisorernas berättelse för 1983.
 
 >[!beslut]
 > Beslutades att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -94,7 +94,7 @@ kategorier:
 > Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) föredrog styrelsens förslag till verksamhetsplan 1984/85.
 
 >[!beslut]
-> På förslag från [[Anders Berg]] beslutades att ändra den olämpligt formulerade meningen under punkten 2.2.1 "Medlemsvärvning" till följande: "Nedgången är dock inte allmän inom FUF, utan omfattar endast vissa distrikt."
+> På förslag från [Anders Berg](../../personer/Anders%20Berg.md) beslutades att ändra den olämpligt formulerade meningen under punkten 2.2.1 "Medlemsvärvning" till följande: "Nedgången är dock inte allmän inom FUF, utan omfattar endast vissa distrikt."
 
 > [[Mikael Johansson]] föreslog att det skall vara öppet för alla medlemmar i FUF, oavsett åldersgräns, att delta på [Utställningen Unga Forskare](../../verksamheter/UUF%20(Utställningen%20Unga%20Forskare).md). Ulf Ergander svarade att förbundsstyrelsen skall ta upp en diskussion om huruvida åldersgränsen vid Utställningen Unga Forskare skall förändras eller inte. [Scientiums](../../verksamheter/Scientium.md) innehåll och utseende diskuterades. Stämmodeltagare önskade ett förbättrat innehåll men att nuvarande utseende kan behållas. Flera ansåg att ett bättre innehåll kan motivera en höjning av prenumerationsavgiften. Ulf Ergander svarade att dessa synpunkter skall beaktas av förbundsstyrelsen. Noterades också att förbundsstyrelsen uppdragit åt [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md) att arrangera 1985 års riksstämma.
 
@@ -134,30 +134,30 @@ kategorier:
 >[!beslut]
 > Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna beslutades att, i enlighet med valberedningens förslag, till styrelseledamöter för Förbundet Unga Forskare jämte ordförande välja:
 >
-> - [[Bengt-Göran Andersson]] (omval)
-> - [[Jonas H. Andersson]] (nyval)
-> - [[Sven Andersson]] (omval)
-> - [[Ragnar Borys]] (omval)
-> - [[Mats Carlsson]] (omval)
+> - [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md) (omval)
+> - [Jonas H. Andersson](../../personer/Jonas%20H.%20Andersson.md) (nyval)
+> - [Sven Andersson](../../personer/Sven%20Andersson.md) (omval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
+> - [Mats Carlsson](../../personer/Mats%20Carlsson.md) (omval)
 > - [[Johan Hedin]] (nyval)
 > - [[Maria Johansson]] (nyval)
 > - [Dan Kiselman](../../personer/Dan%20Kiselman.md) (nyval)
-> - [[Per-Olov Lisén|Per-Olof Lisén]] (nyval)
-> - [[Birgitta Nelke]] (omval)
-> - [[Jonas Rengård]] (omval)
-> - [[Yngve Westerdahl]] (omval)
+> - [Per-Olof Lisén](../../personer/Per-Olov%20Lis%C3%A9n.md) (nyval)
+> - [Birgitta Nelke](../../personer/Birgitta%20Nelke.md) (omval)
+> - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) (omval)
+> - [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) (omval)
 
 ## §21 Val av revisorer jämte suppleanter
 
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [[Bengt-Johan Sköld]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [[Börje Ohlman]] till suppleanter.
+> Vidare beslutades enligt valberedningens förslag att välja [[Bengt-Johan Sköld]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) till suppleanter.
 
 ## §22 Val av valberedning
 
 >[!beslut]
-> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Christer Pettersson]], [[Birgitta Högstedt]] och [[Michael Mandahl]].
+> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [Christer Pettersson](../../personer/Christer%20Pettersson.md), [Birgitta Högstedt](../../personer/Birgitta%20H%C3%B6gstedt.md) och [Michael Mandahl](../../personer/Michael%20Mandahl.md).
 >
 > Till sammankallande utsågs Christer Pettersson.
 
@@ -172,17 +172,17 @@ kategorier:
 > - [[Korrosionsinstitutet]]
 > - [Kungliga Vetenskapsakademien](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md)
 > - [[LMFK (Föreningen för lärare i matematik, fysik och kemi)|LMFK, Föreningen för lärare i matematik, fysik och kemi]]
-> - [[Lärarnas Riksförbund]]
+> - [Lärarnas Riksförbund](../../organisationer/L%C3%A4rarnas%20Riksf%C3%B6rbund.md)
 > - [Studiefrämjandet](../../organisationer/SFR%20(Studiefr%C3%A4mjandet).md)
-> - [[SAF (Svenska Arbetsgivareföreningen)|Svenska Arbetsgivareföreningen]]
+> - [Svenska Arbetsgivareföreningen](../../organisationer/SAF%20(Svenska%20Arbetsgivaref%C3%B6reningen).md)
 > - [Svenska Fysikersamfundet](../../organisationer/Svenska%20fysikersamfundet.md)
 > - [Svenska Ingenjörssamfundet](../../organisationer/Ingenj%C3%B6rssamfundet.md)
-> - [[Svenska Kemistsamfundet]]
+> - [Svenska Kemistsamfundet](../../organisationer/Svenska%20Kemistsamfundet.md)
 > - [Svenska Läkaresällskapet](../../organisationer/Svenska%20L%C3%A4kares%C3%A4llskapet.md)
 > - [[Svenska Uppfinnareföreningen]]
 > - [Sveriges Civilingenjörsförbund](../../organisationer/Civilingenj%C3%B6rsf%C3%B6rbundet.md)
 > - [Sveriges Industriförbund](../../organisationer/Industrif%C3%B6rbundet.md)
-> - [[Sveriges Verkstadsförening]]
+> - [Sveriges Verkstadsförening](../../organisationer/Sveriges%20Verkstadsf%C3%B6rening.md)
 > - [Tekniska museet](../../organisationer/Tekniska%20Museet.md)
 >
 > Beslutades att vädja till deltagarna vid 1985 års riksstämma att inkomma med sina förslag i god tid i förväg så att stämmodiskussionen kan hållas så kort som möjligt.
@@ -196,10 +196,10 @@ kategorier:
 
 ## §25 Överlämnande av klubban samt tack till de avgående i styrelsen
 
-> Mötesordföranden [[Torgny Karlsson]] överlämnade klubban till förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
+> Mötesordföranden [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) överlämnade klubban till förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
 
 >[!beslut]
-> På förslag från Ulf Ergander beslutades att anteckna förbundets varma tack till de avgående styrelseledamöterna [[Gunnar Fant]], [[Björn Levin]], [[Ingemar Lindskoug]], [[Inga-Britta Sandqvist]] och [[Martin Wikström]].
+> På förslag från Ulf Ergander beslutades att anteckna förbundets varma tack till de avgående styrelseledamöterna [Gunnar Fant](../../personer/Gunnar%20Fant.md), [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md), [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md), [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md) och [[Martin Wikström]].
 
 ## §26 Riksstämmans vandringspris
 
@@ -207,7 +207,7 @@ kategorier:
 
 ## §27 Tack till mötesordförande och värdar
 
-> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [[Torgny Karlsson]], [Studiefrämjandet Skåne](../../organisationer/SFR%20(Studiefr%C3%A4mjandet).md), [[Malmö kommun]] och sist men inte minst värddistriktet, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md), för det fina arbete som de presterat.
+> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [Torgny Karlsson](../../personer/Torgny%20Karlsson.md), [Studiefrämjandet Skåne](../../organisationer/SFR%20(Studiefr%C3%A4mjandet).md), [[Malmö kommun]] och sist men inte minst värddistriktet, [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md), för det fina arbete som de presterat.
 
 ## §28 Avslutning
 

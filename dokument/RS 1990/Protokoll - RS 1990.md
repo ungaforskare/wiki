@@ -57,18 +57,18 @@ kategorier:
 >[!beslut]
 > Beslutas att lägga verksamhetsberättelsen, vad gäller textdelen, till handlingarna (bilaga 3).
 
-> Dan Kiselman vill till protokollet ha antecknat att [[Lars Sundén]] varit anställd i 6 veckor under sommaren 1989 som kanslibiträde hos FUF.
+> Dan Kiselman vill till protokollet ha antecknat att [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) varit anställd i 6 veckor under sommaren 1989 som kanslibiträde hos FUF.
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1989 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens resultat- och balansräkning för 1989 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §9 Revisionsberättelse
 
-> [[Ragnar Borys]] föredrar revisorernas berättelse för 1989.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar revisorernas berättelse för 1989.
 
 >[!beslut]
 > Beslutas att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -90,8 +90,8 @@ kategorier:
 >[!beslut]
 > Beslutas att avregistrera följande föreningar:
 >
-> - [[Aves Sundstagymnasiets Naturvetenskapliga förening]] (UNR 212)
-> - [[Wenströmskas Unga Forskare]] (224)
+> - [[Aves Sundstagymnasiets Naturvetenskapliga förening]] (UNR 212) <!-- Föreningen avregistrerades också vid RS 1987 (§13). -->
+> - [Wenströmskas Unga Forskare](../../föreningar/Wenstr%C3%B6mskas%20Unga%20Forskare.md) (224)
 > - [[Klarälvdalens Unga Forskare]] (227)
 > - [[Nordanstigs datorförening]] (330)
 > - [[Kiruna Elektronikklubb]] (517)
@@ -100,12 +100,12 @@ kategorier:
 > - [[Elektronikföreningen Tronic]] (657)
 > - [[Catuf]] (721)
 > - [[FYBIKE]] (722)
-> - [[Nicolai UF]] (730)
+> - [Nicolai UF](../../föreningar/Nicolai%20UF.md) (730)
 > - [[Unga Forskare på Latinskolan i Malmö]] (740)
 > - [[GAIA UF]] (745)
 > - [[ATON]] (746)
 > - [[Unga Fotogruppen]] (748)
-> - [[VRAK (Växjö Rymd- och Astronomiklubb)|Växjö Rymd- och Astronomiklubb, VRAK]] (825)
+> - [Växjö Rymd- och Astronomiklubb, VRAK](../../föreningar/VRAK%20(V%C3%A4xj%C3%B6%20Rymd-%20och%20Astronomiklubb).md) (825)
 
 > Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [RELACS](../../föreningar/RELACS.md) (Uppsala), [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md), [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [Sigma](../../föreningar/Sigma.md) (Lund), [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
 
@@ -171,7 +171,7 @@ kategorier:
 
 ## §16 Budget 1990
 
-> [[Ragnar Borys]] föredrar styrelsens förslag till budget för 1990.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens förslag till budget för 1990.
 
 >[!beslut]
 > Beslutas att fastställa styrelsens förslag till budget 1990, med ett beräknat underskott om 3.500 kronor (bilaga 9).
@@ -191,17 +191,17 @@ kategorier:
 > Beslutas att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter jämte ordföranden fram till riksstämman 1991 välja:
 >
 > - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), omval
-> - [[Ragnar Borys]], omval
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md), omval
 > - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md), omval
 > - [Joakim Byström](../../personer/Joakim%20Byström.md), nyval
 > - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md), omval
 > - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), nyval
 > - [Anna Grahn](../../personer/Anna%20Grahn.md), omval
-> - [[Peter Götlind]], omval
+> - [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md), omval
 > - [Anders Lindgren](../../personer/Anders%20Lindgren.md), omval
 > - [Mikael Persson](../../personer/Mikael%20Persson.md), omval
-> - [[Christer Pettersson|Christer Petterson]], omval
-> - [[Lars Sundén]], nyval
+> - [Christer Petterson](../../personer/Christer%20Pettersson.md), omval
+> - [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md), nyval
 
 ## §19 Val av revisorer samt revisorsuppleanter
 
@@ -220,7 +220,7 @@ kategorier:
 ## §21 Val av hedersmedlem
 
 >[!beslut]
-> Beslutas att välja [[Per Etz]] till Förbundet Unga Forskares andra [hedersmedlem](../../verksamheter/Hedersmedlemmar.md).
+> Beslutas att välja [Per Etz](../../personer/Per%20Etz.md) till Förbundet Unga Forskares andra [hedersmedlem](../../verksamheter/Hedersmedlemmar.md).
 
 ## §22 Övriga frågor
 
@@ -242,7 +242,7 @@ kategorier:
 
 ## §24 Tack till avgående ledamöter och avgående förbundsordförande
 
-> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) och [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) framför Förbundet Unga Forskares varma tack till avgående ledamöterna [Gun Olsson](../../personer/Gun%20Olsson.md) och [[Anders Berg]] (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [Dan Kiselman](../../personer/Dan%20Kiselman.md), samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, brylcréme, ett par solglasögon och en kramgo panda.
+> [Ingela Eriksson](../../personer/Ingela%20Ericsson.md) och [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) framför Förbundet Unga Forskares varma tack till avgående ledamöterna [Gun Olsson](../../personer/Gun%20Olsson.md) och [Anders Berg](../../personer/Anders%20Berg.md) (ej närvarande). Göran håller ett avgångstal till avgående förbundsordföranden [Dan Kiselman](../../personer/Dan%20Kiselman.md), samtidigt som det visas upp ett urval bilder på Dans ageranden under dennes år inom Unga Forskare. Dan tackades med en nätundertröja, brylcréme, ett par solglasögon och en kramgo panda.
 
 ## §26 Tack till värddistriktet
 

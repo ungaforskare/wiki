@@ -362,7 +362,7 @@ Undertecknat av förbundsstyrelsen:
 - [Kebo Lab Undervisning](../../organisationer/Kebo%20Lab.md)
 - [[Svenska Kemiingenjörers Riksförening|Kemiingenjörers Riksför, Svenska]]
 - [[Kemisk Tidskrift]]
-- [[Svenska Kemistsamfundet|Kemistsamfundet, Svenska]]
+- [Kemistsamfundet, Svenska](../../organisationer/Svenska%20Kemistsamfundet.md)
 - [[Kodak AB]]
 - [[Köttforskningsinstitutet]]
 - [[Liber AB]]
@@ -370,7 +370,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Erik Johan Ljungbergs utbildningsfond|Ljungbergs Utbildn. fond, Erik Johan]]
 - [[Stiftelsen Bengt Lundqvists Minne|Lundqvists Minne, Stiftelsen Bengt]]
 - [Läkaresällskapet, Svenska](../../organisationer/Svenska%20L%C3%A4kares%C3%A4llskapet.md)
-- [[Lärarnas Riksförbund]]
+- [Lärarnas Riksförbund](../../organisationer/L%C3%A4rarnas%20Riksf%C3%B6rbund.md)
 - [[Marabou AB]]
 - [[Marbodal AB]]
 - [[Mo och Domsjö AB]]
@@ -393,7 +393,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Saab-Ana Norr]]
 - [[Saab-Scania AB]]
 - [[SACO/SR|SACO/SR Centralorganisation]]
-- [[SAF (Svenska Arbetsgivareföreningen)|SAF, Svenska Arbetsgivareföreningen]]
+- [SAF, Svenska Arbetsgivareföreningen](../../organisationer/SAF%20(Svenska%20Arbetsgivaref%C3%B6reningen).md)
 - [Sandvik AB](../../organisationer/Sandvik.md)
 - [[SCA]]
 - [[SCA Research AB]]
@@ -414,5 +414,5 @@ Undertecknat av förbundsstyrelsen:
 - [[Sveriges Universitetslärarförbund|Universitetslärarförbund, Sveriges]]
 - Utvecklingsfonden
 - [Vattenfall](../../organisationer/Vattenfall.md)
-- [[Sveriges Verkstadsförening|Verkstadsförening, Sveriges]]
+- [Verkstadsförening, Sveriges](../../organisationer/Sveriges%20Verkstadsf%C3%B6rening.md)
 - [[Volvo AB]]

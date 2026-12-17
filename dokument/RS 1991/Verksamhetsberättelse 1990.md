@@ -23,7 +23,7 @@ På Riksstämman i Härnösand den 24-27 maj valdes följande styrelse:
 
 - [Ingela Ericsson](../../personer/Ingela%20Ericsson.md), förbundsordförande
 - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md), vice ordförande
-- [[Ragnar Borys]], kassör
+- [Ragnar Borys](../../personer/Ragnar%20Borys.md), kassör
 - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md), vice kassör
 - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md), sekreterare
 
@@ -32,11 +32,11 @@ På Riksstämman i Härnösand den 24-27 maj valdes följande styrelse:
 - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md)
 - [Joakim Byström](../../personer/Joakim%20Byström.md)
 - [Anna Grahn](../../personer/Anna%20Grahn.md)
-- [[Peter Götlind]]
+- [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md)
 - [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 - [Mikael Persson](../../personer/Mikael%20Persson.md)
-- [[Christer Pettersson]]
-- [[Lars Sundén]]
+- [Christer Pettersson](../../personer/Christer%20Pettersson.md)
+- [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md)
 
 Styrelsen har sammanträtt nio gånger under året, nämligen den 20 januari, 25 februari, 1 april, 5 maj, 9 juni, 26 augusti, 6 oktober, 11 november och den 9 december. I styrelsens verkställande utskott (VU) har under året ingått: Ingela Ericsson, Björn Berg, Björn Ehlert, Lars Sundén (t o m 11 november), Ragnar Borys, Göran Cronwall (fr o m 11 november). VU har sammanträtt 16 gånger under året, ungefär varannan vecka.
 
@@ -60,7 +60,7 @@ Förbundets revisorer var under året [Bertil Lindén](../../personer/Bertil%20L
 
 ## Kansli
 
-Kansliet är beläget i Stockholms gamla observatorium, Drottninggatan 120, Stockholm. Kansliet har stått under ledning av styrelse och VU. [Dan Kiselman](../../personer/Dan%20Kiselman.md) var kanslichef t o m Riksstämman, och sedan var [[Lars Sundén]] kanslichef t o m den 11 november, då [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) tillsammans tog över sysslan. [Cecilia Hardt](../../personer/Cecilia%20Hardt.md) har varit anställd som verksamhetsledare och [Ann-Mari Hjorth](../../personer/Ann%20Mari%20Hjorth.md) som kanslisekreterare.
+Kansliet är beläget i Stockholms gamla observatorium, Drottninggatan 120, Stockholm. Kansliet har stått under ledning av styrelse och VU. [Dan Kiselman](../../personer/Dan%20Kiselman.md) var kanslichef t o m Riksstämman, och sedan var [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) kanslichef t o m den 11 november, då [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) tillsammans tog över sysslan. [Cecilia Hardt](../../personer/Cecilia%20Hardt.md) har varit anställd som verksamhetsledare och [Ann-Mari Hjorth](../../personer/Ann%20Mari%20Hjorth.md) som kanslisekreterare.
 
 ## Representation
 
@@ -186,7 +186,7 @@ Ref: [Bertil Wollerts stipendiefond](../../organisationer/Bertil%20Wollerts%20st
 
 En donation från [Tekniska muséet](../../organisationer/Tekniska%20Museet.md) i Stockholm ur Bertil Wollerts stipendiefond till FUF möjliggjorde att ett antal stipendier om sammanlagt 30 000 kr kunde delas ut till våra medlemsföreningar. Sex av de drygt 20 föreningar som sökte fick 5 000 kr vardera.
 
-Det främsta kriteriet för att få stipendium var att pengarna skulle gå till ett naturvetenskapligt eller tekniskt projekt. Vi värdesatte uppfinningsrika och originella projekt. De föreningar som fick stipendium var (utan inbördes rangordning): [[Ådalskolans Naturvetenskapliga Förening|Ådalsskolans Naturvetenskapliga Förening]] i Kramfors för utvecklande av ett lasermodem, [Polhems Underground Technical Association](../../föreningar/Polhems%20Underground%20Technical%20Association.md) i Gävle för uppbyggnaden av ett holografilaboratorium, [[Föreningen för Botanik och Zoologi|Föreningen för botanik och zoologi]] i Stockholm för framtagning av recept på säkra pyrotekniska experiment, [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md) för konstruktion och byggnad av en stor svävare, [Omikron 42](../../föreningar/Omikron%2042.md) i Östersund för undersökning av hur elefantfiskar kommunicerar eller orienterar sig med hjälp av elektriska signaler, samt [[Nacka Unga Forskare]] för undersökning av sjön Lundsjöns tillstånd.
+Det främsta kriteriet för att få stipendium var att pengarna skulle gå till ett naturvetenskapligt eller tekniskt projekt. Vi värdesatte uppfinningsrika och originella projekt. De föreningar som fick stipendium var (utan inbördes rangordning): [Ådalsskolans Naturvetenskapliga Förening](../../föreningar/%C3%85dalskolans%20Naturvetenskapliga%20F%C3%B6rening.md) i Kramfors för utvecklande av ett lasermodem, [Polhems Underground Technical Association](../../föreningar/Polhems%20Underground%20Technical%20Association.md) i Gävle för uppbyggnaden av ett holografilaboratorium, [[Föreningen för Botanik och Zoologi|Föreningen för botanik och zoologi]] i Stockholm för framtagning av recept på säkra pyrotekniska experiment, [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md) för konstruktion och byggnad av en stor svävare, [Omikron 42](../../föreningar/Omikron%2042.md) i Östersund för undersökning av hur elefantfiskar kommunicerar eller orienterar sig med hjälp av elektriska signaler, samt [Nacka Unga Forskare](../../föreningar/Nacka%20Unga%20Forskare.md) för undersökning av sjön Lundsjöns tillstånd.
 
 ## Scientium
 
@@ -262,17 +262,17 @@ Undertecknat av förbundsstyrelsen:
 
 - [Ingela Ericsson](../../personer/Ingela%20Ericsson.md), förbundsordförande
 - [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md)
-- [[Ragnar Borys]]
+- [Ragnar Borys](../../personer/Ragnar%20Borys.md)
 - [Jonas Buensoz](../../personer/Jonas%20Buensoz.md)
 - [Joakim Byström](../../personer/Joakim%20Byström.md)
 - [Göran Cronwall](../../personer/G%C3%B6ran%20Cronwall.md)
 - [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md)
 - [Anna Grahn](../../personer/Anna%20Grahn.md)
-- [[Peter Götlind]]
+- [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md)
 - [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 - [Mikael Persson](../../personer/Mikael%20Persson.md)
-- [[Christer Pettersson]]
-- [[Lars Sundén]]
+- [Christer Pettersson](../../personer/Christer%20Pettersson.md)
+- [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md)
 
 ## Bidragsgivare 1990
 
@@ -326,7 +326,7 @@ Undertecknat av förbundsstyrelsen:
 - [[SKR (Svenska kemiingenjörers riksförening)|Kemiingenjörers Riksför, Svenska]]
 - [[KF Frukt]]
 - [[Kemisk Tidskrift]]
-- [[Svenska Kemistsamfundet|Kemistsamfundet, Svenska]]
+- [Kemistsamfundet, Svenska](../../organisationer/Svenska%20Kemistsamfundet.md)
 - [[Kiviks Musterier]]
 - [[Kodak AB]]
 - [[Kronägg]]
@@ -338,7 +338,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Bengt Lundqvists minne|Lundqvists Minne, Stiftelsen Bengt]]
 - [Läkaresällskapet, Svenska](../../organisationer/Svenska%20L%C3%A4kares%C3%A4llskapet.md)
 - [[Ahlgrens Tekniska Fabrik|Läkerol, Ahlgrens Tekniska]]
-- [[Lärarnas Riksförbund]]
+- [Lärarnas Riksförbund](../../organisationer/L%C3%A4rarnas%20Riksf%C3%B6rbund.md)
 - [[Marabou AB]]
 - [[Marbodal AB]]
 - [[Mo och Domsjö AB]]
@@ -359,7 +359,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Pågens AB]]
 - [[Saab-Ana Norr]]
 - [Saab-Scania AB](../../organisationer/Saab.md)
-- [[SAF (Svenska Arbetsgivareföreningen)|SAF, Svenska Arbetsgivareföreningen]]
+- [SAF, Svenska Arbetsgivareföreningen](../../organisationer/SAF%20(Svenska%20Arbetsgivaref%C3%B6reningen).md)
 - [Sandvik AB](../../organisationer/Sandvik.md)
 - [[SCA (Svenska Cellulosa Aktiebolaget)|SCA]]
 - [Skanska AB](../../organisationer/Skanska.md)
@@ -378,7 +378,7 @@ Undertecknat av förbundsstyrelsen:
 - [[Sveriges Universitetslärarförbund|Universitetslärarförbund, Sveriges]]
 - [Uppsala Universitet](../../skolor/Uppsala%20universitet.md)
 - [Vattenfall](../../organisationer/Vattenfall.md)
-- [[Sveriges Verkstadsförening|Verkstadsförening, Sveriges]]
+- [Verkstadsförening, Sveriges](../../organisationer/Sveriges%20Verkstadsf%C3%B6rening.md)
 - [[Tidskriften Verkstäderna|Verkstäderna, Tidskriften]]
 - [Vetenskapsakademien, Kungliga](../../organisationer/KVA%20(Kungliga%20Vetenskapsakademien).md)
 - [Volvo AB](../../organisationer/Volvo.md)

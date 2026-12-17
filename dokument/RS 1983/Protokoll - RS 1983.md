@@ -34,11 +34,11 @@ Närvarande:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande valdes [[Torgny Karlsson]].
+> Till mötesordförande valdes [Torgny Karlsson](../../personer/Torgny%20Karlsson.md).
 
 ## §3 Val av mötessekreterare
 
-> Till mötessekreterare valdes [[Per Etz]].
+> Till mötessekreterare valdes [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
@@ -60,7 +60,7 @@ Närvarande:
 
 ## §8 Verksamhetsberättelse 1982
 
-> [[Ragnar Borys]] föredrog styrelsens verksamhetsberättelse för 1982.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens verksamhetsberättelse för 1982.
 >
 > Noterades att en lista över centrala medlemmar skall utsändas tillsammans med protokollet från RS83.
 
@@ -69,14 +69,14 @@ Närvarande:
 
 ## §9 Resultat- och balansräkning 1982
 
-> [[Jonas Rengård]] föredrog styrelsens resultat- och balansräkning för 1982.
+> [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) föredrog styrelsens resultat- och balansräkning för 1982.
 
 >[!beslut]
 > Beslutades att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> Mötessekreteraren [[Per Etz]] föredrog revisorernas berättelse för 1982.
+> Mötessekreteraren [Per Etz](../../personer/Per%20Etz.md) föredrog revisorernas berättelse för 1982.
 
 >[!beslut]
 > Beslutades att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -133,17 +133,17 @@ Närvarande:
 >[!beslut]
 > Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna beslutades att till styrelseledamöter för Förbundet Unga Forskare jämte ordföranden välja:
 >
-> - [[Mats Carlsson]]
-> - [[Jonas Rengård]]
-> - [[Ragnar Borys]]
-> - [[Yngve Westerdahl]]
-> - [[Björn Levin]]
-> - [[Ingemar Lindskoug]]
-> - [[Inga-Britta Sandqvist]]
-> - [[Gunnar Fant]]
-> - [[Birgitta Nelke]]
-> - [[Bengt-Göran Andersson]]
-> - [[Sven Andersson]]
+> - [Mats Carlsson](../../personer/Mats%20Carlsson.md)
+> - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md)
+> - [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md)
+> - [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md)
+> - [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md)
+> - [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md)
+> - [Gunnar Fant](../../personer/Gunnar%20Fant.md)
+> - [Birgitta Nelke](../../personer/Birgitta%20Nelke.md)
+> - [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md)
+> - [Sven Andersson](../../personer/Sven%20Andersson.md)
 > - [[Martin Wikström]]
 
 ## §21 Val av revisorer jämte suppleanter
@@ -151,22 +151,22 @@ Närvarande:
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [[Börje Ohlman]] som suppleanter.
+> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
 
 ## §22 Val av valberedning
 
 >[!beslut]
-> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Anders Thomasson]], [[Roberth Lundin]] och [[Christer Pettersson]].
+> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Anders Thomasson]], [[Roberth Lundin]] och [Christer Pettersson](../../personer/Christer%20Pettersson.md).
 >
 > Till sammankallande utsågs Christer Pettersson.
 
 ## §23 Hedersmedlemmar
 
-> Med anledning av §28 RS82, om [hedersmedlemmar](../../verksamheter/Hedersmedlemmar.md), sade [Ulf Ergander](../../personer/Ulf%20Ergander.md) att frågan diskuterats i styrelsen och att man ännu inte funnit anledning att ändra nuvarande ordning.
+> Med anledning av [§28 RS82](../RS%201982/Protokoll%20-%20RS%201982.md#28-övriga-frågor), om [hedersmedlemmar](../../verksamheter/Hedersmedlemmar.md), sade [Ulf Ergander](../../personer/Ulf%20Ergander.md) att frågan diskuterats i styrelsen och att man ännu inte funnit anledning att ändra nuvarande ordning.
 
 ## §24 Övriga frågor: Prenumerationsvärvarkampanj
 
-> [[Sergio Lidsell]] informerade om [Scientiums](../../verksamheter/Scientium.md) prenumerationskampanj. Bl a noterades att Sergio Lidsell föreslog att varje förening utser en ansvarig för prenumeration på Scientium.
+> [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) informerade om [Scientiums](../../verksamheter/Scientium.md) prenumerationskampanj. Bl a noterades att Sergio Lidsell föreslog att varje förening utser en ansvarig för prenumeration på Scientium.
 
 ## §25 Övriga frågor: PR-kommitté
 
@@ -174,18 +174,18 @@ Närvarande:
 
 ## §26 Överlämnande av klubban samt tack till de avgående i styrelsen
 
-> Mötesordföranden [[Torgny Karlsson]] överlämnade klubban till förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
+> Mötesordföranden [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) överlämnade klubban till förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
 
 >[!beslut]
 > På förslag av Ulf Ergander beslutades att till protokollet anteckna förbundets och stämmans varma tack till de avgående styrelseledamöterna [[Hans-Erik Larsson]] och [[Carl-Magnus Hektor]] samt adjungerade ledamoten [[Stefan Larsson]].
 
 ## §27 Tack till mötesordförande och värdar
 
-> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [[Torgny Karlsson]], [Studiefrämjandet](../../organisationer/SFR%20(Studiefr%C3%A4mjandet).md) Gävle, [[Gävle kommun]] och sist men inte minst värddistriktet, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20G%C3%A4vleborg).md), för det jättelika arbete som de presterat. Värddistriktet fick en lång och uppskattande applåd från stämmodeltagarna.
+> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [Torgny Karlsson](../../personer/Torgny%20Karlsson.md), [Studiefrämjandet](../../organisationer/SFR%20(Studiefr%C3%A4mjandet).md) Gävle, [[Gävle kommun]] och sist men inte minst värddistriktet, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20G%C3%A4vleborg).md), för det jättelika arbete som de presterat. Värddistriktet fick en lång och uppskattande applåd från stämmodeltagarna.
 
 ## §28 Vandringspris
 
-> Verksamhetsledare [[Per Etz]] överlämnade ett av förbundet nyinstiftat vandringspris till ordföranden i [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20G%C3%A4vleborg).md), [Dan Kiselman](../../personer/Dan%20Kiselman.md). Vandringspriset, bestående av termometer-klocka-barometer, skall stanna hos värddistriktet UFCX till nästa riksstämma då det skall överlämnas till [UF Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Sk%C3%A5ne).md) osv.
+> Verksamhetsledare [Per Etz](../../personer/Per%20Etz.md) överlämnade ett av förbundet nyinstiftat vandringspris till ordföranden i [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20G%C3%A4vleborg).md), [Dan Kiselman](../../personer/Dan%20Kiselman.md). Vandringspriset, bestående av termometer-klocka-barometer, skall stanna hos värddistriktet UFCX till nästa riksstämma då det skall överlämnas till [UF Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Sk%C3%A5ne).md) osv.
 
 ## §29 Avslutning
 

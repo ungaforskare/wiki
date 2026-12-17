@@ -59,7 +59,7 @@ kategorier:
 
 ## §8 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrar styrelsens resultat- och balansräkning för 1991 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1991" i källan; räkenskapsåret är 1990 (jfr §9–§11). -->
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrar styrelsens resultat- och balansräkning för 1991 samt kommentaren till den ekonomiska berättelsen. <!-- "för 1991" i källan; räkenskapsåret är 1990 (jfr §9–§11). -->
 
 >[!beslut]
 > Beslutas att lägga styrelsens resultaträkning till handlingarna (se bilaga 4).
@@ -167,7 +167,7 @@ kategorier:
 
 ## §23 Tack till avgående ledamöter
 
-> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [[Christer Pettersson]], [[Peter Götlind]], [[Lars Sundén]], [Anna Grahn](../../personer/Anna%20Grahn.md) och [[Ragnar Borys]]. Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. [Dan Kiselman](../../personer/Dan%20Kiselman.md) och [Ulf Ergander](../../personer/Ulf%20Ergander.md) håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
+> [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) och [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) framför Unga Forskares varma tack till avgående ledamöterna [Christer Pettersson](../../personer/Christer%20Pettersson.md), [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md), [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md), [Anna Grahn](../../personer/Anna%20Grahn.md) och [Ragnar Borys](../../personer/Ragnar%20Borys.md). Anna Grahn avtackades med tekanna och te att värma sig med, samt "slående" visitkort (se bilaga 10) och blommor. [Dan Kiselman](../../personer/Dan%20Kiselman.md) och [Ulf Ergander](../../personer/Ulf%20Ergander.md) håller ett avgångstal till avgående förbundskassören Ragnar Borys, samtidigt som det visas ett antal bilder på Ragnars uppväxt som A-barn och ageranden inom Unga Forskare. Ragnar avtackades med förbundets överskott i form av guldpengar på en guldbricka samt specialdesignat visitkort (se bilaga 10) och blommor.
 
 ## §24 Tack till värddistriktet
 

@@ -19,7 +19,7 @@ kategorier:
 8. [[Jonas Boberg]] ([[SNF]])
 9. [[Asker Brodersen]] ([[PUFF]])
 10. [Jonas Buensoz](../../personer/Jonas%20Buensoz.md) ([Ataraxi Jönköping](../../föreningar/Ataraxi.md))
-11. [[Daniel Burstedt]] ([[HUGA]])
+11. [[Daniel Burstedt]] ([HUGA](../../föreningar/HUGA.md))
 12. [[Ken Bäckström]] ([BOZ](../../föreningar/BOZ.md))
 13. [[Håkan Carlfjord]] ([[AUGS]])
 14. [[Johan Carlstedt]] ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
@@ -63,7 +63,7 @@ kategorier:
 52. [[Simon Sahlberg]] ([[Wexiö Unga Forskare|WUF]])
 53. [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) ([ELEMENTA](../../föreningar/Elementa.md))
 54. [Kristian Sandberg](../../personer/Kristian%20Sandberg.md) ([[UUUF]])
-55. [Jan Smith](../../personer/Jan%20Smith.md) ([[NF Epsilon]])
+55. [Jan Smith](../../personer/Jan%20Smith.md) ([NF Epsilon](../../föreningar/Naturvetenskapliga%20F%C3%B6reningen%20Epsilon.md))
 56. [Rikard Strömmer](../../personer/Rikard%20Strömmer.md) ([Omikron 42](../../föreningar/Omikron%2042.md))
 57. [[Mårten Svantesson]] ([[NUF]])
 58. [[Fredrik Svensson]] ([TäUF](../../föreningar/Täby%20Unga%20Forskare.md)) <!-- Täby Unga Forskare hör till UFS. Mötessekreteraren Fredrik Svensson i RS 1995 kom från Nypon, UFCX. Bilaga 1 har också en Fredrik Svensson från UFO Ragad som inte var ombud. Se Möjliga dubbletter. -->

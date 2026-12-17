@@ -128,11 +128,11 @@ kategorier:
 > - 444 [[Logarithmica]]
 > - 526 [Timrå Unga Forskare](../../föreningar/Timrå%20Unga%20Forskare.md)
 > - 532 [Lycksele Unga Forskare](../../föreningar/Lycksele%20Unga%20Forskare.md)
-> - 542 [[Unga ForskareFöreningen Huga]]
+> - 542 [Unga ForskareFöreningen Huga](../../föreningar/HUGA.md)
 > - 543 [Föreningen Överblivna Norrlänningar](../../föreningar/FÖN%20(Föreningen%20Överblivna%20Norrlänningar).md)
 > - 545 [[Vilhelmina Entropi]]
 > - 610 [[Järfälla Unga Forskare]]
-> - 643 [[Nacka Unga Forskare]]
+> - 643 [Nacka Unga Forskare](../../föreningar/Nacka%20Unga%20Forskare.md)
 > - 669 [Täby Unga Forskare](../../föreningar/Täby%20Unga%20Forskare.md)
 > - 671 [[Naturvetarföreningen PSI]]
 > - 677 [[Valhall Unga Forskare]]
