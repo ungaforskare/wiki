@@ -30,7 +30,7 @@ Ref: [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 Ref: [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 
 - [[Dragonskolans Naturvetenskapliga Förening]] (Umeå)
-- [[HUGA|Unga Forskare Huga]] (Sundsvall)
+- [Unga Forskare Huga](../../föreningar/HUGA.md) (Sundsvall)
 - [[Vilhelminas Unga Uppfinnare]] (Vilhelmina)
 
 ### UFS

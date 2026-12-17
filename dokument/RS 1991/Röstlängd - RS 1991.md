@@ -9,7 +9,7 @@ kategorier:
 
 <!-- Närvarolistan till protokollet (bilaga 1 enligt protokollet, bilaga 2 enligt den handskrivna bilagelistan), den handskrivna "Närvarolista RS-91 plenum 91-05-19", med kolumnerna namn, förening och ombud. Här återges bara de som svarat jakande i ombudskolumnen ("Ja", "Japp", "Jo", "Yes", "Si", "Givetvis", "Jojomän" m.fl., och en tecknad fågel), i källans ordning. Föreningsnamnen står som i källan. Numreringen är redaktionens. Närvarolistan finns två gånger i källan (först förminskad med två blad per sida, sedan ett blad per sida); det är samma lista. Protokollet (§6) har ingen separat röstlängd. -->
 
-1. [[Ragnar Borys]] ([FS](../../verksamheter/FS%20(Förbundsstyrelsen).md)/[[Föreningen för Botanik och Zoologi|Botanik & Zoologi]])
+1. [Ragnar Borys](../../personer/Ragnar%20Borys.md) ([FS](../../verksamheter/FS%20(Förbundsstyrelsen).md)/[[Föreningen för Botanik och Zoologi|Botanik & Zoologi]])
 2. [Ingela Ericsson](../../personer/Ingela%20Ericsson.md) (FS/[[Fotikum]])
 3. [Björn Ehlert](../../personer/Bj%C3%B6rn%20Ehlert.md) (FS/[ANOWA](../../föreningar/ANOWA.md))
 4. [Björn Berg](../../personer/Bj%C3%B6rn%20Berg.md) (FS/[NF](../../föreningar/Naturvetenskapliga%20Föreningen.md)) <!-- Vilken "Naturvetenskapliga förening" som avses med NF är oklart; länkad till Naturvetenskapliga Föreningen. -->
@@ -27,7 +27,7 @@ kategorier:
 16. [[Niklas Forslund]] ([UFH](../../föreningar/UFH%20(Unga%20Forskare%20H%C3%A4rn%C3%B6sand).md))
 17. [[Maria Ekholm]] ([[PYS]])
 18. [[Lars Bergquist]] ([Omikron 42](../../föreningar/Omikron%2042.md))
-19. [[Jonas Emell]] ([[Ådalskolans Naturvetenskapliga Förening|ÅNF]])
+19. [[Jonas Emell]] ([ÅNF](../../föreningar/%C3%85dalskolans%20Naturvetenskapliga%20F%C3%B6rening.md))
 20. [[Elisabeth Håkansson]] ([DELTA](../../föreningar/Kaosymmetria.md))
 21. [[Pär Ringström]] ([WOUFF](../../föreningar/WOUFF.md))
 22. [Benjamin Bakall](../../personer/Benjamin%20Bakall.md) ([[Stockholms Naturvetenskapliga och Intellektuella Forskarförening|SNF]])
@@ -45,13 +45,13 @@ kategorier:
 34. [[Anders Kvarsman]] ([proxxi](../../föreningar/Proxxi.md))
 35. [[Anders Dernéus]] ([[QULT]])
 36. [[David Beuger]] ([[QULT]])
-37. [[Eduardo Valderas]] ([[Farsta Unga Forskare|Farsta UF]])
+37. [[Eduardo Valderas]] ([Farsta UF](../../föreningar/Farsta%20Unga%20Forskare.md))
 38. [[Jon Allen]] ([[Lidingö Unga Forskare|Lidingö UF]]) <!-- Efternamnet är svårläst. -->
 39. [[Mats Olsson]] ([[Vellinge Data Förening|Vellinge Dataförening]])
 40. [[Filip Sebek]] ([Sigma](../../föreningar/Sigma.md) (Σ))
 41. [Marika Johnsson](../../personer/Marika%20Johnsson.md) ([UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md))
 42. [Dan Kiselman](../../personer/Dan%20Kiselman.md) ([Uppsala Am Astron.](../../föreningar/Uppsala%20Amat%C3%B6rastronomer.md))
-43. [[Johan Sikström]] ([[Nacka Unga Forskare]])
+43. [[Johan Sikström]] ([Nacka Unga Forskare](../../föreningar/Nacka%20Unga%20Forskare.md))
 44. [[Herman Ofenböck]] ([UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 45. [[Helena Nyman]] ([[Tellus|Tellus - Bromma]])
 46. [[Daniel Hegner]] ([[Tellus|Tellus - Bromma]])

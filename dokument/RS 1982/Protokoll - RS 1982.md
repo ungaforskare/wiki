@@ -61,15 +61,15 @@ Närvarande:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande valdes [[Torgny Karlsson]].
+> Till mötesordförande valdes [Torgny Karlsson](../../personer/Torgny%20Karlsson.md).
 
 ## §3 Val av mötessekreterare
 
-> Till mötessekreterare valdes [[Per Etz]].
+> Till mötessekreterare valdes [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare valdes [[Christer Pettersson]] och [[Maria Nilsson]].
+> Till justeringspersoner tillika rösträknare valdes [Christer Pettersson](../../personer/Christer%20Pettersson.md) och [[Maria Nilsson]].
 
 ## §5 Föredragningslistan
 
@@ -95,14 +95,14 @@ Närvarande:
 
 ## §9 Resultat- och balansräkning
 
-> [[Jonas Rengård]] föredrog styrelsens resultat- och balansräkning för 1981.
+> [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) föredrog styrelsens resultat- och balansräkning för 1981.
 
 >[!beslut]
 > Beslutades att lägga styrelsens resultaträkning till handlingarna (Bilaga 5).
 
 ## §10 Revisionsberättelse
 
-> Mötesordföranden [[Torgny Karlsson]] föredrog revisorernas berättelse för 1981.
+> Mötesordföranden [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) föredrog revisorernas berättelse för 1981.
 
 >[!beslut]
 > Beslutades att lägga revisorernas berättelse till handlingarna (Bilaga 6).
@@ -146,7 +146,7 @@ Närvarande:
 
 ### § 2 förbundets syfte
 
-> [[Björn Levin]] föreslog att § 2 ändras till att lyda: "Förbundets syfte är att främja... intresse för naturvetenskap, teknik och övriga discipliner samt deras betydelse i samhället."
+> [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md) föreslog att § 2 ändras till att lyda: "Förbundets syfte är att främja... intresse för naturvetenskap, teknik och övriga discipliner samt deras betydelse i samhället."
 >
 > [[Roland Jidrot]] föreslog att § 2 ändras till att lyda: "Förbundets syfte är att främja... intresse för naturvetenskap, teknik och närliggande kunskapsområden samt deras betydelse i samhället."
 
@@ -157,9 +157,9 @@ Närvarande:
 
 > [[Roland Jidrot]] föreslog att skrivningen i § 12 kompletteras med nedanstående text efter meningen: "... senast 14 dagar före riksstämman." "Inför riksstämman har medlemmar, distrikt och föreningar möjlighet att inlämna motioner."
 >
-> [[Björn Levin]] föreslog att skrivningen i § 12 kompletteras med: "Motion skall ha inkommit senast tre veckor före riksstämman."
+> [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md) föreslog att skrivningen i § 12 kompletteras med: "Motion skall ha inkommit senast tre veckor före riksstämman."
 >
-> [[Michael Mandahl]] föreslog att skrivningen i § 12 kompletteras med texten innanför citationstecknen: "Beslut som tas under övriga frågor måste ha 2/3-dels majoritet."
+> [Michael Mandahl](../../personer/Michael%20Mandahl.md) föreslog att skrivningen i § 12 kompletteras med texten innanför citationstecknen: "Beslut som tas under övriga frågor måste ha 2/3-dels majoritet."
 >
 > Roland Jidrot föreslog att skrivningen i § 12 skall kompletteras med punkten "övriga frågor." efter punkten fastställande av avgifter.
 
@@ -212,22 +212,22 @@ Närvarande:
 >[!warning]
 > Källan har §25 två gånger, för valet av styrelseledamöter och för adjungeringen av Stefan Larsson. Källans nummer är behållna.
 
-> Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna föreslogs även [[Björn Levin]] som kandidat.
+> Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna föreslogs även [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md) som kandidat.
 
 >[!beslut]
-> Beslutades att välja [[Mats Carlsson]], [[Hans-Erik Larsson]], [[Jonas Rengård]], [[Bengt-Göran Andersson]], [[Ingemar Lindskoug]], [[Inga-Britta Sandqvist]], [[Gunnar Fant]], [[Carl-Magnus Hektor]], [[Birgitta Nelke]], [[Ragnar Borys]], [[Yngve Westerdahl]] och [[Björn Levin]].
+> Beslutades att välja [Mats Carlsson](../../personer/Mats%20Carlsson.md), [[Hans-Erik Larsson]], [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md), [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md), [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md), [Gunnar Fant](../../personer/Gunnar%20Fant.md), [[Carl-Magnus Hektor]], [Birgitta Nelke](../../personer/Birgitta%20Nelke.md), [Ragnar Borys](../../personer/Ragnar%20Borys.md), [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) och [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md).
 
 ## §25 Adjungering av Stefan Larsson
 
 >[!beslut]
-> På förslag från [[Carl-Johan Rasch]] beslutades rekommendera styrelsen att adjungera [[Stefan Larsson]] till styrelsen.
+> På förslag från [Carl-Johan Rasch](../../personer/Carl-Johan%20Rasch.md) beslutades rekommendera styrelsen att adjungera [[Stefan Larsson]] till styrelsen.
 
 ## §26 Val av revisorer jämte suppleanter
 
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm respektive [[Börje Ohlman]] som suppleanter.
+> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
 
 ## §27 Val av valberedning
 
@@ -256,7 +256,7 @@ Närvarande:
 
 ## §29 Överlämnande av klubban
 
-> [[Torgny Karlsson]] tackade stämmodeltagarna för visat intresse och överlämnade klubban till omvalde förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
+> [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) tackade stämmodeltagarna för visat intresse och överlämnade klubban till omvalde förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
 
 ## §30 Avslutning
 

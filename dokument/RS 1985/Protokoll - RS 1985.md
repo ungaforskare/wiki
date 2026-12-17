@@ -34,11 +34,11 @@ kategorier:
 
 ## §3 Mötessekreterare
 
-> Till mötessekreterare valdes [[Per Etz]].
+> Till mötessekreterare valdes [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare valdes [[Kerstin Granström]] och [[Stefan Lindgren]].
+> Till justeringspersoner tillika rösträknare valdes [Kerstin Granström](../../personer/Kerstin%20Granstr%C3%B6m.md) och [[Stefan Lindgren]].
 
 ## §5 Föredragningslistan
 
@@ -63,14 +63,14 @@ kategorier:
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrog styrelsens resultat- och balansräkning för 1984 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens resultat- och balansräkning för 1984 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutades att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> Förbundskassör [[Ragnar Borys]] föredrog revisorernas berättelse för 1984.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog revisorernas berättelse för 1984.
 
 >[!beslut]
 > Beslutades att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -105,7 +105,7 @@ kategorier:
 
 ## §16 Budget 1985
 
-> Förbundskassör [[Ragnar Borys]] föredrog styrelsens förslag till budget för 1985.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens förslag till budget för 1985.
 
 >[!beslut]
 > Beslutades att fastställa styrelsens förslag till budget 1985 (bilaga 6).
@@ -120,18 +120,18 @@ kategorier:
 >[!beslut]
 > Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna beslutades att, i enlighet med valberedningens förslag, till styrelseledamöter för Förbundet Unga Forskare jämte ordförande fram till riksstämman 1986 välja:
 >
-> - [[Bengt-Göran Andersson]] (omval)
-> - [[Jonas H. Andersson]] (omval)
-> - [[Sven Andersson]] (omval)
-> - [[Ragnar Borys]] (omval)
-> - [[Mats Carlsson]] (omval)
+> - [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md) (omval)
+> - [Jonas H. Andersson](../../personer/Jonas%20H.%20Andersson.md) (omval)
+> - [Sven Andersson](../../personer/Sven%20Andersson.md) (omval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
+> - [Mats Carlsson](../../personer/Mats%20Carlsson.md) (omval)
 > - [[Tomas Hultgren]] (nyval)
 > - [Dan Kiselman](../../personer/Dan%20Kiselman.md) (omval)
-> - [[Michael Mandahl]] (nyval)
+> - [Michael Mandahl](../../personer/Michael%20Mandahl.md) (nyval)
 > - [Gun Olsson](../../personer/Gun%20Olsson.md) (nyval)
-> - [[Carl-Johan Rasch]] (nyval)
-> - [[Jonas Rengård]] (omval)
-> - [[Yngve Westerdahl]] (omval)
+> - [Carl-Johan Rasch](../../personer/Carl-Johan%20Rasch.md) (nyval)
+> - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) (omval)
+> - [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) (omval)
 
 ## §19 Val av revisorer jämte suppleanter
 
@@ -141,7 +141,7 @@ kategorier:
 ## §20 Val av valberedning
 
 >[!beslut]
-> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Anders Berg]], [[Johan Hedin]] och [[Per-Olov Lisén]].
+> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [Anders Berg](../../personer/Anders%20Berg.md), [[Johan Hedin]] och [Per-Olov Lisén](../../personer/Per-Olov%20Lis%C3%A9n.md).
 >
 > Till sammankallande utsågs Per-Olov Lisén.
 
@@ -149,7 +149,7 @@ kategorier:
 
 > Mötesordförande [[Jan-Olof Carlsson]] föredrog förslag till sakförfaringssätt beträffande behandlingen av styrelsens förslag till stadgeändring. Noterades att stämman var ense om att arbeta igenom hela stadgeförslaget (bilaga 7) och fatta preliminära beslut på samtliga 43 paragrafer innan stadgan slutligen fastställs i sin helhet.
 >
-> Förbundssekreterare [[Yngve Westerdahl]] rapporterade hur [förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) förberett stadgeändringen som riksstämman 1984 beslutade om.
+> Förbundssekreterare [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) rapporterade hur [förbundsstyrelsen](../../verksamheter/FS%20(Förbundsstyrelsen).md) förberett stadgeändringen som riksstämman 1984 beslutade om.
 
 ## §22 Ajournering
 
@@ -201,7 +201,7 @@ kategorier:
 
 ## §28 Tack till presidiet och värdar
 
-> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [[Jan-Olof Carlsson]] och mötessekreterare [[Per Etz]] samt sist men inte minst värddistriktet, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md), för det fina arbete som de presterat.
+> Förbundsordförande [Ulf Ergander](../../personer/Ulf%20Ergander.md) framförde på Unga Forskares vägnar sitt varma tack till mötesordförande [[Jan-Olof Carlsson]] och mötessekreterare [Per Etz](../../personer/Per%20Etz.md) samt sist men inte minst värddistriktet, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md), för det fina arbete som de presterat.
 
 ## §29 Avslutning
 

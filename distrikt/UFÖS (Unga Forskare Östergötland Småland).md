@@ -3,6 +3,7 @@ aliases:
   - UFÖS
   - Unga Forskare Östergötland Småland
   - Unga Forskare Östra Götaland
+  - Unga Forskare Östergötland-Smålandsdistriktet
 web_archive:
   - http://www.lysator.liu.se/fuf/d/ufos/
 kategorier:

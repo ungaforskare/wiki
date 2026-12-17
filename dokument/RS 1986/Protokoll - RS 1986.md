@@ -30,15 +30,15 @@ kategorier:
 
 ## §2 Val av mötesordförande
 
-> Till mötesordförande valdes [[Torgny Karlsson]], som var [[UFoR (Unga Forskares Riksförbund)|Unga Forskares Riksförbunds]], UFoR's, första ordförande vid dess bildande 1969.
+> Till mötesordförande valdes [Torgny Karlsson](../../personer/Torgny%20Karlsson.md), som var [[UFoR (Unga Forskares Riksförbund)|Unga Forskares Riksförbunds]], UFoR's, första ordförande vid dess bildande 1969.
 
 ## §3 Mötessekreterare
 
-> Till mötessekreterare valdes [[Per Etz]].
+> Till mötessekreterare valdes [Per Etz](../../personer/Per%20Etz.md).
 
 ## §4 Val av justeringspersoner
 
-> Till justeringspersoner tillika rösträknare valdes [[Peter Röstin]] och [[Jesper Näsström]].
+> Till justeringspersoner tillika rösträknare valdes [Peter Röstin](../../personer/Peter%20R%C3%B6stin.md) och [Jesper Näsström](../../personer/Jesper%20N%C3%A4sstr%C3%B6m.md).
 
 ## §5 Dagordningen
 
@@ -63,14 +63,14 @@ kategorier:
 
 ## §9 Resultat- och balansräkning
 
-> Förbundskassör [[Ragnar Borys]] föredrog styrelsens resultat- och balansräkning för 1985 samt kommentaren till den ekonomiska berättelsen.
+> Förbundskassör [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens resultat- och balansräkning för 1985 samt kommentaren till den ekonomiska berättelsen.
 
 >[!beslut]
 > Beslutades att lägga styrelsens resultaträkning till handlingarna (bilaga 4).
 
 ## §10 Revisionsberättelse
 
-> [[Ragnar Borys]] föredrog revisorernas berättelse för 1985.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog revisorernas berättelse för 1985.
 
 >[!beslut]
 > Beslutades att lägga revisorernas berättelse till handlingarna (bilaga 5).
@@ -119,14 +119,14 @@ kategorier:
 
 ## §18 Budget 1986
 
-> [[Ragnar Borys]] föredrog styrelsens förslag till budget för 1986.
+> [Ragnar Borys](../../personer/Ragnar%20Borys.md) föredrog styrelsens förslag till budget för 1986.
 
 >[!beslut]
 > Beslutades att fastställa styrelsens förslag till budget 1986 (bilaga 7).
 
 ## §19 Ajournering
 
-> Efter att [valberedningens](../../verksamheter/Valberedningen.md) representant [[Anders Berg]] lämnat en kort presentation av de föreslagna styrelseledamöterna och suppleanterna, beslutades att ajournera förhandlingarna kl 14.27.
+> Efter att [valberedningens](../../verksamheter/Valberedningen.md) representant [Anders Berg](../../personer/Anders%20Berg.md) lämnat en kort presentation av de föreslagna styrelseledamöterna och suppleanterna, beslutades att ajournera förhandlingarna kl 14.27.
 
 ## §20 Återupptagande
 
@@ -142,18 +142,18 @@ kategorier:
 >[!beslut]
 > Beslutades att, i enlighet med [valberedningens](../../verksamheter/Valberedningen.md) förslag, till styrelseledamöter för Förbundet Unga Forskare jämte ordförande fram till riksstämman 1987 välja:
 >
-> - [[Jonas H. Andersson]] (omval)
-> - [[Sven Andersson]] (omval)
-> - [[Ragnar Borys]] (omval)
+> - [Jonas H. Andersson](../../personer/Jonas%20H.%20Andersson.md) (omval)
+> - [Sven Andersson](../../personer/Sven%20Andersson.md) (omval)
+> - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
 > - [Ulf Ergander](../../personer/Ulf%20Ergander.md) (omval)
-> - [[Birgitta Högstedt]] (nyval)
-> - [[Sergio Lidsell]] (nyval)
-> - [[Michael Mandahl]] (omval)
+> - [Birgitta Högstedt](../../personer/Birgitta%20H%C3%B6gstedt.md) (nyval)
+> - [Sergio Lidsell](../../personer/Sergio%20Lidsell.md) (nyval)
+> - [Michael Mandahl](../../personer/Michael%20Mandahl.md) (omval)
 > - [Gun Olsson](../../personer/Gun%20Olsson.md) (omval)
-> - [[Carl-Johan Rasch]] (omval)
-> - [[Jonas Rengård]] (omval)
+> - [Carl-Johan Rasch](../../personer/Carl-Johan%20Rasch.md) (omval)
+> - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) (omval)
 > - [[Tomas Steiner]] (nyval)
-> - [[Yngve Westerdahl]] (omval)
+> - [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) (omval)
 
 ## §23 Val av styrelsesuppleanter
 
@@ -161,21 +161,21 @@ kategorier:
 > Beslutades att, till styrelsesuppleanter för Förbundet Unga Forskare fram till riksstämman 1987, i rangordning välja:
 >
 > 1. [[Ann Thorén]] (nyval)
-> 2. [[Claes Tegenfeldt]] (nyval)
-> 3. [[Christer Pettersson]] (nyval)
-> 4. [[Lars Sundén]] (nyval)
+> 2. [Claes Tegenfeldt](../../personer/Claes%20Tegenfeldt.md) (nyval)
+> 3. [Christer Pettersson](../../personer/Christer%20Pettersson.md) (nyval)
+> 4. [Lars Sundén](../../personer/Lars%20Sund%C3%A9n.md) (nyval)
 
 ## §24 Val av revisorer jämte suppleanter
 
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer 1986.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [[Per-Olov Lisén]] till suppleanter för 1986.
+> Vidare beslutades enligt valberedningens förslag att välja [Olle Laestander](../../personer/Olle%20Laestander.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Per-Olov Lisén](../../personer/Per-Olov%20Lis%C3%A9n.md) till suppleanter för 1986.
 
 ## §25 Val av valberedning
 
 >[!beslut]
-> Beslutades att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [[Anders Berg]], [[Peter Götlind]] och [[Ulf Andréasson]] utsågs.
+> Beslutades att utse tre ledamöter att ingå i [valberedningen](../../verksamheter/Valberedningen.md). [Anders Berg](../../personer/Anders%20Berg.md), [Peter Götlind](../../personer/Peter%20G%C3%B6tlind.md) och [[Ulf Andréasson]] utsågs.
 >
 > Till sammankallande utsågs Anders Berg.
 
@@ -185,11 +185,11 @@ kategorier:
 
 ## §27 Överlämnande av klubban
 
-> [[Torgny Karlsson]] överlämnade klubban till den nyvalde förbundsordföranden [Dan Kiselman](../../personer/Dan%20Kiselman.md).
+> [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) överlämnade klubban till den nyvalde förbundsordföranden [Dan Kiselman](../../personer/Dan%20Kiselman.md).
 
 ## §28 Tack till församlade, mötesordförande och avgående styrelseledamöter
 
-> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framförde på Unga Forskares vägnar sitt varma tack till alla församlade och överlämnade blommor till mötesordförande [[Torgny Karlsson]]. Vidare avtackades de tre avgående styrelseledamöterna [[Bengt-Göran Andersson]], [[Mats Carlsson]] och [[Tomas Hultgren]].
+> [Dan Kiselman](../../personer/Dan%20Kiselman.md) framförde på Unga Forskares vägnar sitt varma tack till alla församlade och överlämnade blommor till mötesordförande [Torgny Karlsson](../../personer/Torgny%20Karlsson.md). Vidare avtackades de tre avgående styrelseledamöterna [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md), [Mats Carlsson](../../personer/Mats%20Carlsson.md) och [[Tomas Hultgren]].
 
 ## §29 Tack till Ulf Ergander
 

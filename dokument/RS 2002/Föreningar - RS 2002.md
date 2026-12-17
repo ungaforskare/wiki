@@ -99,7 +99,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 - [[Södertälje Dataförening]]
 - [[Sollentuna Audio-Elektronik Förening]]
 - [[Föreningen för Botanik och Zoologi]] (Stockholm)
-- [[Farsta Unga Forskare]] (Stockholm)
+- [Farsta Unga Forskare](../../föreningar/Farsta%20Unga%20Forskare.md) (Stockholm)
 - [Stockholms Amatörastronomer](../../föreningar/Föreningen%20Stockholms%20Amatörastronomer.md)
 - [[Jakobsbergs Unga Forskareförening]] (Järfälla)
 - [[Danderyds Unga Forskare]]
@@ -171,7 +171,7 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 Ref: [UföN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 
 - [[Älvsby Dataklubb]]
-- [[Piteå Young Scientists]]
+- [Piteå Young Scientists](../../föreningar/Pite%C3%A5%20Young%20Scientists.md)
 - [Dataklubben Orion](../../föreningar/Dataklubben%20Orion.md) (Boden)
 - [[Rigel Computor Club]] (Övertorneå)
 - verksam: [[Dead Deckers Society]] (Piteå)
