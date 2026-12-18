@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2023
 namn: Arvodering inom förbundsstyrelse
+utfall:
+  - oklart
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 22 (motion) och 23 (motionssvar, dokumentansvarig Max Robertsson, 2023-10-10, rev "Slutgiltig") till RS 2023. -->

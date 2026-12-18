@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2024
 namn: Strategi 2028
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2024]]"
 ---
 
 <!-- Bilaga D1 (Proposition: Strategi 2028, propositionsansvariga Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig") och bilaga D2 (Strategi 2028) till RS 2024. Sidhuvudet på propositionen lyder "Proposition — Strategi 2024". "dem åsikter" och "bilaga X" står så i källan. Strategin är återgiven från pdf:ens textlager, med OCR-texten som stöd för ordningen; försättsbladet med logotypen har tagits bort. -->

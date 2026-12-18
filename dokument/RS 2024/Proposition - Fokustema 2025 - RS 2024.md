@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2024
 namn: Fokustema 2025
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2024]]"
 ---
 
 <!-- Bilaga D5 till RS 2024 (Proposition — Fokustema 2025, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "Rikstämman" och "STEM-intresserad" står så i källan. -->

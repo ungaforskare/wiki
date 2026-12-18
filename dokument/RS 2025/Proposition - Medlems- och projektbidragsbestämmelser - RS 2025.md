@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2025
 namn: Medlems- och projektbidragsbestämmelser
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2025]]"
 ---
 
 <!-- Bilaga D4 till RS 2025 (Proposition: Medlems- och projektbidragsbestämmelser 2025, dokumentansvariga Förbundsstyrelsen, 2025-09-28, rev "Utkast"), den reviderade propositionen med ändringsyrkandena (2025-11-08, rev "Slutgiltigt"), och bilaga D6 (Medlems- och projektbidragsbestämmelser, dokumentansvarig Förbundsstyrelsen, 2025-09-28, säkerhet "Öppen"). Rubriken "Medlems- och projektbidragsbestämmelser" står med versaler i källan. Innehållsförteckningens sidnummer har tagits bort. "i den nuvarande medlemsbestämmelserna", "awvikelser" (avvikelser), "bedöms utefter efter" och "Stadgan specificerar även medlemmar" står så i OCR-texten. OCR: "$£4"; rättat till "§4". OCR: "60 26"; tolkat som "60 %". Bestämmelsernas sista sida (5(4)) är tom. -->

@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2008
 namn: Distriktstäckande konstruktionstävlingar
+utfall:
+  - delvis bifall
+källor:
+  - "[[Protokoll - RS 2008]]"
 ---
 
 Karl Larsson, Linköping, 2008-02-15

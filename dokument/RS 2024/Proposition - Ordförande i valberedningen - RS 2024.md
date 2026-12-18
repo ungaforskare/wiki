@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2024
 namn: Ordförande i valberedningen
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2024]]"
 ---
 
 <!-- Bilaga D12 till RS 2024 (Proposition — Ordförande i valberedningen, dokumentansvariga Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "utöver strukturella respekt", "föreslå att om att-sats 1 till 5 gillas", "sammankallade" och "att-satt 1-6" står så i källan. -->

@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2015
 namn: Åsiktsprofil
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2015]]"
 ---
 
 <!-- Bilaga 15 till RS 2015 (rev A, "UTKAST"), följd av bilaga 15a, själva åsiktsprofilen. -->
@@ -16,7 +22,9 @@ Dokumentansvarig: [Jacob Lagerros](../../personer/Jacob%20Lagerros.md), 2015-09-
 Förbundsstyrelsen föreslår följande ändringar i åsiktsprofilen (det fulla förslaget är redovisat i bilaga 15.a. Åsiktsprofil.)
 
 - Tillägg av förklarande texter där de saknas.
+
 - Redaktionella ändringar för att göra åsiktsprofilen mer enhetlig.
+
 - Ett tillägg av åsikten:
 
   > "Undervisning i programmering ska vara obligatorisk i grundskolan

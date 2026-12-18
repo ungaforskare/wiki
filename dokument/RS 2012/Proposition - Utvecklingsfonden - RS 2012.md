@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2012
 namn: Utvecklingsfonden
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2012]]"
 ---
 
 <!-- Bilaga 10 till RS 2012. Rev A, säkerhet "Utkast". -->

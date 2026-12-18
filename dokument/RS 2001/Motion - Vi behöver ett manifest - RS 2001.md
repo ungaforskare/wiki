@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2001
 namn: Vi behöver ett manifest
+utfall:
+  - avslag
+källor:
+  - "[[Protokoll - RS 2001]]"
 ---
 
 Motion till Förbundet Unga Forskares riksstämma 2001, 24-27 maj

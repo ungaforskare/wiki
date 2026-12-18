@@ -3,6 +3,10 @@ kategorier:
   - proposition
 år: 2019
 namn: Föreningsuppdraget 2020
+utfall:
+  - jämkad
+källor:
+  - "[[Protokoll - RS 2019]]"
 ---
 
 <!-- Bilaga 14 till RS 2019 (Proposition: Föreningsuppdraget 2020, dokumentansvarig Max Vinger, 2019-10-07, rev "Utkast"). Sidans rubrik var oläslig i OCR-texten; rubriken nedan är hämtad från bilagelistan. -->

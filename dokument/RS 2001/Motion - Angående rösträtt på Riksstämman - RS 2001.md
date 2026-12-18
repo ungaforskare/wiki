@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2001
 namn: Angående rösträtt på riksstämman
+utfall:
+  - avslag
+källor:
+  - "[[Protokoll - RS 2001]]"
 ---
 
 Motion till Förbundet Unga Forskares riksstämma 2001, 24-27 maj

@@ -6,6 +6,10 @@ kategorier:
   - motion
 år: 1993
 namn: Införande av nytt ämnesområde
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 1993]]"
 ---
 
 <!-- Bilaga 8 till protokollet. Rubrik i källan: "Motion till Förbundet Unga Forskares riksstämma 1993". -->

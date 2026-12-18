@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2015
 namn: Medlemsformer i Unga Forskare
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2015]]"
 ---
 
 >[!warning]

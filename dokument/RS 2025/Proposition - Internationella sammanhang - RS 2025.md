@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2025
 namn: Internationella sammanhang
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2025]]"
 ---
 
 <!-- Bilaga D7 till RS 2025 (i beslutsunderlaget bilaga D6), "Internationella sammanhang", dokumentansvariga Förbundsstyrelsen, 2025-09-28, rev "Slutgiltig". "arbetat" och "föreslås förbundet börjar" står så i källan. -->

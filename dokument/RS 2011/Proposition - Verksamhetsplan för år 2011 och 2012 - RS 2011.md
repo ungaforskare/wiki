@@ -1,0 +1,13 @@
+---
+kategorier:
+  - proposition
+år: 2011
+namn: Verksamhetsplan för år 2011 och 2012
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2011]]"
+---
+
+>[!warning]
+> Propositionstexten finns inte i wikin. Den behandlades i [§8a](Protokoll%20-%20RS%202011.md#8a-verksamhetsplan-för-år-2011-och-2012) i [protokollet](Protokoll%20-%20RS%202011.md).

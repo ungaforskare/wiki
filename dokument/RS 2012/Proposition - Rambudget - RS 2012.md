@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2012
 namn: Rambudget
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2012]]"
 ---
 
 <!-- Bilaga 15 till RS 2012, "Rambudgetproposition 2013", daterad 2012-10-25, 4 sidor. Undertecknad "Förbundsstyrelsen, Stockholm, 2012-10-10"; förbundsstyrelsens e-postadress är borttagen. Belopp i kronor. -->
