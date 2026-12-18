@@ -64,14 +64,14 @@ Närvarande:
 
 ## §1 Öppnande
 
-> Förbundets ordförande, [[Nils-Eric Svensson]], hälsade de närvarande välkomna och förklarade årsmötet öppnat.
+> Förbundets ordförande, [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md), hälsade de närvarande välkomna och förklarade årsmötet öppnat.
 
 ## §2 Mötesfunktionärer: Mötesordförande
 
 >[!warning]
 > Källan har marginalrubriken "Mötesfunktionärer" bara vid §2. Den upprepas här i §3 och §4, och underrubrikerna efter kolon är redaktionens.
 
-> Till mötesordförande valdes [[Nils-Eric Svensson]].
+> Till mötesordförande valdes [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md).
 
 ## §3 Mötesfunktionärer: Mötessekreterare
 
@@ -79,7 +79,7 @@ Närvarande:
 
 ## §4 Mötesfunktionärer: Justeringsmän
 
-> Till justeringsmän, att tillsammans med ordföranden justera protokollet, valdes [[Hans Blomqvist]] och [[Marie Bohlin]].
+> Till justeringsmän, att tillsammans med ordföranden justera protokollet, valdes [[Hans Blomqvist]] och [Marie Bohlin](../../personer/Marie%20Bohlin.md).
 
 ## §5 Dagordning
 
@@ -102,7 +102,7 @@ Närvarande:
 >[!beslut]
 > Beslutades att lägga verksamhetsberättelsen till handlingarna.
 
-> Noterades till protokollet önskemål från [[Hans Blomqvist]] att ett undertecknat exemplar av verksamhetsberättelsen översänds till [[SÖ (Skolöverstyrelsen)|Skolöverstyrelsen]].
+> Noterades till protokollet önskemål från [[Hans Blomqvist]] att ett undertecknat exemplar av verksamhetsberättelsen översänds till [Skolöverstyrelsen](../../organisationer/S%C3%96%20(Skol%C3%B6verstyrelsen).md).
 
 ## §9 Revisionsberättelse
 
@@ -123,7 +123,7 @@ Närvarande:
 
 ## §12 Rapport från RK
 
-> [[Jan Lorensson]] gav en muntlig rapport från [[Rikskonferensen|Rikskonferensens]] sammanträde 1977-04-03. Noterades att rikskonferensens protokoll ska biläggas detta protokoll som bilaga 5.
+> [Jan Lorensson](../../personer/Jan%20Lorensson.md) gav en muntlig rapport från [Rikskonferensens](../../verksamheter/RK%20(Rikskonferensen).md) sammanträde 1977-04-03. Noterades att rikskonferensens protokoll ska biläggas detta protokoll som bilaga 5.
 
 ## §13 Arbetsplan 1977
 
@@ -145,7 +145,7 @@ Närvarande:
 >[!warning]
 > Källan har marginalrubriken "Val av styrelse" bara vid §16. Den upprepas här i §17–§19, och underrubrikerna efter kolon är redaktionens.
 
-> Till förbundets ordförande valdes [[Nils-Eric Svensson]].
+> Till förbundets ordförande valdes [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md).
 
 ## §17 Val av styrelse: Centrala medlemmars ledamöter
 
@@ -154,20 +154,20 @@ Närvarande:
 
 ## §18 Val av styrelse: Anmälda styrelseledamöter
 
-> Från [[Rikskonferensen|rikskonferensen]] anmäldes styrelseledamöterna [[Kristian Albertsson]], [[Marie Bohlin]], [Ulf Ergander](../../personer/Ulf%20Ergander.md) och [[Jan Lorensson]].
+> Från [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) anmäldes styrelseledamöterna [[Kristian Albertsson]], [Marie Bohlin](../../personer/Marie%20Bohlin.md), [Ulf Ergander](../../personer/Ulf%20Ergander.md) och [Jan Lorensson](../../personer/Jan%20Lorensson.md).
 
 ## §19 Val av styrelse: Övriga ledamöter
 
 >[!beslut]
-> På förslag av [[Rikskonferensen|rikskonferensen]] beslutade årsmötet dessutom att till styrelsen välja [[Gerhard Barmen]], [[Anders Berglund]], [[Karin Jönsson]], [[Mats Karlsson]] och [[Hans-Erik Larsson]].
+> På förslag av [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) beslutade årsmötet dessutom att till styrelsen välja [[Gerhard Barmen]], [Anders Berglund](../../personer/Anders%20Berglund.md), [[Karin Jönsson]], [[Mats Karlsson]] och [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md).
 
 ## §20 Val av revisorer
 
-> Till revisorer i förbundet valdes aukt. rev. [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md) med suppleant aukt. rev. [[Sven-Olof Wisén]], samt [Sune Hilstad](../../personer/Sune%20Hilstad.md) med suppleant [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md).
+> Till revisorer i förbundet valdes aukt. rev. [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md) med suppleant aukt. rev. [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), samt [Sune Hilstad](../../personer/Sune%20Hilstad.md) med suppleant [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md).
 
 ## §21 Val av valberedning
 
-> Till [valberedning](../../verksamheter/Valberedningen.md) valdes [[Anders Berglund]], [[Elsa Hambraeus]] och [[Nils-Eric Svensson]]. Till sammankallande utsågs Nils-Eric Svensson.
+> Till [valberedning](../../verksamheter/Valberedningen.md) valdes [Anders Berglund](../../personer/Anders%20Berglund.md), [Elsa Hambraeus](../../personer/Elsa%20Hambraeus.md) och [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md). Till sammankallande utsågs Nils-Eric Svensson.
 
 ## §22 Stadgeöversyn
 

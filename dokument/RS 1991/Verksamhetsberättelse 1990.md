@@ -363,7 +363,7 @@ Undertecknat av förbundsstyrelsen:
 - [Sandvik AB](../../organisationer/Sandvik.md)
 - [[SCA (Svenska Cellulosa Aktiebolaget)|SCA]]
 - [Skanska AB](../../organisationer/Skanska.md)
-- [[Skolöverstyrelsen]]
+- [Skolöverstyrelsen](../../organisationer/S%C3%96%20(Skol%C3%B6verstyrelsen).md)
 - [[Svenska Sockerfabriks AB|Sockerfabriks AB, Svenska]]
 - [[STU (Styrelsen för Teknisk Utveckling)|STU, Styrelsen för Teknisk Utveckling]]
 - [[Sunds Defibrator]]

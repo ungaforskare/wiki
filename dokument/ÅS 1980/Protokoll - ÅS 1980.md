@@ -27,11 +27,11 @@ Närvarande:
 - [[Karl Bergman]], [UF Skåne](../../distrikt/UFSk%20(Unga%20Forskare%20Sk%C3%A5ne).md)
 - [Mats Carlsson](../../personer/Mats%20Carlsson.md)
 - [Ulf Ergander](../../personer/Ulf%20Ergander.md)
-- [[Carl-Magnus Hektor]], [Verkstadsföreningen](../../organisationer/Sveriges%20Verkstadsf%C3%B6rening.md)
+- [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md), [Verkstadsföreningen](../../organisationer/Sveriges%20Verkstadsf%C3%B6rening.md)
 - [Sune Hilstad](../../personer/Sune%20Hilstad.md)
-- [[Mikael Ohrling]], [[Rikskonferensen|RK80]]
+- [Mikael Ohrling](../../personer/Mikael%20Ohrling.md), [RK80](../../verksamheter/RK%20(Rikskonferensen).md)
 - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [UF Bergslagen](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
-- [[Anita Wernersson]], [[Rikskonferensen|RK80]]
+- [[Anita Wernersson]], [RK80](../../verksamheter/RK%20(Rikskonferensen).md)
 - [Birgitta Nelke](../../personer/Birgitta%20Nelke.md)
 
 ## Dagordning
@@ -60,7 +60,7 @@ Närvarande:
 
 ## §1 Mötets öppnande
 
-> Förbundssekreterare [[Mikael Ohrling]] hälsade deltagarna välkomna och förklarade 1980 års årsmöte öppnat.
+> Förbundssekreterare [Mikael Ohrling](../../personer/Mikael%20Ohrling.md) hälsade deltagarna välkomna och förklarade 1980 års årsmöte öppnat.
 
 ## §2 Mötesfunktionärer: Mötesordförande
 
@@ -83,7 +83,7 @@ Närvarande:
 
 ## §6 Verksamhetsberättelse för 1979
 
-> Förbundssekreterare [[Mikael Ohrling]] redogjorde för styrelsens förslag till verksamhetsberättelse för 1979.
+> Förbundssekreterare [Mikael Ohrling](../../personer/Mikael%20Ohrling.md) redogjorde för styrelsens förslag till verksamhetsberättelse för 1979.
 
 >[!beslut]
 > Årsmötet beslutade att anta detta förslag, se bilaga 1.
@@ -113,12 +113,12 @@ Närvarande:
 
 ## §10 Rikskonferensen -80
 
-> [Ulf Ergander](../../personer/Ulf%20Ergander.md) avgav en muntlig rapport från [[Rikskonferensen|rikskonferensen]] 1980 som ägde rum i [[Ånnaboda]] 1980-03-22.
+> [Ulf Ergander](../../personer/Ulf%20Ergander.md) avgav en muntlig rapport från [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) 1980 som ägde rum i [[Ånnaboda]] 1980-03-22.
 
 ## §11 Verksamhetsplan -80
 
 >[!beslut]
-> [[Rikskonferensen|Rikskonferensens]] förslag till verksamhetsplan för 1980 antogs av årsmötet, bilaga 5.
+> [Rikskonferensens](../../verksamheter/RK%20(Rikskonferensen).md) förslag till verksamhetsplan för 1980 antogs av årsmötet, bilaga 5.
 
 ## §12 Budget -80
 
@@ -127,25 +127,25 @@ Närvarande:
 
 ## §13 Val av förbundsordförande
 
-> Till ordförande i Förbundet Unga Forskare valdes [[Jan Hult]].
+> Till ordförande i Förbundet Unga Forskare valdes [Jan Hult](../../personer/Jan%20Hult.md).
 
 ## §14 Val av styrelse: Anmälda styrelseledamöter
 
-> Från [[Rikskonferensen|rikskonferensen]] anmäldes följande styrelseledamöter:
+> Från [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) anmäldes följande styrelseledamöter:
 >
 > - [[Karl Bergman]]
 > - [Mats Carlsson](../../personer/Mats%20Carlsson.md)
 > - [Ulf Ergander](../../personer/Ulf%20Ergander.md)
-> - [[Mikael Ohrling]]
+> - [Mikael Ohrling](../../personer/Mikael%20Ohrling.md)
 > - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md)
-> - [[Anders Thomasson]]
+> - [Anders Thomasson](../../personer/Anders%20Thomasson.md)
 
 ## §15 Val av styrelse: Övriga ledamöter
 
 > Årsmötet valde därtill följande ledamöter:
 >
 > - [Gunnar Fant](../../personer/Gunnar%20Fant.md)
-> - [[Carl-Magnus Hektor]]
+> - [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md)
 > - [Sune Hilstad](../../personer/Sune%20Hilstad.md)
 > - [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md)
 > - [Birgitta Nelke](../../personer/Birgitta%20Nelke.md)
@@ -160,16 +160,16 @@ Närvarande:
 >
 > med respektive suppleanter
 >
-> - [[Sven-Olof Wisén]], aukt rev
+> - [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), aukt rev
 > - [Ragnar Borys](../../personer/Ragnar%20Borys.md)
 
 ## §17 Val av valberedning
 
 > Till [valberedning](../../verksamheter/Valberedningen.md) för 1981 valdes
 >
-> - [[Marie Bohlin]], sammankallande
-> - [[Anders Berglund]]
-> - [[Jan Lorensson]]
+> - [Marie Bohlin](../../personer/Marie%20Bohlin.md), sammankallande
+> - [Anders Berglund](../../personer/Anders%20Berglund.md)
+> - [Jan Lorensson](../../personer/Jan%20Lorensson.md)
 
 ## §18 Instruktion till valberedningen
 
@@ -178,9 +178,9 @@ Närvarande:
 ## §19 Tackande och välkomnande
 
 >[!beslut]
-> Årsmötet beslutade att rikta ett tack till avgående styrelseledamoten [[Marie Bohlin]] för hennes insatser i förbundets tjänst.
+> Årsmötet beslutade att rikta ett tack till avgående styrelseledamoten [Marie Bohlin](../../personer/Marie%20Bohlin.md) för hennes insatser i förbundets tjänst.
 >
-> Årsmötet beslöt också att hälsa den nytillträdande styrelseledamoten [[Anders Thomasson]] välkommen till förbundets riksorganisation.
+> Årsmötet beslöt också att hälsa den nytillträdande styrelseledamoten [Anders Thomasson](../../personer/Anders%20Thomasson.md) välkommen till förbundets riksorganisation.
 
 ## §20 Mötets avslutande
 

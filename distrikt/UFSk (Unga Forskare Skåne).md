@@ -3,6 +3,7 @@ aliases:
   - UFSk
   - Unga Forskare Skåne
   - UF Skånedistriktet
+  - UF Skåne
 kategorier:
   - distrikt
 web_archive:

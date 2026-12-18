@@ -112,7 +112,7 @@ kategorier:
 
 ## §17 Fastställande av avgifter
 
-> [Ulf Ergander](../../personer/Ulf%20Ergander.md) föredrog styrelsens förslag att inga avgifter skall tas ut varken av centrala medlemmar eller av lokala föreningar. [[Mikael Johansson]], [[Dragonskolans Naturvetenskapliga Förening]] Umeå, föreslog att varje medlem via sin förening betalar en viss förhandlingsbar avgift som kan användas till att stödja "svaga" föreningar eller till organiserade sammankomster typ stämmor.
+> [Ulf Ergander](../../personer/Ulf%20Ergander.md) föredrog styrelsens förslag att inga avgifter skall tas ut varken av centrala medlemmar eller av lokala föreningar. [[Mikael Johansson]], [Dragonskolans Naturvetenskapliga Förening](../../föreningar/Dragonskolans%20Naturvetenskapliga%20F%C3%B6rening.md) Umeå, föreslog att varje medlem via sin förening betalar en viss förhandlingsbar avgift som kan användas till att stödja "svaga" föreningar eller till organiserade sammankomster typ stämmor.
 
 >[!beslut]
 > Beslutades att godkänna styrelsens förslag och att avslå förslaget från Mikael Johansson.
@@ -189,7 +189,7 @@ kategorier:
 
 ## §24 Övriga frågor: Medlemskort
 
-> [[Mikael Johansson]], [[Dragonskolans Naturvetenskapliga Förening]] Umeå, ansåg att förbundets nuvarande medlemskort är tryckt på ett för tunt papper varpå han föreslog att stämman tillsätter en beredning med uppgift att utforma förbundets medlemskort.
+> [[Mikael Johansson]], [Dragonskolans Naturvetenskapliga Förening](../../föreningar/Dragonskolans%20Naturvetenskapliga%20F%C3%B6rening.md) Umeå, ansåg att förbundets nuvarande medlemskort är tryckt på ett för tunt papper varpå han föreslog att stämman tillsätter en beredning med uppgift att utforma förbundets medlemskort.
 
 >[!beslut]
 > Beslutades att avslå förslaget.

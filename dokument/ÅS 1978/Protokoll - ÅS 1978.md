@@ -24,29 +24,29 @@ kategorier:
 
 ## §14 Förbundsordförande
 
-> Till förbundsordförande i Förbundet Unga Forskare valdes [[Jan Hult]].
+> Till förbundsordförande i Förbundet Unga Forskare valdes [Jan Hult](../../personer/Jan%20Hult.md).
 
 ## §15 Styrelse: Anmälda styrelseledamöter
 
 >[!warning]
 > I källan har §15 och §16 samma marginalrubrik, "Styrelse". Underrubrikerna efter kolon är redaktionens.
 
-> Från [[Rikskonferensen|rikskonferensen]] anmäldes följande styrelseledamöter:
+> Från [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) anmäldes följande styrelseledamöter:
 >
-> - [[Marie Bohlin]]
+> - [Marie Bohlin](../../personer/Marie%20Bohlin.md)
 > - [Ulf Ergander](../../personer/Ulf%20Ergander.md)
-> - [[Jan Lorensson]]
-> - [[Anders Berglund]], repr. för [Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
-> - [[Hans-Erik Larsson]], repr. för [Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Sk%C3%A5ne).md)
+> - [Jan Lorensson](../../personer/Jan%20Lorensson.md)
+> - [Anders Berglund](../../personer/Anders%20Berglund.md), repr. för [Stockholmsdistriktet](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
+> - [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md), repr. för [Skånedistriktet](../../distrikt/UFSk%20(Unga%20Forskare%20Sk%C3%A5ne).md)
 > - [Mats Carlsson](../../personer/Mats%20Carlsson.md), repr. för astronomiföreningarna
 
 ## §16 Styrelse: Val av styrelseledamöter
 
 > Årsmötet valde därtill följande styrelseledamöter:
 >
-> - [[Carl-Magnus Hektor|Karl-Magnus Hektor]]
+> - [Karl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md)
 > - [[Märta Henningsson]]
-> - [[Uno Holmgren]]
+> - [Uno Holmgren](../../personer/Uno%20Holmgren.md)
 > - [[Britt-Marie Johnels]]
 > - [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md)
 > - [[Bengt V. Nilsson]]
@@ -61,15 +61,15 @@ kategorier:
 > med respektive suppleanter
 >
 > - [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md)
-> - [[Sven-Olof Wisén]], aukt. rev.
+> - [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), aukt. rev.
 
 ## §18 Valberedning
 
 > Till [valberedning](../../verksamheter/Valberedningen.md) för 1979 valdes
 >
-> - [[Elsa Hambraeus]], sammankallande
+> - [Elsa Hambraeus](../../personer/Elsa%20Hambraeus.md), sammankallande
 > - [[Bengt Höjer]]
-> - [[Nils-Eric Svensson]]
+> - [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md)
 
 ## §19 Avgifter
 
@@ -78,15 +78,15 @@ kategorier:
 
 ## §20 Avtackande
 
-> Avgående förbundsordföranden [[Nils-Eric Svensson]] samt avgående styrelseledamoten [[Torsten Lundgren]] avtackades av [[Bengt V. Nilsson]] för den tid och det arbete de nedlagt i förbundet.
+> Avgående förbundsordföranden [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md) samt avgående styrelseledamoten [[Torsten Lundgren]] avtackades av [[Bengt V. Nilsson]] för den tid och det arbete de nedlagt i förbundet.
 
 ## §21 Överlämnande av klubban
 
-> [[Nils-Eric Svensson]] överlämnade klubban till den nyvalde förbundsordföranden [[Jan Hult]].
+> [Nils-Eric Svensson](../../personer/Nils-Eric%20Svensson.md) överlämnade klubban till den nyvalde förbundsordföranden [Jan Hult](../../personer/Jan%20Hult.md).
 
 ## §22 Mötets avslutande
 
-> Förbundsordföranden [[Jan Hult]] tackade årsmötet för förtroendet och förklarade 1978 års årsmöte avslutat.
+> Förbundsordföranden [Jan Hult](../../personer/Jan%20Hult.md) tackade årsmötet för förtroendet och förklarade 1978 års årsmöte avslutat.
 
 ## BILAGOR TILL PROTOKOLLET
 

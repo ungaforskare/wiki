@@ -20,6 +20,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Dataklubben Orion](../föreningar/Dataklubben%20Orion.md) (Boden, RS 2002–2003) | "Orion" (nr 534, Boden, RS 1991); "Orion" (UFÖN, RS 1995) | Orion 1991 är samma förening som Dataklubben Orion. Orion 1995 kan vara det, eftersom Boden ligger i UFÖN. Det finns också en Orion Astronomiförening (Kungsbacka, RS 1999). |
 | [[Fredrik Jonasson]] (RS 1994, valberedningen) | [Patrik Jonasson](../personer/Patrik%20Jonasson.md) (förbundsstyrelsen 1995–1998) | Källan har "Fredrik Jonasson", som inte förekommer något annat år. |
 | [Björn Berg](../personer/Björn%20Berg.md) (FS 1990–1991) | Björn Berg, VADA (RS 1985) | Samma namn; okänt om det är samma person. |
+| [Mats Carlsson](../personer/Mats%20Carlsson.md) (ÅS 1978–1981, RS 1982–1986) | "Mats Karlsson" (ÅS 1977 §19, invald i styrelsen) | Kan vara samma person med olika stavning av efternamnet, men det är inte bekräftat. |
 
 ## Olika, men lätta att förväxla
 
@@ -32,6 +33,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Borealis](../organisationer/Borealis.md) | "Borealis Science Week" | Företaget respektive ett evenemang. |
 | [UFÖS](../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) | [FUFÖS](../föreningar/FUFÖS%20(Föreningen%20Unga%20Forskare%20Östra%20Götaland).md) | Distriktet respektive föreningen. |
 | [SNF (Svenska Naturskyddsföreningen)](../organisationer/SNF%20(Svenska%20Naturskyddsf%C3%B6reningen).md) | [[SNF]] (RS 1991, 1993, 1994, Benjamin Bakall) | Organisationen respektive en förening, troligen 664 Stockholms Naturvetenskapliga och Intellektuella Forskarförening (RS 1991 review 1.30). Därför är SNF inte alias i organisationens not. |
+| [[Torsten Lundgren]] (ÅS 1977–1978, avgående styrelseledamot 1978) | [[Thomas Lundgren]] (ÅS 1979, justerare och rösträknare) | Olika personer. |
 
 ## Samma namn, kanske olika personer
 

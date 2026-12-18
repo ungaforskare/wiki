@@ -151,12 +151,12 @@ Närvarande:
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
+> Vidare beslutades enligt valberedningens förslag att välja [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
 
 ## §22 Val av valberedning
 
 >[!beslut]
-> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Anders Thomasson]], [[Roberth Lundin]] och [Christer Pettersson](../../personer/Christer%20Pettersson.md).
+> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [Anders Thomasson](../../personer/Anders%20Thomasson.md), [[Roberth Lundin]] och [Christer Pettersson](../../personer/Christer%20Pettersson.md).
 >
 > Till sammankallande utsågs Christer Pettersson.
 
@@ -177,7 +177,7 @@ Närvarande:
 > Mötesordföranden [Torgny Karlsson](../../personer/Torgny%20Karlsson.md) överlämnade klubban till förbundsordföranden [Ulf Ergander](../../personer/Ulf%20Ergander.md).
 
 >[!beslut]
-> På förslag av Ulf Ergander beslutades att till protokollet anteckna förbundets och stämmans varma tack till de avgående styrelseledamöterna [[Hans-Erik Larsson]] och [[Carl-Magnus Hektor]] samt adjungerade ledamoten [[Stefan Larsson]].
+> På förslag av Ulf Ergander beslutades att till protokollet anteckna förbundets och stämmans varma tack till de avgående styrelseledamöterna [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md) och [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md) samt adjungerade ledamoten [[Stefan Larsson]].
 
 ## §27 Tack till mötesordförande och värdar
 

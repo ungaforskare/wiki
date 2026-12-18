@@ -97,7 +97,7 @@ kategorier:
 > - [[Nisses Stuga]], Karlstad, [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 > - [[Borås Astronomisällskap]], Borås, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
 > - [[Fanatiska Unga Forskare]], Göteborg, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md)
-> - [[Dragonskolans Naturvetenskapliga Förening]], Umeå, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
+> - [Dragonskolans Naturvetenskapliga Förening](../../föreningar/Dragonskolans%20Naturvetenskapliga%20F%C3%B6rening.md), Umeå, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 > - [Unga Forskare Huga](../../föreningar/HUGA.md), Sundsvall, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 > - [[Vilhelminas Unga Uppfinnare]], Vilhelmina, [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md)
 > - [[Lidingö Unga Forskare]], Lidingö, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)

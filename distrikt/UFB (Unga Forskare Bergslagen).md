@@ -4,6 +4,7 @@ aliases:
   - Unga Forskare Bergslagen
   - Unga Forskare Bergslagsregionen
   - Unga Forskare Bergslagsdistriktet
+  - UF Bergslagen
 web_archive:
   - http://ufb.fuf.org
 kategorier:
