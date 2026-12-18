@@ -45,7 +45,7 @@ föreningar:
   - "[[Datasektionen i Linköping|Datasektionen]]"
   - "[[Det slutna kretsloppet]]"
   - "[[Mullegruppen]]"
-  - "[[Radio "S"]]"
+  - '[[Radio "S"]]'
   - "[[H2O]]"
   - "[[Afrikas Biologer]]"
   - "[[Nomina Sunt Odiosa]]"
