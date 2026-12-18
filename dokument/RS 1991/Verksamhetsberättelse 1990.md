@@ -1,10 +1,14 @@
 ---
 start: 1990-01-01
 end: 1990-12-31
+antal_medlemmar: 4600
+antal_föreningar: 155
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
 ---
+
+<!-- Nyckeltal: Källan: "4600 medlemmar registrerade i föreningarna" vid årets slut och "155 föreningar anslutna" vid årsskiftet 1990/91. -->
 
 Förbundsstyrelsens verksamhetsberättelse för 1990, bilaga 3 till protokollet från riksstämman 1991. Försättsbladet har titeln "Årsberättelse 1990". De ekonomiska bilagorna (bilaga 4–6) finns inte i stämmohandlingarna.
 

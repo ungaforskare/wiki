@@ -1,3 +1,11 @@
+---
+start: 2007-01-01
+end: 2007-12-31
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[verksamhetsberättelse]]"
+---
+
 ## Förbundsstyrelsen 2007
 
 Ref: [FS (Förbundsstyrelsen)](../../verksamheter/FS%20(Förbundsstyrelsen).md)

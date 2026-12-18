@@ -3,10 +3,15 @@ web_archive:
   - http://www.fuf.org/rs-handlingar/vb97.html
 start: 1997-01-01
 end: 1997-12-31
+antal_medlemmar: 5172
+källor:
+  - "[[Verksamhetsberättelse 1998]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
 ---
+
+<!-- Nyckeltal: Antal medlemmar är hämtat ur Verksamhetsberättelse 1998: "1997, då förbundet hade 5172 medlemmar". Den här berättelsen säger bara "över 150 föreningar". -->
 
 Förbundsstyrelsens verksamhetsberättelse för 1997, presenterad på riksstämman 1998. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999). Födelseår, hemort och sysselsättning för styrelseledamöterna är borttagna. Avsnittet Bidragsgivare 1997 saknas i webbversionen och är hämtat ur stämmohandlingarna.
 

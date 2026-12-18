@@ -1,10 +1,14 @@
 ---
 start: 1992-01-01
 end: 1992-12-31
+antal_medlemmar: 3369
+antal_föreningar: 160
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
 ---
+
+<!-- Nyckeltal: Källan: "3 369 medlemmar registrerade" vid årets slut och "160 föreningar anslutna" vid årsskiftet 1992/93. Verksamhetsberättelse 1993 anger i stället att föreningarna "samlade 4826 medlemmar" 1992. -->
 
 Förbundsstyrelsens verksamhetsberättelse för 1992, bilaga 3, 4, 5 och 6 till protokollet från riksstämman 1993. Försättsbladet har titeln "Årsberättelse 1992" och första sidan "Verksamhetsberättelse 1992/93". Stämman lade textdelen till handlingarna med en ändring under rubriken Lokalföreningar (se §7 i [protokollet](Protokoll%20-%20RS%201993.md)).
 

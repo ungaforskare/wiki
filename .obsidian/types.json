@@ -28,6 +28,7 @@
     "medlemsavgift": "number",
     "medlemsavgiftsår": "number",
     "medlemsavgiftsformel": "text",
-    "fs_storlek": "number"
+    "fs_storlek": "number",
+    "antal_medlemmar": "number"
   }
 }

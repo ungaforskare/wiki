@@ -2,13 +2,12 @@ filters:
   and:
     - file.ext == "md"
     - file.inFolder("dokument")
-    - file.name.startsWith("Protokoll - ")
 formulas:
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
   file.name:
-    displayName: Protokoll
+    displayName: Dokument
   formula.datum:
     displayName: Datum
   formula.år:
@@ -21,9 +20,16 @@ properties:
     displayName: Formel för medlemsavgiften
   fs_storlek:
     displayName: Förbundsstyrelsens storlek
+  antal_medlemmar:
+    displayName: Medlemmar
+  antal_föreningar:
+    displayName: Föreningar
 views:
   - type: table
     name: Stämmor
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - ")
     order:
       - file.name
       - formula.datum
@@ -36,6 +42,9 @@ views:
         direction: ASC
   - type: table
     name: Nyckeltal
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - ")
     order:
       - formula.år
       - file.name
@@ -48,3 +57,16 @@ views:
         direction: ASC
     summaries:
       fs_storlek: Average
+  - type: table
+    name: Verksamhetsår
+    filters:
+      and:
+        - file.name.startsWith("Verksamhetsberättelse ")
+    order:
+      - formula.år
+      - file.name
+      - antal_medlemmar
+      - antal_föreningar
+    sort:
+      - property: start
+        direction: ASC

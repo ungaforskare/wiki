@@ -1,6 +1,8 @@
 ---
 start: 2011-01-01
 end: 2011-12-31
+antal_medlemmar: 15041
+antal_föreningar: 86
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"

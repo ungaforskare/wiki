@@ -3,10 +3,13 @@ web_archive:
   - http://www.lysator.liu.se/fuf/r/vb/vb93/
 start: 1993-01-01
 end: 1993-12-31
+antal_föreningar: 160
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
 ---
+
+<!-- Nyckeltal: Källan: "Cirka 160 föreningar är anslutna". Antal medlemmar saknas: vid pressläggningen hade föreningarna bara rapporterat "cirka 2750 medlemmar för 1993". -->
 
 Förbundsstyrelsens verksamhetsberättelse för 1993, bilaga 3 till protokollet från riksstämman 1994. Berättelsen publicerades också på [Lysator-webben](../../källor/Lysator%20(Unga%20Forskares%20webbplats%201995-1998).md). Den länkade sidan med bokslut och revisionsberättelse finns inte arkiverad där, och de ekonomiska bilagorna (bilaga 5–7) finns inte heller i stämmohandlingarna.
 
