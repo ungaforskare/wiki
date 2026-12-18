@@ -5,7 +5,10 @@ aliases:
   - Årsmötet
 kategorier:
   - verksamheter
+end: 1981-05-21
 ---
+
+<!-- Period: Slutdatumet är det sista årsmötet, 21 maj 1981, enligt protokollets frontmatter; från 1982 hette stämman riksstämma. Startdatum saknas: ÅS 1977 (5 april 1977) är äldsta bevarade protokollet, men det beviljar ansvarsfrihet "för år 1976", så det var troligen inte första årsmötet. -->
 
 Förbundets stämma hette årsmöte, eller årsstämma, 1977–1981. Från 1982 hette den riksstämma, se [RS (Riksstämman)](RS%20(Riksstämman).md).
 

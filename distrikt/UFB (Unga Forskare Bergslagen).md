@@ -9,7 +9,10 @@ web_archive:
   - http://ufb.fuf.org
 kategorier:
   - distrikt
+end: 2015-03-23
 ---
+
+<!-- Period: Slutdatumet är dagen då distriktets årsmöte beslutade att lägga ned verksamheten, enligt propositionen Distriktens kapital (RS 2023). Avregistrering hos Skatteverket beslutades 1 september 2023. Startår okänt; distriktet nämns första gången som "UF Bergslagen" i närvarolistan vid ÅS 1980. -->
 
 Unga Forskare bergslagen
 

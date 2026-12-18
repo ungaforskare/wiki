@@ -4,6 +4,7 @@ web_archive:
   - http://www.fuf.org/norna/
 kategorier:
   - verksamheter
+start: 1984-01-01
 aliases:
   - NORNA
 källor:
@@ -14,6 +15,8 @@ källor:
   - "[[Scientium 2004-4]]"
   - "[[Minnen - Kristofer Hallén om NORNA 1995-1999]]"
 ---
+
+<!-- Period: Startåret 1984 har årsprecision. Det motsägs av Verksamhetsberättelse 2000 (RS 2001), som säger "varje år sedan 1983". Slutet är okänt; NORNA hölls åtminstone 2004 och nämns sist 2005. -->
 
 * 1989: Linda Eriksson skickas till NORNA av Aströmergymnasiet i Alingsås och startar samma år en Unga Forskare-förening på orten. Hon satt sedan i förbundsstyrelsen från 1993 och var med och arrangerade NORNA 1993–1996. ([Lysator](../källor/Lysator%20(Unga%20Forskares%20webbplats%201995-1998).md))
 * 2–7 augusti 1993: NORNA hålls på Kaggeholms folkhögskola på Helgö i Mälaren, arrangerat tillsammans med skolan. 43 ungdomar deltar: 30 stipendiater från gymnasieskolor i Sverige, Norge, Finland, Danmark och Grönland samt 13 medlemmar från Unga Forskare. Kursämnen: sömnforskning, robotik, astronomi och närradio. Studiebesök på Birka, Nobel Industrier och Cosmonova. Verksamhetschef: Kent Engström. ([Verksamhetsberättelse 1993](../dokument/RS%201994/Verksamhetsberättelse%201993.md))

@@ -3,7 +3,13 @@ aliases:
   - Ataraxi Jönköping
 kategorier:
   - förening
+start: 1988-01-01
+end: 1995-05-27
+källor:
+  - "[[Föreningar för avregistrering - RS 1995]]"
 ---
+
+<!-- Period: start: första omnämnandet i dokumenten från RS 1988; föreningen kan vara äldre. end: avregistrerad på riksstämman 1995-05-27 enligt Föreningar för avregistrering - RS 1995. -->
 
 Förening från [Brinellgymnasiet](../skolor/Brinellgymnasiet.md)
 

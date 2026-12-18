@@ -5,4 +5,7 @@ aliases:
 kategorier:
   - verksamheter
   - stiftelser
+start: 1981-01-01
 ---
+
+<!-- Period: Startåret 1981 bygger på att fonden instiftades då, med årsprecision. Slut saknas; fonden nämns fortfarande vid RS 2025. -->
