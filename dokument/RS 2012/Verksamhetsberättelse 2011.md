@@ -11,7 +11,7 @@ kategorier:
 <!-- Bilaga 5 till RS 2012. Källan är en layoutad broschyr med smala spalter och bilder. Avstavningar ("naturveten-/skap") är ihopslagna och ligaturbrus ("fi nns", "fl era") rättat. Rubrikerna står i källan med versaler och är här skrivna med gemener; i "2011 i urval" inleds varje notis med en rubrik i versaler följd av tankstreck, som här blivit en ###-rubrik. Sidnummer, upprepade sidrubriker och bildtexter är borttagna. -->
 
 >[!warning]
-> De två diagrammen under Medlemsstatistik (föreningar och projektgrupper per ämnesförening och per distrikt) gick inte att läsa ur OCR-texten och återges inte. Kartan över föreningarnas sätesorter återges som en tabell. Verksamhetsberättelsens ekonomiska del (balansräkning, resultaträkning och tilläggsupplysningar, s. 22–26 i broschyren) är inte konverterad, i enlighet med hur bokslut hanteras.
+> De två stapeldiagrammen under Medlemsstatistik (föreningar och projektgrupper per ämnesförening och per distrikt) är återskapade av redaktionen utifrån pdf:en. Värdena är avlästa ur diagrammen; staplarna i distriktsdiagrammet summerar till 122, vilket stämmer med textens 86 föreningar och 36 projektgrupper. Kartan över föreningarnas sätesorter återges som en tabell. Verksamhetsberättelsens ekonomiska del (balansräkning, resultaträkning och tilläggsupplysningar, s. 22–26 i broschyren) är inte konverterad, i enlighet med hur bokslut hanteras.
 
 ## Förord
 
@@ -256,7 +256,25 @@ Kartans markeringar visat sätesorten till våra föreningar.
 
 I diagrammet nedan visas antal föreningarna och projektgrpperna inom våra olika ämnesföreningar. Vissa föreningar har mer än ett ämne.
 
+<!-- Diagrammet saknar rubrik och axeltitlar i källan. -->
+
+```mermaid
+xychart-beta
+	x-axis ["Astronomi", "Biologi & Geologi", "Bioteknik & Biokemi", "Data & Programmering", "Elektronik", "Fysik", "Hälsa & Medicin", "Kemi", "Matematik", "Miljö & Klimat", "Teknik"]
+	y-axis 0 --> 40
+	bar [7, 18, 5, 17, 16, 34, 5, 30, 23, 7, 34]
+```
+
 I diagrammet nedan visas hur många föreningar och projektgrupper som finns i varje distrikt.
+
+<!-- Diagrammet saknar rubrik och axeltitlar i källan. "Uunga Forskare Väst" i källan är rättat till "Unga Forskare Väst"; "Östra götaland" står så i källan. -->
+
+```mermaid
+xychart-beta
+	x-axis ["Unga Forskare Bergslagen", "Unga Forskare Uppsala-Gävleborg", "Unga Forskare Stockholm", "Unga Forskare Skåne", "Unga Forskare Väst", "Unga Forskare Övre Norrland", "Unga Forskare Östra götaland"]
+	y-axis 0 --> 40
+	bar [6, 9, 35, 12, 37, 4, 19]
+```
 
 ## Förbundsstyrelsen 2011
 
