@@ -26,11 +26,11 @@ kategorier:
 
 Närvarande:
 
-> [Ulf Ergander](../../personer/Ulf%20Ergander.md), [Mats Carlsson](../../personer/Mats%20Carlsson.md), [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [[Anders Thomasson]], [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Göran Grimvall]], [Birgitta Nelke](../../personer/Birgitta%20Nelke.md), [[Sam Yoo]], [[Carl-Magnus Hektor]] (from § 8) och [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md) (from § 2 c). <!-- Källan stavar "Sandkvist" här och "Sandqvist" i §16. -->
+> [Ulf Ergander](../../personer/Ulf%20Ergander.md), [Mats Carlsson](../../personer/Mats%20Carlsson.md), [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [Anders Thomasson](../../personer/Anders%20Thomasson.md), [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Göran Grimvall]], [Birgitta Nelke](../../personer/Birgitta%20Nelke.md), [[Sam Yoo]], [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md) (from § 8) och [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md) (from § 2 c). <!-- Källan stavar "Sandkvist" här och "Sandqvist" i §16. -->
 
 Närvarande utan rösträtt:
 
-> [[Marie Bohlin]], valberedningsledamot.
+> [Marie Bohlin](../../personer/Marie%20Bohlin.md), valberedningsledamot.
 
 ## Dagordning
 
@@ -63,7 +63,7 @@ Närvarande utan rösträtt:
 21. Övriga frågor
 22. Årsmötets avslutande
 
-> Hjärtligt välkomna hälsar Förbundet Unga Forskare genom [[Mikael Ohrling]], förbundssekreterare
+> Hjärtligt välkomna hälsar Förbundet Unga Forskare genom [Mikael Ohrling](../../personer/Mikael%20Ohrling.md), förbundssekreterare
 
 ## §1 Öppnande
 
@@ -137,7 +137,7 @@ Närvarande utan rösträtt:
 
 ## §10 Rapport från RK/81
 
-> Skriftlig rapport från [[Rikskonferensen|rikskonferensen]] 27-29/3 [[Vårdnäs]] fanns utsänd i årsmötesmaterialet.
+> Skriftlig rapport från [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) 27-29/3 [[Vårdnäs]] fanns utsänd i årsmötesmaterialet.
 
 >[!beslut]
 > Beslutades att lägga rapporten till handlingarna (bilaga 6).
@@ -145,7 +145,7 @@ Närvarande utan rösträtt:
 ## §11 Förslag till verksamhetsplan 1981
 
 >[!beslut]
-> [[Rikskonferensen|Rikskonferensens]] och styrelsens förslag till verksamhetsplan för 1981 antogs av årsmötet (bilaga 7).
+> [Rikskonferensens](../../verksamheter/RK%20(Rikskonferensen).md) och styrelsens förslag till verksamhetsplan för 1981 antogs av årsmötet (bilaga 7).
 
 ## §12 Budget 1981
 
@@ -169,25 +169,25 @@ Närvarande utan rösträtt:
 ## §15 Registrering av ledamöter från rikskonferensen
 
 >[!beslut]
-> Beslutades registrera följande sex styrelseledamöter valda av [[Rikskonferensen|rikskonferensen]] 1981-03-29.
+> Beslutades registrera följande sex styrelseledamöter valda av [rikskonferensen](../../verksamheter/RK%20(Rikskonferensen).md) 1981-03-29.
 >
 > - [Mats Carlsson](../../personer/Mats%20Carlsson.md) (omval)
 > - [Ulf Ergander](../../personer/Ulf%20Ergander.md) (omval)
-> - [[Mikael Ohrling]] (omval)
+> - [Mikael Ohrling](../../personer/Mikael%20Ohrling.md) (omval)
 > - [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md) (omval)
-> - [[Anders Thomasson]] (omval)
-> - [[Hans-Erik Larsson]] (nyval)
+> - [Anders Thomasson](../../personer/Anders%20Thomasson.md) (omval)
+> - [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md) (nyval)
 
 ## §16 Val av övriga styrelseledamöter
 
-> [[Marie Bohlin]] föredrog [valberedningens](../../verksamheter/Valberedningen.md) förslag till val av övriga styrelseledamöter.
+> [Marie Bohlin](../../personer/Marie%20Bohlin.md) föredrog [valberedningens](../../verksamheter/Valberedningen.md) förslag till val av övriga styrelseledamöter.
 
 >[!beslut]
 > Beslutades i enlighet med valberedningens förslag att till övriga styrelseledamöter välja:
 >
 > - [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md) (nyval)
 > - [Gunnar Fant](../../personer/Gunnar%20Fant.md) (omval)
-> - [[Carl-Magnus Hektor]] (omval)
+> - [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md) (omval)
 > - [Sune Hilstad](../../personer/Sune%20Hilstad.md) (omval)
 > - [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md) (omval)
 > - [Birgitta Nelke](../../personer/Birgitta%20Nelke.md) (omval)
@@ -198,7 +198,7 @@ Närvarande utan rösträtt:
 >[!beslut]
 > Till revisorer i Förbundet Unga Forskare valdes [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, auktoriserad, omval, samt [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md), omval.
 >
-> Till respektive suppleanter valdes [[Sven-Olof Wisén]], [Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, omval och [Ragnar Borys](../../personer/Ragnar%20Borys.md), omval.
+> Till respektive suppleanter valdes [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), [Reveko](../../organisationer/PWC%20(PricewaterhouseCoopers).md), Stockholm, omval och [Ragnar Borys](../../personer/Ragnar%20Borys.md), omval.
 
 ## §18 Val av valberedning
 
@@ -206,7 +206,7 @@ Närvarande utan rösträtt:
 > Till [valberedning](../../verksamheter/Valberedningen.md) för 1982 års riksstämma valdes:
 >
 > - [[Anders J-son Rosenqvist]] (nyval), sammankallande
-> - [[Marie Bohlin]] (omval)
+> - [Marie Bohlin](../../personer/Marie%20Bohlin.md) (omval)
 > - [Ragnar Borys](../../personer/Ragnar%20Borys.md) (omval)
 > - [[Lars Lindén]] (nyval)
 
@@ -217,7 +217,7 @@ Närvarande utan rösträtt:
 
 ## §20 Brev från Jan Hult
 
-> [Ulf Ergander](../../personer/Ulf%20Ergander.md) uppläste brev från [[Jan Hult]], daterat 18/5, där Jan avböjer omval och tackar för den tid han innehaft förtroendet som förbundsordförande.
+> [Ulf Ergander](../../personer/Ulf%20Ergander.md) uppläste brev från [Jan Hult](../../personer/Jan%20Hult.md), daterat 18/5, där Jan avböjer omval och tackar för den tid han innehaft förtroendet som förbundsordförande.
 
 >[!beslut]
 > Beslutades att lägga brevet till handlingarna.
@@ -225,7 +225,7 @@ Närvarande utan rösträtt:
 ## §21 Övriga frågor
 
 >[!beslut]
-> Enades om att till [[Jan Hult]] framföra Förbundet Unga Forskares uppskattning för hans arbete i förbundets tjänst.
+> Enades om att till [Jan Hult](../../personer/Jan%20Hult.md) framföra Förbundet Unga Forskares uppskattning för hans arbete i förbundets tjänst.
 
 ## §22 Avslutande
 

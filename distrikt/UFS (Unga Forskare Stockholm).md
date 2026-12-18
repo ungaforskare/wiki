@@ -2,6 +2,8 @@
 aliases:
   - UFS
   - Unga Forskare Stockholm
+  - UF-Sthlm
+  - UF Stockholmsdistrikt
 web_archive:
   - http://www.uf.se/ufs/
 kategorier:

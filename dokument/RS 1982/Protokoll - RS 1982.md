@@ -88,7 +88,7 @@ Närvarande:
 
 ## §8 Verksamhetsberättelse 1981
 
-> [[Hans-Erik Larsson]] föredrog styrelsens verksamhetsberättelse för 1981. [Ulf Ergander](../../personer/Ulf%20Ergander.md) kommenterade att styrelsen skall analysera bakgrunden till den avplanande medlemsutvecklingen och diskutera åtgärder för att försöka ändra denna.
+> [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md) föredrog styrelsens verksamhetsberättelse för 1981. [Ulf Ergander](../../personer/Ulf%20Ergander.md) kommenterade att styrelsen skall analysera bakgrunden till den avplanande medlemsutvecklingen och diskutera åtgärder för att försöka ändra denna.
 
 >[!beslut]
 > Beslutades att lägga styrelsens verksamhetsberättelse 1981 (Bilaga 3), inklusive föreslagna ändringar (Bilaga 4) till handlingarna. Vidare beslutades rekommendera styrelsen att vid nytryckning av verksamhetsberättelsen komplettera den med en förteckning över de centrala medlemmarna.
@@ -215,7 +215,7 @@ Närvarande:
 > Efter en kort presentation av de av [valberedningen](../../verksamheter/Valberedningen.md) föreslagna styrelseledamöterna föreslogs även [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md) som kandidat.
 
 >[!beslut]
-> Beslutades att välja [Mats Carlsson](../../personer/Mats%20Carlsson.md), [[Hans-Erik Larsson]], [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md), [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md), [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md), [Gunnar Fant](../../personer/Gunnar%20Fant.md), [[Carl-Magnus Hektor]], [Birgitta Nelke](../../personer/Birgitta%20Nelke.md), [Ragnar Borys](../../personer/Ragnar%20Borys.md), [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) och [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md).
+> Beslutades att välja [Mats Carlsson](../../personer/Mats%20Carlsson.md), [Hans-Erik Larsson](../../personer/Hans-Erik%20Larsson.md), [Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md), [Bengt-Göran Andersson](../../personer/Bengt-G%C3%B6ran%20Andersson.md), [Ingemar Lindskoug](../../personer/Ingemar%20Lindskoug.md), [Inga-Britta Sandqvist](../../personer/Inga-Britta%20Sandqvist.md), [Gunnar Fant](../../personer/Gunnar%20Fant.md), [Carl-Magnus Hektor](../../personer/Carl-Magnus%20Hektor.md), [Birgitta Nelke](../../personer/Birgitta%20Nelke.md), [Ragnar Borys](../../personer/Ragnar%20Borys.md), [Yngve Westerdahl](../../personer/Yngve%20Westerdahl.md) och [Björn Levin](../../personer/Bj%C3%B6rn%20Levin.md).
 
 ## §25 Adjungering av Stefan Larsson
 
@@ -227,12 +227,12 @@ Närvarande:
 >[!beslut]
 > Beslutades enligt [valberedningens](../../verksamheter/Valberedningen.md) förslag att välja [Bertil Lindén](../../personer/Bertil%20Lind%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm och [Sune Hilstad](../../personer/Sune%20Hilstad.md) till ordinarie revisorer.
 >
-> Vidare beslutades enligt valberedningens förslag att välja [[Sven-Olof Wisén]], [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
+> Vidare beslutades enligt valberedningens förslag att välja [Sven-Olof Wisén](../../personer/Sven-Olof%20Wis%C3%A9n.md), [REVEKO](../../organisationer/PWC%20(PricewaterhouseCoopers).md) Stockholm respektive [Börje Ohlman](../../personer/B%C3%B6rje%20Ohlman.md) som suppleanter.
 
 ## §27 Val av valberedning
 
 >[!beslut]
-> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [[Anders Thomasson]], [[Lennart Preuss]] och [[Roberth Lundin]].
+> Beslutades att till [valberedning](../../verksamheter/Valberedningen.md) välja [Anders Thomasson](../../personer/Anders%20Thomasson.md), [[Lennart Preuss]] och [[Roberth Lundin]].
 >
 > Till sammankallande utsågs Anders Thomasson.
 
@@ -248,7 +248,7 @@ Närvarande:
 
 ### Tack till de avgående i styrelsen
 
-> Antecknades förbundets tack till de avgående styrelseledamöterna [Sune Hilstad](../../personer/Sune%20Hilstad.md), [[Mikael Ohrling]] och [[Anders Thomasson]].
+> Antecknades förbundets tack till de avgående styrelseledamöterna [Sune Hilstad](../../personer/Sune%20Hilstad.md), [Mikael Ohrling](../../personer/Mikael%20Ohrling.md) och [Anders Thomasson](../../personer/Anders%20Thomasson.md).
 
 ### Tack till värddistriktet
 
