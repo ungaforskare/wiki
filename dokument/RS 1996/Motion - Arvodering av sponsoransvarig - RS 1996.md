@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[Kristian Sandberg](../../personer/Kristian%20Sandberg.md)"
+  - "[[Kristian Sandberg]]"
 kategorier:
   - motion
 år: 1996

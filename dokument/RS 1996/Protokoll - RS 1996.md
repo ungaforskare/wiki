@@ -4,17 +4,17 @@ end: 1996-05-18
 mötesordförande:
   - "[[Fredrik Lönn]]"
 mötessekreterare:
-  - "[Linda Svenson](../../personer/Linda%20Svenson.md)"
+  - "[[Linda Svenson]]"
 platser:
   - "[[Högskolan i Skövde]]"
 orter:
   - "[[Skövde]]"
 justerare:
   - "[[Victoria Persson]]"
-  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
+  - "[[Jesper Friis]]"
 rösträknare:
   - "[[Victoria Persson]]"
-  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
+  - "[[Jesper Friis]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

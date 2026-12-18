@@ -10,10 +10,10 @@ platser:
 orter:
   - "[[Eslöv]]"
 justerare:
-  - "[Patrik Jonsson](../../personer/Patrik%20Jonsson.md)"
+  - "[[Patrik Jonsson]]"
   - "[[Åsa Kjellgren]]"
 rösträknare:
-  - "[Patrik Jonsson](../../personer/Patrik%20Jonsson.md)"
+  - "[[Patrik Jonsson]]"
   - "[[Åsa Kjellgren]]"
 inflytandepunktsansvariga:
 redaktionsutskott:

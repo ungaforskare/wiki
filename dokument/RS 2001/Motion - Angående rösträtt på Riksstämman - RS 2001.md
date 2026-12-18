@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[Ulrik Franke](../../personer/Ulrik%20Franke.md)"
+  - "[[Ulrik Franke]]"
 kategorier:
   - motion
 år: 2001

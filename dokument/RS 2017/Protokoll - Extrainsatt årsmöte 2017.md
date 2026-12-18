@@ -2,13 +2,13 @@
 start: 2017-05-13
 end: 2017-05-13
 mötesordförande:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
+  - "[[Karl Larsson]]"
 mötessekreterare:
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Yi-Hua Zhang]]"
 platser:
-  - "[Stockholms universitet](../../skolor/Stockholms%20universitet.md)"
+  - "[[Stockholms universitet]]"
 orter:
-  - "[Stockholm](../../platser/orter/Stockholm.md)"
+  - "[[Stockholm]]"
 justerare:
   - "[[Klara Carlström]]"
   - "[[Hugo Kvanta]]"

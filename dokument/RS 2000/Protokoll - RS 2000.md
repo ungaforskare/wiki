@@ -2,7 +2,7 @@
 start: 2000-04-30
 end: 2000-04-30
 mötesordförande:
-  - "[Karin Stenback](../../personer/Karin%20Stenback.md)"
+  - "[[Karin Stenback]]"
 mötessekreterare:
   - "[[Hanna Åslund]]"
 platser:
@@ -11,10 +11,10 @@ orter:
   - "[[Norrköping]]"
 justerare:
   - "[[Robert Söderlund]]"
-  - "[Erik Frick](../../personer/Erik%20Frick.md)"
+  - "[[Erik Frick]]"
 rösträknare:
   - "[[Robert Söderlund]]"
-  - "[Erik Frick](../../personer/Erik%20Frick.md)"
+  - "[[Erik Frick]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

@@ -2,12 +2,12 @@
 start: 2015-11-13
 end: 2015-11-15
 mötesordförande:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Karl Larsson]]"
+  - "[[Yi-Hua Zhang]]"
 mötessekreterare:
-  - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
+  - "[[Izabella Remmert]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -17,14 +17,14 @@ rösträknare:
   - "[[Johan Sannemo]]"
   - "[[Alexander Forsman]]"
 inflytandepunktsansvariga:
-  - "[Katarina Ericsson](../../personer/Katarina%20Ericsson.md)"
-  - "[Paula Langöe](../../personer/Paula%20Langöe.md)"
-  - "[Tove Ladberg](../../personer/Tove%20Ladberg.md)"
+  - "[[Katarina Ericsson]]"
+  - "[[Paula Langöe]]"
+  - "[[Tove Ladberg]]"
 redaktionsutskott:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[David Andersson]]"
+  - "[[Karl Larsson]]"
+  - "[[Izabella Remmert]]"
+  - "[[Yi-Hua Zhang]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2016
 fs_storlek: 7

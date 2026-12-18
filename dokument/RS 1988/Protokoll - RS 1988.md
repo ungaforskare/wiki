@@ -10,11 +10,11 @@ platser:
 orter:
   - "[[Uppsala]]"
 justerare:
-  - "[Ingela Ericsson](../../personer/Ingela%20Ericsson.md)"
-  - "[Anna Boldt](../../personer/Anna%20Boldt.md)"
+  - "[[Ingela Ericsson]]"
+  - "[[Anna Boldt]]"
 rösträknare:
-  - "[Ingela Ericsson](../../personer/Ingela%20Ericsson.md)"
-  - "[Anna Boldt](../../personer/Anna%20Boldt.md)"
+  - "[[Ingela Ericsson]]"
+  - "[[Anna Boldt]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

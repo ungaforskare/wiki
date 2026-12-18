@@ -2,19 +2,19 @@
 start: 1997-05-10
 end: 1997-05-10
 mötesordförande:
-  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
+  - "[[Jesper Friis]]"
 mötessekreterare:
-  - "[Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)"
+  - "[[Lisa Hagqvist]]"
 platser:
   - "[[Vivansborg]]"
 orter:
   - "[[Timrå]]"
 justerare:
   - "[[Jonas Ljungberg]]"
-  - "[Karin Stenback](../../personer/Karin%20Stenback.md)"
+  - "[[Karin Stenback]]"
 rösträknare:
   - "[[Jonas Ljungberg]]"
-  - "[Karin Stenback](../../personer/Karin%20Stenback.md)"
+  - "[[Karin Stenback]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

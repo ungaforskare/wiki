@@ -2,12 +2,12 @@
 start: 2014-11-07
 end: 2014-11-09
 mötesordförande:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Karl Larsson]]"
+  - "[[Yi-Hua Zhang]]"
 mötessekreterare:
   - "[[Toomas Liiv]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -17,14 +17,14 @@ rösträknare:
   - "[[Sarah Tovatt]]"
   - "[[Johan Sannemo]]"
 inflytandepunktsansvariga:
-  - "[Paula Langöe](../../personer/Paula%20Langöe.md)"
-  - "[Tove Ladberg](../../personer/Tove%20Ladberg.md)"
-  - "[Katarina Ericsson](../../personer/Katarina%20Ericsson.md)"
+  - "[[Paula Langöe]]"
+  - "[[Tove Ladberg]]"
+  - "[[Katarina Ericsson]]"
   - "[[Toomas Liiv]]"
 redaktionsutskott:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
+  - "[[Karl Larsson]]"
   - "[[Toomas Liiv]]"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Yi-Hua Zhang]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2015
 fs_storlek: 7

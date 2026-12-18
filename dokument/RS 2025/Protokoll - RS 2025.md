@@ -6,7 +6,7 @@ mötesordförande:
 mötessekreterare:
   - "[[Emily Yao]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -19,7 +19,7 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[[Ambjörn Joki]]"
   - "[[Emily Yao]]"
-  - "[Julia Qiu](../../personer/Julia%20Qiu.md)"
+  - "[[Julia Qiu]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2026
 fs_storlek: 7

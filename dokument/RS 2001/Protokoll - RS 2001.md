@@ -2,19 +2,19 @@
 start: 2001-05-26
 end: 2001-05-26
 mötesordförande:
-  - "[Magnus Kårén](../../personer/Magnus%20Kårén.md)"
+  - "[[Magnus Kårén]]"
 mötessekreterare:
-  - "[Linda Johansson](../../personer/Linda%20Johansson.md)"
+  - "[[Linda Johansson]]"
 platser:
   - "[[Ljungskile Folkhögskola]]"
 orter:
   - "[[Ljungskile]]"
 justerare:
-  - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
-  - "[Elisabet Nilebäck](../../personer/Elisabet%20Nilebäck.md)"
+  - "[[Tobias Bladini]]"
+  - "[[Elisabet Nilebäck]]"
 rösträknare:
-  - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
-  - "[Elisabet Nilebäck](../../personer/Elisabet%20Nilebäck.md)"
+  - "[[Tobias Bladini]]"
+  - "[[Elisabet Nilebäck]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2001
 fs_storlek: 11

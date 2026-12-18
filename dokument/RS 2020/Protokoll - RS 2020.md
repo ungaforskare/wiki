@@ -4,7 +4,7 @@ end: 2020-11-08
 mötesordförande:
   - "[[Max Otterman]]"
 mötessekreterare:
-  - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+  - "[[Simon Ljus]]"
 platser:
   - "[[Zoom]]"
 orter:
@@ -17,7 +17,7 @@ rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
   - "[[Max Otterman]]"
-  - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+  - "[[Simon Ljus]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2021
 fs_storlek: 8

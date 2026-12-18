@@ -4,7 +4,7 @@ end: 1979-05-22
 mötesordförande:
   - "[[Jan Hult]]"
 mötessekreterare:
-  - "[Ulf Ergander](../../personer/Ulf%20Ergander.md)"
+  - "[[Ulf Ergander]]"
 platser:
   - "[[Tekniska Museet]]"
 orter:

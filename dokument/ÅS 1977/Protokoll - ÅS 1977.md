@@ -4,7 +4,7 @@ end: 1977-04-05
 mötesordförande:
   - "[[Nils-Eric Svensson]]"
 mötessekreterare:
-  - "[Ulf Ergander](../../personer/Ulf%20Ergander.md)"
+  - "[[Ulf Ergander]]"
 platser:
   - "[[Tekniska Museet]]"
 orter:

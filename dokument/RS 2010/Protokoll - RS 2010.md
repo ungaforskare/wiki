@@ -6,9 +6,9 @@ mötesordförande:
 mötessekreterare:
   - "[[Louise Wallin]]"
 platser:
-  - "[Polhemskolan](../../skolor/Polhemskolan.md)"
+  - "[[Polhemskolan]]"
 orter:
-  - "[Lund](../../platser/orter/Lund.md)"
+  - "[[Lund]]"
 justerare:
   - "[[Fredrik Elofsson]]"
   - "[[John Åkerhielm]]"
@@ -20,7 +20,7 @@ inflytandepunktsansvariga:
   - "[[Hanna Modin]]"
   - "[[Helene Eriksson]]"
   - "[[Hanna Palmqvist]]"
-  - "[Theresia Silander Hagström](../../personer/Theresia%20Silander%20Hagström.md)"
+  - "[[Theresia Silander Hagström]]"
 redaktionsutskott:
   - "[[Alexander Sehlström]]"
   - "[[Hanna Modin]]"

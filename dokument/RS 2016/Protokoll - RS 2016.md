@@ -2,12 +2,12 @@
 start: 2016-11-18
 end: 2016-11-20
 mötesordförande:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Karl Larsson]]"
+  - "[[Yi-Hua Zhang]]"
 mötessekreterare:
-  - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
+  - "[[Linnea Suomenniemi]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -18,11 +18,11 @@ rösträknare:
   - "[[Linda-Maria Badéa]]"
 inflytandepunktsansvariga:
   - "[[Sinan Akdag]]"
-  - "[Paula Langöe](../../personer/Paula%20Langöe.md)"
-  - "[Katarina Ericsson](../../personer/Katarina%20Ericsson.md)"
+  - "[[Paula Langöe]]"
+  - "[[Katarina Ericsson]]"
 redaktionsutskott:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
+  - "[[Karl Larsson]]"
+  - "[[Linnea Suomenniemi]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2017
 kategorier:

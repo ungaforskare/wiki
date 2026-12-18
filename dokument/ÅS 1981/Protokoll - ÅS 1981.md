@@ -2,19 +2,19 @@
 start: 1981-05-21
 end: 1981-05-21
 mötesordförande:
-  - "[Ulf Ergander](../../personer/Ulf%20Ergander.md)"
+  - "[[Ulf Ergander]]"
 mötessekreterare:
-  - "[Per Etz](../../personer/Per%20Etz.md)"
+  - "[[Per Etz]]"
 platser:
   - "[[UFS (Unga Forskare Stockholm)]]"
 orter:
   - "[[Stockholm]]"
 justerare:
-  - "[Birgitta Nelke](../../personer/Birgitta%20Nelke.md)"
-  - "[Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md)"
+  - "[[Birgitta Nelke]]"
+  - "[[Jonas Rengård]]"
 rösträknare:
-  - "[Birgitta Nelke](../../personer/Birgitta%20Nelke.md)"
-  - "[Jonas Rengård](../../personer/Jonas%20Reng%C3%A5rd.md)"
+  - "[[Birgitta Nelke]]"
+  - "[[Jonas Rengård]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 kategorier:

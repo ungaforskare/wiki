@@ -11,10 +11,10 @@ orter:
   - "[[Gävle]]"
 justerare:
   - "[[Susanne Pioud-Wadén]]"
-  - "[Dan Kiselman](../../personer/Dan%20Kiselman.md)"
+  - "[[Dan Kiselman]]"
 rösträknare:
   - "[[Susanne Pioud-Wadén]]"
-  - "[Dan Kiselman](../../personer/Dan%20Kiselman.md)"
+  - "[[Dan Kiselman]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

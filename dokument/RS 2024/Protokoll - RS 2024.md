@@ -2,24 +2,24 @@
 start: 2024-11-16
 end: 2024-11-17
 mötesordförande:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 mötessekreterare:
   - "[[Emily Yao]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
-  - "[Leonard Bengtsson](../../personer/Leonard%20Bengtsson.md)"
+  - "[[Leonard Bengtsson]]"
   - "[[Elisa Carnö]]"
 rösträknare:
-  - "[Leonard Bengtsson](../../personer/Leonard%20Bengtsson.md)"
+  - "[[Leonard Bengtsson]]"
   - "[[Elisa Carnö]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
   - "[[Emily Yao]]"
-  - "[Julia Qiu](../../personer/Julia%20Qiu.md)"
+  - "[[Julia Qiu]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2025
 fs_storlek: 7

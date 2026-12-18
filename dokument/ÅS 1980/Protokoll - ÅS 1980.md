@@ -2,16 +2,16 @@
 start: 1980-04-25
 end: 1980-04-25
 mötesordförande:
-  - "[Sune Hilstad](../../personer/Sune%20Hilstad.md)"
+  - "[[Sune Hilstad]]"
 mötessekreterare:
-  - "[Ulf Ergander](../../personer/Ulf%20Ergander.md)"
+  - "[[Ulf Ergander]]"
 platser:
   - "[[Telemuseum]]"
 orter:
   - "[[Stockholm]]"
 justerare:
   - "[[Karl Bergman]]"
-  - "[Mats Carlsson](../../personer/Mats%20Carlsson.md)"
+  - "[[Mats Carlsson]]"
 rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:

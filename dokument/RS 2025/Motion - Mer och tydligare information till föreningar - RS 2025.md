@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[Molekulföreningen](../../föreningar/Molekulföreningen.md)"
+  - "[[Molekulföreningen]]"
   - "[[St Eskil's young scientists]]"
 kategorier:
   - motion

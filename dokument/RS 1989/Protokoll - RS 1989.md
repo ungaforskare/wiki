@@ -10,10 +10,10 @@ platser:
 orter:
   - "[[Ljungskile]]"
 justerare:
-  - "[Jan Smith](../../personer/Jan%20Smith.md)"
+  - "[[Jan Smith]]"
   - "[[David Rabelius]]"
 rösträknare:
-  - "[Jan Smith](../../personer/Jan%20Smith.md)"
+  - "[[Jan Smith]]"
   - "[[David Rabelius]]"
 inflytandepunktsansvariga:
 redaktionsutskott:

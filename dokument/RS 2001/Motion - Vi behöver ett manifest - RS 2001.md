@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)"
+  - "[[UFÖS (Unga Forskare Östergötland Småland)|UFÖS]]"
 kategorier:
   - motion
 år: 2001
