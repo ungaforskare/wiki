@@ -23,10 +23,14 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
   - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2017
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: rubriken i §6 anger 2016, men beslutet gäller 2017. -->
 
 <!-- Källan: "Protokoll för Riksstämman 2016", dokumentansvarig Linnea Suomenniemi, daterat 2016-11-27, rev "Slutgiltig". Den inskannade filen inleds med försättsblad och innehållsförteckning för "Handlingar till Riksstämman 2016"; de har inte tagits med. Yi-Hua Zhang var mötesordförande-suppleant. -->
 

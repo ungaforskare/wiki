@@ -24,10 +24,15 @@ redaktionsutskott:
   - "[[Anders Törnkvist]]"
   - "[Andreas Svensson](../../personer/Andreas%20Svensson.md)"
   - "[Theresia Silander Hagström](../../personer/Theresia%20Silander%20Hagström.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2013
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "utöver ordförande, till sex (6) ledamöter" (§10b). -->
 
 <!-- Källan numrerar besluten med romerska siffror (I–LVIII) "för att skilja numreringen från den i beslutsunderlaget". Numren behålls, som i RS 2014. Referenser med arabiska siffror (att-satserna 16, 17 och 18, att-sats 32–39 …) syftar på att-satser i beslutsunderlaget (Bilaga 18). -->
 

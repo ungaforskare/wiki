@@ -17,6 +17,8 @@ rösträknare:
   - "[[Åsa Kjellgren]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1991
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

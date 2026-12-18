@@ -24,10 +24,16 @@ redaktionsutskott:
     - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
     - "[[Andreas Svensson]]"
     - "[[Anders Lundberg]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2009
+medlemsavgiftsformel: '\lim_{\aleph \to \infty} \frac{\dfrac{\Delta\eta \cdot \Delta\xi}{\alpha}\arctan\beta \,\ln\gamma \, e^{\phi}\cos\zeta}{\aleph} = 0'
+fs_storlek: 9
 kategorier:
     - "[[RS (Riksstämman)|Riksstämman]]"
     - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: formeln i `medlemsavgiftsformel` är återgiven ur §7, där variablerna förklaras. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8) ledamöter samt en (1) ordförande" (§10b). -->
 
 **Plats:** [[Bildningscentrum Jan Fridegård]], [[Bålsta]]
 

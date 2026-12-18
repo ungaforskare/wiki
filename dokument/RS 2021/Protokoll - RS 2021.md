@@ -20,10 +20,15 @@ redaktionsutskott:
   - "[Max Robertsson](../../personer/Max%20Robertsson.md)"
   - "[David Andersson](../../personer/David%20Andersson.md)"
   - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2022
+fs_storlek: 10
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "tio (10) personer" (§8c), för mandatperioden 2022–2023; förbundsordförande, vice förbundsordförande och åtta ledamöter valdes. -->
 
 <!-- Källan: "Protokoll för Unga Forskares Riksstämma 2021", dokumentansvarig Simon Ljus, daterat 2021-12-07, rev "SLUTGILTIG". Tid: 13:13 2021-11-13 – 13:12 2021-11-14. Plats: Katedralskolan, Linköping. Signaturblocket på första sidan (justerare Ann Heijkenskjöld och Atosa Daneshvar-Minabi, mötesordförande David Andersson, mötessekreterare Simon Ljus) och justerarnas initialer i sidfoten på varje sida har tagits bort. Inflytandepunktsansvariga anges i källan bara som roller (Generalsekreterare, Förbundsstyrelsen, Valberedningen), se att 9. Redaktionsutskottet är Max Robertsson, mötesordföranden och mötessekreteraren (att 10). -->
 

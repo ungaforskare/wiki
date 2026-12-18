@@ -26,10 +26,15 @@ redaktionsutskott:
   - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
   - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
   - "[Johan Andréasson](../../personer/Johan%20Andréasson.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2004
+fs_storlek: 13
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 12 st. ledamöter" (§18). -->
 
 <!-- Källan anger tid 2004-03-27 9:00 till 2004-03-28 10.30 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. OCR läser genomgående "§" som "$", "8" eller "$&". OCR läser mötessekreterarens namn som "Marina Sånchez Romani". -->
 

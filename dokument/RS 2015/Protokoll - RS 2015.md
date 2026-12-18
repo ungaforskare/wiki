@@ -25,10 +25,15 @@ redaktionsutskott:
   - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
   - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
   - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2016
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sex (6) personer exklusive ordförande" (§9b). -->
 
 <!-- Källan: "Protokoll för Riksstämman 2015", dokumentansvarig Izabella Remmert, daterat 2016-01-25, rev "Andra utkast". OCR-fel i beslutsnumren har rättats utifrån den löpande numreringen och kommenteras på plats. -->
 

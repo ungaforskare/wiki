@@ -1,0 +1,50 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("dokument")
+    - file.name.startsWith("Protokoll - ")
+formulas:
+  datum: start.format("YYYY-MM-DD")
+  år: start.format("YYYY")
+properties:
+  file.name:
+    displayName: Protokoll
+  formula.datum:
+    displayName: Datum
+  formula.år:
+    displayName: År
+  medlemsavgift:
+    displayName: Medlemsavgift (kr)
+  medlemsavgiftsår:
+    displayName: Avgiften gäller
+  medlemsavgiftsformel:
+    displayName: Formel för medlemsavgiften
+  fs_storlek:
+    displayName: Förbundsstyrelsens storlek
+views:
+  - type: table
+    name: Stämmor
+    order:
+      - file.name
+      - formula.datum
+      - platser
+      - orter
+      - mötesordförande
+      - mötessekreterare
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Nyckeltal
+    order:
+      - formula.år
+      - file.name
+      - medlemsavgift
+      - medlemsavgiftsår
+      - fs_storlek
+      - medlemsavgiftsformel
+    sort:
+      - property: start
+        direction: ASC
+    summaries:
+      fs_storlek: Average

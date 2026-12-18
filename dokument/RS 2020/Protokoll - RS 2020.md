@@ -18,10 +18,15 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[[Max Otterman]]"
   - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2021
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8) personer" (§9a), i samband med fyllnadsval. -->
 
 <!-- Källan: "Protokoll för Unga Forskares Riksstämma 2020", dokumentansvarig Simon Ljus, daterat 2020-11-17, rev "SLUTGILTIG". Tid: 08:51 2020-11-07 – 12:08 2020-11-08. Plats: Zoom. Signaturblocket på första sidan (justerare Alexandra Polyakova och Mårten Fürstenbach, mötesordförande Max Otterman, mötessekreterare Simon Ljus) har tagits bort. OCR läser "Fürstenbach" som "Förstenbach" (signaturen) och "Färstenbach" (att 3); rätt stavning bekräftad av användaren. Inflytandepunktsansvariga anges i källan bara som roller (Generalsekreteraren, Förbundsstyrelsen, Valberedningen), se att 9. Redaktionsutskottet är mötesordföranden och mötessekreteraren (att 10). -->
 

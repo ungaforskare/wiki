@@ -17,10 +17,15 @@ rösträknare:
   - "[Karin Stenback](../../personer/Karin%20Stenback.md)"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1997
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "10 (tio) ledamöter" (§18); tio ledamöter valdes utöver förbundsordföranden, totalt 11. -->
 
 <!-- Källan anger tid 10 maj och närvarande "se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Föreningarnas orter och distrikt i §12 står inom parentes. -->
 

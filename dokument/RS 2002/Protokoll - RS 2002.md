@@ -26,10 +26,15 @@ redaktionsutskott:
   - "[[Gunnar Hagqvist]]"
   - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
   - "[Kristofer Hallén](../../personer/Kristofer%20Hallén.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2002
+fs_storlek: 13
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 12 ledamöter" (§25). -->
 
 <!-- Källan anger tid 23 mars 2002 till 24 mars 2002. Sidhuvudet på varje sida lyder felaktigt "Förbundet Unga Forskares Riksstämma 2001". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->
 

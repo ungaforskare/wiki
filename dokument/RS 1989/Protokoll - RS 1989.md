@@ -17,6 +17,8 @@ rösträknare:
   - "[[David Rabelius]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1989
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

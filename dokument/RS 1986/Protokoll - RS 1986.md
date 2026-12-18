@@ -17,10 +17,14 @@ rösträknare:
   - "[[Jesper Näsström]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1986
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: "inga avgifter skall uttas" (§17); året anges inte i källan. -->
 
 <!-- Källan anger "Beslutande möte: Riksstämma", tid 1986-05-02, lördag, kl 13.05–14.52, plats "Sundbyholms kursgård, norr Eskilstuna" och närvarande "se bilaga 1". 1986-05-02 var en fredag, så antingen datumet eller veckodagen är fel i källan. `start`/`end` följer datumet. Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->
 

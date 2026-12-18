@@ -25,10 +25,15 @@ redaktionsutskott:
   - "[[Eva Håkansson]]"
   - "[Björn Sällström](../../personer/Björn%20Sällström.md)"
   - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2003
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: beslutet i §21 anger 2002, men rubriken och yrkandet gäller 2003. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 10 ledamöter" (§23). -->
 
 <!-- Källan anger tid 2003-03-29 9:00 till 2003-03-30 10:55 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. OCR läser genomgående "§" som "$", "8" eller "s". -->
 

@@ -17,10 +17,14 @@ rösträknare:
   - "[Dan Kiselman](../../personer/Dan%20Kiselman.md)"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1983
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: "inte uttaga några medlemsavgifter från centrala medlemmar för 1983" (§17). -->
 
 <!-- Källan heter "Protokoll fört vid ordinarie riksstämma med Förbundet Unga Forskare" och anger datum 1983-05-14, lördag, tid 14.15–15.55 och plats "Folkets Hus, S. Centralgatan 10, Gävle". Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Sidhuvudet "RS83" och signaturblocket ("Vid protokollet", "Justerat" och namnteckningarna) är borttagna. -->
 

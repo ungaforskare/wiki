@@ -17,6 +17,8 @@ rösträknare:
   - "[Anna Boldt](../../personer/Anna%20Boldt.md)"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1988
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

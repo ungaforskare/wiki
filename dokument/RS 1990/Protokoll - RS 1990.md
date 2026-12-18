@@ -17,10 +17,14 @@ rösträknare:
   - "[[Jakob Broms]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1990
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: "inga avgifter ska uttas 1990" (§15). -->
 
 <!-- Källan anger "Beslutande möte — Riksstämma", tid 1990-05-26, lördag, kl. 13.10–16.30, plats "Härnösands folkhögskola, Härnösand" och närvarande "se bilaga 1". Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->
 

@@ -19,6 +19,8 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[David Andersson](../../personer/David%20Andersson.md)"
   - "[Bahar Safari](../../personer/Bahar%20Safari.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2023
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

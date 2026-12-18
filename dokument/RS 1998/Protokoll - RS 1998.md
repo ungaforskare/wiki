@@ -17,10 +17,15 @@ rösträknare:
   - "[[Linnea Christiansen]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1998
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "tio (10) ledamöter" (§18); tio ledamöter valdes utöver förbundsordföranden, totalt 11. -->
 
 <!-- Källan anger tid 23 maj 1998, 10.00-12.00, 13.00-14.30 och närvarande "Bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Föreningarnas orter i §12 och §13 står inom parentes. -->
 <!-- Mötesordföranden stavas "Mats Ohlsson" i §2 men "Mats Olsson" i signaturblocket. -->

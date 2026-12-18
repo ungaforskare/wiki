@@ -17,10 +17,13 @@ rösträknare:
   - "[[Hugo Kvanta]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sju (7) personer exklusive ordförande" (§5d). -->
 
 <!-- Källan: "Protokoll för Extrainsatt Årsmöte 2017", dokumentansvarig Yi-Hua Zhang, daterat 2017-05-13, rev "Slutgiltig". Mötet hölls 2017-05-13 kl 13:00 i Studenthuset, Stockholms universitet. Signaturblocket stavar justeraren "Clara Karlström"; i att 3 står "Klara Carlström", som används här (jfr RS 2016 och RS 2017). I den inskannade filen ligger sidnummer 4(7) före 3(7); texten har lagts i rätt ordning. -->
 

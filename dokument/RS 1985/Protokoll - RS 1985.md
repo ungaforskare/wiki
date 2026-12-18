@@ -17,10 +17,14 @@ rösträknare:
   - "[[Stefan Lindgren]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1985
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: "inga avgifter skall tas ut" (§15); året anges inte i källan. -->
 
 <!-- Källan anger "Beslutande möte Riksstämma", tid 1985-05-11, lördag, kl. 13.03–16.08, plats "Hotell Domus, Körsbärsvägen 1, Stockholm" och närvarande "se bilaga 1". Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocket ("Vid protokollet", "Justerat", "Mötesordförande") är borttaget. -->
 

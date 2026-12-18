@@ -26,10 +26,15 @@ redaktionsutskott:
   - "[Anna Alfredsson](../../personer/Anna%20Alfredsson.md)"
   - "[Robert Henriksson](../../personer/Robert%20Henriksson.md)"
   - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2005
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: en matematisk funktion för avgiften föredrogs (§15), men återges inte i källan. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 10 ledamöter" (§18). -->
 
 <!-- Källan anger tid 2005-03-19 9:09 till 2005-03-20 10.30 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Justeraren stavas "Elin Einarson" i §3 men "Elin Einarsson" i signaturblocket; rätt stavning är okänd. I §8 stavas valberedningens sammankallande en gång "Andréas Rocén". -->
 

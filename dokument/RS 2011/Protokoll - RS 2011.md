@@ -24,10 +24,15 @@ redaktionsutskott:
   - "[Hanna Modin](../../personer/Hanna%20Modin.md)"
   - "[Beatrice Bergström](../../personer/Beatrice%20Bergström.md)"
   - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2011
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: rubriken i §7 anger 2010, men beslutet gäller 2011. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "utöver ordförande, till sju (7) ledamöter" (§10b). -->
 
 ## §1 Riksstämmans öppnande
 

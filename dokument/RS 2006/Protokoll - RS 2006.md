@@ -25,10 +25,15 @@ redaktionsutskott:
   - "[[Tobias Lönnell]]"
   - "[[Eva-Brita Åkerlund]]"
   - "[[Erik Bengtsson]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2006
+fs_storlek: 10
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: en matematisk funktion för avgiften föredrogs (§7), men återges inte i källan. Yrkandet om −10 kr per medlem avslogs. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 9 ledamöter" (§18). -->
 
 **Plats:** [[Norråsaskolan]], [[Nässjö]]
 

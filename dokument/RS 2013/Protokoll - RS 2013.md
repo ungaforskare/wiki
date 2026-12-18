@@ -24,10 +24,15 @@ redaktionsutskott:
   - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
   - "[Emil Kling](../../personer/Emil%20Kling.md)"
   - "[[Marcus Gidekull]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2014
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "utöver ordförande, till sju (7) ledamöter" (§10b). -->
 
 <!-- Källan numrerar besluten med romerska siffror (I–L). Numren har tagits bort ur att-satserna i enlighet med tidigare konverterade protokoll. -->
 

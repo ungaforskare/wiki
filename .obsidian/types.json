@@ -24,6 +24,10 @@
     "år": "number",
     "antal_föreningar": "number",
     "motionärer": "multitext",
-    "förslagsställare": "multitext"
+    "förslagsställare": "multitext",
+    "medlemsavgift": "number",
+    "medlemsavgiftsår": "number",
+    "medlemsavgiftsformel": "text",
+    "fs_storlek": "number"
   }
 }

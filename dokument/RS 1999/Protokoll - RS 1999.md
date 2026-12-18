@@ -17,10 +17,15 @@ rösträknare:
   - "[[Andreas Lundgren]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1999
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "tio (10) ledamöter" (§18); tio ledamöter valdes utöver förbundsordföranden, totalt 11. -->
 
 <!-- Källan anger tid 15 maj 1999, klockan 9:00-12:15 samt 13:00-16:00 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Personernas hemorter efter namnen i §19 är borttagna (inga personuppgifter utöver namn, se CONTRIBUTING.md). Föreningarnas orter i §12 står inom parentes. -->
 
