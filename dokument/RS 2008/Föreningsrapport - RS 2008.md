@@ -1,3 +1,53 @@
+---
+år: 2008
+antal_föreningar: 41
+föreningar:
+  - "[[TEND UFB]]"
+  - "[[Unga forskare i Kumla och Hallsberg]]"
+  - "[[Rosendals unga forskare]]"
+  - "[[Uppsala naturvetenskapliga förening]]"
+  - "[[TEND CX]]"
+  - "[[Projekt REN]]"
+  - "[[Forskare Utan Framsteg]]"
+  - "[[Naturvetenskapliga föreningen vid Sandvikens gymnasieskola]]"
+  - "[[NUFF]]"
+  - "[[FIKA]]"
+  - "[[LUFF]]"
+  - "[[LUFS]]"
+  - "[[TEND UFV]]"
+  - "[[URAN]]"
+  - "[[Projekt: Emaljprismornas struktur]]"
+  - "[[Projekt: TEND Nathalie och Amra]]"
+  - "[[GÖTT]]"
+  - "[[Projekt: Science in action]]"
+  - "[[Projekt: GBG vetenskapsforum]]"
+  - "[[URK]]"
+  - "[[T.N.T]]"
+  - "[[FONCIBrISCH]]"
+  - "[[Fuffar i Österåker]]"
+  - "[[TEND UFS]]"
+  - "[[Tyresös kemiska förening]]"
+  - "[[Holistiska utvecklingsföreningen]]"
+  - "[[Experimentalis docktina]]"
+  - "[[Södra Latins språksällskap]]"
+  - "[[Svenska lingoolympiadföreningen]]"
+  - "[[Flopsy]]"
+  - "[[Lunds brandförening]]"
+  - "[[TEND UFSk]]"
+  - "[[Pi]]"
+  - "[[Projekt: Show tb]]"
+  - "[[Malmö latinskolas unga forskare förening]]"
+  - "[[Epsilon]]"
+  - "[[Kebab]]"
+  - "[[TEND UFÖS]]"
+  - "[[Leka lagligt med 3-fas el]]"
+  - "[[Astrogruppen RAGGE]]"
+  - "[[Projekt: Sköna gröna hus]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[nyregistrering]]"
+---
+
 ## Nyanslutna föreningar 2007
 
 ### UFB; Unga Forskare Bergslagen

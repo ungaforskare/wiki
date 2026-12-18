@@ -1,6 +1,26 @@
 ---
 år: 2003
 antal_föreningar: 19
+föreningar:
+  - "[[Naturvetenskapliga Föreningen Dum Spiro Spero|Naturvetenskapliga Föreningen Dum Sprio Spero]]"
+  - "[[Ak Pak Unga Forskare]]"
+  - "[[Rattmuff]]"
+  - "[[Lillån Unga Forskare Förening]]"
+  - "[[CPU 2.0]]"
+  - "[[Scyssta Klubben Unga Forskare]]"
+  - "[[Masslösa Bosonerna|Masslösa bosonerna]]"
+  - "[[Udda Forskare]]"
+  - "[[Millenium- Sundsvalls IT Förening|Millenium-Sundsvalls IT Förening]]"
+  - "[[Spånga Unga Forskare]]"
+  - "[[Danderyds Unga Forskare]]"
+  - "[[Malmö Astronomi- & Rymdfartssällskap|Malmö Astronomi och RymdfartsSällskap]]"
+  - "[[Herkules Amatörastronomiska Sällskap]]"
+  - "[[Psientists]]"
+  - "[[Codex Unga Forskare]]"
+  - "[[Puh]]"
+  - "[[Gislaveds Unga Forskare]]"
+  - "[[Piteå Young Scientists]]"
+  - "[[Dataklubben Orion]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

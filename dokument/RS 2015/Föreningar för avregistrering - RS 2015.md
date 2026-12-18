@@ -1,6 +1,24 @@
 ---
 år: 2015
 antal_föreningar: 17
+föreningar:
+  - "[[Chalmers Aerospace Club]]"
+  - "[[Sommarforskarskolan]]"
+  - "[[Sommarforskarskolan - Södertälje]]"
+  - "[[Sommarforskarskolan - Göteborg]]"
+  - "[[TENDföreningen]]"
+  - "[[Bergslagens Unga Forskare Förening]]"
+  - "[[Unga Forskares Iphone förening]]"
+  - "[[Uppsala Amatörastronomer]]"
+  - "[[UFCX (Unga Forskare Uppsala Gävleborg)|Föreningen Unga Forskare Uppsala Gävleborg]]"
+  - "[[Ulricehamns Relativt Allvetande Naturare]]"
+  - "[[Ix]]"
+  - "[[SPIIK]]"
+  - "[[Förenade Projektbankare]]"
+  - "[[NOBEL]]"
+  - "[[Programmeringscirkeln]]"
+  - "[[Föreningen Pi Unga Forskare St Petri]]"
+  - "[[Linköpings Naturvetenskapliga Samfund]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

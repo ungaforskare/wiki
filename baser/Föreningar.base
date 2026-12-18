@@ -1,0 +1,71 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("dokument")
+    - föreningar
+formulas:
+  händelse: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", "förteckning"))
+properties:
+  file.name:
+    displayName: Lista
+  år:
+    displayName: År
+  antal_föreningar:
+    displayName: Antal
+  föreningar:
+    displayName: Föreningar
+  formula.händelse:
+    displayName: Händelse
+views:
+  - type: table
+    name: Per år
+    order:
+      - år
+      - formula.händelse
+      - antal_föreningar
+      - file.name
+    sort:
+      - property: år
+        direction: ASC
+    summaries:
+      antal_föreningar: Sum
+  - type: table
+    name: Antagna
+    filters:
+      and:
+        - formula.händelse == "antagna"
+    order:
+      - år
+      - antal_föreningar
+      - föreningar
+    sort:
+      - property: år
+        direction: ASC
+    summaries:
+      antal_föreningar: Sum
+  - type: table
+    name: Avregistrerade
+    filters:
+      and:
+        - formula.händelse == "avregistrerade"
+    order:
+      - år
+      - antal_föreningar
+      - föreningar
+    sort:
+      - property: år
+        direction: ASC
+    summaries:
+      antal_föreningar: Sum
+  - type: table
+    name: Föreningens historik
+    filters:
+      and:
+        - file.hasLink(this.file)
+    order:
+      - år
+      - formula.händelse
+      - file.name
+    sort:
+      - property: år
+        direction: ASC

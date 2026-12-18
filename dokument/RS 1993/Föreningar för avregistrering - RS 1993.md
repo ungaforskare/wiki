@@ -1,6 +1,19 @@
 ---
 år: 1993
 antal_föreningar: 12
+föreningar:
+  - "[[Adolfsberg Unga Forskare]]"
+  - "[[UFO 220]]"
+  - "[[Nisses Stuga]]"
+  - "[[Borås Astronomisällskap]]"
+  - "[[Fanatiska Unga Forskare]]"
+  - "[[Dragonskolans Naturvetenskapliga Förening]]"
+  - "[[HUGA|Unga Forskare Huga]]"
+  - "[[Vilhelminas Unga Uppfinnare]]"
+  - "[[Lidingö Unga Forskare]]"
+  - "[[LUFT]]"
+  - "[[Österlens dataklubb]]"
+  - "[[KAD]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

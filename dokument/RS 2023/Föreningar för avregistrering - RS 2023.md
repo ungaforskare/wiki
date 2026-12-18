@@ -1,6 +1,11 @@
 ---
 år: 2023
 antal_föreningar: 4
+föreningar:
+  - "[[Nyköpings Enskildas Grundskolas Science Club]]"
+  - "[[Kattes Science Club]]"
+  - "[[TjejIT]]"
+  - "[[Naturvetenskapliga Föreningen]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

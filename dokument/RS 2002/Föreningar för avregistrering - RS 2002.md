@@ -1,6 +1,19 @@
 ---
 år: 2002
 antal_föreningar: 12
+föreningar:
+  - "[[Rinmans Unga Forskare]]"
+  - "[[Nypon]]"
+  - "[[Knivsta Nätverksförening]]"
+  - "[[Den Ideella Föreningen Equus Tremis Artys]]"
+  - "[[Samskolans Fria Radikaler]]"
+  - "[[Ådalskolans Naturvetenskapliga Förening]]"
+  - "[[Sundsvall AnvändarGrupp för Amiga]]"
+  - "[[Unga Forskare på Åland]]"
+  - "[[Vampyrerna]]"
+  - "[[Out of Sync Dataförening]]"
+  - "[[Karlskrona Datorförening]]"
+  - "[[Yoshi Data Club]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

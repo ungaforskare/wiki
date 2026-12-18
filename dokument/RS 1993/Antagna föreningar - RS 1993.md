@@ -1,6 +1,33 @@
 ---
 år: 1993
 antal_föreningar: 26
+föreningar:
+  - "[[Datoranvändare i Ovan Siljan]]"
+  - "[[Lindesbergs Naturvetenskapliga & Tekniska Förening|Lindesbergs Naturvetensk & Tekniska För]]"
+  - "[[Dum Spiro Spero|Naturvetensk. Föreningen Dum Spiro Spero]]"
+  - "[[RINO]]"
+  - "[[S:t Eskils Unga Forskare Förening]]"
+  - "[[Hudiksvalls Unga Forskare|Föreningen Unga Forskare Hudiksvall]]"
+  - "[[Silvertryck]]"
+  - "[[Mark-Svenljunga UF|Unga Forskare Mark-Svenljunga]]"
+  - "[[Datorföreningen Cygnus]]"
+  - "[[Rigel Computer Club]]"
+  - "[[Jakobsbergs Unga Forskareförening]]"
+  - "[[Naturvetarföreningen PSI]]"
+  - "[[Sigtuna kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]]"
+  - "[[Society of Science]]"
+  - "[[Strix - Bromma]]"
+  - "[[Tensta Unga Forskare Förening]]"
+  - "[[Titan|Tyresö Unga Forskare Förening Titan]]"
+  - "[[Unga Forskare Nörd]]"
+  - "[[Unga Forskare Älvsjö]]"
+  - "[[Valhall Unga Forskare]]"
+  - "[[Cercatores]]"
+  - "[[D-klubben|D-Klubben]]"
+  - "[[Unga Forskare Progress and Communication]]"
+  - "[[Föreningen Unga Naturvetare-Värnamo]]"
+  - "[[Säveskolans Dataklubb|Säve Skolans Data Klubb]]"
+  - "[[UFO Ragad|UF Oskarshamn Ragad]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"

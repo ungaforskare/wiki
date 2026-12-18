@@ -1,6 +1,10 @@
 ---
 år: 2025
 antal_föreningar: 3
+föreningar:
+  - "[[Unga Forskare Värmland]]"
+  - "[[Europaskolan för vetenskap|Europaskolan för Vetenskap]]"
+  - "[[Östra Real Science Club]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"
