@@ -53,6 +53,7 @@
     "landsdelar": "multitext",
     "verksamhetstyper": "multitext",
     "nämns_först": "number",
-    "nämns_sist": "number"
+    "nämns_sist": "number",
+    "föreningstyper": "multitext"
   }
 }

@@ -34,6 +34,8 @@ properties:
     displayName: Ämnen
   föreningsnummer:
     displayName: Nr
+  föreningstyper:
+    displayName: Typ av förening
   registreringar:
     displayName: Registrerad
   avregistreringar:
@@ -92,6 +94,7 @@ views:
         - file.inFolder("föreningar")
     order:
       - file.name
+      - föreningstyper
       - formula.från
       - formula.till
       - registreringar
