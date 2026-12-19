@@ -3,6 +3,8 @@ aliases:
   - Unga forskare på Matteusskolan
 kategorier:
   - förening
+föreningsnummer:
+  - "694"
 distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
 skolor:
@@ -22,3 +24,4 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002); UFS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Stockholm 1998 (Protokoll - RS 1998); Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: Matteusskolan enligt namnet. -->
+<!-- Föreningsnummer: 694 (Protokoll - RS 1998). -->

@@ -3,6 +3,8 @@ aliases:
   - HAAS
 kategorier:
   - förening
+föreningsnummer:
+  - "866"
 distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
@@ -23,3 +25,4 @@ källor:
 <!-- Distrikt: UFSk 2000 (Protokoll - RS 2000); UFÖS 2002 (Föreningar - RS 2002); UFÖS 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Ljungby 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+<!-- Föreningsnummer: 866 (Protokoll - RS 2000). -->

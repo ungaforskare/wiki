@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "693"
 distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
 orter:
@@ -20,3 +22,4 @@ källor:
 <!-- Distrikt: UFS 2000 (Protokoll - RS 2000). -->
 <!-- Orter: Vallentuna 1998 (Protokoll - RS 1998). -->
 <!-- Ämnen: biologi enligt namnet. -->
+<!-- Föreningsnummer: 693 (Protokoll - RS 1998, Protokoll - RS 2000). -->

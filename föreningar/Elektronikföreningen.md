@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "25"
 ämnen:
   - teknik
 start: 2013-01-01
@@ -11,3 +13,4 @@ källor:
 
 <!-- Period: start: första omnämnandet i dokumenten från RS 2013; föreningen kan vara äldre. end: avregistrerad på riksstämman 2013-11-29 enligt Föreningar för avregistrering - RS 2013. -->
 <!-- Ämnen: teknik enligt namnet. -->
+<!-- Föreningsnummer: 25 (Föreningar för avregistrering - RS 2013). -->

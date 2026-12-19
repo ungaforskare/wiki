@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "548"
 distrikt:
   - "[[UFNN (Unga Forskare Nedre Norrland)]]"
 orter:
@@ -20,3 +22,4 @@ källor:
 <!-- Distrikt: UFNN 2002 (Föreningar - RS 2002); UFNN 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Sundsvall 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 548 (Protokoll - RS 1999). -->

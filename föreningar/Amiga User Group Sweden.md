@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "852"
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 orter:
@@ -19,3 +21,4 @@ källor:
 <!-- Distrikt: UFÖS 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Linköping 1994 (Antagna föreningar - RS 1994); Linköping 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 852 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->

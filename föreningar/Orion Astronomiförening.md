@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "450"
 distrikt:
   - "[[UFV (Unga Forskare Väst)]]"
 orter:
@@ -18,3 +20,4 @@ källor:
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Kungsbacka 1999 (Protokoll - RS 1999); Kungsbacka 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+<!-- Föreningsnummer: 450 (Protokoll - RS 1999). -->

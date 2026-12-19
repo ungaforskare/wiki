@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "318"
 distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 orter:
@@ -17,3 +19,4 @@ källor:
 <!-- Distrikt: UFCX 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Kristineberg 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 318 (Föreningar för avregistrering - RS 1994). -->

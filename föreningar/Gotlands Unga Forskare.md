@@ -4,6 +4,8 @@ aliases:
   - Gotlands UF
 kategorier:
   - förening
+föreningsnummer:
+  - "863"
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 orter:
@@ -19,3 +21,4 @@ källor:
 <!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1998; bara året för riksstämman är känt. -->
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Gotland 1998 (Protokoll - RS 1998); Visby 2002 (Föreningar - RS 2002). -->
+<!-- Föreningsnummer: 863 (Protokoll - RS 1998). -->

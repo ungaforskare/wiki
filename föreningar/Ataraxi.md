@@ -3,6 +3,8 @@ aliases:
   - Ataraxi Jönköping
 kategorier:
   - förening
+föreningsnummer:
+  - "828"
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 skolor:
@@ -14,12 +16,14 @@ end: 1995-05-27
 källor:
   - "[[Föreningar för avregistrering - RS 1995]]"
   - "[[Föreningar - RS 2002]]"
+  - "[[Protokoll - RS 1995]]"
 ---
 
 <!-- Period: start: första omnämnandet i dokumenten från RS 1988; föreningen kan vara äldre. end: avregistrerad på riksstämman 1995-05-27 enligt Föreningar för avregistrering - RS 1995. -->
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Nässjö 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: Brinellgymnasiet enligt brödtexten. Orter: Nässjö via skolan Brinellgymnasiet. -->
+<!-- Föreningsnummer: 828 (Protokoll - RS 1995). -->
 
 Förening från [Brinellgymnasiet](../skolor/Brinellgymnasiet.md)
 

@@ -4,6 +4,8 @@ aliases:
   - Gällivares Unga datorförening
 kategorier:
   - förening
+föreningsnummer:
+  - "923"
 distrikt:
   - "[[UFÖN (Unga Forskare Övre Norrland)]]"
 orter:
@@ -23,3 +25,4 @@ källor:
 <!-- Distrikt: UFÖN 2000 (Protokoll - RS 2000); UFÖN 2002 (Föreningar - RS 2002); UFÖN 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Gällivare enligt namnet. -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 923 (Protokoll - RS 2000). -->

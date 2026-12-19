@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "691"
 distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
 orter:
@@ -18,3 +20,4 @@ källor:
 <!-- Distrikt: UFS 1997 (Protokoll - RS 1997); UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Sollentuna 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: biologi enligt namnet. -->
+<!-- Föreningsnummer: 691 (Protokoll - RS 1997). -->

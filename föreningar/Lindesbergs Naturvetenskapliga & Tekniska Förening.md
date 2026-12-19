@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "241"
 distrikt:
   - "[[UFB (Unga Forskare Bergslagen)]]"
 orter:
@@ -19,3 +21,4 @@ källor:
 <!-- Distrikt: UFB 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Lindesberg 1993 (Antagna föreningar - RS 1993); Lindesberg 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: teknik enligt namnet. -->
+<!-- Föreningsnummer: 241 (Protokoll - RS 1999). -->

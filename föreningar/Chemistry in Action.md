@@ -4,6 +4,8 @@ aliases:
   - Chemistry In Action
 kategorier:
   - förening
+föreningsnummer:
+  - "365"
 distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 orter:
@@ -23,3 +25,4 @@ källor:
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002); UFCX 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Gävle 1998 (Protokoll - RS 1998); Gävle 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: kemi enligt namnet. -->
+<!-- Föreningsnummer: 365 (Protokoll - RS 1998). -->

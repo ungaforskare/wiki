@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "351"
 distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 orter:
@@ -16,3 +18,4 @@ källor:
 <!-- Distrikt: UFCX 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Gävle 1994 (Antagna föreningar - RS 1994). -->
 <!-- Ämnen: miljö enligt namnet. -->
+<!-- Föreningsnummer: 351 (Antagna föreningar - RS 1994). -->

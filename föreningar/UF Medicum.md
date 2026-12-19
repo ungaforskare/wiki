@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "683"
 distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
 orter:
@@ -13,3 +15,4 @@ källor:
 <!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1994; bara året för riksstämman är känt. -->
 <!-- Distrikt: UFS 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Stockholm 1994 (Antagna föreningar - RS 1994). -->
+<!-- Föreningsnummer: 683 (Antagna föreningar - RS 1994). -->

@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "733"
 distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 orter:
@@ -17,3 +19,4 @@ källor:
 <!-- Distrikt: UFSk 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Trelleborg 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Ämnen: teknik enligt namnet. -->
+<!-- Föreningsnummer: 733 (Föreningar för avregistrering - RS 1991). -->

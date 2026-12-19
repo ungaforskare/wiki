@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "784"
 distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 orter:
@@ -19,3 +21,4 @@ källor:
 <!-- Distrikt: UFSk 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Orter: Karlskrona 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 784 (Protokoll - RS 1999). -->

@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "413"
 distrikt:
   - "[[UFG (Unga Forskare Göteborg)]]"
 orter:
@@ -17,3 +19,4 @@ källor:
 <!-- Distrikt: UFG 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Göteborg 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 413 (Föreningar för avregistrering - RS 1991). -->

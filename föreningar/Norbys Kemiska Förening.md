@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "363"
 distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 orter:
@@ -20,3 +22,4 @@ källor:
 <!-- Distrikt: UFCX 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Uppsala 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: kemi enligt namnet. -->
+<!-- Föreningsnummer: 363 (Protokoll - RS 1997, Protokoll - RS 1999). -->

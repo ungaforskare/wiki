@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "429"
 distrikt:
   - "[[UFG (Unga Forskare Göteborg)]]"
 orter:
@@ -19,3 +21,4 @@ källor:
 <!-- Distrikt: UFG 1991 (Antagna föreningar - RS 1991); UFG 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Ulricehamn 1991 (Antagna föreningar - RS 1991). -->
 <!-- Ämnen: kemi enligt namnet. -->
+<!-- Föreningsnummer: 429 (Antagna föreningar - RS 1991, Protokoll - RS 1997). -->

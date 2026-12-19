@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningsnummer:
+  - "870"
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 orter:
@@ -17,3 +19,4 @@ källor:
 <!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2000; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2003-03-29 enligt Föreningar för avregistrering - RS 2003. -->
 <!-- Distrikt: UFÖS 2000 (Protokoll - RS 2000); UFÖS 2002 (Föreningar - RS 2002); UFÖS 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Norrköping 2002 (Föreningar - RS 2002). -->
+<!-- Föreningsnummer: 870 (Protokoll - RS 2000). -->

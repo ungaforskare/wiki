@@ -3,6 +3,8 @@ aliases:
   - Datasektionen
 kategorier:
   - förening
+föreningsnummer:
+  - "864"
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 skolor:
@@ -25,3 +27,4 @@ källor:
 <!-- Orter: Linköping 1998 (Protokoll - RS 1998); Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: LiU enligt namnet. Orter: Linköping enligt namnet. -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningsnummer: 864 (Protokoll - RS 1998). -->
