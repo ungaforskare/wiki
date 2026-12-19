@@ -29,6 +29,8 @@ dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Per Etz]]"
 ---
 
 <!-- Nyckeltal: Medlemsavgift: "inga avgifter ska uttas 1990" (§15). -->

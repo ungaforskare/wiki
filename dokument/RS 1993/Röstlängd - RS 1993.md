@@ -1,5 +1,6 @@
 ---
 år: 1993
+antal_ombud: 49
 antal_föreningar: 27
 föreningar:
   - "[[Elementa]]"

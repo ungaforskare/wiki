@@ -1,5 +1,6 @@
 ---
 år: 2014
+antal_ombud: 25
 antal_föreningar: 11
 föreningar:
   - "[[CNaS]]"

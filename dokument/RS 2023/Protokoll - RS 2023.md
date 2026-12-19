@@ -48,6 +48,9 @@ dokumenttyper:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Jenny Lindgren]]"
+  - "[[Anders Lindgren]]"
 ---
 
 <!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8) personer" (§8c), för verksamhetsåren 2024–2025; förbundsordförande, vice förbundsordförande och sex ledamöter valdes. -->

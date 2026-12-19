@@ -1,5 +1,6 @@
 ---
 år: 2000
+antal_ombud: 21
 antal_föreningar: 8
 föreningar:
   - "[[WOUFF]]"

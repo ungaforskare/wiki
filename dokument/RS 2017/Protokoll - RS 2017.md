@@ -39,6 +39,11 @@ dokumenttyper:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Caroline Schagerholm]]"
+  - "[[Mikael Ingemyr]]"
+  - "[[Emil Kling]]"
+  - "[[Emma Svedenblad]]"
 ---
 
 <!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sex (6) personer exklusive förbundsordföranden" (§8b), för mandatperioden 2018–2019. -->

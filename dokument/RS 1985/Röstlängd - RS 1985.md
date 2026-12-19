@@ -1,5 +1,6 @@
 ---
 år: 1985
+antal_ombud: 47
 antal_föreningar: 23
 föreningar:
   - "[[VRAK (Växjö Rymd- och Astronomiklubb)|VRAK]]"

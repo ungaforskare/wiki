@@ -1,5 +1,6 @@
 ---
 år: 2017
+antal_ombud: 34
 antal_föreningar: 14
 föreningar:
   - "[[WAWE (We Are W-Engineers)|WAWE]]"

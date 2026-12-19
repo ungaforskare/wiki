@@ -47,7 +47,7 @@ gantt
 	? RK ? : 1977-01-01, 1981-12-31
 	RS → : 1982-05-08, 2025-12-31
 	section Utmärkelser
-	Hedersmedlemmar ? : 1987-05-16, 2024-12-31
+	Hedersmedlemmar → : 1987-05-16, 2025-12-31
 	Unga Forskares Linnépris ? : 2007-01-01, 2008-12-31
 	section Verksamhetsgrupper
 	Internationella gruppen ? : 1990-01-01, 1996-12-31

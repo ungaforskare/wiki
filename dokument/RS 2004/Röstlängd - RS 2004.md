@@ -1,5 +1,6 @@
 ---
 år: 2004
+antal_ombud: 19
 antal_föreningar: 11
 föreningar:
   - "[[UGUFF]]"

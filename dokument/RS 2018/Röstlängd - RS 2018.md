@@ -1,5 +1,6 @@
 ---
 år: 2018
+antal_ombud: 24
 antal_föreningar: 11
 föreningar:
   - "[[Europaskolan för vetenskap|Europaskolan för Vetenskap]]"

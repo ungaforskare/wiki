@@ -1,5 +1,6 @@
 ---
 år: 1998
+antal_ombud: 26
 antal_föreningar: 14
 föreningar:
   - "[[Arvika UF]]"

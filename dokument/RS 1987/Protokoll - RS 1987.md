@@ -29,6 +29,8 @@ dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Ulf Ergander]]"
 ---
 
 <!-- Källan anger "Beslutande möte Riksstämma", tid 1987-05-16, lördag, kl 14.08–15.21, plats "Sätravallens Friluftsgård, söder om Linköping" och närvarande "se bilaga 1". Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Signaturblocken (namnteckningar på varje sida och "Vid protokollet" sist) är borttagna. -->

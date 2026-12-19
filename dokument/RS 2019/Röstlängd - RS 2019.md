@@ -1,5 +1,6 @@
 ---
 år: 2019
+antal_ombud: 22
 antal_föreningar: 9
 föreningar:
   - "[[Ung Vetenskapssport]]"

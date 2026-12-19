@@ -45,6 +45,8 @@ dokumenttyper:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Max Vinger]]"
 ---
 
 <!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sju (7) personer" (§8c), för verksamhetsåren 2026–2027; förbundsordförande, vice förbundsordförande och fem ledamöter valdes. -->

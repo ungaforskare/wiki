@@ -1,5 +1,6 @@
 ---
 år: 1994
+antal_ombud: 63
 antal_föreningar: 40
 föreningar:
   - "[[ComUn]]"

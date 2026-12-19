@@ -7,6 +7,8 @@ formulas:
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
+  hedersmedlemmar:
+    displayName: Hedersmedlemmar
   file.name:
     displayName: Dokument
   formula.datum:
@@ -163,6 +165,19 @@ views:
       - formula.datum
       - file.name
       - platser
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Hedersmedlemmar
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - ")
+        - hedersmedlemmar
+    order:
+      - formula.år
+      - file.name
+      - hedersmedlemmar
     sort:
       - property: start
         direction: ASC
