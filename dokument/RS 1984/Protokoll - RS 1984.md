@@ -237,6 +237,6 @@ kategorier:
 >[!warning]
 > Protokollet har ingen egen bilagelista. Listan ovan är sammanställd av redaktionen utifrån bilagehänvisningarna i protokollets paragrafer, och titlarna är redaktionens. Bilaga 4 nämns tre gånger: för resultaträkningen (§9), balansräkningen (§11) och budgeten (§18). Av bilagorna finns bara närvarolistan (bilaga 1) i källan. Någon röstlängd fastställdes inte (§7).
 
-### Närvarolista
+### Röstlängd
 
-Se [Närvarolista - RS 1984](Närvarolista%20-%20RS%201984.md).
+Se [Röstlängd - RS 1984](Röstlängd%20-%20RS%201984.md), som bygger på närvarolistan.

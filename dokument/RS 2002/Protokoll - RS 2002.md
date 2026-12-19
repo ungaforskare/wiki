@@ -622,9 +622,9 @@ Följande personer är nominerade till valberedningen:
 >[!warning]
 > Bilaga 2 och 3 (verksamhetsberättelse 2001 och verksamhetsplan 2002) saknas i källan. Ekonomiska bilagor (4–6, 8–10) konverteras inte; av stiftelsens årsredovisning (bilaga 7–9) återges bara ändamålet och 2001 års stipendiater nedan. Bilaga 11 Röstlängd finns inte som eget dokument i källan; närvarolistan (bilaga 1) har en kolumn för vilken förening personen är ombud för. Källan innehåller dessutom förbundets stadgar och en förteckning över distrikt och föreningar, som inte finns med i bilagelistan. Budgeten (bilaga 10) avser enligt §22 år 2002, inte 2001.
 
-### Närvarolista
+### Röstlängd
 
-Se [Närvarolista - RS 2002](Närvarolista%20-%20RS%202002.md).
+Se [Röstlängd - RS 2002](Röstlängd%20-%20RS%202002.md), som bygger på närvarolistan.
 
 ### Stiftelsen Gundel Cornelias Stipendiefond för Unga Forskare
 

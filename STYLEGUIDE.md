@@ -166,11 +166,9 @@ Varje rad i ett protokolls bilagelista har en egen not i stämmans mapp under `d
 | `utelämnad` | Bilagan förs inte in i wikin, till exempel ekonomiska handlingar (resultat- och balansräkningar, årsbokslut, revisionsberättelser) och kandidaturer |
 | `okänd` | Det är inte känt om bilagan finns i källan |
 
-Närvarolistor och röstlängder:
+Röstlängden förs in för att visa vilka föreningar som hade ombud på stämman. Närvarolistan får status `utelämnad` och förs inte in. Saknas röstlängden, men närvarolistan visar vilken förening deltagarna var ombud för, blir närvarolistan med bara ombuden en not `Röstlängd - RS ÅÅÅÅ`. En kommentar i noten säger att den bygger på närvarolistan och motsvarar röstlängden så långt det går (till exempel RS 1984 och RS 2002). Närvarolistan från ÅS 1977, den första stämman, förs in som den är, eftersom deltagarna företrädde organisationer snarare än föreningar.
 
-* Finns en röstlängd i bilagelistan förs den in, och närvarolistan får status `utelämnad`.
-* Finns ingen röstlängd förs närvarolistan in om den visar vilka som var ombud, och bara ombuden tas med.
-* Visar närvarolistan inte vilka som var ombud förs den inte in.
+Röstlängden får egenskapen `föreningar` med de föreningar som hade ombud, och visas i vyn "Ombud på stämmorna" i [Föreningar](baser/Föreningar.base).
 
 Varför en bilaga har en viss status står i protokollets avsnitt "Bilagor till protokollet". Ändra statusen när texten förs in eller granskas. Vyerna "Bilagor" och "Bilagor per status" i [Stämmor](baser/Stämmor.base) visar noterna per stämma och per status.
 
