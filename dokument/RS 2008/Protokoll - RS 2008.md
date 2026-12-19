@@ -28,6 +28,7 @@ medlemsavgiftsår: 2008
 fs_storlek: 9
 dokumenttyper:
   - avregistrering
+  - bilaga
   - motion
   - nyregistrering
   - röstlängd

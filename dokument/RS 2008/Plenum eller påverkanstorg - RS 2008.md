@@ -2,6 +2,7 @@
 år: 2008
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[bilaga]]"
 ---
 
 ## Plenum eller påverkanstorg?
