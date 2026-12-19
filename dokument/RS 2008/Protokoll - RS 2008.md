@@ -17,11 +17,11 @@ rösträknare:
   - "[[Erika Wiberg]]"
 inflytandepunktsansvariga:
   - "[[Maja Söderkvist]]"
-  - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
+  - "[[Martin Lennartsson]]"
 redaktionsutskott:
   - "[[Daniel Langkilde]]"
   - "[[Anders Lundberg]]"
-  - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
+  - "[[Martin Lennartsson]]"
   - "[[Irma Ortega]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2008

@@ -2,7 +2,7 @@
 start: 2004-03-27
 end: 2004-03-28
 mötesordförande:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
 mötessekreterare:
   - "[[Marina Sánchez Romaní]]"
 platser:
@@ -10,22 +10,22 @@ platser:
 orter:
   - "[[Forsmark]]"
 justerare:
-  - "[Andreas Rocén](../../personer/Andreas%20Rocén.md)"
-  - "[Sarah Warsi](../../personer/Sarah%20Warsi.md)"
+  - "[[Andreas Rocén]]"
+  - "[[Sarah Warsi]]"
 rösträknare:
-  - "[Andreas Rocén](../../personer/Andreas%20Rocén.md)"
-  - "[Sarah Warsi](../../personer/Sarah%20Warsi.md)"
+  - "[[Andreas Rocén]]"
+  - "[[Sarah Warsi]]"
 inflytandepunktsansvariga:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
-  - "[Robert Jacobsson](../../personer/Robert%20Jacobsson.md)"
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
-  - "[Björn Sällström](../../personer/Björn%20Sällström.md)"
-  - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
+  - "[[Lage Rahm]]"
+  - "[[Robert Jacobsson]]"
+  - "[[Martin Olsson]]"
+  - "[[Björn Sällström]]"
+  - "[[Pererik Andreasson]]"
 redaktionsutskott:
-  - "[Björn Sällström](../../personer/Björn%20Sällström.md)"
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
-  - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
-  - "[Johan Andréasson](../../personer/Johan%20Andréasson.md)"
+  - "[[Björn Sällström]]"
+  - "[[Martin Olsson]]"
+  - "[[Pererik Andreasson]]"
+  - "[[Johan Andréasson]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2004
 fs_storlek: 13

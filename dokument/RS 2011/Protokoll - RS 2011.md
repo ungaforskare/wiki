@@ -2,28 +2,28 @@
 start: 2011-04-08
 end: 2011-04-10
 mötesordförande:
-  - "[Hanna Modin](../../personer/Hanna%20Modin.md)"
+  - "[[Hanna Modin]]"
 mötessekreterare:
-  - "[Beatrice Bergström](../../personer/Beatrice%20Bergström.md)"
+  - "[[Beatrice Bergström]]"
 platser:
   - "[[Hersby gymnasium]]"
 orter:
   - "[[Lidingö]]"
 justerare:
   - "[[Anders Lundkvist]]"
-  - "[Harald Carlstrand](../../personer/Harald%20Carlstrand.md)"
+  - "[[Harald Carlstrand]]"
 rösträknare:
   - "[[Anders Lundkvist]]"
-  - "[Harald Carlstrand](../../personer/Harald%20Carlstrand.md)"
+  - "[[Harald Carlstrand]]"
 inflytandepunktsansvariga:
-  - "[Sandra van Hunen](../../personer/Sandra%20van%20Hunen.md)"
-  - "[Hanna Modin](../../personer/Hanna%20Modin.md)"
-  - "[Tove Ladberg](../../personer/Tove%20Ladberg.md)"
-  - "[Theresia Silander Hagström](../../personer/Theresia%20Silander%20Hagström.md)"
+  - "[[Sandra van Hunen]]"
+  - "[[Hanna Modin]]"
+  - "[[Tove Ladberg]]"
+  - "[[Theresia Silander Hagström]]"
 redaktionsutskott:
-  - "[Hanna Modin](../../personer/Hanna%20Modin.md)"
-  - "[Beatrice Bergström](../../personer/Beatrice%20Bergström.md)"
-  - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
+  - "[[Hanna Modin]]"
+  - "[[Beatrice Bergström]]"
+  - "[[Johannes Zeltner Wolff]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2011
 fs_storlek: 8

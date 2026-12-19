@@ -2,7 +2,7 @@
 start: 2009-04-03
 end: 2009-04-05
 mötesordförande:
-    - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
+    - "[[Martin Lennartsson]]"
 mötessekreterare:
     - "[[Andreas Svensson]]"
 platser:
@@ -11,17 +11,17 @@ orter:
     - "[[Bålsta]]"
 justerare:
     - "[[Anton Gustafsson]]"
-    - "[Moa Larsson](../../personer/Moa%20Larsson.md)"
+    - "[[Moa Larsson]]"
 rösträknare:
     - "[[Anton Gustafsson]]"
-    - "[Moa Larsson](../../personer/Moa%20Larsson.md)"
+    - "[[Moa Larsson]]"
 inflytandepunktsansvariga:
     - "[[Maja Söderkvist]]"
     - "[[Anna-Maria Wiberg]]"
     - "[[Linnéa Nilebäck]]"
     - "[[Helene Eriksson]]"
 redaktionsutskott:
-    - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
+    - "[[Martin Lennartsson]]"
     - "[[Andreas Svensson]]"
     - "[[Anders Lundberg]]"
 medlemsavgift: 0

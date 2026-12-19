@@ -62,7 +62,7 @@ Obsidian har stöd för både wikilänkar och markdownlänkar medans GFM bara ha
 Se [Tekniska Museet](../organisationer/Tekniska%20Museet.md)
 ```
 
-* Använd wikilänkar i Frontmatter
+* Använd wikilänkar i Frontmatter, även när noten finns. [Obsidian Bases](https://obsidian.md/help/bases) och Quartz läser bara wikilänkar i egenskaper. Länka till notens filnamn och skriv källans namn efter `|` om det skiljer sig, till exempel `"[[Paula Langöe|Paula Langöe Eliasson]]"`
 
 ```yaml
 källor:

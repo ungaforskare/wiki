@@ -3,11 +3,11 @@ start:
 end:
 mötesordförande:
 mötessekreterare:
-  - "[Ulf Ergander](../../personer/Ulf%20Ergander.md)"
+  - "[[Ulf Ergander]]"
 platser:
 orter:
 justerare:
-  - "[Mats Carlsson](../../personer/Mats%20Carlsson.md)"
+  - "[[Mats Carlsson]]"
   - "[[Ragnar Lindblad]]"
 rösträknare:
 inflytandepunktsansvariga:

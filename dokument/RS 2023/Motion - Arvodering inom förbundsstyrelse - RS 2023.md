@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[Brendan R. Joseph](../../personer/Brendan%20R.%20Joseph.md)"
+  - "[[Brendan R. Joseph]]"
 kategorier:
   - motion
 år: 2023

@@ -1,7 +1,7 @@
 ---
 motionärer:
-  - "[Joakim Byström](../../personer/Joakim%20Byström.md)"
-  - "[Patrik Jonsson](../../personer/Patrik%20Jonsson.md)"
+  - "[[Joakim Byström]]"
+  - "[[Patrik Jonsson]]"
 kategorier:
   - motion
 år: 1993

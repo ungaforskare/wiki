@@ -2,28 +2,28 @@
 start: 2018-11-16
 end: 2018-11-18
 mötesordförande:
-  - "[Tobias Nilsson](../../personer/Tobias%20Nilsson.md)"
+  - "[[Tobias Nilsson]]"
 mötessekreterare:
-  - "[Moa Larsson](../../personer/Moa%20Larsson.md)"
+  - "[[Moa Larsson]]"
 platser:
-  - "[Polhemskolan](../../skolor/Polhemskolan.md)"
+  - "[[Polhemskolan]]"
 orter:
-  - "[Lund](../../platser/orter/Lund.md)"
+  - "[[Lund]]"
 justerare:
-  - "[Emma Petersson](../../personer/Emma%20Petersson.md)"
+  - "[[Emma Petersson]]"
   - "[[Eleonora Svanberg]]"
 rösträknare:
-  - "[Emma Petersson](../../personer/Emma%20Petersson.md)"
+  - "[[Emma Petersson]]"
   - "[[Eleonora Svanberg]]"
 inflytandepunktsansvariga:
-  - "[Mats Hallström](../../personer/Mats%20Hallström.md)"
-  - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
-  - "[Anna Hedlund](../../personer/Anna%20Hedlund.md)"
-  - "[Neda Farhand](../../personer/Neda%20Farhand.md)"
-  - "[Ellinor Lindqvist](../../personer/Ellinor%20Lindqvist.md)"
+  - "[[Mats Hallström]]"
+  - "[[Linnea Suomenniemi]]"
+  - "[[Anna Hedlund]]"
+  - "[[Neda Farhand]]"
+  - "[[Ellinor Lindqvist]]"
 redaktionsutskott:
-  - "[Tobias Nilsson](../../personer/Tobias%20Nilsson.md)"
-  - "[Moa Larsson](../../personer/Moa%20Larsson.md)"
+  - "[[Tobias Nilsson]]"
+  - "[[Moa Larsson]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2019
 fs_storlek: 9

@@ -2,11 +2,11 @@
 start: 2021-11-13
 end: 2021-11-14
 mötesordförande:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 mötessekreterare:
-  - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+  - "[[Simon Ljus]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -17,9 +17,9 @@ rösträknare:
   - "[[Atosa Daneshvar-Minabi]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
-  - "[Max Robertsson](../../personer/Max%20Robertsson.md)"
-  - "[David Andersson](../../personer/David%20Andersson.md)"
-  - "[Simon Ljus](../../personer/Simon%20Ljus.md)"
+  - "[[Max Robertsson]]"
+  - "[[David Andersson]]"
+  - "[[Simon Ljus]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2022
 fs_storlek: 10

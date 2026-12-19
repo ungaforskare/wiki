@@ -2,11 +2,11 @@
 start: 2012-11-23
 end: 2012-11-25
 mötesordförande:
-  - "[Theresia Silander Hagström](../../personer/Theresia%20Silander%20Hagström.md)"
+  - "[[Theresia Silander Hagström]]"
 mötessekreterare:
   - "[[Anders Törnkvist]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
@@ -16,14 +16,14 @@ rösträknare:
   - "[[Anna Asratian]]"
   - "[[John Åkerhielm]]"
 inflytandepunktsansvariga:
-  - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
+  - "[[Johannes Zeltner Wolff]]"
   - "[[Josefine Andersson]]"
-  - "[Sandra van Hunen](../../personer/Sandra%20van%20Hunen.md)"
-  - "[Tove Ladberg](../../personer/Tove%20Ladberg.md)"
+  - "[[Sandra van Hunen]]"
+  - "[[Tove Ladberg]]"
 redaktionsutskott:
   - "[[Anders Törnkvist]]"
-  - "[Andreas Svensson](../../personer/Andreas%20Svensson.md)"
-  - "[Theresia Silander Hagström](../../personer/Theresia%20Silander%20Hagström.md)"
+  - "[[Andreas Svensson]]"
+  - "[[Theresia Silander Hagström]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2013
 fs_storlek: 7

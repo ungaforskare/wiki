@@ -2,22 +2,22 @@
 start: 2023-11-11
 end: 2023-11-12
 mötesordförande:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 mötessekreterare:
   - "[[Alexander Simko]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
-  - "[Christine Der Danielian](../../personer/Christine%20Der%20Danielian.md)"
+  - "[[Christine Der Danielian]]"
   - "[[Lycke Dyfverman]]"
 rösträknare:
-  - "[Christine Der Danielian](../../personer/Christine%20Der%20Danielian.md)"
+  - "[[Christine Der Danielian]]"
   - "[[Lycke Dyfverman]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
   - "[[Alexander Simko]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2024

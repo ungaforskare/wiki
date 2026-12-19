@@ -1,18 +1,18 @@
 ---
 motionärer:
-  - "[Emanuel Enberg](../../personer/Emanuel%20Enberg.md)"
+  - "[[Emanuel Enberg]]"
   - "[[Dina Lerjevik]]"
   - "[[Johanna Lidholm]]"
-  - "[Jonna Halonen](../../personer/Jonna%20Halonen.md)"
+  - "[[Jonna Halonen]]"
   - "[[Wisanu Sae-Wang]]"
   - "[[Malin Fuhrman]]"
   - "[[Khairat Al-Massri]]"
   - "[[Eleonora Svanberg]]"
-  - "[Stella Axelsson](../../personer/Stella%20Axelsson.md)"
+  - "[[Stella Axelsson]]"
   - "[[Amanda Geld]]"
-  - "[Jonathan Jilg](../../personer/Jonathan%20Jilg.md)"
+  - "[[Jonathan Jilg]]"
   - "[[Erik Hartman]]"
-  - "[Marina Peltonen](../../personer/Marina%20Peltonen.md)"
+  - "[[Marina Peltonen]]"
 kategorier:
   - motion
 år: 2019

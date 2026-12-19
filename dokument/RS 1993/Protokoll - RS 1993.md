@@ -11,10 +11,10 @@ orter:
   - "[[Kumla]]"
 justerare:
   - "[[Eva Hartman]]"
-  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
+  - "[[Jesper Friis]]"
 rösträknare:
   - "[[Eva Hartman]]"
-  - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
+  - "[[Jesper Friis]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0

@@ -1,7 +1,7 @@
 ---
 motionärer:
-  - "[Jonathan Jilg](../../personer/Jonathan%20Jilg.md)"
-  - "[Emanuel Enberg](../../personer/Emanuel%20Enberg.md)"
+  - "[[Jonathan Jilg]]"
+  - "[[Emanuel Enberg]]"
   - "[[Dina Lerjevik]]"
   - "[[Johanna Lidholm]]"
 kategorier:

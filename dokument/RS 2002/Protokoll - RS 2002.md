@@ -4,7 +4,7 @@ end: 2002-03-24
 mötesordförande:
   - "[[Gunnar Hagqvist]]"
 mötessekreterare:
-  - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
+  - "[[Tobias Bladini]]"
 platser:
   - "[[Vasaskolan]]"
 orter:
@@ -17,15 +17,15 @@ rösträknare:
   - "[[Camilla Westrin]]"
 inflytandepunktsansvariga:
   - "[[Per Wallén]]"
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
   - "[[Gunnar Hagqvist]]"
-  - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
+  - "[[Tobias Bladini]]"
 redaktionsutskott:
   - "[[Per Wallén]]"
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
   - "[[Gunnar Hagqvist]]"
-  - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
-  - "[Kristofer Hallén](../../personer/Kristofer%20Hallén.md)"
+  - "[[Tobias Bladini]]"
+  - "[[Kristofer Hallén]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2002
 fs_storlek: 13

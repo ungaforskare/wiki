@@ -2,27 +2,27 @@
 start: 2017-10-20
 end: 2017-10-22
 mötesordförande:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Karl Larsson]]"
+  - "[[Yi-Hua Zhang]]"
 mötessekreterare:
-  - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
+  - "[[Izabella Remmert]]"
 platser:
   - "[[Fyrisskolan]]"
 orter:
   - "[[Uppsala]]"
 justerare:
   - "[[William Laius Lundgren]]"
-  - "[Jonathan Jilg](../../personer/Jonathan%20Jilg.md)"
+  - "[[Jonathan Jilg]]"
 rösträknare:
   - "[[William Laius Lundgren]]"
-  - "[Jonathan Jilg](../../personer/Jonathan%20Jilg.md)"
+  - "[[Jonathan Jilg]]"
 inflytandepunktsansvariga:
-  - "[Mats Hallström](../../personer/Mats%20Hallström.md)"
-  - "[Mikael Ingemyr](../../personer/Mikael%20Ingemyr.md)"
-  - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
+  - "[[Mats Hallström]]"
+  - "[[Mikael Ingemyr]]"
+  - "[[Linnea Suomenniemi]]"
 redaktionsutskott:
-  - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
-  - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
+  - "[[Karl Larsson]]"
+  - "[[Izabella Remmert]]"
 fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

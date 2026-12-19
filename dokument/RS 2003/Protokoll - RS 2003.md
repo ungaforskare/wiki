@@ -2,7 +2,7 @@
 start: 2003-03-29
 end: 2003-03-30
 mötesordförande:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
 mötessekreterare:
   - "[[Eva Håkansson]]"
 platser:
@@ -11,20 +11,20 @@ orter:
   - "[[Nässjö]]"
 justerare:
   - "[[Elin Ruist-Larsson]]"
-  - "[Lorena Grubisic](../../personer/Lorena%20Grubisic.md)"
+  - "[[Lorena Grubisic]]"
 rösträknare:
   - "[[Elin Ruist-Larsson]]"
-  - "[Lorena Grubisic](../../personer/Lorena%20Grubisic.md)"
+  - "[[Lorena Grubisic]]"
 inflytandepunktsansvariga:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
-  - "[Björn Sällström](../../personer/Björn%20Sällström.md)"
-  - "[Lisa Hagqvist](../../personer/Lisa%20Hagqvist.md)"
-  - "[Kristofer Hallén](../../personer/Kristofer%20Hallén.md)"
+  - "[[Lage Rahm]]"
+  - "[[Björn Sällström]]"
+  - "[[Lisa Hagqvist]]"
+  - "[[Kristofer Hallén]]"
 redaktionsutskott:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
   - "[[Eva Håkansson]]"
-  - "[Björn Sällström](../../personer/Björn%20Sällström.md)"
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
+  - "[[Björn Sällström]]"
+  - "[[Martin Olsson]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2003
 fs_storlek: 11

@@ -1,6 +1,6 @@
 ---
 motionärer:
-  - "[Julia Mårtensson](../../personer/Julia%20Mårtensson.md)"
+  - "[[Julia Mårtensson]]"
 kategorier:
   - motion
 år: 2025

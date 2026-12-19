@@ -2,32 +2,32 @@
 start: 2019-11-08
 end: 2019-11-10
 mötesordförande:
-  - "[Tove Verner-Carlsson](../../personer/Tove%20Verner-Carlsson.md)"
+  - "[[Tove Verner-Carlsson]]"
 mötessekreterare:
   - "[[Alexandra Polyakova]]"
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 platser:
   - "[[Karolinska Gymnasiet]]"
 orter:
   - "[[Örebro]]"
 justerare:
-  - "[Mattias Akke](../../personer/Mattias%20Akke.md)"
+  - "[[Mattias Akke]]"
   - "[[Erik Hartman]]"
 rösträknare:
-  - "[Mattias Akke](../../personer/Mattias%20Akke.md)"
+  - "[[Mattias Akke]]"
   - "[[Erik Hartman]]"
   - "[[Hektor Einarsson]]"
 inflytandepunktsansvariga:
-  - "[Anna Hedlund](../../personer/Anna%20Hedlund.md)"
-  - "[Emma Petersson](../../personer/Emma%20Petersson.md)"
-  - "[Paula Langöe Eliasson](../../personer/Paula%20Langöe.md)"
+  - "[[Anna Hedlund]]"
+  - "[[Emma Petersson]]"
+  - "[[Paula Langöe|Paula Langöe Eliasson]]"
   - "[[Therese de Neergaard]]"
-  - "[Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md)"
+  - "[[Linnea Suomenniemi]]"
   - "[[Dina Lerjevik]]"
 redaktionsutskott:
-  - "[Tove Verner-Carlsson](../../personer/Tove%20Verner-Carlsson.md)"
+  - "[[Tove Verner-Carlsson]]"
   - "[[Alexandra Polyakova]]"
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2020
 fs_storlek: 8

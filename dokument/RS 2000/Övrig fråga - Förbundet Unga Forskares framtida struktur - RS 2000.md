@@ -1,6 +1,6 @@
 ---
 förslagsställare:
-  - "[Raffael Dessi](../../personer/Raffael%20Dessi.md)"
+  - "[[Raffael Dessi]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[övrig fråga]]"

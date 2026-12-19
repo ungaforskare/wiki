@@ -4,16 +4,16 @@ end: 1999-05-15
 mötesordförande:
   - "[[Alexander Refsum-Jensenius]]"
 mötessekreterare:
-  - "[Hugo Christiansson](../../personer/Hugo%20Christiansson.md)"
+  - "[[Hugo Christiansson]]"
 platser:
   - "[[Norrbergasskolan]]"
 orter:
   - "[[Vaxholm]]"
 justerare:
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
+  - "[[Martin Olsson]]"
   - "[[Andreas Lundgren]]"
 rösträknare:
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
+  - "[[Martin Olsson]]"
   - "[[Andreas Lundgren]]"
 inflytandepunktsansvariga:
 redaktionsutskott:

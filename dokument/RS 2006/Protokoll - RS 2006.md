@@ -17,7 +17,7 @@ rösträknare:
   - "[[Eric Druid]]"
 inflytandepunktsansvariga:
   - "[[Hanna Modin]]"
-  - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
+  - "[[Pererik Andreasson]]"
   - "[[Anna Bjereld]]"
   - "[[Azra Habibovic]]"
 redaktionsutskott:

@@ -2,30 +2,30 @@
 start: 2005-03-19
 end: 2005-03-20
 mötesordförande:
-  - "[Lage Rahm](../../personer/Lage%20Rahm.md)"
+  - "[[Lage Rahm]]"
 mötessekreterare:
   - "[[Lana Bublik]]"
 platser:
   - "[[KTH (Kungliga Tekniska Högskolan)]]"
 orter:
-  - "[Stockholm](../../platser/orter/Stockholm.md)"
+  - "[[Stockholm]]"
 justerare:
   - "[[Elin Einarson]]"
-  - "[Robert Jacobsson](../../personer/Robert%20Jacobsson.md)"
+  - "[[Robert Jacobsson]]"
 rösträknare:
   - "[[Elin Einarson]]"
-  - "[Robert Jacobsson](../../personer/Robert%20Jacobsson.md)"
+  - "[[Robert Jacobsson]]"
 inflytandepunktsansvariga:
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
-  - "[Lina Sundberg](../../personer/Lina%20Sundberg.md)"
-  - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
-  - "[Erik Frick](../../personer/Erik%20Frick.md)"
+  - "[[Martin Olsson]]"
+  - "[[Lina Sundberg]]"
+  - "[[Pererik Andreasson]]"
+  - "[[Erik Frick]]"
 redaktionsutskott:
-  - "[Martin Olsson](../../personer/Martin%20Olsson.md)"
-  - "[Erik Frick](../../personer/Erik%20Frick.md)"
-  - "[Anna Alfredsson](../../personer/Anna%20Alfredsson.md)"
-  - "[Robert Henriksson](../../personer/Robert%20Henriksson.md)"
-  - "[Pererik Andreasson](../../personer/Pererik%20Andreasson.md)"
+  - "[[Martin Olsson]]"
+  - "[[Erik Frick]]"
+  - "[[Anna Alfredsson]]"
+  - "[[Robert Henriksson]]"
+  - "[[Pererik Andreasson]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2005
 fs_storlek: 11

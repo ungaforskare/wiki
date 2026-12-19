@@ -2,27 +2,27 @@
 start: 2013-11-29
 end: 2013-12-01
 mötesordförande:
-  - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
+  - "[[Johannes Zeltner Wolff]]"
 mötessekreterare:
-  - "[Emil Kling](../../personer/Emil%20Kling.md)"
+  - "[[Emil Kling]]"
 platser:
   - "[[Västanviks folkhögskola]]"
 orter:
   - "[[Leksand]]"
 justerare:
   - "[[Anders Lundkvist]]"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Yi-Hua Zhang]]"
 rösträknare:
   - "[[Anders Lundkvist]]"
-  - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+  - "[[Yi-Hua Zhang]]"
 inflytandepunktsansvariga:
-  - "[Tove Ladberg](../../personer/Tove%20Ladberg.md)"
+  - "[[Tove Ladberg]]"
   - "[[Anna Kain Wyatt]]"
   - "[[Josefine Andersson]]"
   - "[[Åsa Björk]]"
 redaktionsutskott:
-  - "[Johannes Zeltner Wolff](../../personer/Johannes%20Zeltner%20Wolff.md)"
-  - "[Emil Kling](../../personer/Emil%20Kling.md)"
+  - "[[Johannes Zeltner Wolff]]"
+  - "[[Emil Kling]]"
   - "[[Marcus Gidekull]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2014

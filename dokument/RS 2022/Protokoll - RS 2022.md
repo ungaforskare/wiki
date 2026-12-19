@@ -2,23 +2,23 @@
 start: 2022-11-12
 end: 2022-11-13
 mötesordförande:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
+  - "[[David Andersson]]"
 mötessekreterare:
-  - "[Bahar Safari](../../personer/Bahar%20Safari.md)"
+  - "[[Bahar Safari]]"
 platser:
-  - "[Katedralskolan Linköping](../../skolor/Katedralskolan%20Linköping.md)"
+  - "[[Katedralskolan Linköping]]"
 orter:
   - "[[Linköping]]"
 justerare:
-  - "[Julia Mårtensson](../../personer/Julia%20Mårtensson.md)"
+  - "[[Julia Mårtensson]]"
   - "[[Alice Evertsson]]"
 rösträknare:
-  - "[Julia Mårtensson](../../personer/Julia%20Mårtensson.md)"
+  - "[[Julia Mårtensson]]"
   - "[[Alice Evertsson]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
-  - "[David Andersson](../../personer/David%20Andersson.md)"
-  - "[Bahar Safari](../../personer/Bahar%20Safari.md)"
+  - "[[David Andersson]]"
+  - "[[Bahar Safari]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2023
 kategorier:
