@@ -25,6 +25,8 @@ properties:
     displayName: Orter
   skolor:
     displayName: Skolor
+  ämnen:
+    displayName: Ämnen
 views:
   - type: table
     name: Verksamheter
@@ -62,6 +64,7 @@ views:
       - distrikt
       - orter
       - skolor
+      - ämnen
     sort:
       - property: start
         direction: ASC
@@ -82,6 +85,23 @@ views:
       - property: start
         direction: ASC
   - type: table
+    name: Föreningar per ämne
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - ämnen
+    groupBy:
+      property: ämnen
+      direction: ASC
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - orter
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
     name: Distriktets föreningar
     filters:
       and:
@@ -96,6 +116,7 @@ views:
       - distrikt
       - orter
       - skolor
+      - ämnen
     sort:
       - property: start
         direction: ASC

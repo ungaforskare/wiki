@@ -42,6 +42,7 @@
     "nyval": "multitext",
     "omval": "multitext",
     "utfall": "multitext",
-    "skolor": "multitext"
+    "skolor": "multitext",
+    "ämnen": "multitext"
   }
 }

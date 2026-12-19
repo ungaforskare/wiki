@@ -10,6 +10,8 @@ skolor:
   - "[[LiU (Linköpings Universitet)]]"
 orter:
   - "[[Linköping]]"
+ämnen:
+  - datavetenskap
 källor:
   - "[[Lysator (Unga Forskares webbplats 1995-1998)]]"
   - "[[Lysator - Kalendarium 1998]]"
@@ -20,6 +22,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: LiU enligt brödtexten. Orter: Linköping via skolan LiU. -->
+<!-- Ämnen: datavetenskap enligt brödtexten (Linköpings Universitets datorförening). -->
 
 Linköpings Universitets datorförening [LiU](../skolor/LiU%20(Linköpings%20Universitet).md)
 
