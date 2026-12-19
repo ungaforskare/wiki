@@ -19,6 +19,14 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1995
+bilagetyper:
+  - budget
+  - motion
+  - nyregistrering
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

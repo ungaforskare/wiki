@@ -23,6 +23,22 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2025
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+dokumenttyper:
+  - avregistrering
+  - beslutsuppföljning
+  - proposition
+  - röstlängd
+  - utredning
+  - valberedningens förslag
+  - verksamhetsberättelse
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

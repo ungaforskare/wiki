@@ -20,6 +20,18 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2000
 fs_storlek: 13
+bilagetyper:
+  - budget
+  - motion
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+  - yrkande
+  - övrig fråga
+dokumenttyper:
+  - röstlängd
+  - yrkande
+  - övrig fråga
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

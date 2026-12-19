@@ -29,6 +29,17 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2002
 fs_storlek: 13
+bilagetyper:
+  - avregistrering
+  - budget
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper:
+  - avregistrering
+  - föreningsförteckning
+  - röstlängd
+  - stadgar
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

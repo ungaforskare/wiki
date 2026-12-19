@@ -19,6 +19,20 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1991
+bilagetyper:
+  - avregistrering
+  - budget
+  - föredragningslista
+  - nyregistrering
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper:
+  - avregistrering
+  - nyregistrering
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

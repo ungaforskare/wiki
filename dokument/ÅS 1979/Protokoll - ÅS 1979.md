@@ -17,6 +17,14 @@ rösträknare:
   - "[[Märta Henningsson]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper:
+  - budget
+  - föredragningslista
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

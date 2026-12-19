@@ -21,6 +21,17 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2021
 fs_storlek: 8
+bilagetyper:
+  - avregistrering
+  - bilaga
+  - föredragningslista
+  - proposition
+  - röstlängd
+  - utredning
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - yrkande
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

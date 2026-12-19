@@ -17,6 +17,11 @@ rösträknare:
   - "[[Jonas Rengård]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper:
+  - föredragningslista
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper: []
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

@@ -27,6 +27,25 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2013
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - budget
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper:
+  - avregistrering
+  - beslutsuppföljning
+  - budget
+  - proposition
+  - röstlängd
+  - utredning
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

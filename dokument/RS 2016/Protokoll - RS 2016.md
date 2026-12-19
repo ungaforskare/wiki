@@ -25,6 +25,17 @@ redaktionsutskott:
   - "[[Linnea Suomenniemi]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2017
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - budget
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

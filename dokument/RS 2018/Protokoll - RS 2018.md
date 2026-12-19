@@ -27,6 +27,15 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2019
 fs_storlek: 9
+bilagetyper:
+  - avregistrering
+  - bilaga
+  - proposition
+  - röstlängd
+  - utredning
+  - verksamhetsberättelse
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

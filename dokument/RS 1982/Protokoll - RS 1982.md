@@ -17,6 +17,13 @@ rösträknare:
   - "[[Maria Nilsson]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper:
+  - föredragningslista
+  - röstlängd
+  - stadgar
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

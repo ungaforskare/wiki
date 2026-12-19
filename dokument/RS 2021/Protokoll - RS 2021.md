@@ -23,6 +23,16 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2022
 fs_storlek: 10
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

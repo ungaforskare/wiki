@@ -20,6 +20,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1999
 fs_storlek: 11
+bilagetyper:
+  - budget
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper:
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

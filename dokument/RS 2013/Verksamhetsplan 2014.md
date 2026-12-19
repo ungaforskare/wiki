@@ -1,3 +1,11 @@
+---
+start: 2014-01-01
+end: 2014-12-31
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[verksamhetsplan]]"
+---
+
 # Verksamhetsplan 2014
 
 <!-- Bilaga 12 (Verksamhetsplansproposition). Dokumentansvarig: Gustav Johansson, 2013-09-29. -->

@@ -3,6 +3,7 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
+  saknas: 'if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])'
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
@@ -24,6 +25,12 @@ properties:
     displayName: Medlemmar
   antal_föreningar:
     displayName: Föreningar
+  bilagetyper:
+    displayName: I bilagelistan
+  dokumenttyper:
+    displayName: Har
+  formula.saknas:
+    displayName: Saknar
 views:
   - type: table
     name: Stämmor
@@ -67,6 +74,46 @@ views:
       - file.name
       - antal_medlemmar
       - antal_föreningar
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stämmornas dokument
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+    order:
+      - file.name
+      - formula.år
+      - bilagetyper
+      - dokumenttyper
+      - formula.saknas
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stämmor med verksamhetsberättelse
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+        - if(dokumenttyper, dokumenttyper.contains("verksamhetsberättelse"), false)
+    order:
+      - file.name
+      - formula.år
+      - dokumenttyper
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stämmor utan verksamhetsberättelse
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+        - if(dokumenttyper, !dokumenttyper.contains("verksamhetsberättelse"), true)
+    order:
+      - file.name
+      - formula.år
+      - dokumenttyper
     sort:
       - property: start
         direction: ASC

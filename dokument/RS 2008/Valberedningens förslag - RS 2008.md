@@ -1,3 +1,10 @@
+---
+år: 2008
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[valberedningens förslag]]"
+---
+
 ## Val av förbundsordförande
 
 >[!yrkande]

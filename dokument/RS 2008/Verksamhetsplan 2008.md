@@ -1,3 +1,11 @@
+---
+start: 2008-01-01
+end: 2008-12-31
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[verksamhetsplan]]"
+---
+
 # Verksamhetsplan 2008
 
 ## Inledning

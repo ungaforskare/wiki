@@ -15,6 +15,11 @@ justerare:
 rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper:
+  - budget
+  - verksamhetsberättelse
+  - verksamhetsplan
+dokumenttyper: []
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

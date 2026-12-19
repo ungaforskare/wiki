@@ -18,6 +18,19 @@ rösträknare:
 medlemsavgift: 0
 medlemsavgiftsår: 2001
 fs_storlek: 11
+bilagetyper:
+  - budget
+  - motion
+  - röstlängd
+  - stadgar
+  - verksamhetsberättelse
+  - verksamhetsplan
+  - yrkande
+  - övrig fråga
+dokumenttyper:
+  - motion
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
