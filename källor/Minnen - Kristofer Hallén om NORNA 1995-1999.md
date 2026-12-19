@@ -7,6 +7,7 @@ kategorier:
   - källa
   - minnen
 ---
+
 Egna minnen nedskrivna i december 2026 av [Kristofer Hallén](../personer/Kristofer%20Hallén.md), som var med på [NORNA](../verksamheter/NORNA%20(Nordiska%20naturvetenskapliga%20ungdomsveckan).md) från 1995 till omkring 1999: först som deltagare 1995, sedan som ledare och de sista åren som ansvarig.
 
 Uppgifterna är nedskrivna ur minnet ungefär 30 år efteråt. Det som Kristofer själv markerat som osäkert står som osäkert nedan.

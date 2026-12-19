@@ -45,8 +45,11 @@ kategorier:
 ## Riksstämman
 
 20. Riksstämman är förbundets högsta beslutande organ. Stämman ska hållas varje år och senast före maj månads utgång.
+
 21. Riksstämman skall ge tillfälle till samvaro och kontakt mellan föreningarnas medlemmar och förbundets och distriktens representanter.
+
 22. Vid riksstämman har alla medlemmar, förbundsstyrelsens ledamöter och revisorer rätt att närvara, yttra sig och ställa förslag.
+
 23. Till riksstämman får varje distrikt sända ett ombud och föreningarna får sända ombud i nedanstående omfattning.
     - 1 ombud för upp till och med 25 medlemmar
     - 2 ombud för 26–75 medlemmar
@@ -55,8 +58,11 @@ kategorier:
     - 5 ombud för 176 medlemmar och därutöver
 
     Till grund för denna räkningen ligger det medlemsantal vid föregående års utgång som rapporterats till förbundet. Därvid medräknas samtliga medlemmar oavsett ålder.
+
 24. Endast ombuden är röstberättigade vid riksstämman. Varje ombud har en röst. Röstande genom fullmakt är inte tillåtet. Varje person kan inneha maximalt en (1) röst.
+
 25. Stämman är beslutsmässig om skriftlig kallelse har avsänts till föreningarna och distrikten senast en månad före stämman. Stämmohandlingarna skall ha avsänds till föreningarna och distrikten senast fjorton dagar före stämman.
+
 26. Följande ärenden skall alltid behandlas av riksstämman
     - Verksamhets och revisionsberättelse
     - Resultat- och balansräkning
@@ -68,8 +74,11 @@ kategorier:
     - Fastställande av avgifter
     - Motioner
     - Övriga frågor
+
 27. Inför riksstämman har medlemmar, föreningar, distrikt rätt att lämna motioner. Motion skall ha inkommit senas fyra veckor före riksstämman.
+
 28. Beslut som tas under övriga frågor måste ha två tredjedels majoritet.
+
 29. Extra riksstämma skall utlysas av styrelsen om denna beslutar detta eller om revisorerna eller minst fem föreningar kräver det. Extra riksstämma får endast besluta i de ärenden som uttryckligen angivits i kallelsen. Kallelse och beslutsunderlag skall ha utsänts till föreningar och distrikt minst en månad i förväg
 
 ## Styrelse och revisorer
