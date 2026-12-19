@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2023
 namn: Åsiktsprofil 2024
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 13 till RS 2023 ("Unga Forskares åsiktsprofil", dokumentansvarig Marina Peltonen, 2023-09-19, rev "Slutgiltig"). -->

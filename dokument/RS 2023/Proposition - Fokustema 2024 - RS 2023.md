@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2023
 namn: Fokustema 2024
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 14 till RS 2023 (Proposition — Fokustema 2024, dokumentansvariga Julia Qiu och Esan Mowlér, 2023-10-08, rev "Slutgiltig"). -->

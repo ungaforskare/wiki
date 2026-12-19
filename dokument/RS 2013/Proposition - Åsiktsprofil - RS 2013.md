@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2013
 namn: Åsiktsprofil
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2013]]"
 ---
 
 Dokumentansvarig: [Karl Larsson](../../personer/Karl%20Larsson.md), 2013-09-12

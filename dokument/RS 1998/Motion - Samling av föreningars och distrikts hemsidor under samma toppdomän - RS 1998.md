@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 1998
 namn: Samling av föreningars och distrikts hemsidor under samma toppdomän
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 1998]]"
 ---
 
 <!-- Bilaga 7 till protokollet. Motionen är skriven på en blankett ("Motion till Förbundet Unga Forskares riksstämma 1998"). Rubriken är hämtad från protokollets §14. -->

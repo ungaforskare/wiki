@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2023
 namn: Ordförande i den nationella valberedningen
+utfall:
+  - ej behandlad
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 20 (motion) och 21 (motionssvar, dokumentansvarig Jonathan Jilg, 2023-10-10, rev "Slutgiltig") till RS 2023. OCR: "8 4.6.1."; rättat till "§4.6.1.". -->

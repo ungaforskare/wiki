@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2023
 namn: Medlemsavgift 2024
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 15 till RS 2023 (Proposition — Medlemsavgift 2024, dokumentansvarig Max Vinger, 2023-10-08, rev "Slutgiltig"). OCR: "O kr"; rättat till "0 kr". -->

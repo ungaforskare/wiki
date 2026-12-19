@@ -7,6 +7,10 @@ kategorier:
   - motion
 år: 2013
 namn: Införande av paragrafer gällande nationella verksamheter i stadgarna
+utfall:
+  - avslag
+källor:
+  - "[[Protokoll - RS 2013]]"
 ---
 
 Dokumentansvarig: [[Andrea Träger]], 2013-10-18

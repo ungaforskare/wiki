@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2015
 namn: Medlemsstöd
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2015]]"
 ---
 
 <!-- Bilaga 12 till RS 2015. -->

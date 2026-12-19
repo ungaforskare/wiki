@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2023
 namn: Prioritera samarbeten med ungdomsorganisationer inom STEM
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 26 (motion), 27 (motionssvar, dokumentansvarig Max Robertsson, 2023-10-10, rev "Slutgiltig") och 30 (tilläggsmotion, dokumentansvariga Viktor Sundström och Benjamin Verbeek, 2023-11-11, rev "Slutgiltig") till RS 2023. OCR: "unrgdomsorganisationer"; rättat. Motionssvarets rubrik är delvis oläslig i OCR-texten ("TSEK Prioritera samarbeten med ungdomsorganisationer"); rubriken följer bilagelistan. -->

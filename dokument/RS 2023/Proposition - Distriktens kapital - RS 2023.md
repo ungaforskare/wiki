@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2023
 namn: Distriktens kapital
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 19 till RS 2023 (Proposition — Distriktens kapital, dokumentansvarig Max Robertsson, 2023-10-08, rev "Slutgiltig"). -->

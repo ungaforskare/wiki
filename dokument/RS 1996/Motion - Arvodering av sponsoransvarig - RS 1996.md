@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 1996
 namn: Arvodering av sponsoransvarig
+utfall:
+  - avslag
+källor:
+  - "[[Protokoll - RS 1996]]"
 ---
 
 <!-- Bilaga 14 till protokollet (motion 3). Rubrik i källan: "Motion till Förbundet Unga Forskares Riksstämma 16-19 maj 1996". -->

@@ -1,8 +1,15 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
+  - "[[Valberedningen]]"
 kategorier:
   - proposition
 år: 2023
 namn: Arvodering av förbundsordförande och vice
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 16 till RS 2023 (Proposition — Arvodering av förbundsordförande och vice, dokumentansvariga Max Vinger, Max Robertsson och Hugo Backlund, 2023-09-21, rev "Slutgiltig"). Underbilagorna finns i egna filer: [Arvoderingsbestämmelser - RS 2023](Arvoderingsbestämmelser%20-%20RS%202023.md) (bilaga 17) och [Utredning - Arvodering av förbundsstyrelsen - RS 2023](Utredning%20-%20Arvodering%20av%20förbundsstyrelsen%20-%20RS%202023.md) (bilaga 18). OCR: "50960", "45946" och "2096"; tolkat som 50%, 45% och 20% (kontrollerat mot pdf:en). OCR: "510 år"; rättat till "5-10 år" (kontrollerat mot pdf:en). -->

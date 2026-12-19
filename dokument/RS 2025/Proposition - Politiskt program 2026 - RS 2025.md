@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2025
 namn: Politiskt program 2026
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2025]]"
 ---
 
 <!-- Bilaga D3 till RS 2025, "Fastställande av politiskt program" (sidhuvud "Politiskt program 2026", dokumentansvarig Förbundsstyrelsen, version "Fyra", revision "Slutgiltig"). OCR: "Oka"; rättat till "Öka". Fotnoten om STEM på båda sidorna står en gång, efter programmet. Avslutande punkt i rubrikerna 1–4 har tagits bort. "Detta uppnår samhället genom att..." (område 1–2) och "genom att:" (område 3–4) står så i källan. -->

@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2013
 namn: Tvååriga mandatperioder i förbundsstyrelsen
+utfall:
+  - avslag
+källor:
+  - "[[Protokoll - RS 2013]]"
 ---
 
 Dokumentansvarig: [David Andersson](../../personer/David%20Andersson.md), 2013-09-23

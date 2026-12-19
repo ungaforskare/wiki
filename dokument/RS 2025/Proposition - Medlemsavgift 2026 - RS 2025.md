@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2025
 namn: Medlemsavgift 2026
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2025]]"
 ---
 
 <!-- Bilaga D2 till RS 2025 (Proposition — Medlemsavgift 2026, dokumentansvarig Förbundsstyrelsen, 2025-09-28, rev "Slutgiltig"). Rubriken står med versaler i källan. OCR: "O kr"; rättat till "0 kr". -->

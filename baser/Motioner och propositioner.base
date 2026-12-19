@@ -1,0 +1,79 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("dokument")
+    - or:
+        - kategorier.contains("motion")
+        - kategorier.contains("proposition")
+formulas:
+  typ: if(kategorier.contains("motion"), "motion", "proposition")
+properties:
+  file.name:
+    displayName: Not
+  år:
+    displayName: År
+  namn:
+    displayName: Namn
+  formula.typ:
+    displayName: Typ
+  utfall:
+    displayName: Utfall
+  motionärer:
+    displayName: Motionärer
+  förslagsställare:
+    displayName: Förslagsställare
+views:
+  - type: table
+    name: Alla
+    order:
+      - år
+      - formula.typ
+      - file.name
+      - utfall
+      - motionärer
+      - förslagsställare
+    sort:
+      - property: år
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    summaries:
+      år: Unique
+  - type: table
+    name: Motioner
+    filters:
+      and:
+        - kategorier.contains("motion")
+    order:
+      - år
+      - file.name
+      - utfall
+      - motionärer
+    sort:
+      - property: år
+        direction: ASC
+  - type: table
+    name: Propositioner
+    filters:
+      and:
+        - kategorier.contains("proposition")
+    order:
+      - år
+      - file.name
+      - utfall
+      - förslagsställare
+    sort:
+      - property: år
+        direction: ASC
+  - type: table
+    name: Per utfall
+    groupBy:
+      property: utfall
+      direction: ASC
+    order:
+      - år
+      - formula.typ
+      - file.name
+    sort:
+      - property: år
+        direction: ASC

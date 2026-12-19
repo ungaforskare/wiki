@@ -5,6 +5,10 @@ kategorier:
   - motion
 år: 2023
 namn: Gör det enklare att få dela inlägg i Unga Forskares kanaler
+utfall:
+  - oklart
+källor:
+  - "[[Protokoll - RS 2023]]"
 ---
 
 <!-- Bilaga 24 (motion), 25 (motionssvar, dokumentansvariga Max Vinger och Marina Peltonen, 2023-10-10, rev "Slutgiltig") och 31 (tilläggsmotion, dokumentansvarig Ruth Risberg, 2023-11-11, rev "Slutgiltig") till RS 2023. Motionens rubrik är avhuggen i OCR-texten ("MOTION: GOR DET ENKLARE ATT FÅ INLAGG"), liksom motionssvarets ("MOTIONSSVAR — GÖR DET ENKLARE ATT FÅ"); rubrikerna är hämtade från bilagelistan. -->

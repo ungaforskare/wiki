@@ -6,6 +6,10 @@ kategorier:
   - motion
 år: 2015
 namn: Gör vegetarisk kost till FUF-norm
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2015]]"
 ---
 
 <!-- Bilaga 16 (motion, rev B, 2015-09-26) och 16a (motionssvar, rev A, 2015-10-13) till RS 2015. -->

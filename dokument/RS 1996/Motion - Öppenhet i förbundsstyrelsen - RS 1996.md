@@ -6,6 +6,10 @@ kategorier:
   - motion
 år: 1996
 namn: Öppenhet i förbundsstyrelsen
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 1996]]"
 ---
 
 <!-- Bilaga 10 till protokollet (motion 2). Motionen är handskriven på förbundets motionsblankett ("Motionsstop lördag 27 april") och avskriven från en skärmdump av pdf:en. Motionärerna framgår av protokollets §13. -->

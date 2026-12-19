@@ -8,6 +8,10 @@ kategorier:
   - motion
 år: 2019
 namn: Utreda tillsättning av halva styrelsen varje år
+utfall:
+  - jämkad
+källor:
+  - "[[Protokoll - RS 2019]]"
 ---
 
 <!-- Bilaga 15 (motion) och 15a (motionssvar) till RS 2019. Motionens rubrik saknas i OCR-texten; den är hämtad från bilagelistan. "Zörich" (OCR) rättat till "Zürich". -->

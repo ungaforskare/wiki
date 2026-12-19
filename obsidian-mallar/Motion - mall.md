@@ -4,4 +4,6 @@ kategorier:
   - motion
 år:
 namn:
+utfall:
+källor:
 ---

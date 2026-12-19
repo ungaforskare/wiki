@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2015
 namn: Rambudget
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2015]]"
 ---
 
 <!-- Bilaga 13 till RS 2015: "Rambudgetproposition 2016", daterad 2015-10-01. Tabellerna är återskapade ur OCR-texten. Minustecken som OCR läst som "—-" eller "=" har skrivits som "-" (summorna stämmer då med totalerna). -->

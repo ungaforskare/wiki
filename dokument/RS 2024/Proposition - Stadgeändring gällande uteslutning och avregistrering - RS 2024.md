@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2024
 namn: Stadgeändring gällande uteslutning och avregistrering
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2024]]"
 ---
 
 <!-- Bilaga D10 till RS 2024 (Proposition — Stadgeändring gällande uteslutning och avregistrering, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "Detta uppmärksammade", "som formellt avregistreras inte formellt bortförs" och "giltig som den" (att 6) står så i källan. -->

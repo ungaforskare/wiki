@@ -1,8 +1,14 @@
 ---
+förslagsställare:
+  - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
 år: 2013
 namn: Utvecklingsfonden
+utfall:
+  - bifall
+källor:
+  - "[[Protokoll - RS 2013]]"
 ---
 
 Dokumentansvarig: [Gustav Johansson](../../personer/Gustav%20Johansson.md), 2013-09-30
