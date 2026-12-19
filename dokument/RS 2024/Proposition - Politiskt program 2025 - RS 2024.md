@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2024
 namn: Politiskt program (åsiktsprofil) 2025
 utfall:
@@ -14,6 +15,8 @@ bilagenummer:
   - "D4"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 4.6"
 ---
 
 <!-- Bilaga D3 (Proposition: Politiskt program (åsiktsprofil) 2025, sidhuvud "Unga Forskares politiska program", dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltigt") och bilaga D4 (Förslag till politiskt program (åsiktsprofil) 2025, sidhuvud "Politiskt program 2025", ansvariga Brendan R. Joseph, Aleksander Berger, Marina Peltonen och Simon Åstrand, version "Fyra", revision "Slutlig version") till RS 2024. "åsiktprofilen", "har varit svåra", "fyra huvudområdet", "bilaga X" och "Att (3) Att …" står så i OCR-texten. OCR: "4,3."; rättat till "4.3.". Källan har "introduera"; rättat till "introducera" (kontrollerat mot pdf:en). Fotnoten om STEM på båda sidorna av D4 står en gång, efter programmet. Avslutande punkt i rubrikerna 1–4 och "..." efter "Avslutningsvis" har tagits bort. -->

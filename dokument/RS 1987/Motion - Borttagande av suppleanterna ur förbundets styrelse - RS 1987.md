@@ -2,6 +2,7 @@
 motionärer:
 kategorier:
   - motion
+  - "[[stadgar]]"
 år: 1987
 namn: Borttagande av suppleanterna ur förbundets styrelse
 utfall:
@@ -12,6 +13,8 @@ bilagenummer:
   - "7"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "§ 31"
 ---
 
 >[!warning]

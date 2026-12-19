@@ -34,6 +34,8 @@ dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Linnea Suomenniemi]]"
 ---
 
 <!-- Källan: "Protokoll till Unga Forskares Riksstämma 2022", dokumentansvarig Bahar Safari, daterat 2022-11-13, rev "Slutgiltig". Tid: (13:12) 2022-11-12 – 2022-11-13 (12:30). Plats: Katedralskolan, Linköping. Signaturblocket på första sidan (protokolljusterare Julia Mårtensson och Alice Evertsson, mötessekreterare Bahar Safari) och sidhuvudet på varje sida har tagits bort. Inflytandepunktsansvariga anges inte i källan. Redaktionsutskottet är mötesordföranden, mötessekreteraren och förbundsstyrelsens sekreterare (att 9); förbundsstyrelsens sekreterare namnges inte. -->

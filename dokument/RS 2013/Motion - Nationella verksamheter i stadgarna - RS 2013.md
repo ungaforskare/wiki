@@ -5,6 +5,7 @@ motionärer:
   - "[[Julia Bladh]]"
 kategorier:
   - motion
+  - "[[stadgar]]"
 år: 2013
 namn: Införande av paragrafer gällande nationella verksamheter i stadgarna
 utfall:
@@ -13,6 +14,8 @@ källor:
   - "[[Protokoll - RS 2013]]"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "okänt"
 ---
 
 Dokumentansvarig: [[Andrea Träger]], 2013-10-18

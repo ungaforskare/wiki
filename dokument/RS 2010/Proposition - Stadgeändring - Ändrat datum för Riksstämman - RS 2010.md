@@ -1,6 +1,7 @@
 ---
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2010
 namn: "Stadgeändring: Ändrat datum för Riksstämman"
 utfall:
@@ -11,6 +12,8 @@ bilagenummer:
   - "12"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "okänt"
 ---
 
 >[!warning]

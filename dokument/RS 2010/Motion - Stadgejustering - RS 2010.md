@@ -2,6 +2,7 @@
 motionärer:
 kategorier:
   - motion
+  - "[[stadgar]]"
 år: 2010
 namn: Stadgejustering
 utfall:
@@ -12,6 +13,9 @@ bilagenummer:
   - "22"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 1.3.2"
+  - "§ 3.4.1"
 ---
 
 >[!warning]

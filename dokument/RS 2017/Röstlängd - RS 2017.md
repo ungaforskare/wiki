@@ -1,5 +1,6 @@
 ---
 år: 2017
+antal_ombud: 34
 antal_föreningar: 14
 föreningar:
   - "[[WAWE (We Are W-Engineers)|WAWE]]"
@@ -43,7 +44,7 @@ dokumentstatus:
 9. [[Elfride Jande]] ([TBi-sektionen](../../föreningar/TBI-sektionen.md))
 10. [[Elin Luedtke]] ([Föreningen Energisystemteknologerna (FET)](../../föreningar/FET%20(Föreningen%20Energisystemteknologerna).md))
 11. [[Emma Sandqvist Wedin|Emma Sandqvist]] ([TBi-sektionen](../../föreningar/TBI-sektionen.md)) <!-- Troligen samma person som "Emma Sandqvist Wedin" i protokollets §9b (enligt redaktionen). -->
-12. [[Emma Svedenblad]] ([Unga Forskare Stockholm](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
+12. [Emma Svedenblad](../../personer/Emma%20Svedenblad.md) ([Unga Forskare Stockholm](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 13. [[Filip Rynkiewicz]] ([Alef Noll](../../föreningar/Alef%20Noll.md))
 14. [[Gustav Björk]] ([TBi-sektionen](../../föreningar/TBI-sektionen.md))
 15. [Jonathan Jilg](../../personer/Jonathan%20Jilg.md) ([UGUUF](../../föreningar/UGUUF%20(Utställningsgruppen%20och%20Utställarna).md))

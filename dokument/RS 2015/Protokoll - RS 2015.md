@@ -387,7 +387,7 @@ Bilaga 1. Mötesfunktionärer.
 >[!beslut]
 > RS beslutar
 >
-> att XLIX välja [[Johan Sannemo]], [Jenny Sedhed](../../personer/Jenny%20Sedhed.md) samt [[Emma Svedenblad]] till [valberedning](../../verksamheter/Valberedningen.md) för verksamhetsåret 2016
+> att XLIX välja [[Johan Sannemo]], [Jenny Sedhed](../../personer/Jenny%20Sedhed.md) samt [Emma Svedenblad](../../personer/Emma%20Svedenblad.md) till [valberedning](../../verksamheter/Valberedningen.md) för verksamhetsåret 2016
 
 ## §10 Övriga frågor
 

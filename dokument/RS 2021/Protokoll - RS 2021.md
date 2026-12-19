@@ -36,6 +36,8 @@ dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Karl Larsson]]"
 ---
 
 <!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "tio (10) personer" (§8c), för mandatperioden 2022–2023; förbundsordförande, vice förbundsordförande och åtta ledamöter valdes. -->

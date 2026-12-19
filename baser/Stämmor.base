@@ -7,6 +7,12 @@ formulas:
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
+  stadgeparagrafer:
+    displayName: Paragrafer
+  utfall:
+    displayName: Utfall
+  hedersmedlemmar:
+    displayName: Hedersmedlemmar
   file.name:
     displayName: Dokument
   formula.datum:
@@ -165,4 +171,32 @@ views:
       - platser
     sort:
       - property: start
+        direction: ASC
+  - type: table
+    name: Hedersmedlemmar
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - ")
+        - hedersmedlemmar
+    order:
+      - formula.år
+      - file.name
+      - hedersmedlemmar
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stadgarnas historik
+    filters:
+      and:
+        - stadgeparagrafer
+    order:
+      - år
+      - file.name
+      - utfall
+      - stadgeparagrafer
+    sort:
+      - property: år
+        direction: ASC
+      - property: file.name
         direction: ASC

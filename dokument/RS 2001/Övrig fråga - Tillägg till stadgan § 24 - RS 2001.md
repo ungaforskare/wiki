@@ -10,6 +10,10 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 2001]]"
+utfall:
+  - bifall
+stadgeparagrafer:
+  - "§ 24"
 ---
 
 ## Övrig fråga - Tillägg till stadgan § 24

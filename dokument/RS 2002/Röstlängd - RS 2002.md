@@ -1,5 +1,6 @@
 ---
 år: 2002
+antal_ombud: 24
 antal_föreningar: 14
 föreningar:
   - "[[Föreningen Newtons Lärljungar|Newtons Lärjungar]]"

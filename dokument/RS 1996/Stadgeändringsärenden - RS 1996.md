@@ -9,6 +9,14 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 1996]]"
+stadgeparagrafer:
+  - "§ 25"
+  - "§ 26"
+  - "§ 27"
+  - "§ 31"
+  - "§ 32"
+utfall:
+  - bifall
 ---
 
 ## Stadgeändringsärenden

@@ -1,6 +1,7 @@
 ---
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2010
 namn: "Stadgeändring: Kvalificerad revisor"
 utfall:
@@ -11,6 +12,8 @@ bilagenummer:
   - "9"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "okänt"
 ---
 
 >[!warning]

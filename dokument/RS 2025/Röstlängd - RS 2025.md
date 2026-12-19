@@ -1,5 +1,6 @@
 ---
 år: 2025
+antal_ombud: 58
 antal_föreningar: 26
 föreningar:
   - "[[Alef Noll]]"

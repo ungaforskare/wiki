@@ -1,6 +1,7 @@
 ---
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2011
 namn: Stadgerevision
 utfall:
@@ -11,6 +12,8 @@ bilagenummer:
   - "17"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "hela stadgan"
 ---
 
 >[!warning]

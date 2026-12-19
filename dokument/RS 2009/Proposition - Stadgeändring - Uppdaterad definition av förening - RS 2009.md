@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2009
 namn: "Stadgeändring: Uppdaterad definition av förening"
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "10"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 2.1"
 ---
 
 >[!warning]

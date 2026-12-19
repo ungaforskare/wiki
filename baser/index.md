@@ -14,7 +14,7 @@ Några vyer är gjorda för att bäddas in i en not och visar då det som hör t
 
 ### Ombud på stämmorna
 
-Röstlängderna, med de föreningar som hade ombud. Där röstlängden saknas men närvarolistan visar ombuden bygger röstlängdsnoten på närvarolistan, se [styleguiden](../STYLEGUIDE.md#dokumentstatus).
+Röstlängderna, med antalet ombud (`antal_ombud`, raderna i röstlängden) och de föreningar som hade ombud. RS 2013 saknar antal, eftersom underlaget bara innehåller röstkort 45–70. Där röstlängden saknas men närvarolistan visar ombuden bygger röstlängdsnoten på närvarolistan, se [styleguiden](../STYLEGUIDE.md#dokumentstatus).
 
 ### Föreningens historik
 
@@ -72,6 +72,14 @@ Underlaget för tidslinjerna i [Distrikt](../om/Distrikt.md) och [Verksamhetsgru
 ### Stämmor i orten
 
 Bäddas in i ortnoterna under `## Stämmor` med `![[Stämmor.base#Stämmor i orten]]`, och visar stämmorna vars protokoll har orten i `orter`.
+
+### Hedersmedlemmar
+
+De som utsågs till hedersmedlemmar, stämma för stämma (`hedersmedlemmar` på protokollet). Vyn är inbäddad i noten [Hedersmedlemmar](../verksamheter/Hedersmedlemmar.md), och en hedersmedlem får rollen "hedersmedlem" i vyn Personens dokument.
+
+### Stadgarnas historik
+
+Propositioner, motioner och andra förslag om stadgarna, med utfall och de paragrafer som ändrades (`stadgeparagrafer`). Paragrafnumren gäller stadgan som den såg ut det året och kan ha bytt nummer vid de nya stadgarna 1985 och 2004 och vid revisionerna 2011 och 2017. "hela stadgan" betyder en ny stadga eller en ändring genom hela stadgan, och "okänt" att förslaget inte finns i wikin. Ändringar av syftet (§ 1.2) och namnet krävde beslut på två stämmor i rad och står därför två gånger: 2011 och 2012, 2016 och 2017.
 
 ### Stämmornas dokument
 

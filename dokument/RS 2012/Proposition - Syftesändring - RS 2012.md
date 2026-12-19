@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2012
 namn: Syftesändring
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "12"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 1.2"
 ---
 
 <!-- Bilaga 12 till RS 2012. Rev A, säkerhet "Utkast". -->

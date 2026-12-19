@@ -1,5 +1,6 @@
 ---
 år: 2023
+antal_ombud: 54
 antal_föreningar: 20
 föreningar:
   - "[[GRUS (Geovetenskapliga Rådet för Uppsala Studenter)|GRUS]]"

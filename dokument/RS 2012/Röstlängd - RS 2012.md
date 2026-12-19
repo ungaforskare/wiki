@@ -1,5 +1,6 @@
 ---
 år: 2012
+antal_ombud: 27
 antal_föreningar: 17
 föreningar:
   - "[[Naturvetenskapliga Sällskapet]]"

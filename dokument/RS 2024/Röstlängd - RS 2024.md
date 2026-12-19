@@ -1,5 +1,6 @@
 ---
 år: 2024
+antal_ombud: 64
 antal_föreningar: 26
 föreningar:
   - "[[Alef Noll]]"

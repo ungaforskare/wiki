@@ -3,7 +3,7 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
-  roller: '[if(mötesordförande, if(mötesordförande.contains(this.file), "mötesordförande", ""), ""), if(mötessekreterare, if(mötessekreterare.contains(this.file), "mötessekreterare", ""), ""), if(justerare, if(justerare.contains(this.file), "justerare", ""), ""), if(rösträknare, if(rösträknare.contains(this.file), "rösträknare", ""), ""), if(redaktionsutskott, if(redaktionsutskott.contains(this.file), "redaktionsutskott", ""), ""), if(inflytandepunktsansvariga, if(inflytandepunktsansvariga.contains(this.file), "inflytandepunktsansvarig", ""), ""), if(motionärer, if(motionärer.contains(this.file), "motionär", ""), ""), if(förslagsställare, if(förslagsställare.contains(this.file), "förslagsställare", ""), "")].filter(value)'
+  roller: '[if(mötesordförande, if(mötesordförande.contains(this.file), "mötesordförande", ""), ""), if(mötessekreterare, if(mötessekreterare.contains(this.file), "mötessekreterare", ""), ""), if(justerare, if(justerare.contains(this.file), "justerare", ""), ""), if(rösträknare, if(rösträknare.contains(this.file), "rösträknare", ""), ""), if(redaktionsutskott, if(redaktionsutskott.contains(this.file), "redaktionsutskott", ""), ""), if(inflytandepunktsansvariga, if(inflytandepunktsansvariga.contains(this.file), "inflytandepunktsansvarig", ""), ""), if(motionärer, if(motionärer.contains(this.file), "motionär", ""), ""), if(förslagsställare, if(förslagsställare.contains(this.file), "förslagsställare", ""), ""), if(hedersmedlemmar, if(hedersmedlemmar.contains(this.file), "hedersmedlem", ""), "")].filter(value)'
 properties:
   file.name:
     displayName: Dokument

@@ -1,5 +1,6 @@
 ---
 år: 1991
+antal_ombud: 68
 antal_föreningar: 43
 föreningar:
   - "[[Föreningen för Botanik och Zoologi|Botanik & Zoologi]]"

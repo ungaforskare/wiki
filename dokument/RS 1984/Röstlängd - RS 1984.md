@@ -1,5 +1,6 @@
 ---
 år: 1984
+antal_ombud: 52
 antal_föreningar: 23
 föreningar:
   - "[[Diskaccessörerna]]"

@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2018
 namn: En ny arbetsstruktur inom styrelsen
 utfall:
@@ -13,6 +14,10 @@ bilagenummer:
   - "10"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "§ 3.2"
+  - "§ 4.6.2"
+  - "§ 5.8"
 ---
 
 >[!warning]

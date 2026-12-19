@@ -9,6 +9,8 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 1982]]"
+stadgeparagrafer:
+  - "§ 12"
 ---
 
 ## Stadgans § 12 efter beslut

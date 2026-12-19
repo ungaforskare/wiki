@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2024
 namn: Stadgeändring gällande uteslutning och avregistrering
 utfall:
@@ -13,6 +14,15 @@ bilagenummer:
   - "D10"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 8.1"
+  - "§ 8.1.1"
+  - "§ 8.1.2"
+  - "§ 8.1.3"
+  - "§ 8.2"
+  - "§ 8.2.1"
+  - "§ 8.2.3"
+  - "§ 8.3"
 ---
 
 <!-- Bilaga D10 till RS 2024 (Proposition — Stadgeändring gällande uteslutning och avregistrering, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "Detta uppmärksammade", "som formellt avregistreras inte formellt bortförs" och "giltig som den" (att 6) står så i källan. -->

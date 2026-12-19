@@ -9,6 +9,10 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 1985]]"
+stadgeparagrafer:
+  - "hela stadgan"
+utfall:
+  - jämkad
 ---
 
 ## Styrelsens förslag till ny förbundsstadga

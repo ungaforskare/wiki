@@ -60,6 +60,9 @@
     "bilagetyper": "multitext",
     "motioner": "multitext",
     "bilagenummer": "multitext",
-    "dokumentstatus": "multitext"
+    "dokumentstatus": "multitext",
+    "antal_ombud": "number",
+    "hedersmedlemmar": "multitext",
+    "stadgeparagrafer": "multitext"
   }
 }

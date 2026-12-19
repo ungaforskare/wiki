@@ -39,6 +39,11 @@ dokumenttyper:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Caroline Schagerholm]]"
+  - "[[Mikael Ingemyr]]"
+  - "[[Emil Kling]]"
+  - "[[Emma Svedenblad]]"
 ---
 
 <!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sex (6) personer exklusive förbundsordföranden" (§8b), för mandatperioden 2018–2019. -->
@@ -217,7 +222,7 @@ Bilaga 2. Röstlängd.
 >[!beslut]
 > RS beslutar
 >
-> att 8 utse [[Emma Svedenblad]], [Caroline Schagerholm](../../personer/Caroline%20Schagerholm.md) och [[Klara Carlström]] till valutskott med uppdrag att bereda förslag till valberedning 2018.
+> att 8 utse [Emma Svedenblad](../../personer/Emma%20Svedenblad.md), [Caroline Schagerholm](../../personer/Caroline%20Schagerholm.md) och [[Klara Carlström]] till valutskott med uppdrag att bereda förslag till valberedning 2018.
 
 > Valutskottet ska presentera sitt förslag för mötespresidiet senast söndag 2017-10-22 klockan 09:00.
 
@@ -575,7 +580,7 @@ Bilaga 16. Kandidaturer bakom valberedningens förslag till förtroendeposter
 
 > Den nyvalde förbundsordföranden [Linnea Suomenniemi](../../personer/Linnea%20Suomenniemi.md) avslutar Riksstämman 2017 klockan 13.49.
 >
-> Efter avslutandet tillkännager det verkställande utskottet att [Caroline Schagerholm](../../personer/Caroline%20Schagerholm.md), [Mikael Ingemyr](../../personer/Mikael%20Ingemyr.md), [Emil Kling](../../personer/Emil%20Kling.md) samt [[Emma Svedenblad]] utsetts till [Hedersmedlemmar](../../verksamheter/Hedersmedlemmar.md) i Unga Forskare, och får så ta emot ett plakat samt förbundets guldmedalj av den nyvalde förbundsordföranden.
+> Efter avslutandet tillkännager det verkställande utskottet att [Caroline Schagerholm](../../personer/Caroline%20Schagerholm.md), [Mikael Ingemyr](../../personer/Mikael%20Ingemyr.md), [Emil Kling](../../personer/Emil%20Kling.md) samt [Emma Svedenblad](../../personer/Emma%20Svedenblad.md) utsetts till [Hedersmedlemmar](../../verksamheter/Hedersmedlemmar.md) i Unga Forskare, och får så ta emot ett plakat samt förbundets guldmedalj av den nyvalde förbundsordföranden.
 
 ## BILAGOR TILL PROTOKOLLET
 

@@ -29,6 +29,8 @@ dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
+hedersmedlemmar:
+  - "[[Stig Ramel]]"
 ---
 
 <!-- Källan anger plats "Ultuna Lantbruksuniversitet, Uppsala", tid 27 maj 1995 kl. 13.30–17.20 och närvarande "se bilaga 1: närvaro- och ombudslista". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. -->

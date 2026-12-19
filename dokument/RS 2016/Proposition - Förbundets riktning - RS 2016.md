@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2016
 namn: Förbundets riktning
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "14"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "§ 1.2"
 ---
 
 >[!warning]

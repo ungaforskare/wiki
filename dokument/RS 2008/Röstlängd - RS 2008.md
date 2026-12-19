@@ -1,5 +1,6 @@
 ---
 år: 2008
+antal_ombud: 37
 antal_föreningar: 20
 föreningar:
   - "[[Dynamit]]"

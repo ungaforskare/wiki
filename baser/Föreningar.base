@@ -6,6 +6,8 @@ filters:
 formulas:
   händelse: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", if(file.name.startsWith("Röstlängd"), "ombud på stämman", "förteckning")))
 properties:
+  antal_ombud:
+    displayName: Ombud
   file.name:
     displayName: Lista
   år:
@@ -64,6 +66,7 @@ views:
         - formula.händelse == "ombud på stämman"
     order:
       - år
+      - antal_ombud
       - antal_föreningar
       - föreningar
     sort:

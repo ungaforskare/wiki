@@ -1,5 +1,6 @@
 ---
 år: 1979
+antal_ombud: 10
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[röstlängd]]"
