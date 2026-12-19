@@ -20,6 +20,12 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1998
 fs_storlek: 11
+dokumenttyper:
+  - budget
+  - motion
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

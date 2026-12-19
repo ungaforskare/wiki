@@ -28,6 +28,12 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2016
 fs_storlek: 7
+dokumenttyper:
+  - avregistrering
+  - beslutsuppföljning
+  - motion
+  - proposition
+  - verksamhetsberättelse
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

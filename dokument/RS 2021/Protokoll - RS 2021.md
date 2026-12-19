@@ -23,6 +23,7 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2022
 fs_storlek: 10
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

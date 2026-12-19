@@ -20,6 +20,8 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1997
 fs_storlek: 11
+dokumenttyper:
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

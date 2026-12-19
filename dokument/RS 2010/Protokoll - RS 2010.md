@@ -28,6 +28,7 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2010
 fs_storlek: 9
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

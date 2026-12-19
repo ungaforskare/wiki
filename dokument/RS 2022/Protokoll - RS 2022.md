@@ -21,6 +21,7 @@ redaktionsutskott:
   - "[[Bahar Safari]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2023
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

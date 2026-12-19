@@ -21,6 +21,7 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2021
 fs_storlek: 8
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

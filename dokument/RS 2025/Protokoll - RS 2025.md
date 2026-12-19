@@ -23,6 +23,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2026
 fs_storlek: 7
+dokumenttyper:
+  - avregistrering
+  - beslutsuppföljning
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

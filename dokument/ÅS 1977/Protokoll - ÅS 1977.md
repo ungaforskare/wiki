@@ -15,6 +15,8 @@ justerare:
 rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

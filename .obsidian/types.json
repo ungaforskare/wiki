@@ -55,6 +55,7 @@
     "nämns_först": "number",
     "nämns_sist": "number",
     "föreningstyper": "multitext",
-    "utbildningsformer": "multitext"
+    "utbildningsformer": "multitext",
+    "dokumenttyper": "multitext"
   }
 }

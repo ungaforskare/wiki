@@ -26,6 +26,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2008
 fs_storlek: 9
+dokumenttyper:
+  - avregistrering
+  - motion
+  - nyregistrering
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

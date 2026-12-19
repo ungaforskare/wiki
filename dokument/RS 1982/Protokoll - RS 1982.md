@@ -17,6 +17,7 @@ rösträknare:
   - "[[Maria Nilsson]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

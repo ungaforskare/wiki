@@ -27,6 +27,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2014
 fs_storlek: 8
+dokumenttyper:
+  - avregistrering
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

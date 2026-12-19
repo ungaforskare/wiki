@@ -24,6 +24,8 @@ properties:
     displayName: Medlemmar
   antal_föreningar:
     displayName: Föreningar
+  dokumenttyper:
+    displayName: Dokument i stämmans mapp
 views:
   - type: table
     name: Stämmor
@@ -67,6 +69,46 @@ views:
       - file.name
       - antal_medlemmar
       - antal_föreningar
+    sort:
+      - property: start
+        direction: ASC
+  # dokumenttyper skrivs av ett skript ur vilka dokument som finns i stämmans mapp i dokument/.
+  # Byt "verksamhetsberättelse" i de två sista vyerna mot en annan typ, t.ex. "röstlängd" eller "motion".
+  - type: table
+    name: Stämmornas dokument
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+    order:
+      - file.name
+      - formula.år
+      - dokumenttyper
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stämmor med verksamhetsberättelse
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+        - 'if(dokumenttyper, dokumenttyper.contains("verksamhetsberättelse"), false)'
+    order:
+      - file.name
+      - formula.år
+      - dokumenttyper
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Stämmor utan verksamhetsberättelse
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
+        - 'if(dokumenttyper, !dokumenttyper.contains("verksamhetsberättelse"), true)'
+    order:
+      - file.name
+      - formula.år
+      - dokumenttyper
     sort:
       - property: start
         direction: ASC

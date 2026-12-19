@@ -29,6 +29,7 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2005
 fs_storlek: 11
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

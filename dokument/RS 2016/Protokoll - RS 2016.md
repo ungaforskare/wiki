@@ -25,6 +25,7 @@ redaktionsutskott:
   - "[[Linnea Suomenniemi]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2017
+dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

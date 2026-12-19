@@ -28,6 +28,8 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2015
 fs_storlek: 7
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

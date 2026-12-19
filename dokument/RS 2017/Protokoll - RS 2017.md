@@ -24,6 +24,8 @@ redaktionsutskott:
   - "[[Karl Larsson]]"
   - "[[Izabella Remmert]]"
 fs_storlek: 7
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

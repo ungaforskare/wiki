@@ -29,6 +29,8 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2004
 fs_storlek: 13
+dokumenttyper:
+  - röstlängd
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
