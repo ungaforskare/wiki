@@ -6,7 +6,11 @@ aliases:
   - Unga Forskare Göteborgsdistriktet
 kategorier:
   - distrikt
+efterföljare:
+  - "[[UFV (Unga Forskare Väst)]]"
 ---
+
+<!-- Föregångare/efterföljare: Att UFG blev UFV omkring 2000 är en uppgift från en medlem; källa saknas i wikin. I dokumenten nämns UFG sist vid RS 2000 och UFV första gången i Verksamhetsberättelse 2000 (RS 2001), och Göteborgsföreningar står under UFV från RS 2002. -->
 
 ## Föreningar
 

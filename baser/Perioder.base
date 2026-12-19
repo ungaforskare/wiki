@@ -36,6 +36,10 @@ properties:
     displayName: Avregistrerad
   avregistreringsskäl:
     displayName: Skäl
+  föregångare:
+    displayName: Föregångare
+  efterföljare:
+    displayName: Efterföljare
 views:
   - type: table
     name: Verksamheter
@@ -58,6 +62,8 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - föregångare
+      - efterföljare
     sort:
       - property: start
         direction: ASC
