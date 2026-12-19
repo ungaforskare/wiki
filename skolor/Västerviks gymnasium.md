@@ -1,6 +1,14 @@
 ---
 kategorier:
   - skolor
+orter:
+  - "[[Västervik]]"
 föreningar:
-  - "[[../föreningar/WOUFF|WOUFF]]"
+  - "[[WOUFF]]"
 ---
+
+<!-- Orter: Västervik enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

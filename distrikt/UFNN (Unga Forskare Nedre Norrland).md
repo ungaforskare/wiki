@@ -17,3 +17,7 @@ källor:
 Unga Forskares Norrlandsdistrikt bildades 1984. Dess sätesort valdes till Umeå. Men i mars 1997 delades Norrlandsdistriket upp i Övre och Nedre Norrlandsdistriktet. UFNN innefattar Jämtlands, Västernorrlands och Västerbottens län. Skriver [Norrlandsbladet](../verksamheter/Norrlandsbladet.md) tillsammans med [UFÖN](UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 
 * 1997: Distriktet arrangerar [Riksstämman](../verksamheter/RS%20(Riksstämman).md) (RS-97). ([Lysator - Verksamhetsgrupperna 1997](../källor/Lysator%20-%20Verksamhetsgrupperna%201997.md))
+
+## Föreningar
+
+![[Perioder.base#Distriktets föreningar]]

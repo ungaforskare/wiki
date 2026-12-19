@@ -21,6 +21,10 @@ properties:
     displayName: Typ
   distrikt:
     displayName: Distrikt
+  orter:
+    displayName: Orter
+  skolor:
+    displayName: Skolor
 views:
   - type: table
     name: Verksamheter
@@ -55,6 +59,59 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - distrikt
+      - orter
+      - skolor
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Föreningar per distrikt
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - distrikt
+    groupBy:
+      property: distrikt
+      direction: ASC
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Distriktets föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - or:
+            - distrikt.contains(this.file)
+            - file.hasLink(this.file)
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - distrikt
+      - orter
+      - skolor
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Skolans föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - or:
+            - skolor.contains(this.file)
+            - file.hasLink(this.file)
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - orter
       - distrikt
     sort:
       - property: start

@@ -41,3 +41,7 @@ Distriktets verksamhetsberättelser finns bevarade för fyra år på [Lysator](.
 Förändring från 1994 till 1997: från tolv arrangemang och en riksstämma med 130 deltagare till sex arrangemang och uttryckligt inställda kurser. Nedgången i föreningsantal (34 → 23 mellan 1995 och 1996) och den inställda distriktsstämman 1996 är dokumenterade flera år innan förbundet centralt diskuterade medlemstappet som en kris 2002.
 
 **Hans Sundkvist**, kursledare vid riksstämman 1994, anges i 1994 års berättelse som en av UFÖS grundare. Distriktets grundningsår framgår inte av berättelserna. **Michael Källman**, tidigare ordförande, höll en tillbakablick över distriktets historia vid TetraQursen 1996 — den enda kända sammanställningen från perioden; inget underlag är känt bevarat.
+
+## Föreningar
+
+![[Perioder.base#Distriktets föreningar]]

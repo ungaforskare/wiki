@@ -7,3 +7,7 @@ aliases:
 kategorier:
   - distrikt
 ---
+
+## Föreningar
+
+![[Perioder.base#Distriktets föreningar]]

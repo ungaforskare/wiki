@@ -13,3 +13,7 @@ källor:
 ---
 
 * 1995: Ett trettiotal föreningar i Uppsala, Gävle och trakten däromkring. Distriktet arrangerar [Riksstämman](../verksamheter/RS%20(Riksstämman).md) i maj. Ordförande [[Benjamin Bakall]]. ([Lysator - UFCX](../källor/Lysator%20-%20UFCX.md))
+
+## Föreningar
+
+![[Perioder.base#Distriktets föreningar]]
