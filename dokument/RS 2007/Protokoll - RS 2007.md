@@ -23,10 +23,15 @@ redaktionsutskott:
   - "[[Anna Alfredsson]]"
   - "[[Ulrika Forsberg]]"
   - "[[Sara Modigh]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2007
+fs_storlek: 10
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "en ordförande och 9 ledamöter" (§18). -->
 
 **Plats:** [[Munkaskog]], [[Jönköping]]
 

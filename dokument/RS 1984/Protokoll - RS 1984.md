@@ -17,10 +17,14 @@ rösträknare:
   - "[[Eva Ekstig]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1984
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: "inga avgifter skall tas ut" (§17); året anges inte i källan. -->
 
 <!-- Källan anger "Protokoll fört vid ordinarie riksstämma med Förbundet Unga Forskare, Kulturkvarteret S:t Gertrud, Bagersalen, Bagersgatan, Malmö", datum 1984-05-05, lördag, tid 13.45-16.43 och närvarande "Se bilaga 1". Paragrafrubrikerna står i källan i en vänstermarginal bredvid texten. Sidhuvudet "RS84" och signaturblocket (vid protokollet, justerat, mötesordförande) är borttagna. -->
 

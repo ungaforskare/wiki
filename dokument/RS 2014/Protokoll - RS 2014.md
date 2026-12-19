@@ -25,10 +25,15 @@ redaktionsutskott:
   - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
   - "[[Toomas Liiv]]"
   - "[Yi-Hua Zhang](../../personer/Yi-Hua%20Zhang.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2015
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: rubriken i §7 anger 2014, men beslutet gäller 2015. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sex (6) personer borträknat ordförande" (§10b). -->
 
 <!-- Källan numrerar besluten med romerska siffror (I–LXV) "för att skilja numreringen från den i beslutsunderlaget". Till skillnad från RS 2013 behålls numren här, eftersom flera beslut hänvisar till varandra med dem (t.ex. "enligt att XXIX, XXX och XXXI"). Referenser med arabiska siffror (att 10, att 21, att 22 …) syftar på att-satser i beslutsunderlaget. -->
 

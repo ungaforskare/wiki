@@ -19,10 +19,15 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[David Andersson](../../personer/David%20Andersson.md)"
   - "[[Alexander Simko]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2024
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8) personer" (§8c), för verksamhetsåren 2024–2025; förbundsordförande, vice förbundsordförande och sex ledamöter valdes. -->
 
 <!-- Källan: "Protokoll: Unga Forskares Riksstämma 2023", dokumentansvarig Alexander Simko, daterat 2023-11-12, rev "Slutgiltig". Tid: 2023-11-11 – 2023-11-12. Plats: Katedralskolan, Linköping. Signaturblocket på första sidan (justerare Christine Der Danielian och Lycke Dyfverman, mötesordförande David Andersson, mötessekreterare Alexander Simko), sidhuvudet på varje sida och inledningen "Om protokollet" har tagits bort. Inflytandepunktsansvariga anges inte i källan. Redaktionsutskottet är mötesordföranden, mötessekreteraren och förbundsstyrelsens ordförande (att 9); förbundsstyrelsens ordförande namnges inte. -->
 

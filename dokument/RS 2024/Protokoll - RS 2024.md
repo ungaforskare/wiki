@@ -20,10 +20,15 @@ redaktionsutskott:
   - "[David Andersson](../../personer/David%20Andersson.md)"
   - "[[Emily Yao]]"
   - "[Julia Qiu](../../personer/Julia%20Qiu.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2025
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sju (7) personer" (§8c), för verksamhetsåren 2024–2025, efter att en vald ledamot avsagt sig uppdraget. -->
 
 <!-- Källan: "Dagordning: Unga Forskares Riksstämma 2024" (protokollet har dagordningens sidhuvud), dokumentansvarig Emily Yao, daterat 2024-11-25, rev "Slutgiltig". Tid: 2024-11-16 – 2024-11-17. Plats: Katedralskolan, Linköping. Signaturblocket på första sidan (justerare Leonard Bengtsson och Elisa Carnö, mötesordförande David Andersson, mötessekreterare Emily Yao), sidhuvudet på varje sida och inledningen "Om protokollet" har tagits bort. Inflytandepunktsansvariga anges inte i källan. Redaktionsutskottet är mötesordföranden, mötessekreteraren och förbundsordföranden (att 9); förbundsordföranden Julia Qiu nämns i §1 och §11. -->
 

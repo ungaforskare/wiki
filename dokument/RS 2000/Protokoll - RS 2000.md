@@ -17,10 +17,15 @@ rösträknare:
   - "[Erik Frick](../../personer/Erik%20Frick.md)"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 2000
+fs_storlek: 13
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "tretton (13) ledamöter" (§22); tolv ledamöter valdes utöver förbundsordföranden, totalt 13. -->
 
 <!-- Källan anger tid 30 april 2000, 9.30-12.00, 13.00-15.00 och närvarande "Se bilaga 1". Signaturblocken (initialer på varje sida, namnteckningar på sista sidan) är borttagna. Personernas hemorter efter namnen i §23 är borttagna (inga personuppgifter utöver namn, se CONTRIBUTING.md). -->
 

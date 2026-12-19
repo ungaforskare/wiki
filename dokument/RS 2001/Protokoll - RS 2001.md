@@ -15,10 +15,15 @@ justerare:
 rösträknare:
   - "[Tobias Bladini](../../personer/Tobias%20Bladini.md)"
   - "[Elisabet Nilebäck](../../personer/Elisabet%20Nilebäck.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2001
+fs_storlek: 11
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "elva (11) ledamöter" (§22); tio ledamöter valdes utöver förbundsordföranden, totalt 11. -->
 
 <!-- Källan anger tid 26 maj 2001, 09.30-13.00, 14.15-20.00. Personernas hemorter efter namnen är borttagna (inga personuppgifter utöver namn, se CONTRIBUTING.md). -->
 

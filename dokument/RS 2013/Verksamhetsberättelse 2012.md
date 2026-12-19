@@ -1,3 +1,15 @@
+---
+start: 2012-01-01
+end: 2012-12-31
+antal_medlemmar: 2934
+antal_föreningar: 67
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[verksamhetsberättelse]]"
+---
+
+<!-- Nyckeltal: Källan anger inget totalt medlemsantal. Talen är indikatorerna 2.2.1 "Antalet bidragsgrundande medlemmar" och 2.2.2 "Antalet lokalavdelningar" under Måluppfyllelse 2012. -->
+
 # Förbundet Unga Forskares verksamhetsberättelse 2012
 
 <!-- Bilaga 5 till RS 2013. Källan är en layoutad broschyr med bilder; OCR-texten innehåller mycket brus från bilder och spalter, som har tagits bort. Avsnittsrubrikerna i källan inleds med anfanger (stora initialer) som OCR ofta tappat ("ytt år" → "Nytt år"); de har återställts där ordet är entydigt. Rubriker som helt saknas i OCR-texten är tillagda och markerade med en kommentar. -->

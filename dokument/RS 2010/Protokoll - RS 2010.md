@@ -25,10 +25,15 @@ redaktionsutskott:
   - "[[Alexander Sehlström]]"
   - "[[Hanna Modin]]"
   - "[[Louise Wallin]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2010
+fs_storlek: 9
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: beslutet i §7 anger inget år; rubriken anger 2010. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8)" ledamöter (§10b); åtta ledamöter valdes utöver förbundsordföranden. -->
 
 ## §1 Riksstämmans öppnande
 

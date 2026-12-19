@@ -1,6 +1,8 @@
 ---
 start: 2023-01-01
 end: 2023-12-31
+antal_medlemmar: 7496
+antal_föreningar: 51
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"

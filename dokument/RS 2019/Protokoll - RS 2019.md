@@ -28,10 +28,15 @@ redaktionsutskott:
   - "[Tove Verner-Carlsson](../../personer/Tove%20Verner-Carlsson.md)"
   - "[[Alexandra Polyakova]]"
   - "[David Andersson](../../personer/David%20Andersson.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2020
+fs_storlek: 8
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "åtta (8) personer" (§10c), för mandatperioden 2020–2021; förbundsordförande, vice förbundsordförande och sex ledamöter valdes. -->
 
 <!-- Källan: "Protokoll för Unga Forskares Riksstämma 2019", dokumentansvarig Alexandra Polyakova, daterat 2019-11-10, rev "Slutgiltig". Signaturblocket på första sidan (justerare Mattias Akke och Erik Hartman, mötesordförande Tove Verner Carlsson, mötessekreterare Alexandra Polyakova) har tagits bort. David Andersson var tillfällig mötessekreterare (att 3). Hektor Einarsson valdes till rösträknare i stället för Erik Hartman (att 15). Redaktionsutskottet är mötesordföranden och mötessekreterarna (att 11). Källan stavar mötesordföranden både "Tove Verner-Carlsson" och "Tove Verner Carlsson"; här används "Verner-Carlsson" som i tidigare protokoll. -->
 

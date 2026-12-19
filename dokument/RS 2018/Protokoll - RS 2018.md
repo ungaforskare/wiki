@@ -24,10 +24,15 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[Tobias Nilsson](../../personer/Tobias%20Nilsson.md)"
   - "[Moa Larsson](../../personer/Moa%20Larsson.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2019
+fs_storlek: 9
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: Medlemsavgift: avgiften härleddes "genom principen för Ant Colony Optimization" (§6); ingen formel återges. fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "nio (9) personer inräknat ordförande" (§9b), för verksamhetsåret 2019. -->
 
 <!-- Källan: "Protokoll för Riksstämman 2018", dokumentansvarig Moa Larsson, daterat 2018-10-18 (före stämman, så som i källan), rev "0" (OCR läste "1]" på sid 3; kontrollerat mot pdf:en). Bilagelistan står i källan direkt efter föredragningslistan; den har flyttats till slutet. Röstlängden (sidan efter protokollet) var roterad och oläslig i OCR-texten; den är avskriven från en skärmdump. -->
 

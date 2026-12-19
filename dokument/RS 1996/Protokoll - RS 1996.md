@@ -17,6 +17,8 @@ rösträknare:
   - "[Jesper Friis](../../personer/Jesper%20Friis.md)"
 inflytandepunktsansvariga:
 redaktionsutskott:
+medlemsavgift: 0
+medlemsavgiftsår: 1996
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

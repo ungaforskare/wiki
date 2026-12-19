@@ -23,10 +23,15 @@ redaktionsutskott:
   - "[[Anders Lundberg]]"
   - "[Martin Lennartsson](../../personer/Martin%20Lennartsson.md)"
   - "[[Irma Ortega]]"
+medlemsavgift: 0
+medlemsavgiftsår: 2008
+fs_storlek: 9
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "nio (9) personer" (§18b); åtta ledamöter valdes utöver förbundsordföranden. -->
 
 **Plats:** [[Strandgården]], [[Halmstad]]
 

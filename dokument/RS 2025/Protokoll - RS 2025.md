@@ -20,10 +20,15 @@ redaktionsutskott:
   - "[[Ambjörn Joki]]"
   - "[[Emily Yao]]"
   - "[Julia Qiu](../../personer/Julia%20Qiu.md)"
+medlemsavgift: 0
+medlemsavgiftsår: 2026
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sju (7) personer" (§8c), för verksamhetsåren 2026–2027; förbundsordförande, vice förbundsordförande och fem ledamöter valdes. -->
 
 <!-- Källan: "Dagordning: Unga Forskares Riksstämma 2025" (protokollet har dagordningens sidhuvud), dokumentansvarig Emily Yao, daterat 2025-11-27, rev "Slutgiltig". Tid: 2025-11-08 – 2025-11-09. Plats: Katedralskolan, Linköping. Signaturblocket på första sidan (justerare Sanna Mårtensson och Nym Bökman, mötesordförande Ambjörn Joki, mötessekreterare Emily Yao), sidhuvudet på varje sida och inledningen "Om protokollet" har tagits bort. Inflytandepunktsansvariga anges inte i källan. Redaktionsutskottet är mötesordföranden, mötessekreteraren och förbundsordföranden (att 9); förbundsordföranden Julia Qiu nämns i §1 och §11. Emelie Bergvall och Alfred Livsson valdes först till justerare och rösträknare (att 3), men valet revs upp (att 14); frontmatter anger de som valdes i stället (att 16). -->
 

@@ -23,10 +23,13 @@ inflytandepunktsansvariga:
 redaktionsutskott:
   - "[Karl Larsson](../../personer/Karl%20Larsson.md)"
   - "[Izabella Remmert](../../personer/Izabella%20Remmert.md)"
+fs_storlek: 7
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
 ---
+
+<!-- Nyckeltal: fs_storlek räknar hela förbundsstyrelsen inklusive presidiet. Källan: "sex (6) personer exklusive förbundsordföranden" (§8b), för mandatperioden 2018–2019. -->
 
 <!-- Källan: "Protokoll för Unga Forskares Riksstämma 2017", dokumentansvarig Izabella Remmert, daterat 2018-02-01, rev "Tredje". Yi-Hua Zhang var vice mötesordförande. I den inskannade filen ligger sidan med att 30 (slutet)–40 före sidan med §6 och att 24–30; texten har lagts i rätt ordning. -->
 
