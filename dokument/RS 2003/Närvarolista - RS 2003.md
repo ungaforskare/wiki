@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "1"
 dokumentstatus:
-  - inte överförd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2003]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Närvarolista
 
 > [!NOTE]
-> Bilaga 1 till [protokollet](Protokoll%20-%20RS%202003.md#bilagor-till-protokollet). Bilagan finns i källan men är inte överförd till wikin.
+> Bilaga 1 till [protokollet](Protokoll%20-%20RS%202003.md#bilagor-till-protokollet). Närvarolistor förs inte in när stämman har en röstlängd, se [Röstlängd - RS 2003](Röstlängd%20-%20RS%202003.md).

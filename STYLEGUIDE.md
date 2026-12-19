@@ -166,6 +166,12 @@ Varje rad i ett protokolls bilagelista har en egen not i stämmans mapp under `d
 | `utelämnad` | Bilagan förs inte in i wikin, till exempel ekonomiska handlingar (resultat- och balansräkningar, årsbokslut, revisionsberättelser) och kandidaturer |
 | `okänd` | Det är inte känt om bilagan finns i källan |
 
+Närvarolistor och röstlängder:
+
+* Finns en röstlängd i bilagelistan förs den in, och närvarolistan får status `utelämnad`.
+* Finns ingen röstlängd förs närvarolistan in om den visar vilka som var ombud, och bara ombuden tas med.
+* Visar närvarolistan inte vilka som var ombud förs den inte in.
+
 Varför en bilaga har en viss status står i protokollets avsnitt "Bilagor till protokollet". Ändra statusen när texten förs in eller granskas. Vyerna "Bilagor" och "Bilagor per status" i [Stämmor](baser/Stämmor.base) visar noterna per stämma och per status.
 
 ## Källor

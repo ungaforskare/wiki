@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "19"
 dokumentstatus:
-  - inte överförd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2012]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Närvarolista
 
 > [!NOTE]
-> Bilaga 19 till [protokollet](Protokoll%20-%20RS%202012.md#bilagor-till-protokollet). Bilagan finns i källan men är inte överförd till wikin.
+> Bilaga 19 till [protokollet](Protokoll%20-%20RS%202012.md#bilagor-till-protokollet). Närvarolistor förs inte in när stämman har en röstlängd, se [Röstlängd - RS 2012](Röstlängd%20-%20RS%202012.md).

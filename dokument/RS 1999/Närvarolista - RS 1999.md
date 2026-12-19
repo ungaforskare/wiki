@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "1"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 1999]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Närvarolista
 
 > [!NOTE]
-> Bilaga 1 till [protokollet](Protokoll%20-%20RS%201999.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 1 till [protokollet](Protokoll%20-%20RS%201999.md#bilagor-till-protokollet). Närvarolistor förs inte in när stämman har en röstlängd, se [Röstlängd - RS 1999](Röstlängd%20-%20RS%201999.md).
