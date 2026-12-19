@@ -6,6 +6,8 @@ källor:
 
 ## Tidslinje
 
+<!-- Diagrammet är skrivet för hand och läser inte distriktsnoterna. Ändras start eller end i ett distrikts not, eller året det nämns första eller sista gången, ska stapeln här ändras också. Basen Perioder.base (vyn Distrikt) läser alltid noterna. -->
+
 ```mermaid
 gantt
 	title Unga Forskares distrikt
