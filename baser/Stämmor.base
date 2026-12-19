@@ -3,7 +3,7 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
-  saknas: 'if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])'
+  saknas: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
