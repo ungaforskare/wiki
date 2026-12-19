@@ -31,6 +31,7 @@ fs_storlek: 7
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning
+  - budget
   - motion
   - proposition
   - verksamhetsberättelse

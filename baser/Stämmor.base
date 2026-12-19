@@ -3,6 +3,8 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
+  # Dokument som varje stämma förväntas ha. Motioner och propositioner är inte med, eftersom det inte är säkert att någon lämnades in.
+  saknas: 'if(dokumenttyper, ["verksamhetsberättelse", "verksamhetsplan", "budget", "röstlängd", "valberedningens förslag"].filter(!dokumenttyper.contains(value)), ["verksamhetsberättelse", "verksamhetsplan", "budget", "röstlängd", "valberedningens förslag"])'
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
@@ -25,7 +27,9 @@ properties:
   antal_föreningar:
     displayName: Föreningar
   dokumenttyper:
-    displayName: Dokument i stämmans mapp
+    displayName: Har
+  formula.saknas:
+    displayName: Saknar
 views:
   - type: table
     name: Stämmor
@@ -83,6 +87,7 @@ views:
       - file.name
       - formula.år
       - dokumenttyper
+      - formula.saknas
     sort:
       - property: start
         direction: ASC

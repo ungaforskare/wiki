@@ -30,6 +30,7 @@ fs_storlek: 7
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning
+  - budget
   - proposition
   - röstlängd
   - utredning
