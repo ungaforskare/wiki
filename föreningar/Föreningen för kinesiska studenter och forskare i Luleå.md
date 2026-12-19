@@ -1,4 +1,13 @@
 ---
 kategorier:
   - förening
+orter:
+  - "[[Luleå]]"
+start: 1999-01-01
+källor:
+  - "[[Antagna föreningar - RS 1999]]"
+  - "[[Protokoll - RS 1999]]"
 ---
+
+<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1999; bara året för riksstämman är känt. -->
+<!-- Orter: Luleå 1999 (Protokoll - RS 1999). -->

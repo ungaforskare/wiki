@@ -1,4 +1,15 @@
 ---
 kategorier:
   - förening
+distrikt:
+  - "[[UFÖN (Unga Forskare Övre Norrland)]]"
+ämnen:
+  - datavetenskap
+start: 2002-01-01
+källor:
+  - "[[Föreningar - RS 2002]]"
 ---
+
+<!-- Period: start: första omnämnandet i dokumenten från RS 2002; föreningen kan vara äldre. -->
+<!-- Distrikt: UFÖN 2002 (Föreningar - RS 2002). -->
+<!-- Ämnen: datavetenskap enligt namnet. -->
