@@ -4,6 +4,8 @@ aliases:
   - ÅNF
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 distrikt:
   - "[[UFNN (Unga Forskare Nedre Norrland)]]"
 skolor:
@@ -24,6 +26,7 @@ källor:
 <!-- Distrikt: UFNN 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Orter: Kramfors 1989 (Protokoll - RS 1989). -->
 <!-- Skolor: Ådalsskolan enligt namnet. -->
+<!-- Föreningstyper: gymnasieförening enligt skolan Ådalsskolan är en gymnasieskola. -->
 
 ## Historik
 

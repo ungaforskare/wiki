@@ -3,6 +3,8 @@ aliases:
   - Ataraxi Jönköping
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 föreningsnummer:
   - "828"
 distrikt:
@@ -24,6 +26,7 @@ källor:
 <!-- Orter: Nässjö 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: Brinellgymnasiet enligt brödtexten. Orter: Nässjö via skolan Brinellgymnasiet. -->
 <!-- Föreningsnummer: 828 (Protokoll - RS 1995). -->
+<!-- Föreningstyper: gymnasieförening enligt skolan Brinellgymnasiet är en gymnasieskola. -->
 
 Förening från [Brinellgymnasiet](../skolor/Brinellgymnasiet.md)
 

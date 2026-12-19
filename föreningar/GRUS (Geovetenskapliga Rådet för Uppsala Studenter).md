@@ -4,6 +4,8 @@ aliases:
   - Geovetenskapliga Rådet för Uppsala Studenter
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 skolor:
   - "[[Uppsala universitet]]"
 orter:
@@ -14,6 +16,7 @@ orter:
 
 <!-- Skolor: Uppsala universitet enligt namnet. Orter: Uppsala enligt namnet. -->
 <!-- Ämnen: geovetenskap enligt namnet. -->
+<!-- Föreningstyper: högskoleförening enligt skolan Uppsala universitet är en högskola. -->
 
 ## Historik
 

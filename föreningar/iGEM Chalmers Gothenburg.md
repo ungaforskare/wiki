@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 skolor:
   - "[[Chalmers tekniska högskola]]"
 orter:
@@ -11,6 +13,7 @@ orter:
 
 <!-- Skolor: Chalmers tekniska högskola enligt namnet. Orter: Göteborg enligt namnet. -->
 <!-- Ämnen: biologi enligt namnet (iGEM, tävling i syntetisk biologi). -->
+<!-- Föreningstyper: högskoleförening enligt skolan Chalmers tekniska högskola är en högskola. -->
 
 ## Historik
 

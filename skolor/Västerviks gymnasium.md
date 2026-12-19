@@ -1,6 +1,8 @@
 ---
 kategorier:
   - skolor
+utbildningsformer:
+  - gymnasieskola
 orter:
   - "[[Västervik]]"
 föreningar:
@@ -8,6 +10,7 @@ föreningar:
 ---
 
 <!-- Orter: Västervik enligt namnet. -->
+<!-- Utbildningsformer: gymnasieskola enligt namnet. -->
 
 ## Föreningar
 

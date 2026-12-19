@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - grundskoleförening
 avregistreringar:
   - "2023"
 avregistreringsskäl:
@@ -11,6 +13,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2023 (Föreningar för avregistrering - RS 2023). -->
 <!-- Avregistreringsskäl: ingen redovisad verksamhet (Föreningar för avregistrering - RS 2023: "Avregistrering"). -->
+<!-- Föreningstyper: grundskoleförening enligt namnet. -->
 
 ## Historik
 

@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - sektion
 föreningsnummer:
   - "1716"
 ämnen:
@@ -18,6 +20,7 @@ källor:
 <!-- Ämnen: datavetenskap, teknik enligt namnet. -->
 <!-- Föreningsnummer: 1716 (Föreningar för avregistrering - RS 2012). -->
 <!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2012: "Ingen årsrapport 2010 eller 2011"). -->
+<!-- Föreningstyper: sektion enligt namnet. -->
 
 ## Historik
 

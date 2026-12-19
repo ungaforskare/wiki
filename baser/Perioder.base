@@ -34,6 +34,8 @@ properties:
     displayName: Ämnen
   föreningsnummer:
     displayName: Nr
+  föreningstyper:
+    displayName: Typ av förening
   registreringar:
     displayName: Registrerad
   avregistreringar:
@@ -92,6 +94,7 @@ views:
         - file.inFolder("föreningar")
     order:
       - file.name
+      - föreningstyper
       - formula.från
       - formula.till
       - registreringar
@@ -137,6 +140,26 @@ views:
       - formula.till
       - registreringar
       - avregistreringar
+      - orter
+    sort:
+      - property: registreringar
+        direction: ASC
+  - type: table
+    name: Föreningar per typ
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - föreningstyper
+    groupBy:
+      property: föreningstyper
+      direction: ASC
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - registreringar
+      - avregistreringar
+      - skolor
       - orter
     sort:
       - property: registreringar

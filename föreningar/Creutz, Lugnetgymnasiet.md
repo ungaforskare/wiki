@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 distrikt:
   - "[[UFB (Unga Forskare Bergslagen)]]"
 orter:
@@ -11,6 +13,7 @@ källor:
 
 <!-- Distrikt: UFB 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Falun 2002 (Föreningar - RS 2002). -->
+<!-- Föreningstyper: gymnasieförening enligt namnet. -->
 
 ## Historik
 

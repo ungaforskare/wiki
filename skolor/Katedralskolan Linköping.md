@@ -5,9 +5,12 @@ orter:
   - "[[Linköping]]"
 kategorier:
   - skolor
+utbildningsformer:
+  - gymnasieskola
 ---
 
 <!-- Orter: Linköping enligt namnet. -->
+<!-- Utbildningsformer: gymnasieskola; källa saknas i wikin. -->
 
 ## Föreningar
 

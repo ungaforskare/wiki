@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 föreningsnummer:
   - "829"
 ämnen:
@@ -15,6 +17,7 @@ källor:
 <!-- Period: Avregistreringar: 1989 (Föreningar för avregistrering - RS 1989). -->
 <!-- Ämnen: teknik enligt namnet. -->
 <!-- Föreningsnummer: 829 (Protokoll - RS 1989). -->
+<!-- Föreningstyper: gymnasieförening enligt namnet. -->
 
 ## Historik
 

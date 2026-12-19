@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - grundskoleförening
 föreningsnummer:
   - "692"
 distrikt:
@@ -19,6 +21,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm 1998 (Protokoll - RS 1998); Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 692 (Protokoll - RS 1998). -->
+<!-- Föreningstyper: grundskoleförening; Sofiaskolan i Stockholm är en grundskola; källa saknas i wikin. -->
 
 ## Historik
 

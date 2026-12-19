@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 föreningsnummer:
   - "726"
 skolor:
@@ -15,6 +17,7 @@ källor:
 <!-- Period: Avregistreringar: 2001 (Föreningar för avregistrering - RS 2001). -->
 <!-- Skolor: Gullstrandsskolan enligt namnet. -->
 <!-- Föreningsnummer: 726 (Protokoll - RS 2001). -->
+<!-- Föreningstyper: gymnasieförening enligt skolan Gullstrandsskolan är en gymnasieskola. -->
 
 ## Historik
 
