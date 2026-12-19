@@ -311,3 +311,19 @@ views:
         direction: ASC
       - property: file.name
         direction: ASC
+  - type: table
+    name: Saknar källa
+    filters:
+      and:
+        - start || end
+        - if(källor, källor.length == 0, true)
+    order:
+      - formula.typ
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: formula.typ
+        direction: ASC
+      - property: file.name
+        direction: ASC

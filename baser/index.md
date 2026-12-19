@@ -56,6 +56,10 @@ Visar vilka som var aktiva år 1995, och vilka föreningar som var med i förbun
 
 Bäddas in under `## Föreningar` i distriktsnoterna, skolnoterna och verksamhetsnoterna, till exempel med `![[Perioder.base#Distriktets föreningar]]`, och visar föreningarna som hör till noten.
 
+### Saknar källa
+
+Arbetslista: föreningar, distrikt och verksamheter som har `start` eller `end` men inga `källor`. Ofta står källan i notens kommentar om perioden, och då räcker det att föra in den i `källor`.
+
 ### Tidslinje distrikt och Tidslinje verksamheter
 
 Underlaget för tidslinjerna i [Distrikt](../om/Distrikt.md) och [Verksamhetsgrupper](../om/Verksamhetsgrupper.md). Vyerna är inbäddade under graferna. Kolumnen "Rad i tidslinjen" visar varje stapel som den ska stå i gantt-diagrammet, och grupperna (landsdel och typ av verksamhet) motsvarar diagrammets sektioner.
@@ -92,5 +96,13 @@ Byt "verksamhetsberättelse" i vyns filter mot en annan typ, till exempel "röst
 ### Bilagor och Bilagor per status
 
 Varje rad i protokollens bilagelistor har en egen not med bilagenummer och dokumentstatus, till exempel "inte överförd" eller "saknas i källan". Statusarna förklaras i [styleguiden](../STYLEGUIDE.md#dokumentstatus). Vyerna visar noterna per stämma och per status.
+
+### Att göra
+
+Arbetslista: bilagor som finns i källan men inte är inskrivna i wikin (`inte överförd`) eller bara delvis inskrivna (`delvis ifylld`), grupperade per stämma. Se [Dokumentstatus](../STYLEGUIDE.md#dokumentstatus) i styleguiden.
+
+### Sökes
+
+Arbetslista: bilagor som står i protokollets bilagelista men inte finns i det inskannade materialet (`saknas i källan`), och bilagor där det inte är känt om de finns i materialet (`okänd`), grupperade per stämma. De förra behöver letas upp, till exempel i arkiv, hos tidigare förtroendevalda eller på gamla webbplatser. För de senare behöver man först titta i källan. Hittas en bilaga ändras statusen till `inte överförd`, och då hamnar den i Att göra.
 
 ![[Stämmor.base]]

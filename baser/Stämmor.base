@@ -200,3 +200,35 @@ views:
         direction: ASC
       - property: file.name
         direction: ASC
+  - type: table
+    name: Att göra
+    filters:
+      and:
+        - dokumentstatus
+        - dokumentstatus.containsAny("inte överförd", "delvis ifylld")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - bilagenummer
+      - file.name
+      - dokumentstatus
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sökes
+    filters:
+      and:
+        - dokumentstatus
+        - dokumentstatus.containsAny("saknas i källan", "okänd")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - bilagenummer
+      - file.name
+      - dokumentstatus
+    sort:
+      - property: file.name
+        direction: ASC
