@@ -10,7 +10,7 @@ föreningar:
   - "[[Cul De Sac|Cul de Sac]]"
   - "[[Sigma]]"
   - "[[Cerebellum]]"
-  - "[[Österlens Dataklubb]]"
+  - "[[Österlens dataklubb|Österlens Dataklubb]]"
   - "[[LUFT]]"
 källor:
   - "[[Protokoll - RS 1990]]"

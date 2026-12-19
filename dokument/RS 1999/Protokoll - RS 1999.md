@@ -104,7 +104,7 @@ kategorier:
 >[!beslut]
 > Beslutas att följande föreningar skall avregistreras:
 >
-> - 241 [[Lindesbergs Naturvetenskapliga & Tekniska förening]] (Lindesberg) <!-- Källan stavar "Lindsberg". -->
+> - 241 [[Lindesbergs Naturvetenskapliga & Tekniska Förening|Lindesbergs Naturvetenskapliga & Tekniska förening]] (Lindesberg) <!-- Källan stavar "Lindsberg". -->
 > - 244 [[Aurora]] (Fagersta)
 > - 254 [[Teknis Äpplen]] (Örebro)
 > - 333 [ANOWA](../../föreningar/ANOWA.md) (Uppsala)
@@ -133,13 +133,13 @@ kategorier:
 > - 450 [[Orion Astronomiförening]] (Kungsbacka)
 > - 451 [[FIB (Föreningen för invärtes beundran)|Föreningen för invärtes beundran, FIB]] (Hjärtum)
 > - 452 [[Hvitfeldska Akademien]] (Göteborg)
-> - 453 [[Samskolans fria radikaler]] (Göteborg)
+> - 453 [[Samskolans Fria Radikaler|Samskolans fria radikaler]] (Göteborg)
 > - 548 [[Millenium - Sundsvalls IT-förening]] (Sundsvall)
-> - 696 [[POFF organiserad forskar förening]] (Stockholm)
+> - 696 [[POFF Organiserad Forskar- Förening|POFF organiserad forskar förening]] (Stockholm)
 > - 697 [Spånga Unga Forskare](../../föreningar/Spånga%20Unga%20Forskare.md) (Stockholm)
 > - 782 [[The missing link|The Missing Link]] (Vellinge)
 > - 783 [[Bergagymnasiets Unga Forskare]] (Eslöv)
-> - 784 [[Karlskrona datorförening]] (Karlskrona)
+> - 784 [[Karlskrona Datorförening|Karlskrona datorförening]] (Karlskrona)
 > - 921 [[Föreningen för kinesiska studenter och forskare i Luleå]] (Luleå)
 > - 922 [[Legend]] (Älvsbyn)
 

@@ -104,7 +104,7 @@ kategorier:
 > - [[Saltsjöbadens Unga Forskare]], [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 > - [[Ringsjöbygdens Unga Forskare Förening]], [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 > - [[Scaania Computer Club]], [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md) <!-- Stavningen är källans. -->
-> - [[Säve Skolans Data Klubb]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
+> - [[Säveskolans Dataklubb|Säve Skolans Data Klubb]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 > - [[Föreningen Unga Naturvetare-Värnamo]], [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md)
 
 > Patrik Jonasson rapporterar även om de föreningar som antagits sedan Riksstämman 1995 (bilaga 8), med tillägget [Ars Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md), [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md). <!-- Ars Scientiae Naturae står också bland de nyantagna föreningarna i RS 1997 (§12). -->

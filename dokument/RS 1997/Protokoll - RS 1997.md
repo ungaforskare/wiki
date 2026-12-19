@@ -100,7 +100,7 @@ kategorier:
 > - 352 [[Bollnäs Unga Forskare]] (Bollnäs, [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md))
 > - 429 [[Molekylföreningen]] (Ulricehamn, [UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 > - 518 [[Föreningen Umeå Naturvetare]] (Umeå, [UFÖN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md))
-> - 521 [[Föreningen Unga Forskare Härnösand]] (Härnösand, [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md))
+> - 521 [[UFH (Unga Forskare Härnösand)|Föreningen Unga Forskare Härnösand]] (Härnösand, [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md))
 > - 630 [Naturvetenskapliga Föreningen Epsilon](../../föreningar/Naturvetenskapliga%20F%C3%B6reningen%20Epsilon.md) (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 639 [[Tellus Stockholm|Tellus]] (Stockholm, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
 > - 679 [[Sigtuna Kommuns Unga Forskare]] (Sigtuna, [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md))
@@ -283,7 +283,7 @@ kategorier:
 
 > [Valberedningen](../../verksamheter/Valberedningen.md) presenterar sitt förslag på ny valberedning. Inga ytterligare förslag presenteras.
 >
-> [[David Lennartsson]], [[Markus Reimer|Marcus Reimer]], [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
+> [[David Lennartson|David Lennartsson]], [[Markus Reimer|Marcus Reimer]], [Martin Samuelsson](../../personer/Martin%20Samuelsson.md) och [Anna-Maja Svarén](../../personer/Anna-Maja%20Svarén.md) väljs till valberedning inför Riksstämman 1998.
 
 ## §22 Övriga frågor
 

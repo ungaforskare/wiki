@@ -138,6 +138,21 @@ views:
       - property: start
         direction: ASC
   - type: table
+    name: Verksamhetens föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - verksamheter.contains(this.file)
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - distrikt
+      - orter
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
     name: Aktiva ett visst år
     filters:
       and:

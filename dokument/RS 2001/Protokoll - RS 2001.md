@@ -120,8 +120,8 @@ kategorier:
 > - 213 [Teknis Radioklubb](../../föreningar/Teknis%20Radioklubb.md)
 > - 215 [Cosmoz](../../föreningar/Cosmoz.md)
 > - 236 [[HiSci]]
-> - 237 [[Datoranvändare i ovan Siljan]]
-> - 238 [[Rino]]
+> - 237 [[Datoranvändare i Ovan Siljan|Datoranvändare i ovan Siljan]]
+> - 238 [[RINO|Rino]]
 > - 325 [[Bollnäs Datorförening]]
 > - 340 [[Naturvetenskapliga Föreningen Delta]]
 > - 344 [[Datoranvändarföreningen i Gävle]]
@@ -152,7 +152,7 @@ kategorier:
 > - 738 [[Vellinge Data Förening]]
 > - 753 [Sigma](../../föreningar/Sigma.md)
 > - 763 [Cercatores](../../föreningar/Cercatores.md)
-> - 769 [[Internat Interactive Communication Society]]
+> - 769 [[International Interactive Communication Society|Internat Interactive Communication Society]]
 > - 773 [Pi](../../föreningar/Pi.md) <!-- OCR: "173", rättat efter pdf:en. -->
 > - 775 [[Latins Forskare]] <!-- OCR: "17175", rättat efter pdf:en. -->
 > - 858 [[Norrköpings Dator Förening]]

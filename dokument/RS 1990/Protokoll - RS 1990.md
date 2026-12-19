@@ -11,10 +11,10 @@ orter:
   - "[[Härnösand]]"
 justerare:
   - "[[Elisabet Bäverholt]]"
-  - "[[Jakob Broms]]"
+  - "[[Jacob Broms|Jakob Broms]]"
 rösträknare:
   - "[[Elisabet Bäverholt]]"
-  - "[[Jakob Broms]]"
+  - "[[Jacob Broms|Jakob Broms]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
@@ -111,7 +111,7 @@ kategorier:
 > - [[Unga Fotogruppen]] (748)
 > - [Växjö Rymd- och Astronomiklubb, VRAK](../../föreningar/VRAK%20(V%C3%A4xj%C3%B6%20Rymd-%20och%20Astronomiklubb).md) (825)
 
-> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [RELACS](../../föreningar/RELACS.md) (Uppsala), [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md), [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [Sigma](../../föreningar/Sigma.md) (Lund), [[Cerebellum]] (Helsingborg), [[Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
+> Rapporteras att följande föreningar har antagits till förbundet sedan föregående års riksstämma: [[Nisses Stuga]] (Karlstad), [[Föreningen LinsLus]] (Gävle), [RELACS](../../föreningar/RELACS.md) (Uppsala), [Alingsås Unga Forskare](../../föreningar/Alings%C3%A5s%20Unga%20Forskare.md), [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund), [[Cul De Sac|Cul de Sac]] (Stockholm), [Sigma](../../föreningar/Sigma.md) (Lund), [[Cerebellum]] (Helsingborg), [[Österlens dataklubb|Österlens Dataklubb]] (Simrishamn), [[LUFT]] (Malmö). <!-- RELACS och Sigma är antagligen samma föreningar som under samma namn i senare år (RS 1991, 1993, 1998, 2001 och 2008). -->
 
 ## §13 Motioner
 

@@ -27,8 +27,8 @@ föreningar:
   - "[[Random Eternal Life Acceler Central Soc]]"
   - "[[Naturvetenskapliga Föreningen vid Bessemergymnasiet]]"
   - "[[Silvertryck]]"
-  - "[[Fyrisskolan Local Area Network]]"
-  - "[[Bessemergymnasiets NF/ Föreningen Besserwisser]]"
+  - "[[Fyrisskolans Local Area Network|Fyrisskolan Local Area Network]]"
+  - "[[Bessemergymnasiets naturvetenskapliga förening|Bessemergymnasiets NF/ Föreningen Besserwisser]]"
   - "[[MacUp Föreningen för Användarvänliga Datorer]]"
   - "[[Katedralskolans Fotoförening]]"
   - "[[Ars Scientiae Naturae]]"
@@ -52,7 +52,7 @@ föreningar:
   - "[[Udda Forskare]]"
   - "[[Unga Forskare i Angered]]"
   - "[[Orion Astronomiförening]]"
-  - "[[Föreningen för Invärtes Beundran]]"
+  - "[[FIB (Föreningen för invärtes beundran)|Föreningen för Invärtes Beundran]]"
   - "[[Hvitfeldska Akademien]]"
   - "[[Skövde Data Förening]]"
   - "[[Blandade Unga Forskares Förening Frölunda]]"
@@ -60,10 +60,10 @@ föreningar:
   - "[[Sundsvalls Commsoft]]"
   - "[[Omikron 42]]"
   - "[[Computor Union]]"
-  - "[[Millenium- Sundsvalls IT Förening]]"
+  - "[[Millenium - Sundsvalls IT-förening|Millenium- Sundsvalls IT Förening]]"
   - "[[Krang Organization]]"
   - "[[Stockholms Audio-Elektronik-Förening]]"
-  - "[[Stockholms Herpeutologiska Förening]]"
+  - "[[Stockholms Herpetologiska Förening|Stockholms Herpeutologiska Förening]]"
   - "[[Södertälje Dataförening]]"
   - "[[Sollentuna Audio-Elektronik Förening]]"
   - "[[Föreningen för Botanik och Zoologi]]"
@@ -91,7 +91,7 @@ föreningar:
   - "[[Eureka]]"
   - "[[Malmös Akademiska Förening|Malmö Academica Förening]]"
   - "[[Bergagymnasiets Unga Forskare]]"
-  - "[[Carlshamns unga Forskare]]"
+  - "[[Carlshamns Unga Forskare|Carlshamns unga Forskare]]"
   - "[[Syntax Society]]"
   - "[[Lysator|Datorföreningen Lysator]]"
   - "[[Naturvetenskapliga Sällskapet]]"
@@ -99,9 +99,9 @@ föreningar:
   - "[[Ataraxi|ATARAXI]]"
   - "[[Gislaveds Unga Forskare]]"
   - "[[Gamleby Astronomiska Förening]]"
-  - "[[Atari St User Group]]"
+  - "[[Atari ST user group|Atari St User Group]]"
   - "[[Phoenix Unga Forskare]]"
-  - "[[Kalmar Dator Klubb]]"
+  - "[[Kalmar Datorklubb|Kalmar Dator Klubb]]"
   - "[[Westerviks Ortens Ugna Forskare Förening]]"
   - "[[Fossilia]]"
   - "[[Hagas unga Forskare]]"
@@ -126,7 +126,7 @@ föreningar:
   - "[[Älvsby Dataklubb]]"
   - "[[Piteå Young Scientists]]"
   - "[[Dataklubben Orion]]"
-  - "[[Rigel Computor Club]]"
+  - "[[Rigel Computer Club|Rigel Computor Club]]"
   - "[[Dead Deckers Society]]"
   - "[[Datorföreningen Cygnus]]"
   - "[[Föreningen för Kinesiska studier & Forskning i Luleå]]"
@@ -180,8 +180,8 @@ Ref: [UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)
 - [[Random Eternal Life Acceler Central Soc]] (Uppsala) <!-- Så i källan; namnet ser avhugget ut. -->
 - [[Naturvetenskapliga Föreningen vid Bessemergymnasiet]]
 - [[Silvertryck]] (Uppsala)
-- [[Fyrisskolan Local Area Network]] (Uppsala)
-- [[Bessemergymnasiets NF/ Föreningen Besserwisser]] (Sandviken)
+- [[Fyrisskolans Local Area Network|Fyrisskolan Local Area Network]] (Uppsala)
+- [[Bessemergymnasiets naturvetenskapliga förening|Bessemergymnasiets NF/ Föreningen Besserwisser]] (Sandviken)
 - [[MacUp Föreningen för Användarvänliga Datorer]] (Uppsala)
 - [[Katedralskolans Fotoförening]] (Uppsala)
 - verksam: [Ars Scientiae Naturae](../../föreningar/Ars%20Scientiae%20Naturae.md) (Uppsala)
@@ -210,7 +210,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 - [Udda Forskare](../../föreningar/Udda%20Forskare.md) (Göteborg)
 - [[Unga Forskare i Angered]] (Göteborg)
 - [[Orion Astronomiförening]] (Kungsbacka)
-- [[Föreningen för Invärtes Beundran]] (Lilla Edet)
+- [[FIB (Föreningen för invärtes beundran)|Föreningen för Invärtes Beundran]] (Lilla Edet)
 - [[Hvitfeldska Akademien]] (Göteborg)
 - [[Skövde Data Förening]]
 - verksam: [Blandade Unga Forskares Förening Frölunda](../../föreningar/Blandade%20Unga%20Forskares%20Förening%20Frölunda.md)
@@ -223,7 +223,7 @@ Ref: [UfnN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 - [Sundsvalls Commsoft](../../föreningar/Sundsvalls%20Commsoft.md)
 - [Omikron 42](../../föreningar/Omikron%2042.md) (Östersund)
 - [[Computor Union]] (Härnösand)
-- [[Millenium- Sundsvalls IT Förening]]
+- [[Millenium - Sundsvalls IT-förening|Millenium- Sundsvalls IT Förening]]
 - [[Krang Organization]] (Sunsvall)
 
 ### UFS; Unga Forskare Stockholm
@@ -231,7 +231,7 @@ Ref: [UfnN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 
 - [[Stockholms Audio-Elektronik-Förening]]
-- verksam: [[Stockholms Herpeutologiska Förening]]
+- verksam: [[Stockholms Herpetologiska Förening|Stockholms Herpeutologiska Förening]]
 - [[Södertälje Dataförening]]
 - [[Sollentuna Audio-Elektronik Förening]]
 - [[Föreningen för Botanik och Zoologi]] (Stockholm)
@@ -264,7 +264,7 @@ Ref: [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 - [[Eureka]] (Landskrona)
 - verksam: [Malmö Academica Förening](../../föreningar/Malmös%20Akademiska%20Förening.md)
 - [[Bergagymnasiets Unga Forskare]] (Eslöv)
-- [[Carlshamns unga Forskare]] (Karlshamn)
+- [[Carlshamns Unga Forskare|Carlshamns unga Forskare]] (Karlshamn)
 - [Syntax Society](../../föreningar/Syntax%20Society.md) (Landskrona)
 
 ### UFÖS; Unga Forskare Östra Götaland
@@ -277,9 +277,9 @@ Ref: [UFÖS](../../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland
 - verksam: [ATARAXI](../../föreningar/Ataraxi.md) (Nässjö)
 - [Gislaveds Unga Forskare](../../föreningar/Gislaveds%20Unga%20Forskare.md)
 - [[Gamleby Astronomiska Förening]] (Västervik)
-- [[Atari St User Group]] (Linköping)
+- [[Atari ST user group|Atari St User Group]] (Linköping)
 - [Phoenix Unga Forskare](../../föreningar/Phoenix%20Unga%20Forskare.md) (Jönköping)
-- verksam: [[Kalmar Dator Klubb]]
+- verksam: [[Kalmar Datorklubb|Kalmar Dator Klubb]]
 - verksam: [[Westerviks Ortens Ugna Forskare Förening]]
 - [Fossilia](../../föreningar/Fossilia.md) (Gislaved)
 - [[Hagas unga Forskare]] (Norrköping)
@@ -309,7 +309,7 @@ Ref: [UföN](../../distrikt/UFÖN%20(Unga%20Forskare%20Övre%20Norrland).md)
 - [[Älvsby Dataklubb]]
 - [Piteå Young Scientists](../../föreningar/Pite%C3%A5%20Young%20Scientists.md)
 - [Dataklubben Orion](../../föreningar/Dataklubben%20Orion.md) (Boden)
-- [[Rigel Computor Club]] (Övertorneå)
+- [[Rigel Computer Club|Rigel Computor Club]] (Övertorneå)
 - verksam: [[Dead Deckers Society]] (Piteå)
 - [Datorföreningen Cygnus](../../föreningar/Datorföreningen%20Cygnus.md) (Luleå)
 - verksam: [[Föreningen för Kinesiska studier & Forskning i Luleå]]

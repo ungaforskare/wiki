@@ -8,7 +8,7 @@ föreningar:
   - "[[Sommarforskarskolan - Göteborg]]"
   - "[[TENDföreningen]]"
   - "[[Bergslagens Unga Forskare Förening]]"
-  - "[[Unga Forskares Iphone förening]]"
+  - "[[Unga Forskares iPhone-förening|Unga Forskares Iphone förening]]"
   - "[[Uppsala Amatörastronomer]]"
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)|Föreningen Unga Forskare Uppsala Gävleborg]]"
   - "[[Ulricehamns Relativt Allvetande Naturare]]"
@@ -47,7 +47,7 @@ Föreningar för avregistrering under Riksstämman 2015.
 
 - [[TENDföreningen]] (60)
 - [[Bergslagens Unga Forskare Förening]] (BUFF) (267)
-- [[Unga Forskares Iphone förening]] (UFIF) (274)
+- [[Unga Forskares iPhone-förening|Unga Forskares Iphone förening]] (UFIF) (274)
 - [Uppsala Amatörastronomer](../../föreningar/Uppsala%20Amat%C3%B6rastronomer.md) (315)
 - [Föreningen Unga Forskare Uppsala Gävleborg](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md) (FUFCX) (395)
 - [[Ulricehamns Relativt Allvetande Naturare]] (URAN) (474)

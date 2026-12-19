@@ -16,11 +16,11 @@ föreningar:
   - "[[LUFS]]"
   - "[[TEND UFV]]"
   - "[[URAN]]"
-  - "[[Projekt: Emaljprismornas struktur]]"
-  - "[[Projekt: TEND Nathalie och Amra]]"
+  - "[[Projekt - Emaljprismornas struktur|Projekt: Emaljprismornas struktur]]"
+  - "[[Projekt - TEND Nathalie och Amra|Projekt: TEND Nathalie och Amra]]"
   - "[[GÖTT]]"
-  - "[[Projekt: Science in action]]"
-  - "[[Projekt: GBG vetenskapsforum]]"
+  - "[[Projekt - Science in action|Projekt: Science in action]]"
+  - "[[Projekt - GBG vetenskapsforum|Projekt: GBG vetenskapsforum]]"
   - "[[URK]]"
   - "[[T.N.T]]"
   - "[[FONCIBrISCH]]"
@@ -29,20 +29,20 @@ föreningar:
   - "[[Tyresös kemiska förening]]"
   - "[[Holistiska utvecklingsföreningen]]"
   - "[[Experimentalis docktina]]"
-  - "[[Södra Latins språksällskap]]"
-  - "[[Svenska lingoolympiadföreningen]]"
+  - "[[Södra Latins Språksällskap|Södra Latins språksällskap]]"
+  - "[[Svenska Lingoolympiadföreningen|Svenska lingoolympiadföreningen]]"
   - "[[Flopsy]]"
   - "[[Lunds brandförening]]"
   - "[[TEND UFSk]]"
   - "[[Pi]]"
-  - "[[Projekt: Show tb]]"
+  - "[[Projekt - Show tb|Projekt: Show tb]]"
   - "[[Malmö latinskolas unga forskare förening]]"
   - "[[Epsilon]]"
-  - "[[Kebab]]"
+  - "[[KEBAB|Kebab]]"
   - "[[TEND UFÖS]]"
   - "[[Leka lagligt med 3-fas el]]"
   - "[[Astrogruppen RAGGE]]"
-  - "[[Projekt: Sköna gröna hus]]"
+  - "[[Projekt - Sköna gröna hus|Projekt: Sköna gröna hus]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"
@@ -72,11 +72,11 @@ kategorier:
 - [[LUFS]]
 - [[TEND UFV]]
 - [[URAN]]
-- [[Projekt: Emaljprismornas struktur]]
-- [[Projekt: TEND Nathalie och Amra]]
+- [[Projekt - Emaljprismornas struktur|Projekt: Emaljprismornas struktur]]
+- [[Projekt - TEND Nathalie och Amra|Projekt: TEND Nathalie och Amra]]
 - [[GÖTT]]
-- [[Projekt: Science in action]]
-- [[Projekt: GBG vetenskapsforum]]
+- [[Projekt - Science in action|Projekt: Science in action]]
+- [[Projekt - GBG vetenskapsforum|Projekt: GBG vetenskapsforum]]
 - [[URK]]
 - [[T.N.T]]
 
@@ -88,8 +88,8 @@ kategorier:
 - [[Tyresös kemiska förening]]
 - [[Holistiska utvecklingsföreningen]]
 - [[Experimentalis docktina]]
-- [[Södra Latins språksällskap]]
-- [[Svenska lingoolympiadföreningen]]
+- [[Södra Latins Språksällskap|Södra Latins språksällskap]]
+- [[Svenska Lingoolympiadföreningen|Svenska lingoolympiadföreningen]]
 - [[Flopsy]]
 
 ### UFSk; Unga Forskare Skåne
@@ -97,17 +97,17 @@ kategorier:
 - [[Lunds brandförening]]
 - [[TEND UFSk]]
 - [Pi](../../föreningar/Pi.md)
-- [[Projekt: Show tb]]
+- [[Projekt - Show tb|Projekt: Show tb]]
 - [[Malmö latinskolas unga forskare förening]]
 
 ### UFÖS; Unga Forskare Östergötland Småland
 
 - [[Epsilon]]
-- [[Kebab]]
+- [[KEBAB|Kebab]]
 - [[TEND UFÖS]]
 - [[Leka lagligt med 3-fas el]]
 
 ### UFNN; Unga Forskare Nedre Norrland
 
 - [[Astrogruppen RAGGE]]
-- [[Projekt: Sköna gröna hus]]
+- [[Projekt - Sköna gröna hus|Projekt: Sköna gröna hus]]

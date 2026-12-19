@@ -7,11 +7,11 @@ föreningar:
   - "[[Elektronikföreningen]]"
   - "[[Naturens Vänner]]"
   - "[[Naturvetenskapliga Föreningen]]"
-  - "[[Forskare utan framsteg]]"
+  - "[[Forskare Utan Framsteg|Forskare utan framsteg]]"
   - "[[Föreningen Uppsala Naturvetare]]"
   - "[[Bordläggarsällskapet]]"
   - "[[FUFFENS]]"
-  - "[[Västsveriges unga naturvetare]]"
+  - "[[Västsveriges Unga Naturvetare|Västsveriges unga naturvetare]]"
   - "[[Göteborgs Unga Forskare och Naturvetenskapsfrämjande]]"
   - "[[Kemisk Ungdom]]"
   - "[[Stockholms Herpetologiska Förening]]"
@@ -54,11 +54,11 @@ Föreningar för avregistrering under Riksstämman 2013.
 - [[Elektronikföreningen]] (25)
 - [[Naturens Vänner]] (278)
 - [Naturvetenskapliga Föreningen](../../föreningar/Naturvetenskapliga%20Föreningen.md) (327)
-- [[Forskare utan framsteg]] (381)
+- [[Forskare Utan Framsteg|Forskare utan framsteg]] (381)
 - [[Föreningen Uppsala Naturvetare]] (384)
 - [[Bordläggarsällskapet]] (396)
 - [FUFFENS](../../föreningar/FUFFENS.md) (437)
-- [[Västsveriges unga naturvetare]] (458)
+- [[Västsveriges Unga Naturvetare|Västsveriges unga naturvetare]] (458)
 - [[Göteborgs Unga Forskare och Naturvetenskapsfrämjande]] (497)
 - [[Kemisk Ungdom]] (498)
 - [[Stockholms Herpetologiska Förening]] (629)
