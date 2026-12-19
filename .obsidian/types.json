@@ -29,6 +29,17 @@
     "medlemsavgiftsår": "number",
     "medlemsavgiftsformel": "text",
     "fs_storlek": "number",
-    "antal_medlemmar": "number"
+    "antal_medlemmar": "number",
+    "poster": "multitext",
+    "förbundsordförande": "multitext",
+    "vice_förbundsordförande": "multitext",
+    "ledamöter": "multitext",
+    "styrelsesuppleanter": "multitext",
+    "sammankallande": "multitext",
+    "revisorer": "multitext",
+    "revisorssuppleanter": "multitext",
+    "revisionsbyråer": "multitext",
+    "nyval": "multitext",
+    "omval": "multitext"
   }
 }

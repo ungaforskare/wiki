@@ -1,0 +1,85 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("förtroendeposter")
+    - file.name != "index"
+formulas:
+  antal_i_styrelsen: if(förbundsordförande, förbundsordförande.length, 0) + if(vice_förbundsordförande, vice_förbundsordförande.length, 0) + if(ledamöter, ledamöter.length, 0)
+properties:
+  file.name:
+    displayName: Not
+  år:
+    displayName: År
+  förbundsordförande:
+    displayName: Förbundsordförande
+  vice_förbundsordförande:
+    displayName: Vice förbundsordförande
+  ledamöter:
+    displayName: Ledamöter
+  styrelsesuppleanter:
+    displayName: Styrelsesuppleanter
+  sammankallande:
+    displayName: Sammankallande
+  revisorer:
+    displayName: Revisorer
+  revisorssuppleanter:
+    displayName: Revisorssuppleanter
+  revisionsbyråer:
+    displayName: Revisionsbyrå
+  formula.antal_i_styrelsen:
+    displayName: Antal valda
+views:
+  - type: table
+    name: Förbundsstyrelser
+    filters:
+      and:
+        - poster.contains("förbundsstyrelse")
+    order:
+      - år
+      - file.name
+      - förbundsordförande
+      - vice_förbundsordförande
+      - ledamöter
+      - formula.antal_i_styrelsen
+    sort:
+      - property: år
+        direction: ASC
+  - type: table
+    name: Valberedningar
+    filters:
+      and:
+        - poster.contains("valberedning")
+    order:
+      - år
+      - file.name
+      - sammankallande
+      - ledamöter
+    sort:
+      - property: år
+        direction: ASC
+  - type: table
+    name: Revisorer
+    filters:
+      and:
+        - poster.contains("revisorer")
+    order:
+      - år
+      - file.name
+      - revisorer
+      - revisorssuppleanter
+      - revisionsbyråer
+    sort:
+      - property: år
+        direction: ASC
+  - type: table
+    name: Personens uppdrag
+    filters:
+      and:
+        - file.hasLink(this.file)
+    order:
+      - år
+      - file.name
+      - poster
+    sort:
+      - property: år
+        direction: ASC

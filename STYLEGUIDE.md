@@ -42,6 +42,7 @@ Varje fil ska ligga i en mapp. Om en fil kan tillhöra flera mappar, låt den va
 | `källor` | En not per historisk källa, som övriga noter hänvisar till | `källa` |
 | `dokument` | Källdokument avskrivna i sin helhet, en mapp per riksstämma (`RS ÅÅÅÅ`) | Se mallarna i `obsidian-mallar` |
 | `om` | Sidor om förbundet som helhet och om wikin | `om` |
+| `förtroendeposter` | En not per post och stämma med dem som valdes: `FS ÅÅÅÅ`, `Valberedningen ÅÅÅÅ` och `Revisorer ÅÅÅÅ`. Fyllnadsval hamnar i stämmans not, ett extra årsmöte får en egen not | `förtroendepost` |
 | `baser` | [Obsidian Bases](https://obsidian.md/help/bases) (`.base`) som samlar noternas egenskaper i tabeller. Quartz visar dem som egna sidor | – |
 
 #### Mappens startsida
