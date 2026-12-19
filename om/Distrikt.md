@@ -6,7 +6,8 @@ källor:
 
 ## Tidslinje
 
-<!-- Diagrammet är skrivet för hand och läser inte distriktsnoterna. Ändras start eller end i ett distrikts not, eller året det nämns första eller sista gången, ska stapeln här ändras också. Basen Perioder.base (vyn Distrikt) läser alltid noterna. -->
+> [!NOTE]
+> Tidslinjen är skriven för hand och uppdateras inte när distriktsnoterna ändras. Ändras start eller slut i ett distrikts not, eller året distriktet nämns första eller sista gången, behöver stapeln här ändras också. Tabellen i [Perioder](../baser/Perioder.base) (vyn Distrikt) läser alltid noterna.
 
 ```mermaid
 gantt
