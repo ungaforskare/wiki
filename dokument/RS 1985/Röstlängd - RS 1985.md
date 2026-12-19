@@ -1,5 +1,30 @@
 ---
 år: 1985
+antal_föreningar: 23
+föreningar:
+  - "[[VRAK (Växjö Rymd- och Astronomiklubb)|VRAK]]"
+  - "[[ASP]]"
+  - "[[Pascal]]"
+  - "[[Naturvetenskapliga Föreningen Epsilon|NF Epsilon]]"
+  - "[[Uddevalla Unga Forskare|Uddevalla UF]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
+  - "[[Arvika UF]]"
+  - "[[Karlskoga UF]]"
+  - "[[Helsingborgs Unga Tekniker]]"
+  - "[[Västermalms UF]]"
+  - "[[DA]]"
+  - "[[Naturvetenskapliga Föreningen Omega|NF Omega]]"
+  - "[[Gävle Commodore Klubb]]"
+  - "[[YES]]"
+  - "[[Nicolai UF|Nic UF]]"
+  - "[[Flogiston]]"
+  - "[[Polhems Underground Technical Association|PUTA]]"
+  - "[[VADA]]"
+  - "[[Föreningen Umeå Naturvetare]]"
+  - "[[Naturvetenskapliga Föreningen Navet|Navet]]"
+  - "[[Nacka Unga Forskare|Nacka UF]]"
+  - "[[Uppsala Amatörastronomer]]"
+  - "[[Skbg UF]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

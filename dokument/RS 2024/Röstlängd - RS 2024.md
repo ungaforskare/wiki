@@ -1,5 +1,33 @@
 ---
 år: 2024
+antal_föreningar: 26
+föreningar:
+  - "[[Alef Noll]]"
+  - "[[Arkimedes]]"
+  - "[[Alumniföreningen Utställningen Unga Forskare|AUUF]]"
+  - "[[Biologiska Ämnesrådet]]"
+  - "[[Cathedralis Scientia]]"
+  - "[[CASE (Chalmers Autonomous Systems and Electronics)|CASE]]"
+  - "[[Chalmers Coding Club]]"
+  - "[[CNaS]]"
+  - "[[FIA (Föreningen för intelligenta autonoma system)|FIA]]"
+  - "[[FET (Föreningen Energisystemteknologerna)|Föreningen Energisystemteknologerna]]"
+  - "[[Fysikums Kamratförening|Fyskam]]"
+  - "[[GRUS (Geovetenskapliga Rådet för Uppsala Studenter)|GRUS]]"
+  - "[[Girls in STEM]]"
+  - "[[Hjernverket Science Club]]"
+  - "[[iGEM Uppsala]]"
+  - "[[Intresseföreningen Uppsala Akademiska Kemister|IUPAK]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
+  - "[[LiU IGEM|LiU iGEM]]"
+  - "[[Malmös Akademiska Förening]]"
+  - "[[Molekulföreningen]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Rays]]"
+  - "[[Science Club Lysekil]]"
+  - "[[TBI-sektionen]]"
+  - "[[SIYSS-föreningen]]"
+  - "[[St Eskil's young scientists]]"
+  - "[[WAWE (We Are W-Engineers)|We Are W-Engineers]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

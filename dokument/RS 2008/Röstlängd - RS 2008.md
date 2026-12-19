@@ -1,3 +1,32 @@
+---
+år: 2008
+antal_föreningar: 20
+föreningar:
+  - "[[Dynamit]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|UGUUF]]"
+  - "[[Alef Noll]]"
+  - "[[Svenska Lingoolympiadföreningen]]"
+  - "[[Epsilon]]"
+  - "[[Proxxi]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
+  - "[[Malmö Latinskolas Unga Forskare Förening]]"
+  - "[[MOFUS]]"
+  - "[[FUFFENS]]"
+  - "[[Forskare utan Framsteg]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
+  - "[[Astrogruppen RAGGE]]"
+  - "[[Uppsala Ubuntu Förening]]"
+  - "[[KEBAB]]"
+  - "[[Vadsbros Unga Forskare]]"
+  - "[[VUN]]"
+  - "[[FONClBrISCH]]"
+  - "[[Föreningen unga forskare östra Götaland]]"
+  - "[[Xenon]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[röstlängd]]"
+---
+
 ## Röstlängd
 
 1. [Daniel Langkilde](../../personer/Daniel%20Langkilde.md) ([[Dynamit]])

@@ -1,5 +1,18 @@
 ---
 år: 2004
+antal_föreningar: 11
+föreningar:
+  - "[[UGUFF]]"
+  - "[[Unga Forskare Föreningen Pirog i Tranås|Pirog]]"
+  - "[[Xenon]]"
+  - "[[Gasterix]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
+  - "[[LEGO]]"
+  - "[[FUFÖS (Föreningen Unga Forskare Östra Götaland)|FUFÖS]]"
+  - "[[VUF]]"
+  - "[[Alef Noll]]"
+  - "[[ARS]]"
+  - "[[Onlajn]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

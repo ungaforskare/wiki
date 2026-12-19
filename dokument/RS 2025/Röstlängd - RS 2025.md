@@ -1,5 +1,33 @@
 ---
 år: 2025
+antal_föreningar: 26
+föreningar:
+  - "[[Alef Noll]]"
+  - "[[Alumniföreningen Utställningen Unga Forskare|AUUF]]"
+  - "[[Biologiska Ämnesrådet]]"
+  - "[[Berzience Club]]"
+  - "[[Cathedralis Scientia]]"
+  - "[[Chalmers Coding Club]]"
+  - "[[FIA (Föreningen för intelligenta autonoma system)|FIA Robotics]]"
+  - "[[Franklins Science Club]]"
+  - "[[Fysikums Kamratförening]]"
+  - "[[FET (Föreningen Energisystemteknologerna)|Föreningen Energisystemteknologerna]]"
+  - "[[iGEM Chalmers Gothenburg]]"
+  - "[[iGEM Uppsala]]"
+  - "[[Girls in STEM]]"
+  - "[[GRUS (Geovetenskapliga Rådet för Uppsala Studenter)|GRUS]]"
+  - "[[Innovatoriet]]"
+  - "[[THS - Kemisektionen|Kemisektionen KTH]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
+  - "[[Malmös Akademiska Förening]]"
+  - "[[Molekulföreningen]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Rays]]"
+  - "[[SIYSS-föreningen]]"
+  - "[[Stockholm Genetically Engineered Machines|SGEM]]"
+  - "[[St Eskil's young scientists|S:t Eskils Young Scientists]]"
+  - "[[TBI-sektionen]]"
+  - "[[Ung DataTjej]]"
+  - "[[WAWE (We Are W-Engineers)|WAWE]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

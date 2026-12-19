@@ -1,5 +1,21 @@
 ---
 år: 2017
+antal_föreningar: 14
+föreningar:
+  - "[[WAWE (We Are W-Engineers)|WAWE]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|UGUUF]]"
+  - "[[GRUS (Geovetenskapliga Rådet för Uppsala Studenter)|GRUS]]"
+  - "[[ProCivitas Vetenskapsråd|Procivitas vetenskapsråd]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|Kungsholmen Young Scientists Society]]"
+  - "[[iGEM Uppsala]]"
+  - "[[TBI-sektionen|TBi-sektionen]]"
+  - "[[FET (Föreningen Energisystemteknologerna)|Föreningen Energisystemteknologerna (FET)]]"
+  - "[[Alef Noll]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Rays]]"
+  - "[[SIYSS-föreningen|SiYSS]]"
+  - "[[Borealis-Unga Forskare Sommarforskarskola]]"
+  - "[[Naturvetenskapliga Föreningen|Naturvetenskapliga föreningen]]"
+  - "[[Matematiksällskapet]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

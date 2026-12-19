@@ -1,3 +1,23 @@
+---
+år: 2014
+antal_föreningar: 11
+föreningar:
+  - "[[CNaS]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|UGUUF]]"
+  - "[[Astronomisk Ungdom]]"
+  - "[[Europaskolan för vetenskap]]"
+  - "[[Alef Noll|Matematikföreningen Alef Noll]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
+  - "[[Kungsbackas Unga Forskare]]"
+  - "[[SIYSS-föreningen|SIYSS]]"
+  - "[[TBI-sektionen|Sektionen för Teknisk Biologi]]"
+  - "[[Naturvetenskapliga Sällskapet|Naturvetenskapliga sällskapet]]"
+  - "[[NOBEL]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[röstlängd]]"
+---
+
 ## Röstlängd
 
 1. [[Sarah Olandersson]] ([[CNaS]])

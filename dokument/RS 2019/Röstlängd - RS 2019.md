@@ -1,5 +1,16 @@
 ---
 år: 2019
+antal_föreningar: 9
+föreningar:
+  - "[[Ung Vetenskapssport]]"
+  - "[[SIYSS-föreningen|SIYSS]]"
+  - "[[TBI-sektionen|Sektionen för Teknisk Biologi]]"
+  - "[[Alumniföreningen Utställningen Unga Forskare|AUUF]]"
+  - "[[Europaskolan för vetenskap|Europaskolan för Vetenskap]]"
+  - "[[Alef Noll]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|K.Y.S.S.]]"
+  - "[[FET (Föreningen Energisystemteknologerna)|Föreningen Energisystemteknologer]]"
+  - "[[iGEM Uppsala]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

@@ -1,5 +1,21 @@
 ---
 år: 1998
+antal_föreningar: 14
+föreningar:
+  - "[[Arvika UF]]"
+  - "[[Sundsvalls Commsoft]]"
+  - "[[Elementa]]"
+  - "[[Den Ideella Föreningen Equus Tremis Artys|Equus Tremis Artrus]]"
+  - "[[Fel Funtade Forskare]]"
+  - "[[FUFFENS|Fuffens]]"
+  - "[[Lambda]]"
+  - "[[Lysator]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|Matematisk Naturvetenskapliga Föreningen]]"
+  - "[[Omikron 42]]"
+  - "[[RELACS]]"
+  - "[[Täby Unga Forskare]]"
+  - "[[Udda Forskare]]"
+  - "[[WOUFF|Westerviksortens UFF]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

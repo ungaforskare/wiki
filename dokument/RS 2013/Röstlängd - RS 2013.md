@@ -1,3 +1,24 @@
+---
+år: 2013
+antal_föreningar: 12
+föreningar:
+  - "[[Ämnesföreningen Matematik]]"
+  - "[[Alef Noll|Matematikföreningen Alef Noll]]"
+  - "[[Biologi och geologiföreningen]]"
+  - "[[Europaskolan för vetenskap]]"
+  - "[[Sommarforskarskolan teknik]]"
+  - "[[TBI-sektionen]]"
+  - "[[Astronomisk Ungdom]]"
+  - "[[SIYSS-föreningen|SIYSS-förening]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|UGUUF]]"
+  - "[[Linköpings Alumnisammanslutning]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Rays]]"
+  - "[[THS - Kemisektionen|THS Kemisektion]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[röstlängd]]"
+---
+
 ## Röstlängd
 
 >[!warning]
