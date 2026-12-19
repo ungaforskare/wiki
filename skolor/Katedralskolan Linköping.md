@@ -8,3 +8,7 @@ kategorier:
 ---
 
 <!-- Orter: Linköping enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

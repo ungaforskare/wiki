@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Malmö enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Cambridge enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

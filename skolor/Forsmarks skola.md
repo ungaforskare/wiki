@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Forsmark enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Lund enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

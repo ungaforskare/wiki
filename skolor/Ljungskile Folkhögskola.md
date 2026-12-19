@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Ljungskile enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

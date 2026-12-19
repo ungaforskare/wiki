@@ -100,6 +100,23 @@ views:
       - property: start
         direction: ASC
   - type: table
+    name: Skolans föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - or:
+            - skolor.contains(this.file)
+            - file.hasLink(this.file)
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - orter
+      - distrikt
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
     name: Aktiva ett visst år
     filters:
       and:

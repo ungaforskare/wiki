@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Karlstad enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

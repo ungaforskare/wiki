@@ -8,3 +8,7 @@ föreningar:
 ---
 
 <!-- Orter: Västervik enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

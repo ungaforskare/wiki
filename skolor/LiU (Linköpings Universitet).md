@@ -12,3 +12,7 @@ föreningar:
 ---
 
 <!-- Orter: Linköping, Norrköping enligt namnet (Linköping); campus Norrköping är allmänt känt, källa saknas i wikin. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

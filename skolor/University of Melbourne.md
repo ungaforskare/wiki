@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Melbourne enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

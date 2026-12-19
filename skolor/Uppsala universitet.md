@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Uppsala enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

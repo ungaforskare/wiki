@@ -12,3 +12,7 @@ kategorier:
 ---
 
 <!-- Orter: Uppsala, Alnarp, Umeå enligt allmänt kända campusorter, källa saknas i wikin. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

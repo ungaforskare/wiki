@@ -10,3 +10,7 @@ orter:
 ---
 
 <!-- Orter: Solna, Huddinge enligt allmänt kända campusorter, källa saknas i wikin. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]

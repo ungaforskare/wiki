@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Luleå enligt namnet. -->
+
+## Föreningar
+
+![[Perioder.base#Skolans föreningar]]
