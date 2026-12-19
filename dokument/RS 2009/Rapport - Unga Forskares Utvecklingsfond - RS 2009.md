@@ -2,6 +2,7 @@
 år: 2009
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[rapport]]"
 bilagenummer:
   - "22"
 dokumentstatus:

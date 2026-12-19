@@ -2,6 +2,7 @@
 år: 2011
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[motionssvar]]"
 bilagenummer:
   - "20"
 dokumentstatus:

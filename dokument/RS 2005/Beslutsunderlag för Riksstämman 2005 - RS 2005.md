@@ -2,6 +2,7 @@
 år: 2005
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "13"
 dokumentstatus:

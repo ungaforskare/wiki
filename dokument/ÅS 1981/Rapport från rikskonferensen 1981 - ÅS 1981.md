@@ -2,6 +2,7 @@
 år: 1981
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
+  - "[[rapport]]"
 bilagenummer:
   - "6"
 dokumentstatus:

@@ -2,6 +2,7 @@
 år: 2011
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "23"
 dokumentstatus:

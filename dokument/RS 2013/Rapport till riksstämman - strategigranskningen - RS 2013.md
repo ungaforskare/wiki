@@ -2,6 +2,7 @@
 år: 2013
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[rapport]]"
 bilagenummer:
   - "4a"
 dokumentstatus:

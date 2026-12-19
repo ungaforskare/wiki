@@ -2,6 +2,7 @@
 år: 2019
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[åsiktsprofil]]"
 bilagenummer:
   - "5"
 dokumentstatus:

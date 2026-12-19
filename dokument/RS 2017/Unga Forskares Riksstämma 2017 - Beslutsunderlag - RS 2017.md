@@ -2,6 +2,7 @@
 år: 2017
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "17"
 dokumentstatus:

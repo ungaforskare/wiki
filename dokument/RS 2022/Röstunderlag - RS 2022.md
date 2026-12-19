@@ -2,6 +2,7 @@
 år: 2022
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "2"
 dokumentstatus:

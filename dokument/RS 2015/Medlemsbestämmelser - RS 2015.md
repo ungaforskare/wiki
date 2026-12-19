@@ -2,6 +2,7 @@
 år: 2015
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[medlemsbestämmelser]]"
 bilagenummer:
   - "11a"
 dokumentstatus:

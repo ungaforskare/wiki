@@ -2,6 +2,7 @@
 år: 2007
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "8"
 dokumentstatus:

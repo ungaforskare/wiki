@@ -2,6 +2,7 @@
 år: 2020
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[valberedningens förslag]]"
 bilagenummer:
   - "19"
 dokumentstatus:

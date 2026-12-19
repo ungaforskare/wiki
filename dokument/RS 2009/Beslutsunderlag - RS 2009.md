@@ -2,6 +2,7 @@
 år: 2009
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "24"
 dokumentstatus:

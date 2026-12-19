@@ -2,6 +2,7 @@
 år: 2010
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[bilaga]]"
 bilagenummer:
   - "3"
 dokumentstatus:

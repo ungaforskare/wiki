@@ -2,6 +2,7 @@
 år: 2012
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[beslutsunderlag]]"
 bilagenummer:
   - "18"
 dokumentstatus:

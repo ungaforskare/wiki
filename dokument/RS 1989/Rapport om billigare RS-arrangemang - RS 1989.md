@@ -2,6 +2,7 @@
 år: 1989
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[rapport]]"
 bilagenummer:
   - "7"
 dokumentstatus:

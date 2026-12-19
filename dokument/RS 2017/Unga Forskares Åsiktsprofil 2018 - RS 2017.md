@@ -2,6 +2,7 @@
 år: 2017
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[åsiktsprofil]]"
 bilagenummer:
   - "14"
 dokumentstatus:
