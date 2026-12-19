@@ -14,6 +14,6 @@ Några vyer är gjorda för att bäddas in i en not och visar då det som hör t
 
 I vyn "Stämmornas dokument" visar kolumnen "I bilagelistan" vilka typer av dokument som står i protokollets bilagelista, "Har" vilka av dem det finns noter för i wikin, och "Saknar" skillnaden. Vyerna "Stämmor med verksamhetsberättelse" och "Stämmor utan verksamhetsberättelse" går att ändra till en annan typ, till exempel "röstlängd" eller "motion".
 
-Varje rad i protokollens bilagelistor har en egen not med bilagenummer och dokumentstatus: helt ifylld, delvis ifylld, granskad, återges i protokollet, inte överförd (bilagan finns i källan men inte i wikin), saknas i källan, utelämnad (förs inte in i wikin, till exempel ekonomiska handlingar och kandidaturer) eller okänd (det är inte känt om bilagan finns i källan). Vyerna "Bilagor" och "Bilagor per status" visar dem per stämma och per status.
+Varje rad i protokollens bilagelistor har en egen not med bilagenummer och dokumentstatus, till exempel "inte överförd" eller "saknas i källan". Statusarna förklaras i [styleguiden](../STYLEGUIDE.md#dokumentstatus). Vyerna "Bilagor" och "Bilagor per status" visar dem per stämma och per status.
 
 ![[Stämmor.base]]
