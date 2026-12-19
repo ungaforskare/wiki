@@ -9,6 +9,8 @@ skolor:
   - "[[LiU (Linköpings Universitet)]]"
 orter:
   - "[[Linköping]]"
+ämnen:
+  - datavetenskap
 start: 1998-01-01
 end: 2008-03-29
 källor:
@@ -22,3 +24,4 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002); UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Linköping 1998 (Protokoll - RS 1998); Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: LiU enligt namnet. Orter: Linköping enligt namnet. -->
+<!-- Ämnen: datavetenskap enligt namnet. -->
