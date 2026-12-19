@@ -163,7 +163,7 @@ Varje rad i ett protokolls bilagelista har en egen not i stämmans mapp under `d
 | `återges i protokollet` | Innehållet står i protokollet och behöver ingen egen text, till exempel en dagordning som står överst i protokollet |
 | `inte överförd` | Bilagan finns i källan men är inte inskriven i wikin |
 | `saknas i källan` | Bilagan finns inte i det material wikin bygger på |
-| `utelämnad` | Bilagan förs inte in i wikin, till exempel ekonomiska handlingar (resultat- och balansräkningar, årsbokslut, revisionsberättelser) och kandidaturer |
+| `utelämnad` | Bilagan förs inte in i wikin, till exempel ekonomiska handlingar (budgetar, resultat- och balansräkningar, årsbokslut, revisionsberättelser) och kandidaturer |
 | `okänd` | Det är inte känt om bilagan finns i källan |
 
 Röstlängden förs in för att visa vilka föreningar som hade ombud på stämman. Närvarolistan får status `utelämnad` och förs inte in. Saknas röstlängden, men närvarolistan visar vilken förening deltagarna var ombud för, blir närvarolistan med bara ombuden en not `Röstlängd - RS ÅÅÅÅ`. En kommentar i noten säger att den bygger på närvarolistan och motsvarar röstlängden så långt det går (till exempel RS 1984 och RS 2002). Närvarolistan från ÅS 1977, den första stämman, förs in som den är, eftersom deltagarna företrädde organisationer snarare än föreningar.

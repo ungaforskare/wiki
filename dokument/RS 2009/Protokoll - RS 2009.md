@@ -31,7 +31,6 @@ fs_storlek: 9
 bilagetyper:
   - avregistrering
   - bilaga
-  - budget
   - motion
   - proposition
   - röstlängd

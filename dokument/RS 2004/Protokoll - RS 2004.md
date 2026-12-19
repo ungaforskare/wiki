@@ -31,7 +31,6 @@ medlemsavgiftsår: 2004
 fs_storlek: 13
 bilagetyper:
   - avregistrering
-  - budget
   - nyregistrering
   - proposition
   - röstlängd

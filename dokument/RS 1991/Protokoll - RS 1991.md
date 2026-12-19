@@ -21,7 +21,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 1991
 bilagetyper:
   - avregistrering
-  - budget
   - föredragningslista
   - nyregistrering
   - röstlängd

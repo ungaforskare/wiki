@@ -30,7 +30,6 @@ medlemsavgiftsår: 2010
 fs_storlek: 9
 bilagetyper:
   - avregistrering
-  - budget
   - föredragningslista
   - motion
   - röstlängd

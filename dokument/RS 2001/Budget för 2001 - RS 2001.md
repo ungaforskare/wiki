@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "15"
 dokumentstatus:
-  - inte överförd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2001]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för 2001
 
 > [!NOTE]
-> Bilaga 15 till [protokollet](Protokoll%20-%20RS%202001.md#bilagor-till-protokollet). Bilagan finns i källan men är inte överförd till wikin.
+> Bilaga 15 till [protokollet](Protokoll%20-%20RS%202001.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

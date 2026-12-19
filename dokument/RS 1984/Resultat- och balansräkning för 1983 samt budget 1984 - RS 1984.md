@@ -7,7 +7,7 @@ kategorier:
 bilagenummer:
   - "4"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 1984]]"
 ---
@@ -15,4 +15,4 @@ källor:
 ## Resultat- och balansräkning för 1983 samt budget 1984
 
 > [!NOTE]
-> Bilaga 4 till [protokollet](Protokoll%20-%20RS%201984.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 4 till [protokollet](Protokoll%20-%20RS%201984.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

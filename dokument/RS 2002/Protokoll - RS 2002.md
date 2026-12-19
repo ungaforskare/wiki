@@ -31,7 +31,6 @@ medlemsavgiftsår: 2002
 fs_storlek: 13
 bilagetyper:
   - avregistrering
-  - budget
   - röstlängd
   - verksamhetsberättelse
   - verksamhetsplan

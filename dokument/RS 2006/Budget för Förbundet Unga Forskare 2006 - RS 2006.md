@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "16"
 dokumentstatus:
-  - okänd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2006]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för Förbundet Unga Forskare 2006
 
 > [!NOTE]
-> Bilaga 16 till [protokollet](Protokoll%20-%20RS%202006.md#bilagor-till-protokollet). Det är inte känt om bilagan finns i källan.
+> Bilaga 16 till [protokollet](Protokoll%20-%20RS%202006.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

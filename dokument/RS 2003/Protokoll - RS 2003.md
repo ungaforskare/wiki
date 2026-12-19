@@ -30,7 +30,6 @@ medlemsavgiftsår: 2003
 fs_storlek: 11
 bilagetyper:
   - avregistrering
-  - budget
   - nyregistrering
   - röstlängd
   - verksamhetsberättelse

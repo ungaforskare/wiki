@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "12"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 1999]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för 1999
 
 > [!NOTE]
-> Bilaga 12 till [protokollet](Protokoll%20-%20RS%201999.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 12 till [protokollet](Protokoll%20-%20RS%201999.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

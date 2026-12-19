@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "10"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2003]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för Förbundet Unga Forskare 2003
 
 > [!NOTE]
-> Bilaga 10 till [protokollet](Protokoll%20-%20RS%202003.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 10 till [protokollet](Protokoll%20-%20RS%202003.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

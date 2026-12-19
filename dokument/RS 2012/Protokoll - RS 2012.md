@@ -31,7 +31,6 @@ bilagetyper:
   - avregistrering
   - beslutsuppföljning
   - bilaga
-  - budget
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse

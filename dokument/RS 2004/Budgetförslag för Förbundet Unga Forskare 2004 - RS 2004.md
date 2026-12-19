@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "16"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2004]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budgetförslag för Förbundet Unga Forskare 2004
 
 > [!NOTE]
-> Bilaga 16 till [protokollet](Protokoll%20-%20RS%202004.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 16 till [protokollet](Protokoll%20-%20RS%202004.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

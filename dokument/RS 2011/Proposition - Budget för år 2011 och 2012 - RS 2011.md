@@ -12,8 +12,8 @@ källor:
 bilagenummer:
   - "11"
 dokumentstatus:
-  - okänd
+  - utelämnad
 ---
 
 >[!warning]
-> Propositionstexten finns inte i wikin. Den behandlades i [§8b](Protokoll%20-%20RS%202011.md#8b-budget-för-år-2011-och-2012) i [protokollet](Protokoll%20-%20RS%202011.md).
+> Propositionstexten finns inte i wikin. Den behandlades i [§8b](Protokoll%20-%20RS%202011.md#8b-budget-för-år-2011-och-2012) i [protokollet](Protokoll%20-%20RS%202011.md). Ekonomiska handlingar förs inte in i wikin.

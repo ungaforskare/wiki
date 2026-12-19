@@ -10,8 +10,8 @@ källor:
 bilagenummer:
   - "12"
 dokumentstatus:
-  - okänd
+  - utelämnad
 ---
 
 >[!warning]
-> Propositionstexten finns inte i wikin. Den behandlades i [§8c](Protokoll%20-%20RS%202014.md#8c-budget) i [protokollet](Protokoll%20-%20RS%202014.md).
+> Propositionstexten finns inte i wikin. Den behandlades i [§8c](Protokoll%20-%20RS%202014.md#8c-budget) i [protokollet](Protokoll%20-%20RS%202014.md). Ekonomiska handlingar förs inte in i wikin.

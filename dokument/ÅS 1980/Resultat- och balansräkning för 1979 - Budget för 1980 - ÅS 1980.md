@@ -7,7 +7,7 @@ kategorier:
 bilagenummer:
   - "3"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - ÅS 1980]]"
 ---
@@ -15,4 +15,4 @@ källor:
 ## Resultat- och balansräkning för 1979 - Budget för 1980
 
 > [!NOTE]
-> Bilaga 3 till [protokollet](Protokoll%20-%20ÅS%201980.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 3 till [protokollet](Protokoll%20-%20ÅS%201980.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

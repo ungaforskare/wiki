@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "14"
 dokumentstatus:
-  - saknas i källan
+  - utelämnad
 källor:
   - "[[Protokoll - RS 1994]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Förslag till budget
 
 > [!NOTE]
-> Bilaga 14 till [protokollet](Protokoll%20-%20RS%201994.md#bilagor-till-protokollet). Bilagan finns inte i den källa wikin bygger på.
+> Bilaga 14 till [protokollet](Protokoll%20-%20RS%201994.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

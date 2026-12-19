@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "7"
 dokumentstatus:
-  - okänd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2007]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för Förbundet Unga Forskare 2007
 
 > [!NOTE]
-> Bilaga 7 till [protokollet](Protokoll%20-%20RS%202007.md#bilagor-till-protokollet). Det är inte känt om bilagan finns i källan.
+> Bilaga 7 till [protokollet](Protokoll%20-%20RS%202007.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.

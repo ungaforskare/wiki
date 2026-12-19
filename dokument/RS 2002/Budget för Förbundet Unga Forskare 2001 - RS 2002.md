@@ -6,7 +6,7 @@ kategorier:
 bilagenummer:
   - "10"
 dokumentstatus:
-  - inte överförd
+  - utelämnad
 källor:
   - "[[Protokoll - RS 2002]]"
 ---
@@ -14,4 +14,4 @@ källor:
 ## Budget för Förbundet Unga Forskare 2001
 
 > [!NOTE]
-> Bilaga 10 till [protokollet](Protokoll%20-%20RS%202002.md#bilagor-till-protokollet). Bilagan finns i källan men är inte överförd till wikin.
+> Bilaga 10 till [protokollet](Protokoll%20-%20RS%202002.md#bilagor-till-protokollet). Ekonomiska handlingar förs inte in i wikin.
