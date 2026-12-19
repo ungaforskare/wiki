@@ -5,7 +5,7 @@ verksamheter:
 poster:
   - valberedning
 ledamöter:
-  - "[[David Lennartsson]]"
+  - "[[David Lennartson|David Lennartsson]]"
   - "[[Markus Reimer|Marcus Reimer]]"
   - "[[Martin Samuelsson]]"
   - "[[Anna-Maja Svarén]]"

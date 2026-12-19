@@ -69,9 +69,9 @@ kategorier:
 29. [[David Bakall]] ([[SNF]])
 30. [[Jonas Boberg]] ([[SNF]])
 31. [[Martin Algesten]] ([[ArUF]])
-32. [[Jan-Olof Flink]] ([[ÅNF|Ånf]]/[[ComUn|comun]])
-33. [[Henry Väyrynen]] ([[ÅNF]], [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md))
-34. [[Jari Haukirauma]] ([[ÅNF]])
+32. [[Jan-Olof Flink]] ([[Ådalskolans Naturvetenskapliga Förening|Ånf]]/[[ComUn|comun]])
+33. [[Henry Väyrynen]] ([[Ådalskolans Naturvetenskapliga Förening|ÅNF]], [UFN](../../distrikt/UFN%20(Unga%20Forskare%20Norrland).md))
+34. [[Jari Haukirauma]] ([[Ådalskolans Naturvetenskapliga Förening|ÅNF]])
 35. [Sven Junkergård](../../personer/Sven%20Junkergård.md) ([CPU 2.0](../../föreningar/CPU%202.0.md))
 36. [Annika Gabrielsson](../../personer/Annika%20Gabrielsson.md) ([UFG](../../distrikt/UFG%20(Unga%20Forskare%20Göteborg).md))
 37. Jim ([UFCX](../../distrikt/UFCX%20(Unga%20Forskare%20Uppsala%20Gävleborg).md)) <!-- Namnteckning; efternamnet är oläsligt. -->

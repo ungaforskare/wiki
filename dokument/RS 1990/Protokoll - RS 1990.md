@@ -11,10 +11,10 @@ orter:
   - "[[Härnösand]]"
 justerare:
   - "[[Elisabet Bäverholt]]"
-  - "[[Jakob Broms]]"
+  - "[[Jacob Broms|Jakob Broms]]"
 rösträknare:
   - "[[Elisabet Bäverholt]]"
-  - "[[Jakob Broms]]"
+  - "[[Jacob Broms|Jakob Broms]]"
 inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
