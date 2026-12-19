@@ -1,3 +1,9 @@
+---
+år: 2008
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+---
+
 ## Plenum eller påverkanstorg?
 
 Traditionellt sett håller man årsmötesförhandlingar i plenum. Där diskuterar man i tur och ordning punkterna på föredragningslistan. Många upplever dock att det är svårt att delta i diskussionerna och att det lätt blir lite långtråkigt. Därför har vi i Unga Forskare börjat använda oss av påverkanstorg; en mötesmetod som utvecklats av [[Svenska Scoutförbundet]].

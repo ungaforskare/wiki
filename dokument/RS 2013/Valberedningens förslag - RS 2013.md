@@ -1,3 +1,10 @@
+---
+år: 2013
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[valberedningens förslag]]"
+---
+
 <!-- Två separata dokument från valberedningen, båda daterade måndag den 28 oktober 2013: förslag på mötesfunktionärer och förslag på förtroendeposter. -->
 
 ## Mötesfunktionärer

@@ -1,3 +1,9 @@
+---
+år: 2008
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+---
+
 ### §11 Det gångna året
 
 #### §11a Förbundsstyrelsens verksamhetsberättelse för FUF 2007

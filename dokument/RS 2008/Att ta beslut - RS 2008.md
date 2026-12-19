@@ -1,3 +1,9 @@
+---
+år: 2008
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+---
+
 ## Att ta beslut vid RS
 
 Under mötet följer man en föredragningslista. Där framgår vad som skall behandlas under mötet. Vanligen ska någon form av beslut fattas då en punkt tas upp. Oftast sker detta genom acklamation vilket betyder att de röstande svarar på en direkt fråga ställd från mötets ordförande genom att visa sitt röstkort. Om röstningen är komplicerad, många förslag finns eller om röstningen genom acklamation blir jämn genomförs en votering. Vid votering räknas samtliga röster för de olika förslagen av de rösträknare som utsetts i början av mötet. Mötets deltagare har även rätt att kräva votering för en viss fråga. Vid personval väljer man oftast att göra en sluten votering, vilket betyder att alla röster samlas in utan att de som röstar behöver visa sitt val för resten av mötet.
