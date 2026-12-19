@@ -4,6 +4,36 @@ källor:
   - "[[Lysator - Distrikten 1997]]"
 ---
 
+## Tidslinje
+
+> [!NOTE]
+> Tidslinjen är skriven för hand och uppdateras inte när distriktsnoterna ändras. Tabellen under grafen läser alltid noterna: kolumnen "Rad i tidslinjen" visar varje stapel som den ska stå i grafen, och grupperna motsvarar grafens sektioner. Ändras en not räcker det att kopiera raderna därifrån.
+
+```mermaid
+gantt
+	title Unga Forskares distrikt
+	dateFormat YYYY-MM-DD
+	axisFormat %Y
+	section Götaland
+	? UFSk : 1978-01-01, 2015-12-31
+	? UFG : 1982-01-01, 2000-12-31
+	? UFÖS : 1984-01-01, 2015-12-31
+	? UFV : 2001-01-01, 2015-03-23
+	section Norrland
+	UFN : 1984-01-01, 1997-03-31
+	UFNN ? : 1997-03-01, 2008-12-31
+	UFÖN : 1997-03-01, 2015-03-23
+	section Svealand
+	? UFS ? : 1978-01-01, 2017-12-31
+	? UFB : 1980-01-01, 2015-03-23
+	section Svealand och Norrland
+	? UFCX ? : 1983-01-01, 2015-12-31
+```
+
+Ett frågetecken före namnet betyder att startåret är okänt, och ett efter att slutet är okänt. Då börjar eller slutar stapeln det år distriktet nämns första eller sista gången i dokumenten. Norrlandsdistriktet (UFN) delades i mars 1997 i UFNN och UFÖN, och UFG blev UFV omkring 2000. UFB, UFV och UFÖN lades ned 23 mars 2015, och UFSk och UFÖS avvecklades samma år. Datumen och källorna står i varje distrikts not.
+
+![[Perioder.base#Tidslinje distrikt]]
+
 ## 1993
 
 Sju distrikt: Norrlandsdistriktet, Bergslagsdistriktet, Uppsala-Gävleborgsdistriktet, Stockholmsdistriktet, Östergötland-Smålandsdistriktet, Göteborgsdistriktet och Skånedistriktet. ([Verksamhetsberättelse 1993](../dokument/RS%201994/Verksamhetsberättelse%201993.md))

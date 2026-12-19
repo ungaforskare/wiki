@@ -2,6 +2,9 @@
 kategorier:
   - verksamheter
 start: 1987-05-16
+verksamhetstyper:
+  - utmärkelse
+nämns_sist: 2024
 ---
 
 <!-- Period: Startdatumet är RS 1987, där den första hedersmedlemmen utsågs (datum från protokollets frontmatter). Bestämmelsen fanns redan i stadgan. Hedersmedlemmar utses fortfarande (RS 2017, Verksamhetsberättelse 2023). -->

@@ -11,6 +11,10 @@ formulas:
   från: if(start, start.format("YYYY"), "")
   till: if(end, end.format("YYYY"), "")
   typ: file.folder
+  etikett: file.name.split(" (")[0].split(" - ")[0]
+  från_datum: if(start, start.format("YYYY-MM-DD"), if(nämns_först, "" + nämns_först + "-01-01", ""))
+  till_datum: if(end, end.format("YYYY-MM-DD"), if(nämns_sist, "" + nämns_sist + "-12-31", ""))
+  gantt: 'if(formula.från_datum && formula.till_datum, if(start, "", "? ") + formula.etikett + if(end, "", if(nämns_sist >= 2025, " →", " ?")) + " : " + formula.från_datum + ", " + formula.till_datum, "")'
 properties:
   file.name:
     displayName: Namn
@@ -36,6 +40,24 @@ properties:
     displayName: Avregistrerad
   avregistreringsskäl:
     displayName: Skäl
+  föregångare:
+    displayName: Föregångare
+  efterföljare:
+    displayName: Efterföljare
+  landsdelar:
+    displayName: Landsdel
+  verksamhetstyper:
+    displayName: Typ av verksamhet
+  nämns_först:
+    displayName: Nämns först
+  nämns_sist:
+    displayName: Nämns sist
+  formula.från_datum:
+    displayName: Från datum
+  formula.till_datum:
+    displayName: Till datum
+  formula.gantt:
+    displayName: Rad i tidslinjen
 views:
   - type: table
     name: Verksamheter
@@ -58,6 +80,8 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - föregångare
+      - efterföljare
     sort:
       - property: start
         direction: ASC
@@ -225,4 +249,49 @@ views:
       - orter
     sort:
       - property: registreringar
+        direction: ASC
+  - type: table
+    name: Tidslinje distrikt
+    filters:
+      and:
+        - file.inFolder("distrikt")
+    groupBy:
+      property: landsdelar
+      direction: ASC
+    order:
+      - file.name
+      - formula.från_datum
+      - formula.till_datum
+      - nämns_först
+      - nämns_sist
+      - formula.gantt
+    sort:
+      - property: formula.från_datum
+        direction: ASC
+      - property: formula.till_datum
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tidslinje verksamheter
+    filters:
+      and:
+        - file.inFolder("verksamheter")
+        - if(verksamhetstyper, !verksamhetstyper.contains("organ"), true)
+    groupBy:
+      property: verksamhetstyper
+      direction: ASC
+    order:
+      - file.name
+      - formula.från_datum
+      - formula.till_datum
+      - nämns_först
+      - nämns_sist
+      - formula.gantt
+    sort:
+      - property: formula.från_datum
+        direction: ASC
+      - property: formula.till_datum
+        direction: ASC
+      - property: file.name
         direction: ASC

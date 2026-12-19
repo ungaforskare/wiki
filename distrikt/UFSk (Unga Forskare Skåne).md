@@ -11,6 +11,9 @@ web_archive:
   - http://www.efd.lth.se/~f92fl/ufsk/UFSk.html
 källor:
   - "[[Lysator - Kalendarium 1998]]"
+landsdelar:
+  - Götaland
+nämns_först: 1978
 ---
 
 <!-- Period: Slutåret 2015 bygger på RS 2023:s allmänna uppgift att distrikten avvecklades 2015, med årsprecision. Distriktet nämns sist i Verksamhetsberättelse 2012 (RS 2013). Startår okänt; nämns första gången som Skånedistriktet vid ÅS 1978. -->

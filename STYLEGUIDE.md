@@ -34,8 +34,8 @@ Varje fil ska ligga i en mapp. Om en fil kan tillhöra flera mappar, låt den va
 |---|---|---|
 | `personer` | Personer som förekommer i källorna | `person` |
 | `föreningar` | Lokala medlemsföreningar i Unga Forskare. `start`/`end` gäller föreningens egen start och slut, när de är kända; åren då den antogs i och avregistrerades ur förbundet står i `registreringar`/`avregistreringar` | `förening` |
-| `distrikt` | Förbundets regionala distrikt | `distrikt` |
-| `verksamheter` | Verksamhet som förbundet självt har drivit: arrangemang, läger, verksamhetsgrupper, Riksstämman, Förbundsstyrelsen | `verksamheter` |
+| `distrikt` | Förbundets regionala distrikt. `landsdelar` anger Norrland, Svealand eller Götaland | `distrikt` |
+| `verksamheter` | Verksamhet som förbundet självt har drivit: arrangemang, läger, verksamhetsgrupper, Riksstämman, Förbundsstyrelsen. `verksamhetstyper` anger arrangemang, fond, material, organ, projekt, stämma, utmärkelse eller verksamhetsgrupp | `verksamheter` |
 | `organisationer` | Organisationer utanför förbundet: stiftelser, företag, myndigheter, andra föreningar och förbund | `extern` |
 | `skolor` | Skolor och högskolor | `skolor` |
 | `platser` | Platser, uppdelade i undermapparna `länder`, `landskap` och `orter` | `land`, `landskap`, `ort` |
@@ -44,6 +44,8 @@ Varje fil ska ligga i en mapp. Om en fil kan tillhöra flera mappar, låt den va
 | `om` | Sidor om förbundet som helhet och om wikin | `om` |
 | `förtroendeposter` | En not per post och stämma med dem som valdes: `FS ÅÅÅÅ`, `Valberedningen ÅÅÅÅ` och `Revisorer ÅÅÅÅ`. Fyllnadsval hamnar i stämmans not, ett extra årsmöte får en egen not | `förtroendepost` |
 | `baser` | [Obsidian Bases](https://obsidian.md/help/bases) (`.base`) som samlar noternas egenskaper i tabeller. Quartz visar dem som egna sidor | – |
+
+För distrikt och verksamheter anger `nämns_först` och `nämns_sist` första och sista året de nämns i dokumenten och källorna. Egenskaperna sätts bara när `start` respektive `end` saknas, och tidslinjerna i `om/` börjar och slutar då vid de åren.
 
 #### Mappens startsida
 

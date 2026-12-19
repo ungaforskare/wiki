@@ -15,6 +15,9 @@ källor:
   - "[[UFÖS verksamhetsberättelse 1996]]"
   - "[[UFÖS verksamhetsberättelse 1997]]"
   - "[[Lysator - UFÖS 1997-1998]]"
+landsdelar:
+  - Götaland
+nämns_först: 1984
 ---
 
 <!-- Period: Slutåret 2015 bygger på RS 2023:s allmänna uppgift att distrikten avvecklades 2015, med årsprecision. Startåret är okänt: UFÖS verksamhetsberättelse 1994 nämner en grundare men inte grundningsåret. Distriktet nämns från RS 1984 till Verksamhetsberättelse 2012 (som Unga Forskare Östra Götaland). -->

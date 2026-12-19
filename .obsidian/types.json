@@ -47,6 +47,12 @@
     "föreningsnummer": "multitext",
     "registreringar": "multitext",
     "avregistreringar": "multitext",
-    "avregistreringsskäl": "multitext"
+    "avregistreringsskäl": "multitext",
+    "föregångare": "multitext",
+    "efterföljare": "multitext",
+    "landsdelar": "multitext",
+    "verksamhetstyper": "multitext",
+    "nämns_först": "number",
+    "nämns_sist": "number"
   }
 }

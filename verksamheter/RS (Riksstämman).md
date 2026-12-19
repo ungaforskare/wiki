@@ -10,6 +10,9 @@ källor:
   - "[[Verksamhetsberättelse 1997]]"
   - "[[Verksamhetsplan 1998]]"
 start: 1982-05-08
+verksamhetstyper:
+  - stämma
+nämns_sist: 2025
 ---
 
 <!-- Period: Startdatumet är den första riksstämman, 8 maj 1982, enligt protokollets frontmatter. Stämman hette årsmöte till och med 1981, och stadgan från ÅS 1981 införde riksstämman. Riksstämman finns fortfarande, så slutdatum saknas. -->
