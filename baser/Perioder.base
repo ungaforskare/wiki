@@ -21,6 +21,8 @@ properties:
     displayName: Typ
   distrikt:
     displayName: Distrikt
+  orter:
+    displayName: Orter
 views:
   - type: table
     name: Verksamheter
@@ -56,6 +58,7 @@ views:
       - formula.från
       - formula.till
       - distrikt
+      - orter
     sort:
       - property: start
         direction: ASC
@@ -88,6 +91,7 @@ views:
       - formula.från
       - formula.till
       - distrikt
+      - orter
     sort:
       - property: start
         direction: ASC

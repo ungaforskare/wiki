@@ -3,6 +3,8 @@ kategorier:
   - förening
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
+orter:
+  - "[[Västervik]]"
 start:
 end: 2007-12-31
 källor:
@@ -11,5 +13,6 @@ källor:
 ---
 
 <!-- Distrikt: UFÖS 1991 (Antagna föreningar - RS 1991); UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
+<!-- Orter: Västervik 1991 (Antagna föreningar - RS 1991). -->
 
 Förening från [Västerviks gymnasium](../skolor/Västerviks%20gymnasium.md)
