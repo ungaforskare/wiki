@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2025]]"
+bilagenummer:
+  - "D1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D1 till RS 2025 (Proposition — Fokustema 2026, dokumentansvarig Förbundsstyrelsen, 2025-09-28, version "Slutgiltig", säkerhet "Öppen"). Rubriken "Förslag på fokustema 2026" står med versaler i källan. "STEM-intresserad" står så i källan. -->

@@ -3,6 +3,11 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "2"
+  - "17"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 17 (Valberedningens förslag till förtroendeposter 2020 - 2021, dokumentansvarig Alexandra Polyakova, 2019-09-14, rev "Slutgiltig") och bilaga 2 (Valberedningens förslag till mötespresidium, samma dokumentansvarig, 14-09-2019, rev "Slutgiltig") till RS 2019. -->

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C4 till RS 2024. Försättsbladet heter "Beslutsuppföljning: Motion om att prioritera samarbeten med ungdomsorganisationer inom STEM till handlingarna"; sidhuvudet på själva dokumentet lyder "Beslutsuppföljning - prioritera samarbeten inom", dokumentansvariga Brendan R. Joseph och Julia Qiu, 2024-09-28, rev "Utkast 1", sida 1(2). "deltog med" står så i källan. -->

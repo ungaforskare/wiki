@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "33"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 33 (motion, dokumentansvarig Simon Thor, 2023-11-11, rev "Slutgiltig") och 34 (tilläggsmotion, dokumentansvariga Viktor Sundström och Benjamin Verbeek, 2023-11-11, rev "Slutgiltig") till RS 2023. Meningen "Detta innebär att en nystartad förening inte har några" står så, utan avslutande punkt, i källan (kontrollerat mot pdf:en). -->
@@ -47,15 +51,4 @@ Linköping, den 11 november 2023
 
 ## Tilläggsmotion
 
-Dokumentansvariga: [[Viktor Sundström]], [[Benjamin Verbeek]], 2023-11-11
-
-Detta ändringsyrkande stödjer andemeningen av yrkandet med finner emellertid att det är vagt formulerat och är svårt att följa upp. Detta ändringsyrkande syftar till att förtydliga vilka organisationer som samarbetena ska gälla och dra i gång ett pilotprojekt för att se hur det fungerar i praktiken.
-
->[!yrkande]
-> Därför föreslår Viktor Sundström & Benjamin Verbeek Riksstämman besluta
->
-> att (1) Arbetsgruppen skall konsultera med [Astronomisk ungdoms](../../föreningar/Astronomisk%20Ungdom.md) styrelse.
-
-Viktor Sundström & Benjamin Verbeek,
-
-Linköping, den 11 november 2023
+Se [Tilläggsmotion - Ökat stöd till medlemsföreningar - RS 2023](Tilläggsmotion%20-%20Ökat%20stöd%20till%20medlemsföreningar%20-%20RS%202023.md).

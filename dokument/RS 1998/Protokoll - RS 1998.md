@@ -21,7 +21,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 1998
 fs_storlek: 11
 bilagetyper:
-  - budget
   - motion
   - röstlängd
   - verksamhetsberättelse

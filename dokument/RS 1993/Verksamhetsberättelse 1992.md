@@ -6,6 +6,10 @@ antal_föreningar: 160
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Nyckeltal: Källan: "3 369 medlemmar registrerade" vid årets slut och "160 föreningar anslutna" vid årsskiftet 1992/93. Verksamhetsberättelse 1993 anger i stället att föreningarna "samlade 4826 medlemmar" 1992. -->

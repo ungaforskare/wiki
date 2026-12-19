@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[bilaga]]"
+bilagenummer:
+  - "2"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Att ta beslut vid RS

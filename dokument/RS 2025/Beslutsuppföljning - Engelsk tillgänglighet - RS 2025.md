@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C4 till RS 2025, "Beslutsuppföljning — Engelsk tillgänglighet", dokumentansvarig Förbundsstyrelsen, 2025-09-28. Sidorna är inskannade i ordningen 1, 4, (försättsbladet till C5), 2, 3; här står de i sidnumrens ordning. "SoMEe", "gymnasie" och "en sammanställning av hur liknande organisationer … genomfördes" står så i källan. -->

@@ -32,13 +32,14 @@ bilagetyper:
   - avregistrering
   - beslutsuppföljning
   - bilaga
-  - budget
+  - medlemsbestämmelser
   - motion
   - proposition
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse
   - verksamhetsplan
+  - åsiktsprofil
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning
@@ -46,6 +47,7 @@ dokumenttyper:
   - motion
   - proposition
   - verksamhetsberättelse
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

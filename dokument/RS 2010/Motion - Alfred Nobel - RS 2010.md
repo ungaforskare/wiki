@@ -8,6 +8,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2010]]"
+bilagenummer:
+  - "20"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

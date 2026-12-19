@@ -10,6 +10,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "32"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 32 till RS 2023 (dokumentansvarig Lovis Bergstrand, 2023-11-11, rev "Slutgiltig"). Sidhuvudet lyder "Tilläggsmotion — Mentorskap för elever som ska skriva …"; dokumentets rubrik är "Motion - Mentorskap för elever som ska skriva gymnasiearbeten" (kontrollerat mot pdf:en). "Astra Zeneca" står så i källan. "Eriksson" i källan rättat till "Ericsson" (företaget). -->

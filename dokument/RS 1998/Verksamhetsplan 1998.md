@@ -7,6 +7,10 @@ end: 1999-04-30
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "8"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundsstyrelsens förslag till verksamhetsplan för 1998/1999, presenterat på riksstämman 1998. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999). Kontaktpersonernas telefonnummer är borttagna.

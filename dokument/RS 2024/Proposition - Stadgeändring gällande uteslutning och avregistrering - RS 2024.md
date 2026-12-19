@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2024]]"
+bilagenummer:
+  - "D10"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D10 till RS 2024 (Proposition — Stadgeändring gällande uteslutning och avregistrering, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "Detta uppmärksammade", "som formellt avregistreras inte formellt bortförs" och "giltig som den" (att 6) står så i källan. -->

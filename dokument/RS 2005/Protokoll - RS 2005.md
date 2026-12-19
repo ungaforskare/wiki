@@ -31,7 +31,7 @@ medlemsavgiftsår: 2005
 fs_storlek: 11
 bilagetyper:
   - avregistrering
-  - budget
+  - beslutsunderlag
   - motion
   - nyregistrering
   - röstlängd

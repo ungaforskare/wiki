@@ -8,6 +8,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 1996]]"
+bilagenummer:
+  - "9"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

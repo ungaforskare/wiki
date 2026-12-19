@@ -20,7 +20,6 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1988
 bilagetyper:
-  - budget
   - föredragningslista
   - röstlängd
   - verksamhetsberättelse

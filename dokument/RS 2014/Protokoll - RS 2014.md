@@ -32,7 +32,6 @@ bilagetyper:
   - avregistrering
   - beslutsuppföljning
   - bilaga
-  - budget
   - proposition
   - röstlängd
   - utredning

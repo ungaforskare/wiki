@@ -7,6 +7,11 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2019]]"
+bilagenummer:
+  - "12"
+  - "13"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 12 (Proposition: Fokustema 2020, dokumentansvarig Max Vinger, 2019-09-16, rev "Slutgiltig") och bilaga 13 (Förslag till Fokustema 2020, dokumentansvarig Alexandra Polyakova, 2019-11-10, rev "Slutgiltig") till RS 2019. -->

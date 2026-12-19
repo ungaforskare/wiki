@@ -10,6 +10,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 1993]]"
+bilagenummer:
+  - "8"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 8 till protokollet. Rubrik i källan: "Motion till Förbundet Unga Forskares riksstämma 1993". -->

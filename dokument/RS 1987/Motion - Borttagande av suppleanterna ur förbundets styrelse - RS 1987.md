@@ -8,6 +8,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 1987]]"
+bilagenummer:
+  - "7"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

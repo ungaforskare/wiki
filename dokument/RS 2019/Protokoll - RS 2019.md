@@ -39,6 +39,7 @@ bilagetyper:
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 dokumenttyper:
   - avregistrering
   - motion

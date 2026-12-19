@@ -9,6 +9,10 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2017]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

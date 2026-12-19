@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "F4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga F4 till RS 2024, "Valberedningens förslag för arvoderingsnivåer", dokumentansvarig Lukas Lundgren, 2024-09-26, rev "Slutgiltig". Rubriken står med versaler i källan. OCR: "5096", "4596" och "2096"; tolkat som "50%", "45%" och "20%". -->

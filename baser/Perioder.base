@@ -1,4 +1,3 @@
-# Vyerna Distriktets, Skolans och Verksamhetens föreningar är gjorda för att bäddas in i noter; se kommentarerna vid vyerna.
 filters:
   and:
     - file.ext == "md"
@@ -183,12 +182,10 @@ views:
         direction: ASC
   - type: table
     name: Distriktets föreningar
-    # Bäddas in i distriktsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
-    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - 'if(this.file.folder == "distrikt", distrikt.contains(this.file) || file.hasLink(this.file), true)'
+        - if(this.file.folder == "distrikt", distrikt.contains(this.file) || file.hasLink(this.file), true)
     order:
       - file.name
       - formula.från
@@ -205,12 +202,10 @@ views:
         direction: ASC
   - type: table
     name: Skolans föreningar
-    # Bäddas in i skolnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
-    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - 'if(this.file.folder == "skolor", skolor.contains(this.file) || file.hasLink(this.file), true)'
+        - if(this.file.folder == "skolor", skolor.contains(this.file) || file.hasLink(this.file), true)
     order:
       - file.name
       - formula.från
@@ -224,12 +219,10 @@ views:
         direction: ASC
   - type: table
     name: Verksamhetens föreningar
-    # Bäddas in i verksamhetsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
-    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - 'if(this.file.folder == "verksamheter", verksamheter.contains(this.file), true)'
+        - if(this.file.folder == "verksamheter", verksamheter.contains(this.file), true)
     order:
       - file.name
       - formula.från
@@ -247,7 +240,7 @@ views:
       and:
         - start
         - start <= date("1995-12-31")
-        - 'if(end, end >= date("1995-01-01"), true)'
+        - if(end, end >= date("1995-01-01"), true)
     order:
       - formula.typ
       - file.name
@@ -262,8 +255,8 @@ views:
       and:
         - file.inFolder("föreningar")
         - or:
-            - 'if(registreringar, registreringar.filter(number(value) <= 1995).length > 0, false)'
-            - 'if(avregistreringar, avregistreringar.filter(number(value) >= 1995).length > 0, false)'
+            - if(registreringar, registreringar.filter(number(value) <= 1995).length > 0, false)
+            - if(avregistreringar, avregistreringar.filter(number(value) >= 1995).length > 0, false)
     order:
       - file.name
       - registreringar

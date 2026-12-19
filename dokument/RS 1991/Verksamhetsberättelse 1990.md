@@ -6,6 +6,10 @@ antal_föreningar: 155
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Nyckeltal: Källan: "4600 medlemmar registrerade i föreningarna" vid årets slut och "155 föreningar anslutna" vid årsskiftet 1990/91. -->

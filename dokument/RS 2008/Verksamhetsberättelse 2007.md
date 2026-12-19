@@ -4,6 +4,10 @@ end: 2007-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "7"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Förbundsstyrelsen 2007

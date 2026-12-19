@@ -9,6 +9,11 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "22"
+  - "23"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 22 (motion) och 23 (motionssvar, dokumentansvarig Max Robertsson, 2023-10-10, rev "Slutgiltig") till RS 2023. -->

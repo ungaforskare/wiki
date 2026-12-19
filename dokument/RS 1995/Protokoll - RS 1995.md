@@ -20,7 +20,6 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1995
 bilagetyper:
-  - budget
   - motion
   - nyregistrering
   - röstlängd

@@ -9,6 +9,8 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2013]]"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Dokumentansvarig: [Gustav Johansson](../../personer/Gustav%20Johansson.md), 2013-09-30

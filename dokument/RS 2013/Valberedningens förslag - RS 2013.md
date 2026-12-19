@@ -3,6 +3,8 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Två separata dokument från valberedningen, båda daterade måndag den 28 oktober 2013: förslag på mötesfunktionärer och förslag på förtroendeposter. -->

@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2018]]"
+bilagenummer:
+  - "10"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

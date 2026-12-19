@@ -21,7 +21,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 1986
 bilagetyper:
   - avregistrering
-  - budget
   - föredragningslista
   - röstlängd
   - verksamhetsberättelse

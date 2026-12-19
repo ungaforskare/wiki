@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2025]]"
+bilagenummer:
+  - "E1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga E1 till RS 2025, "Motion: Marknadsförings-manual" (inkom under påverkanstorget och behandlades under §9 Övriga frågor). Rubriken i källan är oläslig i OCR-texten. -->

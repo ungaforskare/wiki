@@ -29,7 +29,6 @@ fs_storlek: 9
 bilagetyper:
   - avregistrering
   - bilaga
-  - budget
   - föreningsförteckning
   - motion
   - röstlängd

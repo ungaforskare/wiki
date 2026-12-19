@@ -4,6 +4,10 @@ end: 2008-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsplan 2008

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "F5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga F5 till RS 2025 (i beslutsunderlaget bilaga F3), "Valberedningens förslag för arvoderingsnivåer 2026", dokumentansvarig Lukas Lundgren, 2025-10-27, rev "Slutgiltig". Sidhuvudet anger "Bilaga F2". Rubriken är delvis oläslig i OCR-texten ("ÅER 2026"). OCR: "5096", "4596" och "2096"; tolkat som "50%", "45%" och "20%". -->

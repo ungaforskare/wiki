@@ -8,6 +8,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2019]]"
+bilagenummer:
+  - "20"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 20 till RS 2019, dokumentansvarig Alexandra Polyakova, 2019-11-10, rev "Slutgiltig". Rubriken på själva motionen var delvis oläslig i OCR-texten ("FRÄMJA SKAPANDET AV NYA …"); den är hämtad från sidhuvudet. -->

@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 13 till RS 2023 ("Unga Forskares åsiktsprofil", dokumentansvarig Marina Peltonen, 2023-09-19, rev "Slutgiltig"). -->

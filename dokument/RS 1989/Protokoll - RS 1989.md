@@ -21,6 +21,7 @@ medlemsavgift: 0
 medlemsavgiftsår: 1989
 bilagetyper:
   - föredragningslista
+  - rapport
   - röstlängd
   - verksamhetsberättelse
   - verksamhetsplan

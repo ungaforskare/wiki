@@ -16,6 +16,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"
+bilagenummer:
+  - "1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Röstlängd

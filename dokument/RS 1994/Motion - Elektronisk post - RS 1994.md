@@ -8,6 +8,10 @@ utfall:
   - jämkad
 källor:
   - "[[Protokoll - RS 1994]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

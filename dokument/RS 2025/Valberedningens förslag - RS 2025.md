@@ -3,6 +3,11 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "F1"
+  - "F3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga F1 (Valberedningens förslag till förtroendeposter 2026 - 2027, dokumentansvarig Lukas Lundgren, 2025-10-27, rev "Slutgiltig") och bilaga F3 (Valberedningens förslag till ledamöter, Linköping 8 november 2025, inkom under påverkanstorget) till RS 2025. Rubrikerna står med versaler i källan. "är god närvaro", "står bättre rustade", "samarbete med" och "Valberdningen" står så i källan. -->

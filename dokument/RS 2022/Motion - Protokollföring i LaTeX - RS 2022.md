@@ -9,6 +9,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2022]]"
+bilagenummer:
+  - "22"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

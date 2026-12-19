@@ -29,9 +29,9 @@ medlemsavgiftsår: 2011
 fs_storlek: 8
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - beslutsuppföljning
   - bilaga
-  - budget
   - motion
   - proposition
   - röstlängd

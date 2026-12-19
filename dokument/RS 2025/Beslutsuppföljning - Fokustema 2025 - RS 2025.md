@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C3 till RS 2025, "Beslutsuppföljning — Fokustema 2025" (försättsblad "Beslutsuppföljning / Fokustema: Ökad internationell närvaro och spridning", med versaler), dokumentansvarig Förbundsstyrelsen, 2025-09-28. Sidorna är numrerade "1av4"–"3av4"; den fjärde sidan finns varken i den inskannade källan eller i pdf:en. OCR: "Tecnologfa"; rättat till "Tecnología". "skulle vara till internationell spridning", "STEM-intresserad" och "rikstämmobeslutet" står så i källan. Fotnoten på sid 2 är skriven som en Markdown-fotnot. -->

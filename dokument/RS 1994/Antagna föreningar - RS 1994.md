@@ -33,6 +33,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"
+bilagenummer:
+  - "10"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Antagna föreningar

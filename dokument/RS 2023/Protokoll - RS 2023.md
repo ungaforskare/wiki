@@ -44,6 +44,7 @@ dokumenttyper:
   - utredning
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
@@ -731,9 +732,17 @@ Se [Motion - Arvodering inom förbundsstyrelse - RS 2023](Motion%20-%20Arvoderin
 
 Se [Motion - Gör det enklare att få dela inlägg i Unga Forskares kanaler - RS 2023](Motion%20-%20Gör%20det%20enklare%20att%20få%20dela%20inlägg%20i%20Unga%20Forskares%20kanaler%20-%20RS%202023.md).
 
+### Tilläggsmotion - Gör det enklare att få dela inlägg i Unga Forskares kanaler - RS 2023
+
+Se [Tilläggsmotion - Gör det enklare att få dela inlägg i Unga Forskares kanaler - RS 2023](Tilläggsmotion%20-%20Gör%20det%20enklare%20att%20få%20dela%20inlägg%20i%20Unga%20Forskares%20kanaler%20-%20RS%202023.md).
+
 ### Motion - Prioritera samarbeten med ungdomsorganisationer inom STEM - RS 2023
 
 Se [Motion - Prioritera samarbeten med ungdomsorganisationer inom STEM - RS 2023](Motion%20-%20Prioritera%20samarbeten%20med%20ungdomsorganisationer%20inom%20STEM%20-%20RS%202023.md).
+
+### Tilläggsmotion - Prioritera samarbeten med ungdomsorganisationer inom STEM - RS 2023
+
+Se [Tilläggsmotion - Prioritera samarbeten med ungdomsorganisationer inom STEM - RS 2023](Tilläggsmotion%20-%20Prioritera%20samarbeten%20med%20ungdomsorganisationer%20inom%20STEM%20-%20RS%202023.md).
 
 ### Motion - Mentorskap för elever som ska skriva gymnasiearbete - RS 2023
 
@@ -742,3 +751,7 @@ Se [Motion - Mentorskap för elever som ska skriva gymnasiearbete - RS 2023](Mot
 ### Motion - Ökat stöd till medlemsföreningar - RS 2023
 
 Se [Motion - Ökat stöd till medlemsföreningar - RS 2023](Motion%20-%20Ökat%20stöd%20till%20medlemsföreningar%20-%20RS%202023.md).
+
+### Tilläggsmotion - Ökat stöd till medlemsföreningar - RS 2023
+
+Se [Tilläggsmotion - Ökat stöd till medlemsföreningar - RS 2023](Tilläggsmotion%20-%20Ökat%20stöd%20till%20medlemsföreningar%20-%20RS%202023.md).

@@ -26,12 +26,14 @@ redaktionsutskott:
 fs_storlek: 7
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - beslutsuppföljning
   - bilaga
   - proposition
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 dokumenttyper:
   - röstlängd
 kategorier:

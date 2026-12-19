@@ -19,9 +19,11 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 bilagetyper:
   - föredragningslista
+  - rapport
   - verksamhetsberättelse
   - verksamhetsplan
-dokumenttyper: []
+dokumenttyper:
+  - föredragningslista
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

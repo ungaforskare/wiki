@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[bilaga]]"
+bilagenummer:
+  - "16"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ### §11 Det gångna året

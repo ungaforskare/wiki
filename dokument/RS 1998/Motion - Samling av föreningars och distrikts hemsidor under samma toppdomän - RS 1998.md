@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 1998]]"
+bilagenummer:
+  - "7"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 7 till protokollet. Motionen är skriven på en blankett ("Motion till Förbundet Unga Forskares riksstämma 1998"). Rubriken är hämtad från protokollets §14. -->

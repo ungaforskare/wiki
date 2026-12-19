@@ -30,13 +30,14 @@ medlemsavgiftsår: 2010
 fs_storlek: 9
 bilagetyper:
   - avregistrering
-  - budget
+  - beslutsunderlag
   - föredragningslista
   - motion
   - röstlängd
   - stadgar
   - verksamhetsberättelse
   - verksamhetsplan
+  - åsiktsprofil
 dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

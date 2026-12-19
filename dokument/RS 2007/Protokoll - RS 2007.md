@@ -28,7 +28,7 @@ medlemsavgiftsår: 2007
 fs_storlek: 10
 bilagetyper:
   - avregistrering
-  - budget
+  - beslutsunderlag
   - nyregistrering
   - röstlängd
   - verksamhetsberättelse

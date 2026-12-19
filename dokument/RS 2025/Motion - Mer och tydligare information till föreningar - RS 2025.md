@@ -10,6 +10,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2025]]"
+bilagenummer:
+  - "E2"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga E2 till RS 2025, "Motion — Mer och tydligare information till föreningar" (inkom under påverkanstorget och behandlades under §9 Övriga frågor). -->

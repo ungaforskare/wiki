@@ -4,6 +4,11 @@ end: 1994-05-22
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "9"
+  - "10"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundsstyrelsens förslag till verksamhetsplan för 1993/94, bilaga 9 och 10 till protokollet från riksstämman 1993. Stämman antog verksamhetsplanen med alternativ 2, profilering utåt, som särskilt mål, och antog ett tillägg om förenings- och distriktsstöd (bilaga 10, före avsnittet Stora arrangemang i den här filen). Se §14 i [protokollet](Protokoll%20-%20RS%201993.md).

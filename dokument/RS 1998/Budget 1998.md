@@ -6,6 +6,10 @@ end: 1998-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[budget]]"
+bilagenummer:
+  - "9"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundet Unga Forskares budget för 1998, presenterad på riksstämman 1998. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999).

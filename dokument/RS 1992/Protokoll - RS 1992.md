@@ -21,7 +21,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 1992
 bilagetyper:
   - avregistrering
-  - budget
   - föredragningslista
   - motion
   - nyregistrering

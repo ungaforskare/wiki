@@ -8,6 +8,10 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2011]]"
+bilagenummer:
+  - "19"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

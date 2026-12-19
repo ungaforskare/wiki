@@ -151,6 +151,27 @@ Fördelen med detta är att man i efterhand enkelt kan lägga till fler värden
 utan att behöva ändra typen på egenskapen (från text till lista). Det gör det också möjligt att söka och filtrera på egenskapen konsekvent i hela projektet,
 oavsett om ett dokument har ett eller flera värden.
 
+### Dokumentstatus
+
+Varje rad i ett protokolls bilagelista har en egen not i stämmans mapp under `dokument/`. Noten har egenskapen `bilagenummer` (en lista, eftersom en not kan innehålla flera bilagor, till exempel en motion och motionssvaret) och `dokumentstatus` med ett av värdena:
+
+| Status | Betyder |
+|---|---|
+| `helt ifylld` | Hela texten är inskriven |
+| `delvis ifylld` | En del av texten är inskriven |
+| `granskad` | Texten är inskriven och jämförd mot källan |
+| `återges i protokollet` | Innehållet står i protokollet och behöver ingen egen text, till exempel en dagordning som står överst i protokollet |
+| `inte överförd` | Bilagan finns i källan men är inte inskriven i wikin |
+| `saknas i källan` | Bilagan finns inte i det material wikin bygger på |
+| `utelämnad` | Bilagan förs inte in i wikin, till exempel ekonomiska handlingar (budgetar, resultat- och balansräkningar, årsbokslut, revisionsberättelser) och kandidaturer |
+| `okänd` | Det är inte känt om bilagan finns i källan |
+
+Röstlängden förs in för att visa vilka föreningar som hade ombud på stämman. Närvarolistan får status `utelämnad` och förs inte in. Saknas röstlängden, men närvarolistan visar vilken förening deltagarna var ombud för, blir närvarolistan med bara ombuden en not `Röstlängd - RS ÅÅÅÅ`. En kommentar i noten säger att den bygger på närvarolistan och motsvarar röstlängden så långt det går (till exempel RS 1984 och RS 2002). Närvarolistan från ÅS 1977, den första stämman, förs in som den är, eftersom deltagarna företrädde organisationer snarare än föreningar.
+
+Röstlängden får egenskapen `föreningar` med de föreningar som hade ombud, och visas i vyn "Ombud på stämmorna" i [Föreningar](baser/Föreningar.base).
+
+Varför en bilaga har en viss status står i protokollets avsnitt "Bilagor till protokollet". Ändra statusen när texten förs in eller granskas. Vyerna "Bilagor" och "Bilagor per status" i [Stämmor](baser/Stämmor.base) visar noterna per stämma och per status.
+
 ## Källor
 
 Om möjligt länka gärna till källor, detta för att man ska kunna gå tillbaka och verifiera, ändra eller lägga till information. Lägg källan som en egen not under

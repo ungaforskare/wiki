@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2021]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

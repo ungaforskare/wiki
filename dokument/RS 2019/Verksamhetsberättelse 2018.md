@@ -5,6 +5,10 @@ antal_föreningar: 45
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsberättelse 2018

@@ -21,6 +21,11 @@ utfall:
   - delvis bifall
 källor:
   - "[[Protokoll - RS 2019]]"
+bilagenummer:
+  - "16"
+  - "16.a"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 16 (motion) och 16a (motionssvar) till RS 2019. Motionens rubrik är avhuggen i OCR-texten ("MOTION: BÄTTRE WIFI-UPPKOPPLING PÅ"); den är hämtad från bilagelistan. "Zörich" (OCR) rättat till "Zürich". Röstlängden (bilaga 3) stavar "Wisanu Sar-Wang". -->

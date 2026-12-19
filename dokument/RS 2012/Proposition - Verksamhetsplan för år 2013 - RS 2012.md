@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2012]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - inte överförd
 ---
 
 >[!warning]

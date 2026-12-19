@@ -10,6 +10,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 1996]]"
+bilagenummer:
+  - "10"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 10 till protokollet (motion 2). Motionen är handskriven på förbundets motionsblankett ("Motionsstop lördag 27 april") och avskriven från en skärmdump av pdf:en. Motionärerna framgår av protokollets §13. -->

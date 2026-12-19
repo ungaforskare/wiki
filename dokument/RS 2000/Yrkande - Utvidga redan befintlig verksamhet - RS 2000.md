@@ -4,6 +4,10 @@ kategorier:
   - "[[yrkande]]"
 år: 2000
 namn: Utvidga redan befintlig verksamhet
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Yrkande 1 angående motionen rörande direktanslutning av medlemmar

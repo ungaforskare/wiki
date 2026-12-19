@@ -9,6 +9,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 1996]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 14 till protokollet (motion 3). Rubrik i källan: "Motion till Förbundet Unga Forskares Riksstämma 16-19 maj 1996". -->

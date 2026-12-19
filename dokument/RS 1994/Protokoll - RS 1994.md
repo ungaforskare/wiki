@@ -21,7 +21,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 1994
 bilagetyper:
   - avregistrering
-  - budget
   - motion
   - nyregistrering
   - röstlängd

@@ -3,7 +3,7 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
-  saknas: 'if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])'
+  saknas: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
@@ -29,6 +29,12 @@ properties:
     displayName: I bilagelistan
   dokumenttyper:
     displayName: Har
+  bilagenummer:
+    displayName: Bilaga
+  dokumentstatus:
+    displayName: Status
+  file.folder:
+    displayName: Stämma
   formula.saknas:
     displayName: Saknar
 views:
@@ -116,4 +122,34 @@ views:
       - dokumenttyper
     sort:
       - property: start
+        direction: ASC
+  - type: table
+    name: Bilagor
+    filters:
+      and:
+        - dokumentstatus
+    groupBy:
+      property: file.folder
+      direction: DESC
+    order:
+      - bilagenummer
+      - file.name
+      - dokumentstatus
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Bilagor per status
+    filters:
+      and:
+        - dokumentstatus
+    groupBy:
+      property: dokumentstatus
+      direction: ASC
+    order:
+      - file.folder
+      - bilagenummer
+      - file.name
+    sort:
+      - property: file.folder
         direction: ASC

@@ -9,6 +9,10 @@ källor:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Nyckeltal: Antal medlemmar är hämtat ur Verksamhetsberättelse 1998: "1997, då förbundet hade 5172 medlemmar". Den här berättelsen säger bara "över 150 föreningar". -->

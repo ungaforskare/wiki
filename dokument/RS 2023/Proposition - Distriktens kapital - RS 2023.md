@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "19"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 19 till RS 2023 (Proposition — Distriktens kapital, dokumentansvarig Max Robertsson, 2023-10-08, rev "Slutgiltig"). -->

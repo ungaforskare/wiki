@@ -7,6 +7,10 @@ end: 1995-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundets verksamhetsberättelse för 1995, presenterad på riksstämman 1996. Webbversionen producerades 1996-11-13 av [Anders Lindström](../../personer/Anders%20Lindström.md).

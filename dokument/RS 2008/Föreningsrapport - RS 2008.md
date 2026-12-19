@@ -46,6 +46,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Nyanslutna föreningar 2007

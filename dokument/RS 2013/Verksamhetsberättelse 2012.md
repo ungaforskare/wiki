@@ -6,6 +6,10 @@ antal_föreningar: 67
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Nyckeltal: Källan anger inget totalt medlemsantal. Talen är indikatorerna 2.2.1 "Antalet bidragsgrundande medlemmar" och 2.2.2 "Antalet lokalavdelningar" under Måluppfyllelse 2012. -->

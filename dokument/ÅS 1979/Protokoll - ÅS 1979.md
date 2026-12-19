@@ -18,12 +18,12 @@ rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
 bilagetyper:
-  - budget
   - föredragningslista
   - röstlängd
   - verksamhetsberättelse
   - verksamhetsplan
 dokumenttyper:
+  - föredragningslista
   - röstlängd
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"

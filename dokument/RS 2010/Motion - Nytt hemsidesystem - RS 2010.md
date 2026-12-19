@@ -8,6 +8,10 @@ utfall:
   - remitterad
 källor:
   - "[[Protokoll - RS 2010]]"
+bilagenummer:
+  - "17"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

@@ -4,6 +4,10 @@ end: 1995-05-27
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundsstyrelsens förslag till verksamhetsplan för 1994/95, bilaga 13 till protokollet från riksstämman 1994. Stämman fastställde förslaget med en ändring och ett tillägg (se §14 i [protokollet](Protokoll%20-%20RS%201994.md)) och valde alternativ 1, högstadiet, som särskilt mål.

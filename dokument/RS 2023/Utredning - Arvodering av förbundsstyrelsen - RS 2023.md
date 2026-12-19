@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[utredning]]"
+bilagenummer:
+  - "18"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 18 till RS 2023, "Utredningsrapport av förbundsstyrelsen och valberedningen — Utredning: Arvodering av förbundsstyrelsen", dokumentansvariga Max Vinger (Förbundsstyrelsen), Max Robertsson (Förbundsstyrelsen) och Hugo Backlund (Valberedningen), 2023-09-21, version "Slutgiltig". OCR: "6094", "30-5096" och "2096"; tolkat som 60%, 30-50% och 20%. Fotnotens adress "Isu.se" rättad till "lsu.se". -->

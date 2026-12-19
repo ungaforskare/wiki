@@ -7,6 +7,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2020]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

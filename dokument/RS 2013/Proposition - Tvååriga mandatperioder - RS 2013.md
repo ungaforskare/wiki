@@ -9,6 +9,8 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2013]]"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Dokumentansvarig: [David Andersson](../../personer/David%20Andersson.md), 2013-09-23

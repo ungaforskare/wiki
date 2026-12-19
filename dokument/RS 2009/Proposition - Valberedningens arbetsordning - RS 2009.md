@@ -7,6 +7,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2009]]"
+bilagenummer:
+  - "17"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

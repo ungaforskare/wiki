@@ -3,6 +3,11 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "A1"
+  - "F1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga F1 (Valberedningens förslag till förtroendeposter, 2024-09-26) och bilaga A1 (Valberedningens förslag till mötespresidium, 2024-09-25) till RS 2024, båda med dokumentansvarig Valberedningen, rev "Slutgiltig". "Pricehouse Water Coopers" står så i källan. -->

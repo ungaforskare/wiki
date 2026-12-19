@@ -23,6 +23,7 @@ medlemsavgift: 0
 medlemsavgiftsår: 2023
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - beslutsuppföljning
   - bilaga
   - motion

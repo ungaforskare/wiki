@@ -27,10 +27,12 @@ bilagetyper:
   - föredragningslista
   - proposition
   - röstlängd
+  - strategi
   - utredning
   - valberedningens förslag
   - verksamhetsberättelse
   - yrkande
+  - åsiktsprofil
 dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

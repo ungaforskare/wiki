@@ -4,6 +4,10 @@ end: 2014-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsplan 2014

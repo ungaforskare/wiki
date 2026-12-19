@@ -9,6 +9,11 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2015]]"
+bilagenummer:
+  - "15"
+  - "15a"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 15 till RS 2015 (rev A, "UTKAST"), följd av bilaga 15a, själva åsiktsprofilen. -->

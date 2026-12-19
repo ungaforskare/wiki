@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "11"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 11 till RS 2023, "Beslutsuppföljning — Fokustema 2023", dokumentansvariga Julia Qiu och Max Vinger, 2023-10-08, rev "Slutgiltig". "IGEM" står så i källan. -->

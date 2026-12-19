@@ -19,7 +19,6 @@ medlemsavgift: 0
 medlemsavgiftsår: 2001
 fs_storlek: 11
 bilagetyper:
-  - budget
   - motion
   - röstlängd
   - stadgar
