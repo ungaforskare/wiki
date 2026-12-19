@@ -57,6 +57,7 @@
     "föreningstyper": "multitext",
     "utbildningsformer": "multitext",
     "dokumenttyper": "multitext",
-    "bilagetyper": "multitext"
+    "bilagetyper": "multitext",
+    "motioner": "multitext"
   }
 }
