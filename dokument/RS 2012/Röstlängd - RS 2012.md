@@ -1,5 +1,24 @@
 ---
 år: 2012
+antal_föreningar: 17
+föreningar:
+  - "[[Naturvetenskapliga Sällskapet]]"
+  - "[[THS - Kemisektionen|THS Kemisektionen]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Research Academy for Young Scientists]]"
+  - "[[TBI-sektionen|TBi-sektionen, linköpings högskola]]"
+  - "[[Europaskolan för vetenskap|Europaskolan för Vetenskap]]"
+  - "[[Bananforskarna]]"
+  - "[[Biologi och geologiföreningen|Ämnesföreningen Biologi/Geologi]]"
+  - "[[STUFF|Stuff]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|UGUUF]]"
+  - "[[Unga Forskares iPhone-förening]]"
+  - "[[Bordläggarsällskapet]]"
+  - "[[Föreningen Stockholms Amatörastronomer|Stockholms AmatörAstronomer (STAR)]]"
+  - "[[GotSci|Gotsci]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
+  - "[[Föreningen Unga Forskare Lidingö]]"
+  - "[[Biokemi&bioteknikföreningen]]"
+  - "[[Hälsa och Medicinföreningen]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

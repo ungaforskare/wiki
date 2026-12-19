@@ -1,5 +1,18 @@
 ---
 år: 2018
+antal_föreningar: 11
+föreningar:
+  - "[[Europaskolan för vetenskap|Europaskolan för Vetenskap]]"
+  - "[[Alumniföreningen Utställningen Unga Forskare]]"
+  - "[[TBI-sektionen|TBi-sektionen]]"
+  - "[[IYPT Sweden]]"
+  - "[[Girls in STEM]]"
+  - "[[SIYSS-föreningen|SIYSS]]"
+  - "[[WAWE (We Are W-Engineers)|We Are W-Engineers]]"
+  - "[[Naturvetenskapliga Föreningen Vasaskolan Gävle]]"
+  - "[[Alef Noll|Alef noll]]"
+  - "[[Ung Vetenskapssport Lund]]"
+  - "[[Ung Vetenskapssport]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

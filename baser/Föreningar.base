@@ -4,7 +4,7 @@ filters:
     - file.inFolder("dokument")
     - föreningar
 formulas:
-  händelse: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", "förteckning"))
+  händelse: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", if(file.name.startsWith("Röstlängd"), "ombud på stämman", "förteckning")))
 properties:
   file.name:
     displayName: Lista
@@ -57,6 +57,18 @@ views:
         direction: ASC
     summaries:
       antal_föreningar: Sum
+  - type: table
+    name: Ombud på stämmorna
+    filters:
+      and:
+        - formula.händelse == "ombud på stämman"
+    order:
+      - år
+      - antal_föreningar
+      - föreningar
+    sort:
+      - property: år
+        direction: ASC
   - type: table
     name: Föreningens historik
     filters:

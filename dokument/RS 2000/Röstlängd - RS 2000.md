@@ -1,5 +1,15 @@
 ---
 år: 2000
+antal_föreningar: 8
+föreningar:
+  - "[[WOUFF]]"
+  - "[[FUFFENS]]"
+  - "[[Järfälla Unga Forskare|JUFF]]"
+  - "[[Ataraxi]]"
+  - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
+  - "[[Gotlands Unga Forskare|Gotlands UF]]"
+  - "[[HVA|HVA?]]"
+  - "[[Lambda]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"

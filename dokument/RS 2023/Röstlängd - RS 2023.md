@@ -1,5 +1,27 @@
 ---
 år: 2023
+antal_föreningar: 20
+föreningar:
+  - "[[GRUS (Geovetenskapliga Rådet för Uppsala Studenter)|GRUS]]"
+  - "[[Biologiska Ämnesrådet]]"
+  - "[[Fysikums Kamratförening|Fysikums kamratförening]]"
+  - "[[Alumniföreningen Utställningen Unga Forskare|AUUF]]"
+  - "[[THS - Kemisektionen|THS Kemisektionen]]"
+  - "[[iGEM Chalmers Gothenburg]]"
+  - "[[Europaskolan för vetenskap]]"
+  - "[[Molekulföreningen]]"
+  - "[[Alef Noll]]"
+  - "[[CASE (Chalmers Autonomous Systems and Electronics)|Chalmers Autonomous]]"
+  - "[[Lindholmens Makerspace]]"
+  - "[[RAYS (Research Academy for Young Scientists)|Rays]]"
+  - "[[Chalmers Coding Club]]"
+  - "[[Ung Vetenskapssport]]"
+  - "[[SIYSS-föreningen]]"
+  - "[[TBI-sektionen]]"
+  - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
+  - "[[Hjernverket Science Club]]"
+  - "[[Malmös Akademiska Förening]]"
+  - "[[Calmare Naturvetenskapliga Studentförening]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[röstlängd]]"
