@@ -80,7 +80,9 @@ views:
     filters:
       and:
         - file.inFolder("föreningar")
-        - file.hasLink(this.file)
+        - or:
+            - distrikt.contains(this.file)
+            - file.hasLink(this.file)
     order:
       - file.name
       - formula.från

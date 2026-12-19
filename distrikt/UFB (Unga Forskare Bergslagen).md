@@ -43,3 +43,7 @@ Pröva-På-Kurs är i första hand till för de som aldrig varit på någon ufku
 ## KK
 
 KombiKurserna är de årligen återkommande kurser anordnade av UFB som brukar ha de högsta deltagarantalen. Deltagarna får välja mellan en av tre högintressanta kurser. Vanligtvis så brukar det hela hända under en helg i november.
+
+## Föreningar
+
+![[Perioder.base#Distriktets föreningar]]
