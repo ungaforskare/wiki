@@ -27,18 +27,24 @@ bilagetyper:
   - avregistrering
   - beslutsuppföljning
   - bilaga
+  - medlemsbestämmelser
   - proposition
   - röstlängd
+  - strategi
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning
+  - medlemsbestämmelser
   - proposition
   - röstlängd
+  - strategi
   - utredning
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

@@ -34,6 +34,7 @@ bilagetyper:
   - röstlängd
   - utredning
   - verksamhetsberättelse
+  - åsiktsprofil
 dokumenttyper:
   - röstlängd
 kategorier:

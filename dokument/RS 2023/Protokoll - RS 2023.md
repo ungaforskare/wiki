@@ -44,6 +44,7 @@ dokumenttyper:
   - utredning
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

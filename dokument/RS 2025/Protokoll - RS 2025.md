@@ -41,6 +41,7 @@ dokumenttyper:
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

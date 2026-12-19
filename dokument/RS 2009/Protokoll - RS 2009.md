@@ -30,9 +30,11 @@ medlemsavgiftsformel: '\lim_{\aleph \to \infty} \frac{\dfrac{\Delta\eta \cdot \D
 fs_storlek: 9
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - bilaga
   - motion
   - proposition
+  - rapport
   - röstlängd
   - valberedningens förslag
   - verksamhetsberättelse

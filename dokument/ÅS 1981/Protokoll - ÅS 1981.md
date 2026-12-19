@@ -19,6 +19,7 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 bilagetyper:
   - föredragningslista
+  - rapport
   - verksamhetsberättelse
   - verksamhetsplan
 dokumenttyper:

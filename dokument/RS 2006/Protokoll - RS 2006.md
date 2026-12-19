@@ -30,6 +30,7 @@ medlemsavgiftsår: 2006
 fs_storlek: 10
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - motion
   - nyregistrering
   - proposition

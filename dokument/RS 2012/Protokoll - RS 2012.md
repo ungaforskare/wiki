@@ -29,22 +29,27 @@ medlemsavgiftsår: 2013
 fs_storlek: 7
 bilagetyper:
   - avregistrering
+  - beslutsunderlag
   - beslutsuppföljning
   - bilaga
   - röstlängd
+  - strategi
   - valberedningens förslag
   - verksamhetsberättelse
   - verksamhetsplan
+  - åsiktsprofil
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning
   - budget
   - proposition
   - röstlängd
+  - strategi
   - utredning
   - valberedningens förslag
   - verksamhetsberättelse
   - verksamhetsplan
+  - åsiktsprofil
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"
