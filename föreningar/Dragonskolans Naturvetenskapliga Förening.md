@@ -4,6 +4,8 @@ aliases:
   - Dragonskolans Naturv. För.
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 distrikt:
   - "[[UFN (Unga Forskare Norrland)]]"
 skolor:
@@ -20,6 +22,7 @@ källor:
 <!-- Distrikt: UFN 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Umeå 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Skolor: Dragonskolan enligt namnet. -->
+<!-- Föreningstyper: gymnasieförening enligt skolan Dragonskolan är en gymnasieskola. -->
 
 ## Historik
 

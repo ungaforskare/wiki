@@ -9,9 +9,12 @@ orter:
   - "[[Umeå]]"
 kategorier:
   - skolor
+utbildningsformer:
+  - högskola
 ---
 
 <!-- Orter: Uppsala, Alnarp, Umeå enligt allmänt kända campusorter, källa saknas i wikin. -->
+<!-- Utbildningsformer: högskola enligt namnet. -->
 
 ## Föreningar
 

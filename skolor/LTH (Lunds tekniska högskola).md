@@ -6,9 +6,12 @@ orter:
   - "[[Lund]]"
 kategorier:
   - skolor
+utbildningsformer:
+  - högskola
 ---
 
 <!-- Orter: Lund enligt namnet. -->
+<!-- Utbildningsformer: högskola enligt namnet. -->
 
 ## Föreningar
 

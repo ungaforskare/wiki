@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 skolor:
   - "[[LTH (Lunds tekniska högskola)]]"
 orter:
@@ -11,6 +13,7 @@ orter:
 
 <!-- Skolor: LTH enligt namnet. Orter: Lund via skolan LTH. -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+<!-- Föreningstyper: högskoleförening enligt skolan LTH (Lunds tekniska högskola) är en högskola. -->
 
 ## Historik
 

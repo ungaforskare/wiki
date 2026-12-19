@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 föreningsnummer:
   - "838"
 distrikt:
@@ -25,6 +27,7 @@ källor:
 <!-- Orter: Västervik 1991 (Antagna föreningar - RS 1991). -->
 <!-- Skolor: Västerviks gymnasium enligt brödtexten. Orter: Västervik via skolan Västerviks gymnasium. -->
 <!-- Föreningsnummer: 838 (Antagna föreningar - RS 1991). -->
+<!-- Föreningstyper: gymnasieförening enligt skolan Västerviks gymnasium är en gymnasieskola. -->
 
 Förening från [Västerviks gymnasium](../skolor/Västerviks%20gymnasium.md)
 

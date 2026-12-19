@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 registreringar:
@@ -11,6 +13,7 @@ källor:
 
 <!-- Period: Registreringar: 2007 (Föreningsrapport - RS 2008). -->
 <!-- Distrikt: UFCX 2007 (Föreningsrapport - RS 2008). -->
+<!-- Föreningstyper: gymnasieförening enligt namnet. -->
 
 ## Historik
 

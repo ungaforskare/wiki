@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - gymnasieförening
 föreningsnummer:
   - "353"
 distrikt:
@@ -27,6 +29,7 @@ källor:
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 353 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->
 <!-- Avregistreringsskäl: verksamheten upphört (Föreningar för avregistrering - RS 1999; Protokoll - RS 1999 §12: "på grund av att deras verksamhet upphört"). -->
+<!-- Föreningstyper: gymnasieförening; Polhemsskolan i Gävle är en gymnasieskola; källa saknas i wikin. -->
 
 ## Historik
 

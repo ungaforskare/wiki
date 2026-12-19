@@ -1,6 +1,8 @@
 ---
 kategorier:
   - skolor
+utbildningsformer:
+  - högskola
 aliases:
   - KI
   - Karolinska Institutet
@@ -10,6 +12,7 @@ orter:
 ---
 
 <!-- Orter: Solna, Huddinge enligt allmänt kända campusorter, källa saknas i wikin. -->
+<!-- Utbildningsformer: högskola; källa saknas i wikin. -->
 
 ## Föreningar
 

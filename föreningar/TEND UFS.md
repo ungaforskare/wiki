@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - projektförening
 föreningsnummer:
   - "1122"
 verksamheter:
@@ -23,6 +25,7 @@ källor:
 <!-- Distrikt: UFS 2007 (Föreningsrapport - RS 2008). -->
 <!-- Föreningsnummer: 1122 (Föreningar för avregistrering - RS 2012). -->
 <!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2012: "Ingen årsrapport 2011"). -->
+<!-- Föreningstyper: projektförening enligt namnet (Föreningsrapport - RS 2008). -->
 
 ## Historik
 

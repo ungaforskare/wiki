@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 föreningsnummer:
   - "457"
 orter:
@@ -15,6 +17,7 @@ källor:
 <!-- Period: Registreringar: 2001 (Antagna föreningar - RS 2001). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Orter: Göteborg enligt namnet. -->
 <!-- Föreningsnummer: 457 (Protokoll - RS 2001). -->
+<!-- Föreningstyper: högskoleförening enligt namnet. -->
 
 ## Historik
 

@@ -3,6 +3,8 @@ web_archive:
   - http://lysator.liu.se
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 skolor:
@@ -21,6 +23,7 @@ källor:
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: LiU enligt brödtexten. Orter: Linköping via skolan LiU. -->
 <!-- Ämnen: datavetenskap enligt brödtexten (Linköpings Universitets datorförening). -->
+<!-- Föreningstyper: högskoleförening enligt skolan LiU (Linköpings Universitet) är en högskola. -->
 
 Linköpings Universitets datorförening [LiU](../skolor/LiU%20(Linköpings%20Universitet).md)
 

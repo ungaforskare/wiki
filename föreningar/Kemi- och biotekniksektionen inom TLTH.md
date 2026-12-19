@@ -3,6 +3,8 @@ aliases:
   - Kemi- och Biotekniksektionen inom TLTH
 kategorier:
   - förening
+föreningstyper:
+  - sektion
 skolor:
   - "[[LTH (Lunds tekniska högskola)]]"
 orter:
@@ -23,6 +25,7 @@ källor:
 <!-- Skolor: LTH enligt namnet (TLTH, Teknologkåren vid LTH). Orter: Lund via skolan LTH. -->
 <!-- Ämnen: kemi, biologi enligt namnet (kemi och bioteknik). -->
 <!-- Avregistreringsskäl: ingen redovisad verksamhet (Föreningar för avregistrering - RS 2024; listan hänvisar till stadgarnas §8.1: inte redovisat verksamhet eller medlemmar under ett års tid). -->
+<!-- Föreningstyper: sektion enligt namnet. -->
 
 ## Historik
 

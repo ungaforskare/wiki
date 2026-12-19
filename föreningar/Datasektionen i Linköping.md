@@ -3,6 +3,8 @@ aliases:
   - Datasektionen
 kategorier:
   - förening
+föreningstyper:
+  - sektion
 föreningsnummer:
   - "864"
 distrikt:
@@ -30,6 +32,7 @@ källor:
 <!-- Skolor: LiU enligt namnet. Orter: Linköping enligt namnet. -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 864 (Protokoll - RS 1998). -->
+<!-- Föreningstyper: sektion enligt namnet. -->
 
 ## Historik
 

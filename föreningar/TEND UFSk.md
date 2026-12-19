@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - projektförening
 föreningsnummer:
   - "793"
 verksamheter:
@@ -23,6 +25,7 @@ källor:
 <!-- Distrikt: UFSk 2007 (Föreningsrapport - RS 2008). -->
 <!-- Föreningsnummer: 793 (Föreningar för avregistrering - RS 2012). -->
 <!-- Avregistreringsskäl: på egen begäran (Föreningar för avregistrering - RS 2012: "På egen begäran"). -->
+<!-- Föreningstyper: projektförening enligt namnet (Föreningsrapport - RS 2008). -->
 
 ## Historik
 

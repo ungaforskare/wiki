@@ -1,7 +1,11 @@
 ---
 kategorier:
   - skolor
+utbildningsformer:
+  - gymnasieskola
 ---
+
+<!-- Utbildningsformer: gymnasieskola enligt namnet. -->
 
 ## Föreningar
 

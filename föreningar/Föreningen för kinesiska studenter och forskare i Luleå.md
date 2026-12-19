@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+föreningstyper:
+  - högskoleförening
 föreningsnummer:
   - "921"
 orter:
@@ -21,6 +23,7 @@ källor:
 <!-- Orter: Luleå 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 921 (Protokoll - RS 1999, Föreningar för avregistrering - RS 2012). -->
 <!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2012: "Ingen årsrapport 2010 eller 2011"). -->
+<!-- Föreningstyper: högskoleförening enligt namnet. -->
 
 ## Historik
 
