@@ -181,9 +181,7 @@ views:
       and:
         - start
         - start <= date("1995-12-31")
-        - or:
-            - end.isEmpty()
-            - end >= date("1995-01-01")
+        - 'if(end, end >= date("1995-01-01"), true)'
     order:
       - formula.typ
       - file.name
@@ -198,8 +196,8 @@ views:
       and:
         - file.inFolder("föreningar")
         - or:
-            - registreringar.filter(number(value) <= 1995).length > 0
-            - avregistreringar.filter(number(value) >= 1995).length > 0
+            - 'if(registreringar, registreringar.filter(number(value) <= 1995).length > 0, false)'
+            - 'if(avregistreringar, avregistreringar.filter(number(value) >= 1995).length > 0, false)'
     order:
       - file.name
       - registreringar
