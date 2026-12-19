@@ -4,6 +4,8 @@ aliases:
   - ÅNF
 kategorier:
   - förening
+distrikt:
+  - "[[UFNN (Unga Forskare Nedre Norrland)]]"
 start: 1989-01-01
 end: 2002-03-23
 källor:
@@ -12,3 +14,4 @@ källor:
 ---
 
 <!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1989; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2002-03-23 enligt Föreningar för avregistrering - RS 2002. -->
+<!-- Distrikt: UFNN 2002 (Föreningar för avregistrering - RS 2002). -->

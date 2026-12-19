@@ -1,7 +1,12 @@
 ---
 kategorier:
   - förening
+distrikt:
+  - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 start: 1993-01-01
+källor:
+  - "[[Föreningar - RS 2002]]"
 ---
 
 <!-- Period: start: första omnämnandet i dokumenten från RS 1993; föreningen kan vara äldre. -->
+<!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->

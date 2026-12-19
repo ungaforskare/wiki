@@ -67,5 +67,7 @@ views:
       - formula.händelse
       - file.name
     sort:
+      - property: file.name
+        direction: ASC
       - property: år
         direction: ASC

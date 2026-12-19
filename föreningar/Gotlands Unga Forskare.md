@@ -4,9 +4,13 @@ aliases:
   - Gotlands UF
 kategorier:
   - förening
+distrikt:
+  - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 start: 1998-01-01
 källor:
   - "[[Antagna föreningar - RS 1998]]"
+  - "[[Föreningar - RS 2002]]"
 ---
 
 <!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1998; bara året för riksstämman är känt. -->
+<!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->

@@ -60,6 +60,36 @@ views:
       - property: start
         direction: ASC
   - type: table
+    name: Föreningar per distrikt
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - distrikt
+    groupBy:
+      property: distrikt
+      direction: ASC
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Distriktets föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - file.hasLink(this.file)
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - distrikt
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
     name: Aktiva ett visst år
     filters:
       and:
