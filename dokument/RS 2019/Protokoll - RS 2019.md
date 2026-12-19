@@ -31,6 +31,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2020
 fs_storlek: 8
+bilagetyper:
+  - avregistrering
+  - bilaga
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
 dokumenttyper:
   - avregistrering
   - motion

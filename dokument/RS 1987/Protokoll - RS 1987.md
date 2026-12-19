@@ -19,6 +19,12 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1987
+bilagetyper:
+  - föredragningslista
+  - motion
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

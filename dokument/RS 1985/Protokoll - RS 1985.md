@@ -19,6 +19,13 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1985
+bilagetyper:
+  - budget
+  - föredragningslista
+  - röstlängd
+  - stadgar
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - röstlängd
 kategorier:

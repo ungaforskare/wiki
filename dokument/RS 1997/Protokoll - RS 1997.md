@@ -20,6 +20,12 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1997
 fs_storlek: 11
+bilagetyper:
+  - budget
+  - motion
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - verksamhetsplan
 kategorier:

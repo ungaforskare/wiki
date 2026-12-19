@@ -28,6 +28,16 @@ medlemsavgift: 0
 medlemsavgiftsår: 2009
 medlemsavgiftsformel: '\lim_{\aleph \to \infty} \frac{\dfrac{\Delta\eta \cdot \Delta\xi}{\alpha}\arctan\beta \,\ln\gamma \, e^{\phi}\cos\zeta}{\aleph} = 0'
 fs_storlek: 9
+bilagetyper:
+  - avregistrering
+  - bilaga
+  - budget
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper: []
 kategorier:
     - "[[RS (Riksstämman)|Riksstämman]]"

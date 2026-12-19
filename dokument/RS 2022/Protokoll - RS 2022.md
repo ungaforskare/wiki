@@ -21,6 +21,14 @@ redaktionsutskott:
   - "[[Bahar Safari]]"
 medlemsavgift: 0
 medlemsavgiftsår: 2023
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - motion
+  - proposition
+  - valberedningens förslag
+  - verksamhetsberättelse
 dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

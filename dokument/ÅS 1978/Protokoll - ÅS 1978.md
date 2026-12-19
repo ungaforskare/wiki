@@ -12,6 +12,7 @@ justerare:
 rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper: []
 dokumenttyper: []
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"

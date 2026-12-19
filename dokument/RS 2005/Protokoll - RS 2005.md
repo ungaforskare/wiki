@@ -29,6 +29,14 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2005
 fs_storlek: 11
+bilagetyper:
+  - avregistrering
+  - budget
+  - motion
+  - nyregistrering
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper: []
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"

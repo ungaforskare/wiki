@@ -27,6 +27,15 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2013
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - budget
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning

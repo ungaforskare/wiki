@@ -19,6 +19,14 @@ inflytandepunktsansvariga:
 redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 1996
+bilagetyper:
+  - budget
+  - motion
+  - nyregistrering
+  - röstlängd
+  - stadgar
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - motion
   - verksamhetsberättelse

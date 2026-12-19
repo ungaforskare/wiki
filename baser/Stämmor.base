@@ -3,8 +3,7 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
-  # Dokument som varje stämma förväntas ha. Motioner och propositioner är inte med, eftersom det inte är säkert att någon lämnades in.
-  saknas: 'if(dokumenttyper, ["verksamhetsberättelse", "verksamhetsplan", "budget", "röstlängd", "valberedningens förslag"].filter(!dokumenttyper.contains(value)), ["verksamhetsberättelse", "verksamhetsplan", "budget", "röstlängd", "valberedningens förslag"])'
+  saknas: 'if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])'
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
 properties:
@@ -26,6 +25,8 @@ properties:
     displayName: Medlemmar
   antal_föreningar:
     displayName: Föreningar
+  bilagetyper:
+    displayName: I bilagelistan
   dokumenttyper:
     displayName: Har
   formula.saknas:
@@ -76,8 +77,6 @@ views:
     sort:
       - property: start
         direction: ASC
-  # dokumenttyper skrivs av ett skript ur vilka dokument som finns i stämmans mapp i dokument/.
-  # Byt "verksamhetsberättelse" i de två sista vyerna mot en annan typ, t.ex. "röstlängd" eller "motion".
   - type: table
     name: Stämmornas dokument
     filters:
@@ -86,6 +85,7 @@ views:
     order:
       - file.name
       - formula.år
+      - bilagetyper
       - dokumenttyper
       - formula.saknas
     sort:
@@ -96,7 +96,7 @@ views:
     filters:
       and:
         - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
-        - 'if(dokumenttyper, dokumenttyper.contains("verksamhetsberättelse"), false)'
+        - if(dokumenttyper, dokumenttyper.contains("verksamhetsberättelse"), false)
     order:
       - file.name
       - formula.år
@@ -109,7 +109,7 @@ views:
     filters:
       and:
         - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
-        - 'if(dokumenttyper, !dokumenttyper.contains("verksamhetsberättelse"), true)'
+        - if(dokumenttyper, !dokumenttyper.contains("verksamhetsberättelse"), true)
     order:
       - file.name
       - formula.år

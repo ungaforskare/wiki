@@ -26,6 +26,16 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2008
 fs_storlek: 9
+bilagetyper:
+  - avregistrering
+  - bilaga
+  - budget
+  - föreningsförteckning
+  - motion
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - avregistrering
   - bilaga

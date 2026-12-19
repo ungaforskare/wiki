@@ -15,6 +15,12 @@ justerare:
 rösträknare:
 inflytandepunktsansvariga:
 redaktionsutskott:
+bilagetyper:
+  - budget
+  - föredragningslista
+  - röstlängd
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - röstlängd
 kategorier:

@@ -28,6 +28,17 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2015
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - budget
+  - proposition
+  - röstlängd
+  - utredning
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - verksamhetsplan
 dokumenttyper:
   - röstlängd
 kategorier:

@@ -23,6 +23,16 @@ redaktionsutskott:
 medlemsavgift: 0
 medlemsavgiftsår: 2026
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - motion
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
+  - yrkande
 dokumenttyper:
   - avregistrering
   - beslutsuppföljning

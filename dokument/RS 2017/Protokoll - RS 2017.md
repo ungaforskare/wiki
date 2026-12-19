@@ -24,6 +24,14 @@ redaktionsutskott:
   - "[[Karl Larsson]]"
   - "[[Izabella Remmert]]"
 fs_storlek: 7
+bilagetyper:
+  - avregistrering
+  - beslutsuppföljning
+  - bilaga
+  - proposition
+  - röstlängd
+  - valberedningens förslag
+  - verksamhetsberättelse
 dokumenttyper:
   - röstlängd
 kategorier:
