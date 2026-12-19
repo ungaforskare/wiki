@@ -49,6 +49,10 @@
     "avregistreringar": "multitext",
     "avregistreringsskäl": "multitext",
     "föregångare": "multitext",
-    "efterföljare": "multitext"
+    "efterföljare": "multitext",
+    "landsdelar": "multitext",
+    "verksamhetstyper": "multitext",
+    "nämns_först": "number",
+    "nämns_sist": "number"
   }
 }

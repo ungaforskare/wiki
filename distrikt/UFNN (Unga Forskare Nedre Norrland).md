@@ -12,6 +12,9 @@ föregångare:
 start: 1997-03-01
 källor:
   - "[[Lysator - Verksamhetsgrupperna 1997]]"
+landsdelar:
+  - Norrland
+nämns_sist: 2008
 ---
 
 <!-- Period: Start i mars 1997, då Norrlandsdistriktet delades, med månadsprecision. Slutet framgår inte. Distriktet räknas som inaktivt i Verksamhetsplan 2001 och nämns i föreningslistorna fram till RS 2008. Det saknas bland de sju distrikten i Verksamhetsberättelse 2011 och bland de tre som lades ned 23 mars 2015. -->

@@ -10,6 +10,10 @@ kategorier:
   - distrikt
 källor:
   - "[[Lysator - Kalendarium 1998]]"
+landsdelar:
+  - Svealand
+nämns_först: 1978
+nämns_sist: 2017
 ---
 
 Arrangerade LARK

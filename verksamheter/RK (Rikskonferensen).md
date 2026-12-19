@@ -4,6 +4,10 @@ aliases:
   - Rikskonferensen
 kategorier:
   - verksamheter
+verksamhetstyper:
+  - stämma
+nämns_först: 1977
+nämns_sist: 1981
 ---
 
 Rikskonferensen var en konferens för ombud från de lokala föreningarna ([ÅS 1977](../dokument/ÅS%201977/Protokoll%20-%20ÅS%201977.md)). Under årsstämmornas tid, 1977–1981, valde den en del av förbundsstyrelsen, som årsmötet sedan registrerade, och lämnade förslag till verksamhetsplan.

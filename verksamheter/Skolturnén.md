@@ -7,6 +7,8 @@ web_archive:
 källor:
   - "[[Verksamhetsberättelse 1993]]"
   - "[[Lysator - Skolturnén 1996]]"
+verksamhetstyper:
+  - arrangemang
 ---
 
 Varje höst anställde förbundet tre ungdomar som turnerade på gymnasieskolor med föreställningar och experiment, för att visa att naturvetenskap och teknik är roligt. Förbundets största projekt i tid och pengar. ([Lysator - Skolturnén 1996](../källor/Lysator%20-%20Skolturnén%201996.md))

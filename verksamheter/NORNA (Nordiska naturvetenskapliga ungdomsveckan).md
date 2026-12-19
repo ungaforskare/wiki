@@ -14,6 +14,9 @@ källor:
   - "[[Scientium 2003-5]]"
   - "[[Scientium 2004-4]]"
   - "[[Minnen - Kristofer Hallén om NORNA 1995-1999]]"
+verksamhetstyper:
+  - arrangemang
+nämns_sist: 2005
 ---
 
 <!-- Period: Startåret 1984 har årsprecision. Det motsägs av Verksamhetsberättelse 2000 (RS 2001), som säger "varje år sedan 1983". Slutet är okänt; NORNA hölls åtminstone 2004 och nämns sist 2005. -->
