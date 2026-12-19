@@ -208,7 +208,7 @@ views:
     filters:
       and:
         - dokumentstatus
-        - dokumentstatus.containsAny("inte överförd", "delvis ifylld")
+        - dokumentstatus.containsAny("inte överförd", "delvis ifylld", "okänd")
     groupBy:
       property: file.folder
       direction: ASC
@@ -225,7 +225,7 @@ views:
     filters:
       and:
         - dokumentstatus
-        - dokumentstatus.containsAny("saknas i källan", "okänd")
+        - dokumentstatus.containsAny("saknas i källan")
     groupBy:
       property: file.folder
       direction: ASC

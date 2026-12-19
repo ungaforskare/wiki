@@ -99,10 +99,10 @@ Varje rad i protokollens bilagelistor har en egen not med bilagenummer och dokum
 
 ### Att göra
 
-Arbetslista: bilagor som finns i källan men inte är inskrivna i wikin (`inte överförd`) eller bara delvis inskrivna (`delvis ifylld`), grupperade per stämma. Kolumnen Typ visar bilagans kategorier utom stämman. Se [Dokumentstatus](../STYLEGUIDE.md#dokumentstatus) i styleguiden.
+Arbetslista: bilagor som finns i källan men inte är inskrivna i wikin (`inte överförd`) eller bara delvis inskrivna (`delvis ifylld`), och bilagor där det inte är känt om de finns i det inskannade materialet (`okänd`), grupperade per stämma. De okända behöver kontrolleras mot källan och får sedan status `inte överförd` eller `saknas i källan`. Kolumnen Typ visar bilagans kategorier utom stämman. Se [Dokumentstatus](../STYLEGUIDE.md#dokumentstatus) i styleguiden.
 
 ### Sökes
 
-Arbetslista: bilagor som står i protokollets bilagelista men inte finns i det inskannade materialet (`saknas i källan`), och bilagor där det inte är känt om de finns i materialet (`okänd`), grupperade per stämma. De förra behöver letas upp, till exempel i arkiv, hos tidigare förtroendevalda eller på gamla webbplatser. För de senare behöver man först titta i källan. Hittas en bilaga ändras statusen till `inte överförd`, och då hamnar den i Att göra.
+Arbetslista: bilagor som står i protokollets bilagelista men inte finns i det inskannade materialet (`saknas i källan`), grupperade per stämma. De behöver letas upp, till exempel i arkiv, hos tidigare förtroendevalda eller på gamla webbplatser. Hittas en bilaga ändras statusen till `inte överförd`, och då hamnar den i Att göra.
 
 ![[Stämmor.base]]
