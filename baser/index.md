@@ -99,7 +99,7 @@ Varje rad i protokollens bilagelistor har en egen not med bilagenummer och dokum
 
 ### Att göra
 
-Arbetslista: bilagor som finns i källan men inte är inskrivna i wikin (`inte överförd`) eller bara delvis inskrivna (`delvis ifylld`), grupperade per stämma. Se [Dokumentstatus](../STYLEGUIDE.md#dokumentstatus) i styleguiden.
+Arbetslista: bilagor som finns i källan men inte är inskrivna i wikin (`inte överförd`) eller bara delvis inskrivna (`delvis ifylld`), grupperade per stämma. Kolumnen Typ visar bilagans kategorier utom stämman. Se [Dokumentstatus](../STYLEGUIDE.md#dokumentstatus) i styleguiden.
 
 ### Sökes
 

@@ -6,7 +6,10 @@ formulas:
   saknas: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
+  typ: if(kategorier, kategorier.filter(!("" + value).contains("stämman")), [])
 properties:
+  formula.typ:
+    displayName: Typ
   stadgeparagrafer:
     displayName: Paragrafer
   utfall:
@@ -212,6 +215,7 @@ views:
     order:
       - bilagenummer
       - file.name
+      - formula.typ
       - dokumentstatus
     sort:
       - property: file.name
@@ -228,6 +232,7 @@ views:
     order:
       - bilagenummer
       - file.name
+      - formula.typ
       - dokumentstatus
     sort:
       - property: file.name
