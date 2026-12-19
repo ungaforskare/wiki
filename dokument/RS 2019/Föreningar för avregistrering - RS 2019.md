@@ -9,6 +9,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"
+bilagenummer:
+  - "11"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Föreningar för avregistrering 2019

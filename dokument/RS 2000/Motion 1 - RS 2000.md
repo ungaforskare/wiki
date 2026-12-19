@@ -10,6 +10,10 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2000]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

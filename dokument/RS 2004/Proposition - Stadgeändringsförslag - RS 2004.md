@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2004]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

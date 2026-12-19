@@ -4,6 +4,10 @@ end: 2000-04-30
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "11"
+dokumentstatus:
+  - helt ifylld
 ---
 
 >[!warning]

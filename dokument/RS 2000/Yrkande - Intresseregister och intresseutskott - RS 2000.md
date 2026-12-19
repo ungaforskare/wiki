@@ -4,6 +4,10 @@ kategorier:
   - "[[yrkande]]"
 år: 2000
 namn: Intresseregister och intresseutskott
+bilagenummer:
+  - "15"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Yrkande 2 angående motionen rörande direktanslutning av medlemmar

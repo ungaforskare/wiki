@@ -22,6 +22,7 @@ bilagetyper:
   - verksamhetsberättelse
   - verksamhetsplan
 dokumenttyper:
+  - föredragningslista
   - röstlängd
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"

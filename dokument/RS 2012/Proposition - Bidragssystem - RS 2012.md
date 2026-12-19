@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2012]]"
+bilagenummer:
+  - "11"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 11 till RS 2012. Rev A, säkerhet "Utkast". -->

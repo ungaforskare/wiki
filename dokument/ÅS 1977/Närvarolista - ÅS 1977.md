@@ -3,6 +3,10 @@
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[röstlängd]]"
+bilagenummer:
+  - "1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Närvarolista

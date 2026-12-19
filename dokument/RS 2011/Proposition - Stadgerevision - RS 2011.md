@@ -7,6 +7,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2011]]"
+bilagenummer:
+  - "17"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

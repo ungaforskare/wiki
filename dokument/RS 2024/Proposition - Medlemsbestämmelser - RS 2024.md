@@ -9,6 +9,11 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2024]]"
+bilagenummer:
+  - "D8"
+  - "D9"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D8 (Proposition — Medlemsbestämmelser, dokumentansvariga Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig") och bilaga D9 (Förslag till medlemsbestämmelser, dokumentansvarig Förbundsstyrelsen, 2024-10-06, säkerhet "Öppen") till RS 2024. Innehållsförteckningen återges utan sidnummer. OCR: "60 260"; tolkat som "60%". "6—25 år" och "6-25 år" står så i källan. -->

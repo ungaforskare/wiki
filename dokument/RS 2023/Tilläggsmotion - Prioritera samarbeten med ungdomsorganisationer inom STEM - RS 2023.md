@@ -13,6 +13,12 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "26"
+  - "27"
+  - "30"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 30 till RS 2023. -->

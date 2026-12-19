@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "33"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 33 (motion, dokumentansvarig Simon Thor, 2023-11-11, rev "Slutgiltig") och 34 (tilläggsmotion, dokumentansvariga Viktor Sundström och Benjamin Verbeek, 2023-11-11, rev "Slutgiltig") till RS 2023. Meningen "Detta innebär att en nystartad förening inte har några" står så, utan avslutande punkt, i källan (kontrollerat mot pdf:en). -->

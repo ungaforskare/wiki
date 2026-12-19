@@ -7,6 +7,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2014]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "10"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 10 till RS 2023, "Beslutsuppföljning — Strategi 2024", dokumentansvariga Max Vinger och Max Robertsson, 2023-10-08, 16 sidor plus titelsida. OCR har läst procenttecken som siffror; tolkat så här: "87296", "88996", "136296" → 872%, 889%, 1362% (stämmer med 217 969, 222 291 och 340 499 nådda unga mot målet 25 000); "332" → 33% (kontrollerat mot pdf:en); "9090"/"90260" → 90%; "9096" → 90%; "9596" → 95%; "3096" → 30%; "85920" → 85%; "5090" → 50%; "50-7594" → 50-75%; "9590" → 95%; "60960" → 60%; "3796" → 37%; "8096" → 80%. Rubrikerna "Okade"/"Okad" rättade till "Ökade"/"Ökad". -->

@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2015]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 >[!warning]

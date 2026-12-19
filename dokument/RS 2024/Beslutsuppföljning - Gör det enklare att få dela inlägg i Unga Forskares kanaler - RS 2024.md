@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C3 till RS 2024, "Beslutsuppföljning: Motion om att göra det enklare att få dela inlägg i Unga Forskares kanaler". Själva dokumentet heter "Beslutsuppföljning — Kommunikationen om möjligheten att och hur medlemsföreningar kan marknadsföra sina verksamheter i Unga Forskares sociala medier", dokumentansvariga Aleksander Berger och Marina Peltonen, 2024-10-06, sida 1 av 1. Försättsbladet har tagits bort. OCR: "Okad delaktighet"; rättat till "Ökad delaktighet". -->

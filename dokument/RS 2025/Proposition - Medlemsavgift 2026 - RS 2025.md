@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2025]]"
+bilagenummer:
+  - "D2"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D2 till RS 2025 (Proposition — Medlemsavgift 2026, dokumentansvarig Förbundsstyrelsen, 2025-09-28, rev "Slutgiltig"). Rubriken står med versaler i källan. OCR: "O kr"; rättat till "0 kr". -->

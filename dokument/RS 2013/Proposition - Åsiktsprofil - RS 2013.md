@@ -9,6 +9,8 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2013]]"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Dokumentansvarig: [Karl Larsson](../../personer/Karl%20Larsson.md), 2013-09-12

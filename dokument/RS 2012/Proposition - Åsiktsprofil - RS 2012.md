@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2012]]"
+bilagenummer:
+  - "16"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 16 till RS 2012, "Proposition om åsiktsprofil", 2 sidor. Rubriken "ÅSIKTPROFIL" står så i källan. -->

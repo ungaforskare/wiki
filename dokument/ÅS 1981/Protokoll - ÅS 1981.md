@@ -21,7 +21,8 @@ bilagetyper:
   - föredragningslista
   - verksamhetsberättelse
   - verksamhetsplan
-dokumenttyper: []
+dokumenttyper:
+  - föredragningslista
 kategorier:
   - "[[ÅS (Årsstämman)|Årsstämman]]"
   - "[[protokoll]]"

@@ -11,6 +11,8 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2013]]"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Dokumentansvarig: [[Andrea Träger]], 2013-10-18

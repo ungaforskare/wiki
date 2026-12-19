@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C5 till RS 2025, "Beslutsuppföljning — ökat medlemsstöd" (i bilagelistan "Beslutsuppföljning: Fortsatt arbete med ökat stöd till föreningar"), dokumentansvarig Förbundsstyrelsen, 2025-09-14. Försättsbladet ("Beslutsuppföljning / Ökat medlemsstöd", med versaler) ligger på fel ställe i den inskannade källan, mitt i bilaga C4. OCR: "80 26" och "95 96"; tolkat som "80 %" och "95 %". "mötesplatse", "i år grund av" och "Förbättras information" står så i källan. -->

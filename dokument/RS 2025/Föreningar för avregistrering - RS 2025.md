@@ -8,6 +8,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"
+bilagenummer:
+  - "B6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Avregistrerade föreningar 2025

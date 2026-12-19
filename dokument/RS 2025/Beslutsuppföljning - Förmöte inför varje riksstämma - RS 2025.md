@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C6 till RS 2025, "Beslutsuppföljning — Förmöte inför varje riksstämma", dokumentansvarig Förbundsstyrelsen, 2025-09-28. Försättsbladets rubrik "Beslutsuppföljning" står med versaler i källan. -->

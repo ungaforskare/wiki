@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2024]]"
+bilagenummer:
+  - "D6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D6 till RS 2024 (Proposition — Medlemsavgift 2025, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). Rubriken står med versaler i källan. OCR: "O kr"; rättat till "0 kr". -->

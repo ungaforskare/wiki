@@ -8,6 +8,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2006]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

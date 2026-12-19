@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2015]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 12 till RS 2015. -->

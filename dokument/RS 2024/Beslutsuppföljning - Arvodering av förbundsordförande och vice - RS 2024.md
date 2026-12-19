@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C6 till RS 2024, "Beslutsuppföljning: Arvodering av förbundsordförande och vice". Själva dokumentet heter "Beslutsuppföljning — Arvodering av ordförande och vice ordförande", dokumentansvarig Simon Åstrand, 2024-09-23, sidorna "1 av 7"–"6 av 7". Försättsbladet har tagits bort. "har frågan följs upp", "Kanlsliets", "kan därför indirekt ge" och "någon annan stans" står så i OCR-texten. OCR: "50246", "459246" och "20946"; tolkat som "50%", "45%" och "20%" (samma nivåer som i RS 2023:s beslut). -->

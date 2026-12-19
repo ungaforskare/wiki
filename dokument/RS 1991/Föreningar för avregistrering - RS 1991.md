@@ -21,6 +21,10 @@ föreningar:
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"
+bilagenummer:
+  - "7"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Föreningar för avregistrering

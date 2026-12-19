@@ -23,7 +23,8 @@ bilagetyper:
   - stadgar
   - verksamhetsberättelse
   - verksamhetsplan
-dokumenttyper: []
+dokumenttyper:
+  - föredragningslista
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[protokoll]]"

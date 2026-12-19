@@ -3,6 +3,11 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "1"
+  - "17"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 17 (Förtroendeposter, söndag den 14 oktober 2012) och Bilaga 1 (Mötespresidium, lördag den 13 oktober 2012) till RS 2012. Undertecknat av valberedningen: Johan Billman, Leonard Voltaire, Micaela Maurin och Therese de Haan. Kansliets kontaktuppgifter i sidhuvudet är borttagna. -->

@@ -4,6 +4,10 @@ end: 1992-05-30
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "8"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundsstyrelsens förslag till verksamhetsplan för 1991/92, bilaga 8 till protokollet från riksstämman 1991. Stämman fastställde förslaget utan ändringar (se §14 i [protokollet](Protokoll%20-%20RS%201991.md)). Budgeten för 1991, som enligt planen "finns allra sist i detta häfte", finns inte i stämmohandlingarna.

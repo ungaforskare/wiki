@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 4 till RS 2012, "Beslutsuppföljning från Riksstämman 2011", dokumentansvarig Sanna Holm, 2012-10-22. Bilagan består av beslutsuppföljningen och fyra underdokument: Utredning om diskriminering i Förbundet Unga Forskare (egen fil), Värderingar för likabehandling (2012-10-22), Förbundsstyrelsens öppenhet 2011 (dokumentansvarig Diana Diez, 2012-10-05) och Rapport till Riksstämman 2012 om medlemsregistret (dokumentansvarig David Andersson, 2012-09-14, rev "Slutgiltig"). -->

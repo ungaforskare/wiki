@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2014]]"
+bilagenummer:
+  - "10"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

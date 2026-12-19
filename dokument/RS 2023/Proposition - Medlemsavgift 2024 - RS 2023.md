@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "15"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 15 till RS 2023 (Proposition — Medlemsavgift 2024, dokumentansvarig Max Vinger, 2023-10-08, rev "Slutgiltig"). OCR: "O kr"; rättat till "0 kr". -->

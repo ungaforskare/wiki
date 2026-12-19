@@ -7,6 +7,10 @@ antal_föreningar: 160
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Nyckeltal: Källan: "Cirka 160 föreningar är anslutna". Antal medlemmar saknas: vid pressläggningen hade föreningarna bara rapporterat "cirka 2750 medlemmar för 1993". -->

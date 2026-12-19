@@ -6,6 +6,10 @@ kategorier:
   - "[[övrig fråga]]"
 år: 2000
 namn: Förbundet Unga Forskares framtida struktur, modifierad version
+bilagenummer:
+  - "17"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Övrig fråga

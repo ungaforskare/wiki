@@ -6,6 +6,10 @@ antal_föreningar: 86
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Förbundet Unga Forskares verksamhetsberättelse 2011

@@ -3,6 +3,11 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "1"
+  - "28"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 28 (Valberedningens förslag till förtroendeposter) och bilaga 1 (Valberedningens förslag till mötespresidium) till RS 2023, båda med dokumentansvariga Kacper Morawiec, Hugo Backlund och Bahar Safari, 2023-10-11, rev "Slutgiltig". -->

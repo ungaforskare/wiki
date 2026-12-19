@@ -9,6 +9,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2009]]"
+bilagenummer:
+  - "20"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

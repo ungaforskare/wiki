@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 14 till RS 2023 (Proposition — Fokustema 2024, dokumentansvariga Julia Qiu och Esan Mowlér, 2023-10-08, rev "Slutgiltig"). -->

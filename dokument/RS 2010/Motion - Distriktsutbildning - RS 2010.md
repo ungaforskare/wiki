@@ -9,6 +9,10 @@ utfall:
   - oklart
 källor:
   - "[[Protokoll - RS 2010]]"
+bilagenummer:
+  - "14"
+dokumentstatus:
+  - okänd
 ---
 
 >[!warning]

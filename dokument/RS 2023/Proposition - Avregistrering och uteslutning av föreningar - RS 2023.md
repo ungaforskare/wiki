@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "12"
+dokumentstatus:
+  - inte överförd
 ---
 
 >[!warning]

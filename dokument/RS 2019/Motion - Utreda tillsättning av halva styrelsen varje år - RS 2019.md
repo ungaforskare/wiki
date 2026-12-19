@@ -12,6 +12,11 @@ utfall:
   - jämkad
 källor:
   - "[[Protokoll - RS 2019]]"
+bilagenummer:
+  - "15"
+  - "15.a"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 15 (motion) och 15a (motionssvar) till RS 2019. Motionens rubrik saknas i OCR-texten; den är hämtad från bilagelistan. "Zörich" (OCR) rättat till "Zürich". -->

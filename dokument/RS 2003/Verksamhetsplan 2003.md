@@ -4,6 +4,10 @@ end: 2003-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "3"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsplan för Förbundet Unga Forskare 2003

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C2"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C2 till RS 2025, "Beslutsuppföljning — Strategi 2028" (försättsblad "Beslutsuppföljning / Strategi 2028", med versaler), dokumentansvarig Förbundsstyrelsen, 2025-09-28, 11 sidor. OCR har läst procenttecken som siffror; tolkat så här: "9096"/"9090" → 90%; "9196" → 91%; "8196" → 81%; "10960" → 10%; "296" → 2%; "9596" → 95%; "8096" → 80%; "909260" → 90%; "80240" → 80%; "95924" → 95%; "7090" → 70%; "7520" → 75%. "Under Utställningen var de en stor närvaro", "Unga Forskare politiska program", "påväg", "hög-och mellanstadie" och "Unga forskare har minst 75 medlemsföreningar" står så i källan. -->

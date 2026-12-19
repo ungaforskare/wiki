@@ -4,6 +4,11 @@ end: 2000-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsberättelse]]"
+bilagenummer:
+  - "2"
+  - "6"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsberättelse 2000

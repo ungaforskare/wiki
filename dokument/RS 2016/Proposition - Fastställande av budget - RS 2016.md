@@ -7,6 +7,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2016]]"
+bilagenummer:
+  - "11"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

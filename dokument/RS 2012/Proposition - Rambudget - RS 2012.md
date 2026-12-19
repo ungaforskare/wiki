@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2012]]"
+bilagenummer:
+  - "15"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 15 till RS 2012, "Rambudgetproposition 2013", daterad 2012-10-25, 4 sidor. Undertecknad "Förbundsstyrelsen, Stockholm, 2012-10-10"; förbundsstyrelsens e-postadress är borttagen. Belopp i kronor. -->

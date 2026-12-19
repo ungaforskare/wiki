@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[valberedningens förslag]]"
+bilagenummer:
+  - "4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Val av förbundsordförande

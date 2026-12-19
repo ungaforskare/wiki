@@ -9,6 +9,10 @@ utfall:
   - delvis bifall
 källor:
   - "[[Protokoll - RS 2008]]"
+bilagenummer:
+  - "15"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Karl Larsson, Linköping, 2008-02-15

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C1 till RS 2025, "Beslutsuppföljning — Strategi 2024" (försättsblad "Beslutsuppföljning / Strategi 2024", med versaler), dokumentansvarig Förbundsstyrelsen, 2025-09-28, 16 sidor. OCR har läst procenttecken som siffror; tolkat så här: "9096"/"90960" → 90%; "8496" → 84%; "3096" → 30%; "5090" → 50%; "50-7596" → 50-75%; "25-5096" → 25-50%; "95240" → 95%; "3796-6096" → 37%-60%; "8020" → 80%. OCR: "4," och "1år"; rättat till "4." och "1 år". "iochmed", "ytterliggare", "uppnåt", "sökanden", "Däremot att nuvarande formulering av målet inte särskilt relevant", "höjda förbättrade" och "perioder av präglade av" står så i källan. -->

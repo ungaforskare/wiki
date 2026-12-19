@@ -6,6 +6,10 @@ end: 1998-04-30
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "8"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Förbundets verksamhetsplan för 1997/98, presenterad på riksstämman 1997. Hämtad ur Internet Archive (ögonblicksbild 5 december 1999). Kontaktpersonernas telefonnummer är borttagna.

@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[arvoderingsbestämmelser]]"
+bilagenummer:
+  - "17"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 17 till RS 2023, "Arvoderingsbestämmelser Unga Forskare Förbundsstyrelsen". Dokumentet saknar sidhuvud med datum och dokumentansvarig. Rubrikerna står med versaler i källan. -->

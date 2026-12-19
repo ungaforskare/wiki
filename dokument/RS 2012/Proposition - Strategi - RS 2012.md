@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2012]]"
+bilagenummer:
+  - "13"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 13 till RS 2012. Rev A, säkerhet "Öppen". "ideér" står så i källan. -->

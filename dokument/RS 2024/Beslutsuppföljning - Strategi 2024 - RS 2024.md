@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C1"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C1 till RS 2024, "Beslutsuppföljning: Strategi 2024" (försättsblad: Förbundsstyrelsen, 2024-10-06, Slutgiltig), dokumentansvariga Simon Åstrand, Julia Qiu och Brendan R. Joseph, 2024-09-23. Sidfoten anger "N av 17", men källan slutar på sida 16 av 17. OCR har läst procenttecken som siffror; tolkat så här: "90960"/"9090" → 90%; "84960" → 84%; "3096" → 30%; "8096"/"8090" → 80%; "5090" → 50%; "50-7590" → 50-75%; "25-5096" → 25-50%; "95920" → 95%; "3790-6096" → 37%-60%. -->

@@ -4,6 +4,11 @@ end: 2001-12-31
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[verksamhetsplan]]"
+bilagenummer:
+  - "13"
+  - "14"
+dokumentstatus:
+  - helt ifylld
 ---
 
 # Verksamhetsplan 2001

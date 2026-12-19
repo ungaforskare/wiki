@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2024]]"
+bilagenummer:
+  - "D5"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga D5 till RS 2024 (Proposition — Fokustema 2025, dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "Rikstämman" och "STEM-intresserad" står så i källan. -->

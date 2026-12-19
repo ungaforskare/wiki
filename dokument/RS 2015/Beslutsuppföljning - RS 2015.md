@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "4"
+dokumentstatus:
+  - helt ifylld
 ---
 
 ## Beslutsuppföljning

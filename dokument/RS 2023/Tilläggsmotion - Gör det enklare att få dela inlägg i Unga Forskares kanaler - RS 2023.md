@@ -12,6 +12,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2023]]"
+bilagenummer:
+  - "31"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga 31 till RS 2023. -->

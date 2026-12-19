@@ -9,6 +9,10 @@ utfall:
   - bifall
 källor:
   - "[[Protokoll - RS 2024]]"
+bilagenummer:
+  - "D7"
+dokumentstatus:
+  - inte överförd
 ---
 
 >[!warning]

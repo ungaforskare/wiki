@@ -9,6 +9,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 2001]]"
+bilagenummer:
+  - "9"
+dokumentstatus:
+  - helt ifylld
 ---
 
 Motion till Förbundet Unga Forskares riksstämma 2001, 24-27 maj

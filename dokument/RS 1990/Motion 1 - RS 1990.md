@@ -8,6 +8,10 @@ utfall:
   - avslag
 källor:
   - "[[Protokoll - RS 1990]]"
+bilagenummer:
+  - "7"
+dokumentstatus:
+  - saknas i källan
 ---
 
 >[!warning]

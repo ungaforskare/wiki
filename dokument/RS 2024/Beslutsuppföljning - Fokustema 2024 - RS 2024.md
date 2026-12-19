@@ -3,6 +3,10 @@
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[beslutsuppföljning]]"
+bilagenummer:
+  - "C2"
+dokumentstatus:
+  - helt ifylld
 ---
 
 <!-- Bilaga C2 till RS 2024, "Beslutsuppföljning — Fokustema 2024", dokumentansvariga Marina Peltonen och Julia Qiu, 2024-10-06, rev "Slutgiltig". -->
