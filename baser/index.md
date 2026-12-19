@@ -26,7 +26,7 @@ Bäddas in i varje föreningsnot under `## Historik` med `![[Föreningar.base#F�
 
 ### Personens uppdrag
 
-Bäddas in i en personnot med `![[Förtroendeposter.base#Personens uppdrag]]`, och visar personens förtroendeposter.
+Bäddas in i varje personnot under `## Uppdrag` med `![[Förtroendeposter.base#Personens uppdrag]]`, och visar personens förtroendeposter.
 
 ## Motioner och propositioner
 
@@ -42,7 +42,7 @@ Bäddas in i varje organisationsnot under `## Historik` med `![[Omnämnanden.bas
 
 ### Personens dokument
 
-Görs för att bäddas in i en personnot med `![[Omnämnanden.base#Personens dokument]]`. Vyn visar dokumenten som länkar till personen, och kolumnen "Roll" visar om personen står i dokumentets egenskaper som till exempel mötesordförande, justerare eller motionär.
+Bäddas in i varje personnot under `## Dokument` med `![[Omnämnanden.base#Personens dokument]]`. Vyn visar dokumenten som länkar till personen, och kolumnen "Roll" visar om personen står i dokumentets egenskaper som till exempel mötesordförande, justerare eller motionär.
 
 ## Perioder
 
