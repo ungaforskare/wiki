@@ -27,6 +27,7 @@ Noter och namn som skulle kunna avse samma sak, eller samma namn som skulle kunn
 | [Lidingö Unga Forskare](../föreningar/Lidingö%20Unga%20Forskare.md) (RS 1991, 1993) | [Föreningen Unga Forskare Lidingö](../föreningar/Föreningen%20Unga%20Forskare%20Lidingö.md) (nr 1145, RS 2012) | Samma ort men nästan 20 år emellan. Troligen en ny förening. |
 | [Skellefteå Unga Forskare](../föreningar/Skellefteå%20Unga%20Forskare.md) (nr 520, RS 1991) | [Unga Forskare Skellefteå](../föreningar/Unga%20Forskare%20Skellefteå.md) (nr 547, RS 1998) | Olika nummer, men kan vara samma förening som registrerats om. |
 | [Lillån Unga Forskare Förening](../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (Örebro, UFB, 1994–2003) | [LUFF](../föreningar/LUFF.md) (ansluten 2007, UFV) | Lillån förkortades LUFF, men avregistrerades 2003. LUFF 2007 behandlas som en annan förening. |
+| [MIPS](../föreningar/MIPS.md) (nr 536, Örnsköldsvik, antagen 1991) | [Ain't no nolas here](../föreningar/Ain't%20no%20nolas%20here.md) (nr 536, Örnsköldsvik, RS 1998) | Samma föreningsnummer och ort, så troligen ett namnbyte. |
 
 ## Olika, men lätta att förväxla
 

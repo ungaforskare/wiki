@@ -43,6 +43,10 @@
     "omval": "multitext",
     "utfall": "multitext",
     "skolor": "multitext",
-    "ämnen": "multitext"
+    "ämnen": "multitext",
+    "föreningsnummer": "multitext",
+    "registreringar": "multitext",
+    "avregistreringar": "multitext",
+    "avregistreringsskäl": "multitext"
   }
 }

@@ -7,14 +7,20 @@ orter:
   - "[[Vilhelmina]]"
 ämnen:
   - teknik
-start: 1989-01-01
-end: 1993-05-22
+registreringar:
+  - "1989"
+avregistreringar:
+  - "1993"
 källor:
   - "[[Antagna föreningar - RS 1989]]"
   - "[[Föreningar för avregistrering - RS 1993]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1989; bara året för riksstämman är känt. end: avregistrerad på riksstämman 1993-05-22 enligt Föreningar för avregistrering - RS 1993. -->
+<!-- Period: Registreringar: 1989 (Antagna föreningar - RS 1989). Avregistreringar: 1993 (Föreningar för avregistrering - RS 1993). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFN 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Vilhelmina 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Ämnen: teknik enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

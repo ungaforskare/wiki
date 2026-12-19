@@ -75,7 +75,7 @@ views:
     name: Personens uppdrag
     filters:
       and:
-        - file.hasLink(this.file)
+        - if(this.file.folder == "personer", file.hasLink(this.file), true)
     order:
       - år
       - file.name

@@ -5,12 +5,16 @@ distrikt:
   - "[[UFG (Unga Forskare Göteborg)]]"
 orter:
   - "[[Göteborg]]"
-start: 1993-01-01
-end: 1993-05-22
+avregistreringar:
+  - "1993"
 källor:
   - "[[Föreningar för avregistrering - RS 1993]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 1993; föreningen kan vara äldre. end: avregistrerad på riksstämman 1993-05-22 enligt Föreningar för avregistrering - RS 1993. -->
+<!-- Period: Avregistreringar: 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Distrikt: UFG 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Göteborg 1993 (Föreningar för avregistrering - RS 1993). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

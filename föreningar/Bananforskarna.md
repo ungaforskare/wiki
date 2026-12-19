@@ -1,11 +1,21 @@
 ---
 kategorier:
   - förening
-start: 2012-01-01
-end: 2013-11-29
+föreningsnummer:
+  - "1819"
+avregistreringar:
+  - "2013"
+avregistreringsskäl:
+  - på egen begäran
 källor:
   - "[[Röstlängd - RS 2012]]"
   - "[[Föreningar för avregistrering - RS 2013]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Röstlängd - RS 2012; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2013-11-29 enligt Föreningar för avregistrering - RS 2013. -->
+<!-- Period: Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). -->
+<!-- Föreningsnummer: 1819 (Föreningar för avregistrering - RS 2013). -->
+<!-- Avregistreringsskäl: på egen begäran (Föreningar för avregistrering - RS 2013: "På egen begäran"). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

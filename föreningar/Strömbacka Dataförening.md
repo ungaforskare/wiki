@@ -5,13 +5,19 @@ distrikt:
   - "[[UFÖN (Unga Forskare Övre Norrland)]]"
 ämnen:
   - datavetenskap
-start: 2003-01-01
-end: 2008-03-29
+registreringar:
+  - "2003"
+avregistreringar:
+  - "2008"
 källor:
   - "[[Antagna föreningar - RS 2003]]"
   - "[[Föreningar för avregistrering - RS 2008]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2003; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2008-03-29 enligt Föreningar för avregistrering - RS 2008. -->
+<!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖN 2003 (Antagna föreningar - RS 2003); UFÖN 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

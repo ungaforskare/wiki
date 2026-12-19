@@ -1,10 +1,21 @@
 ---
 kategorier:
   - förening
-start: 2015-01-01
-end: 2015-11-13
+föreningsnummer:
+  - "1459"
+avregistreringar:
+  - "2015"
+avregistreringsskäl:
+  - ingen årsrapportering
+  - på egen begäran
 källor:
   - "[[Föreningar för avregistrering - RS 2015]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 2015; föreningen kan vara äldre. end: avregistrerad på riksstämman 2015-11-13 enligt Föreningar för avregistrering - RS 2015. -->
+<!-- Period: Avregistreringar: 2015 (Föreningar för avregistrering - RS 2015). -->
+<!-- Föreningsnummer: 1459 (Föreningar för avregistrering - RS 2015). -->
+<!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2015: "Ingen årsrapportering 2014, samt på egen begäran"); på egen begäran (Föreningar för avregistrering - RS 2015: "Ingen årsrapportering 2014, samt på egen begäran"). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

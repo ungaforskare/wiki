@@ -5,13 +5,17 @@ distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 ämnen:
   - astronomi
-start: 2002-01-01
-end: 2003-03-29
+avregistreringar:
+  - "2003"
 källor:
   - "[[Föreningar för avregistrering - RS 2003]]"
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 2002; föreningen kan vara äldre. end: avregistrerad på riksstämman 2003-03-29 enligt Föreningar för avregistrering - RS 2003. -->
+<!-- Period: Avregistreringar: 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Distrikt: UFSk 2002 (Föreningar - RS 2002); UFSk 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

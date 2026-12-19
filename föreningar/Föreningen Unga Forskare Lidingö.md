@@ -1,11 +1,21 @@
 ---
 kategorier:
   - förening
-start: 2012-01-01
-end: 2012-11-23
+föreningsnummer:
+  - "1145"
+avregistreringar:
+  - "2012"
+avregistreringsskäl:
+  - på egen begäran
 källor:
   - "[[Röstlängd - RS 2012]]"
   - "[[Föreningar för avregistrering - RS 2012]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Röstlängd - RS 2012; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2012-11-23 enligt Föreningar för avregistrering - RS 2012. -->
+<!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
+<!-- Föreningsnummer: 1145 (Föreningar för avregistrering - RS 2012). -->
+<!-- Avregistreringsskäl: på egen begäran (Föreningar för avregistrering - RS 2012: "På egen begäran"). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

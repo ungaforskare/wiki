@@ -1,10 +1,20 @@
 ---
 kategorier:
   - förening
-start: 2012-01-01
-end: 2012-11-23
+föreningsnummer:
+  - "1456"
+avregistreringar:
+  - "2012"
+avregistreringsskäl:
+  - ingen årsrapportering
 källor:
   - "[[Föreningar för avregistrering - RS 2012]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 2012; föreningen kan vara äldre. end: avregistrerad på riksstämman 2012-11-23 enligt Föreningar för avregistrering - RS 2012. -->
+<!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
+<!-- Föreningsnummer: 1456 (Föreningar för avregistrering - RS 2012). -->
+<!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2012: "Ingen årsrapport 2011"). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

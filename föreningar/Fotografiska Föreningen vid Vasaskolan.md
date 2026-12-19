@@ -5,11 +5,13 @@ distrikt:
   - "[[UFCX (Unga Forskare Uppsala Gävleborg)]]"
 orter:
   - "[[Gävle]]"
-start: 2002-01-01
 källor:
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 2002; föreningen kan vara äldre. -->
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Gävle 2002 (Föreningar - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

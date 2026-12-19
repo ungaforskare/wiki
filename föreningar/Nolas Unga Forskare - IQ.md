@@ -3,11 +3,16 @@ kategorier:
   - förening
 orter:
   - "[[Örnsköldsvik]]"
-start: 1989-01-01
+registreringar:
+  - "1989"
 källor:
   - "[[Antagna föreningar - RS 1989]]"
   - "[[Protokoll - RS 1989]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1989; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1989 (Antagna föreningar - RS 1989). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Orter: Örnsköldsvik 1989 (Protokoll - RS 1989). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -73,13 +73,11 @@ views:
     name: Föreningens historik
     filters:
       and:
-        - file.hasLink(this.file)
+        - if(this.file.folder == "föreningar", föreningar.contains(this.file) || file.hasLink(this.file), true)
     order:
       - år
       - formula.händelse
       - file.name
     sort:
-      - property: file.name
-        direction: ASC
       - property: år
         direction: ASC

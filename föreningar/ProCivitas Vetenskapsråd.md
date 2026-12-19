@@ -3,10 +3,17 @@ aliases:
   - Procivitas vetenskapsråd
 kategorier:
   - förening
-start: 2017-01-01
-end: 2024-11-16
+avregistreringar:
+  - "2024"
+avregistreringsskäl:
+  - ingen redovisad verksamhet
 källor:
   - "[[Föreningar för avregistrering - RS 2024]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 2017; föreningen kan vara äldre. end: avregistrerad på riksstämman 2024-11-16 enligt Föreningar för avregistrering - RS 2024. -->
+<!-- Period: Avregistreringar: 2024 (Föreningar för avregistrering - RS 2024). -->
+<!-- Avregistreringsskäl: ingen redovisad verksamhet (Föreningar för avregistrering - RS 2024; listan hänvisar till stadgarnas §8.1: inte redovisat verksamhet eller medlemmar under ett års tid). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

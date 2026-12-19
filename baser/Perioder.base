@@ -1,3 +1,4 @@
+# Vyerna Distriktets, Skolans och Verksamhetens föreningar är gjorda för att bäddas in i noter; se kommentarerna vid vyerna.
 filters:
   and:
     - file.ext == "md"
@@ -27,6 +28,14 @@ properties:
     displayName: Skolor
   ämnen:
     displayName: Ämnen
+  föreningsnummer:
+    displayName: Nr
+  registreringar:
+    displayName: Registrerad
+  avregistreringar:
+    displayName: Avregistrerad
+  avregistreringsskäl:
+    displayName: Skäl
 views:
   - type: table
     name: Verksamheter
@@ -61,12 +70,15 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
+      - föreningsnummer
       - orter
       - skolor
       - ämnen
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Föreningar per distrikt
@@ -81,8 +93,10 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Föreningar per ämne
@@ -97,60 +111,88 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - orter
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
-    name: Distriktets föreningar
+    name: Avregistreringsskäl
     filters:
       and:
         - file.inFolder("föreningar")
-        - or:
-            - distrikt.contains(this.file)
-            - file.hasLink(this.file)
+        - avregistreringsskäl
+    groupBy:
+      property: avregistreringsskäl
+      direction: ASC
+    order:
+      - file.name
+      - avregistreringar
+      - registreringar
+      - distrikt
+    sort:
+      - property: avregistreringar
+        direction: ASC
+  - type: table
+    name: Distriktets föreningar
+    # Bäddas in i distriktsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - 'if(this.file.folder == "distrikt", distrikt.contains(this.file) || file.hasLink(this.file), true)'
     order:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
+      - föreningsnummer
       - orter
       - skolor
       - ämnen
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Skolans föreningar
+    # Bäddas in i skolnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - or:
-            - skolor.contains(this.file)
-            - file.hasLink(this.file)
+        - 'if(this.file.folder == "skolor", skolor.contains(this.file) || file.hasLink(this.file), true)'
     order:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - orter
       - distrikt
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Verksamhetens föreningar
+    # Bäddas in i verksamhetsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - verksamheter.contains(this.file)
+        - 'if(this.file.folder == "verksamheter", verksamheter.contains(this.file), true)'
     order:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
       - orter
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Aktiva ett visst år
@@ -158,9 +200,7 @@ views:
       and:
         - start
         - start <= date("1995-12-31")
-        - or:
-            - end.isEmpty()
-            - end >= date("1995-01-01")
+        - 'if(end, end >= date("1995-01-01"), true)'
     order:
       - formula.typ
       - file.name
@@ -168,4 +208,21 @@ views:
       - formula.till
     sort:
       - property: start
+        direction: ASC
+  - type: table
+    name: Föreningar i förbundet ett visst år
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - or:
+            - 'if(registreringar, registreringar.filter(number(value) <= 1995).length > 0, false)'
+            - 'if(avregistreringar, avregistreringar.filter(number(value) >= 1995).length > 0, false)'
+    order:
+      - file.name
+      - registreringar
+      - avregistreringar
+      - distrikt
+      - orter
+    sort:
+      - property: registreringar
         direction: ASC
