@@ -624,7 +624,7 @@ Bilaga 21. Motionssvar: Ordförande i den nationella valberedningen
 >
 > Årets förening: [Hjernverket Science Club](../../föreningar/Hjernverket%20Science%20Club.md)
 >
-> Hedersmedlemmar: [[Jenny Lindgren]] och [Anders Lindgren](../../personer/Anders%20Lindgren.md)
+> Hedersmedlemmar: [Jenny Lindgren](../../personer/Jenny%20Lindgren.md) och [Anders Lindgren](../../personer/Anders%20Lindgren.md)
 
 ## §11 Riksstämmans avslutande
 
