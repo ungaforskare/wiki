@@ -227,7 +227,7 @@ Som en följd av pandemin valde vi detta år att göra en heldigital produktion 
 
 ## Vi är ett komplement till och en del av skolan
 
-Ref: [Cybersecurity Academy](../../verksamheter/Cybersecurity%20Academy.md)
+Ref: [Cybersecurity Academy](../../verksamheter/CSA%20(Cybersecurity%20Academy).md)
 
 För oss är det självklart att skolundervisningen ska vara stimulerande för elever i alla åldrar och utgå från ungas eget intresse. Alla unga ska ha möjlighet att klara skolarbetet och utveckla sitt intresse för naturvetenskap, teknik och matematik, både inom och utanför skoltid. Det ska inte spela någon roll var man bor, vilken skola man går på eller vilka föräldrar man har. Därför fortsätter vi våra satsningar på stöd för skolan, klasser och enskilda elever.
 

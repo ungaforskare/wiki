@@ -245,7 +245,7 @@ Vi kunde även streama dagen och erbjuda ungdomar som inte kunde ta sig till Sto
 
 ## Vi är ett komplement till och en del av skolan
 
-Ref: [Cybersecurity Academy](../../verksamheter/Cybersecurity%20Academy.md)
+Ref: [Cybersecurity Academy](../../verksamheter/CSA%20(Cybersecurity%20Academy).md)
 
 För oss är det självklart att skolundervisningen ska vara stimulerande för elever i alla åldrar och utgå från ungas eget intresse. Alla unga ska ha möjlighet att klara skolarbetet och utveckla sitt intresse för STEM, både inom och utanför skoltid. Det ska inte spela någon roll var man bor, vilken skola man går på eller vilka föräldrar man har. Skolan har ett kompensatoriskt uppdrag som vi både vill och kan stödja. Därför fortsätter vi satsningar på stöd till skolan, till hela klasser och till enskilda elever.
 
