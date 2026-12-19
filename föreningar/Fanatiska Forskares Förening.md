@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFG 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Göteborg 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 428 (Antagna föreningar - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

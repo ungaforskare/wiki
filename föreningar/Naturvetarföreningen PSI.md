@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Tumba 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 671 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

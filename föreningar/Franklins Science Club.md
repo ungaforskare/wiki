@@ -6,3 +6,7 @@ skolor:
 ---
 
 <!-- Skolor: Franklins gymnasium enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

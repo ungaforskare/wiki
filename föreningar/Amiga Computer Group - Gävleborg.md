@@ -22,3 +22,7 @@ källor:
 <!-- Orter: Gävle 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 370 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

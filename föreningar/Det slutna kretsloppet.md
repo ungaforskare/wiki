@@ -25,3 +25,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002); UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Gotland 1998 (Protokoll - RS 1998); Visby 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 865 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

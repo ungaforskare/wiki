@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFB 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Karlstad 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 228 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -12,3 +12,7 @@ källor:
 
 <!-- Period: Avregistreringar: 1989 (Föreningar för avregistrering - RS 1989). -->
 <!-- Föreningsnummer: 734 (Protokoll - RS 1989). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

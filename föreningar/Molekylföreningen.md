@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Ulricehamn 1991 (Antagna föreningar - RS 1991). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 429 (Antagna föreningar - RS 1991, Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

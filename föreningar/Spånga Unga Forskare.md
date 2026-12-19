@@ -24,3 +24,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002); UFS 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Stockholm 1999 (Protokoll - RS 1999); Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 697 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

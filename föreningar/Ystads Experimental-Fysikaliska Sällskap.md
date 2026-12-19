@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997). -->
 <!-- Ämnen: fysik enligt namnet. -->
 <!-- Föreningsnummer: 732 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

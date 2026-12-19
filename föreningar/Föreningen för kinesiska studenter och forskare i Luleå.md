@@ -18,3 +18,7 @@ källor:
 <!-- Period: Registreringar: 1999 (Antagna föreningar - RS 1999). Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Orter: Luleå 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 921 (Protokoll - RS 1999, Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

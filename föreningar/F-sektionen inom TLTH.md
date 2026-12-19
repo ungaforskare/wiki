@@ -10,3 +10,7 @@ orter:
 ---
 
 <!-- Skolor: LTH enligt namnet (TLTH, Teknologkåren vid LTH). Orter: Lund via skolan LTH. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

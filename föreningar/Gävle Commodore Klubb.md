@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

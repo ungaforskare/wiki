@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFS 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Stockholm 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 612 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

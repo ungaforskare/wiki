@@ -25,3 +25,7 @@ källor:
 <!-- Orter: Uppsala 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 363 (Protokoll - RS 1997, Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

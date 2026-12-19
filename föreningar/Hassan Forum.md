@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFB 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Filipstad 1994 (Antagna föreningar - RS 1994); Filipstad 1998 (Protokoll - RS 1998). -->
 <!-- Föreningsnummer: 248 (Antagna föreningar - RS 1994, Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

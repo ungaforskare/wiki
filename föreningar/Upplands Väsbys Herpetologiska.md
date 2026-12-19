@@ -22,3 +22,7 @@ källor:
 <!-- Orter: Sollentuna 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: biologi enligt namnet. -->
 <!-- Föreningsnummer: 691 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

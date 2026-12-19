@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFB 2000 (Protokoll - RS 2000); UFB 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 257 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

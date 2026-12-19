@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: biologi enligt namnet. -->
 <!-- Föreningsnummer: 629 (Föreningar för avregistrering - RS 2013). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFSk 2002 (Föreningar - RS 2002); UFSk 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Eslöv 1999 (Protokoll - RS 1999); Eslöv 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 783 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

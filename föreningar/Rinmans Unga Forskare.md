@@ -18,3 +18,7 @@ källor:
 <!-- Period: Registreringar: 2001 (Antagna föreningar - RS 2001). Avregistreringar: 2002 (Föreningar för avregistrering - RS 2002). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFB 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Föreningsnummer: 259 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

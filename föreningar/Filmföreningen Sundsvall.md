@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFN 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Sundsvall 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 541 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

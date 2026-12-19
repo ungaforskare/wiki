@@ -15,3 +15,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: biologi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

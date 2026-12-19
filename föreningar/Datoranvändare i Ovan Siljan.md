@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Mora 1993 (Antagna föreningar - RS 1993). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 237 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

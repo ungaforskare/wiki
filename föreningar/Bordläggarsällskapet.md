@@ -12,3 +12,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). -->
 <!-- Föreningsnummer: 396 (Föreningar för avregistrering - RS 2013). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

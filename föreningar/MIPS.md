@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFN 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Örnsköldsvik 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 536 (Antagna föreningar - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

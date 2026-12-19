@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFSk 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Ronneby 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 756 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

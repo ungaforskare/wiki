@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Lindesberg 1993 (Antagna föreningar - RS 1993); Lindesberg 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: teknik enligt namnet. -->
 <!-- Föreningsnummer: 241 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

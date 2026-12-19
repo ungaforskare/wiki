@@ -24,3 +24,7 @@ källor:
 <!-- Distrikt: UFÖS 1994 (Antagna föreningar - RS 1994); UFÖS 2002 (Föreningar - RS 2002); UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Jönköping 1994 (Antagna föreningar - RS 1994); Jönköping 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 854 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

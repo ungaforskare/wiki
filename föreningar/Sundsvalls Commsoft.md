@@ -23,3 +23,7 @@ källor:
 <!-- Distrikt: UFNN 2002 (Föreningar - RS 2002); UFNN 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Sundsvall enligt namnet. -->
 <!-- Ämnen: datavetenskap enligt namnet (mjukvara). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

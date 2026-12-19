@@ -17,3 +17,7 @@ källor:
 <!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFV 2003 (Antagna föreningar - RS 2003). -->
 <!-- Föreningsnummer: 458 (Föreningar för avregistrering - RS 2013). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

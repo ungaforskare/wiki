@@ -18,3 +18,7 @@ källor:
 <!-- Orter: Svalöv enligt namnet. -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 717 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

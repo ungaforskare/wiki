@@ -14,3 +14,7 @@ källor:
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Gävle 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

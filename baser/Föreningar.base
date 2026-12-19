@@ -72,14 +72,13 @@ views:
   - type: table
     name: Föreningens historik
     filters:
-      and:
+      or:
+        - föreningar.contains(this.file)
         - file.hasLink(this.file)
     order:
       - år
       - formula.händelse
       - file.name
     sort:
-      - property: file.name
-        direction: ASC
       - property: år
         direction: ASC

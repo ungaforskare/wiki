@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 376 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

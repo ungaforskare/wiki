@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Älvsjö 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 672 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

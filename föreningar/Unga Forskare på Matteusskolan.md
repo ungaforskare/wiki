@@ -27,3 +27,7 @@ källor:
 <!-- Orter: Stockholm 1998 (Protokoll - RS 1998); Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: Matteusskolan enligt namnet. -->
 <!-- Föreningsnummer: 694 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

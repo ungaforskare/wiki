@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Ämnen: biologi enligt namnet (iGEM, tävling i syntetisk biologi). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

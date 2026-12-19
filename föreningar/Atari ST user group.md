@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002); UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

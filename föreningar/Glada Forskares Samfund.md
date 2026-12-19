@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFG 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Laholm 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 446 (Protokoll - RS 1997, Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

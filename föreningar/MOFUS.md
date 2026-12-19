@@ -12,3 +12,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
 <!-- Föreningsnummer: 465 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

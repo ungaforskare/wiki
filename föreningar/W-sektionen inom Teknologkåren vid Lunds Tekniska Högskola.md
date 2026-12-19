@@ -8,3 +8,7 @@ orter:
 ---
 
 <!-- Skolor: LTH enligt namnet. Orter: Lund via skolan LTH. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

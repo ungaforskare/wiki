@@ -18,3 +18,7 @@ källor:
 <!-- Orter: Sollentuna 1998 (Protokoll - RS 1998). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 687 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

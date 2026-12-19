@@ -18,3 +18,7 @@ källor:
 
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: Kungsholmens gymnasium enligt det fullständiga namnet Kungsholmens Young Scientists' Society (KYSS) i Föreningar - RS 2002; att "Kungsholmens" syftar på gymnasiet och inte stadsdelen är en tolkning. Orter: Stockholm, där Kungsholmen ligger och enligt distriktet UFS. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

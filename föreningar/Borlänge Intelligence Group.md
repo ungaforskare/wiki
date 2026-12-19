@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFB 1994 (Antagna föreningar - RS 1994); UFB 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Borlänge 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 246 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

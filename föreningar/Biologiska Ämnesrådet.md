@@ -6,3 +6,7 @@ kategorier:
 ---
 
 <!-- Ämnen: biologi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

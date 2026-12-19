@@ -11,3 +11,7 @@ källor:
 
 <!-- Distrikt: UFSk 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

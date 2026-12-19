@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFCX 2000 (Protokoll - RS 2000); UFCX 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Tierp 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 369 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

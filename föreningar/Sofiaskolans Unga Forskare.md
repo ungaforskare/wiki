@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm 1998 (Protokoll - RS 1998); Stockholm 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 692 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

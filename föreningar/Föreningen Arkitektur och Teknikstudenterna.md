@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
 <!-- Ämnen: teknik enligt namnet. -->
 <!-- Föreningsnummer: 1431 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

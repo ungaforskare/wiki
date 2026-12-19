@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 1995 (Föreningar för avregistrering - RS 1995). -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 412 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

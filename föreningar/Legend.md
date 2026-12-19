@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFÖN 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Älvsbyn 1999 (Protokoll - RS 1999); Älvsbyn 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 922 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -14,3 +14,7 @@ källor:
 <!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFNN 2003 (Antagna föreningar - RS 2003). -->
 <!-- Ämnen: kemi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

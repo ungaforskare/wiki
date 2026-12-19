@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFB 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Nyköping 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 910 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

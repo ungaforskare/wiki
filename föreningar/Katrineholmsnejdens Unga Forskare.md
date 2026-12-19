@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFB 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Katrineholm 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 911 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

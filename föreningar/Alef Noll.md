@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Danderyd 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: matematik enligt aliaset Matematikföreningen Alef Noll. -->
 <!-- Föreningsnummer: 698 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

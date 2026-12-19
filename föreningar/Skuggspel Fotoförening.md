@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFCX 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Gävle 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 338 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

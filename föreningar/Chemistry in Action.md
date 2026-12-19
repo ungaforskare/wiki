@@ -28,3 +28,7 @@ källor:
 <!-- Orter: Gävle 1998 (Protokoll - RS 1998); Gävle 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 365 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

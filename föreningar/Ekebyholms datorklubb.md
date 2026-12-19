@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Rimbo 1991 (Antagna föreningar - RS 1991). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 665 (Antagna föreningar - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

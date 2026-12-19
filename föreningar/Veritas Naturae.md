@@ -20,3 +20,7 @@ källor:
 <!-- Distrikt: UFÖS 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Linköping 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 812 (Föreningar för avregistrering - RS 1994); 894 (Föreningar för avregistrering - RS 2013). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

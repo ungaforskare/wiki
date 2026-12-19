@@ -28,3 +28,7 @@ källor:
 <!-- Orter: Ljungby 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 866 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

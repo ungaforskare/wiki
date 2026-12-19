@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Skara 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 424 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

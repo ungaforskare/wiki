@@ -26,3 +26,7 @@ källor:
 <!-- Orter: Nyköping 1994 (Antagna föreningar - RS 1994); Nyköping 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: biologi enligt namnet (en myrart). -->
 <!-- Föreningsnummer: 243 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

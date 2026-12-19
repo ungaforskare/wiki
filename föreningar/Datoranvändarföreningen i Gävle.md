@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Gävle 1991 (Antagna föreningar - RS 1991). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 344 (Antagna föreningar - RS 1991, Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

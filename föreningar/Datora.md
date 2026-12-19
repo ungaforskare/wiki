@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Göteborg 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 413 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

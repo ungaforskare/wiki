@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Uppsala 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 335 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

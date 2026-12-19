@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFS 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Stockholm 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 683 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

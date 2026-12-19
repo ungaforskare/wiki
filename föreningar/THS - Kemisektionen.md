@@ -13,3 +13,7 @@ orter:
 
 <!-- Skolor: KTH enligt namnet (THS, Tekniska Högskolans Studentkår). Orter: Stockholm via skolan KTH. -->
 <!-- Ämnen: kemi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

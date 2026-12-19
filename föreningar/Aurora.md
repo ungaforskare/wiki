@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFB 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Fagersta 1994 (Antagna föreningar - RS 1994); Fagersta 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 244 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

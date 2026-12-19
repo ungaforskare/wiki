@@ -20,3 +20,7 @@ källor:
 <!-- Distrikt: UFS 1991 (Antagna föreningar - RS 1991); UFS 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Lidingö 1991 (Antagna föreningar - RS 1991); Lidingö 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Föreningsnummer: 666 (Antagna föreningar - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

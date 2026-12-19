@@ -11,3 +11,7 @@ källor:
 
 <!-- Period: Registreringar: 2007 (Föreningsrapport - RS 2008). -->
 <!-- Distrikt: UFNN 2007 (Föreningsrapport - RS 2008). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

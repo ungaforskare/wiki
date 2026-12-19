@@ -24,3 +24,7 @@ källor:
 <!-- Distrikt: UFNN 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Orter: Kramfors 1989 (Protokoll - RS 1989). -->
 <!-- Skolor: Ådalsskolan enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

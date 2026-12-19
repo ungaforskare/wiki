@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Kista 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 675 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

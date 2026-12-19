@@ -25,3 +25,7 @@ källor:
 <!-- Distrikt: UFCX 1997 (Protokoll - RS 1997); UFCX 2002 (Föreningar - RS 2002); UFCX 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Uppsala 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 362 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

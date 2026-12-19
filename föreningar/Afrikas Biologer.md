@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Distrikt: UFÖS 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Ämnen: biologi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

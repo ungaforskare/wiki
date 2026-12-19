@@ -17,3 +17,7 @@ källor:
 <!-- Period: Registreringar: 1989 (Antagna föreningar - RS 1989). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm 2002 (Föreningar - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

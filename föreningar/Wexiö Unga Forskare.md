@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFÖS 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Växjö 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 850 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

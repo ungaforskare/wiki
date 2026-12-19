@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFB 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Örebro 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 238 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

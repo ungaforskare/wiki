@@ -11,3 +11,7 @@ källor:
 
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: teknik enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

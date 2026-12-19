@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 498 (Föreningar för avregistrering - RS 2013). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

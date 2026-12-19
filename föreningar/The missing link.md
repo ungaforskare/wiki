@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFSk 2000 (Protokoll - RS 2000). -->
 <!-- Orter: Vellinge 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 782 (Protokoll - RS 1999, Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

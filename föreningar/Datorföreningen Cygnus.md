@@ -31,3 +31,7 @@ källor:
 <!-- Orter: Gammelstad 1993 (Antagna föreningar - RS 1993); Luleå 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 539 (Protokoll - RS 1995); 919 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

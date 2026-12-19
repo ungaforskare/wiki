@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Göteborg 1998 (Protokoll - RS 1998); Göteborg 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 449 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -6,3 +6,7 @@ kategorier:
 ---
 
 <!-- Ämnen: teknik enligt namnet (makerspace). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

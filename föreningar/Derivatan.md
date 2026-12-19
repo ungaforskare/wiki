@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFS 2000 (Protokoll - RS 2000). -->
 <!-- Ämnen: matematik enligt namnet (derivata). -->
 <!-- Föreningsnummer: 1101 (Protokoll - RS 2000, Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

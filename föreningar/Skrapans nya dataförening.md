@@ -18,3 +18,7 @@ källor:
 <!-- Orter: Uppsala 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 357 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

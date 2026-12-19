@@ -25,3 +25,7 @@ källor:
 <!-- Distrikt: UFB 1994 (Antagna föreningar - RS 1994); UFB 2002 (Föreningar - RS 2002); UFV 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Örebro 1994 (Antagna föreningar - RS 1994); Örebro 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 245 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

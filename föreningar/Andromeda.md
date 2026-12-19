@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFSk 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Kristianstad 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 713 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

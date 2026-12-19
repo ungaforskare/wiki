@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Sollentuna 1993 (Antagna föreningar - RS 1993); Sollentuna 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 676 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -17,3 +17,7 @@ källor:
 <!-- Period: Avregistreringar: 1995 (Föreningar för avregistrering - RS 1995). -->
 <!-- Orter: Tranås enligt aliaset Tranås Unga Forskare. -->
 <!-- Föreningsnummer: 831 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

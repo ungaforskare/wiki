@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002); UFCX 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Sandviken 2002 (Föreningar - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

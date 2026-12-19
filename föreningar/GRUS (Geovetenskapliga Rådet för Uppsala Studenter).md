@@ -14,3 +14,7 @@ orter:
 
 <!-- Skolor: Uppsala universitet enligt namnet. Orter: Uppsala enligt namnet. -->
 <!-- Ämnen: geovetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

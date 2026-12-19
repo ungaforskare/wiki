@@ -22,3 +22,7 @@ källor:
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: teknik enligt namnet. -->
 <!-- Föreningsnummer: 873 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

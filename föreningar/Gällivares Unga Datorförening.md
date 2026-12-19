@@ -28,3 +28,7 @@ källor:
 <!-- Orter: Gällivare enligt namnet. -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 923 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

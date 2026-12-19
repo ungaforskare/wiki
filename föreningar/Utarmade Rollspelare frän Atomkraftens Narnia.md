@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Norrtälje 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 372 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

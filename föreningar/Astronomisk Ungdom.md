@@ -6,3 +6,7 @@ kategorier:
 ---
 
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

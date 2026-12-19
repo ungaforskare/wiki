@@ -18,3 +18,7 @@ källor:
 <!-- Period: Registreringar: 1993 (Antagna föreningar - RS 1993). Avregistreringar: 1996 (Föreningar för avregistrering - RS 1996). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖS 1993 (Antagna föreningar - RS 1993); UFÖS 1996 (Protokoll - RS 1996). -->
 <!-- Orter: Rydaholm 1993 (Antagna föreningar - RS 1993). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

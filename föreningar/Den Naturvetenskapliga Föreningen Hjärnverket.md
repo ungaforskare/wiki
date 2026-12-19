@@ -11,3 +11,7 @@ källor:
 
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Borås 2002 (Föreningar - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

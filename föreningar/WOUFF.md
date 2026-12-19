@@ -27,3 +27,7 @@ källor:
 <!-- Föreningsnummer: 838 (Antagna föreningar - RS 1991). -->
 
 Förening från [Västerviks gymnasium](../skolor/Västerviks%20gymnasium.md)
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

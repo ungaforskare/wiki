@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFSk 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Lund 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 736 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

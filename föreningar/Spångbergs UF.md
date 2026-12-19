@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFB 1991 (Antagna föreningar - RS 1991); UFB 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Filipstad 1991 (Antagna föreningar - RS 1991); Filipstad 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 233 (Antagna föreningar - RS 1991, Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

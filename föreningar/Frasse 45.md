@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFÖS 2000 (Protokoll - RS 2000); UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 869 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -9,3 +9,7 @@ källor:
 ---
 
 <!-- Ämnen: kemi, biologi enligt namnet (biokemi och bioteknik). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

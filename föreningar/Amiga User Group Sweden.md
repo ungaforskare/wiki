@@ -24,3 +24,7 @@ källor:
 <!-- Orter: Linköping 1994 (Antagna föreningar - RS 1994); Linköping 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 852 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

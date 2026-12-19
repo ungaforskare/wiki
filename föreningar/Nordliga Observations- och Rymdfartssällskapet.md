@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Hudiksvall 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 326 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

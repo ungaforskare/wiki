@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 696 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

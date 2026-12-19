@@ -6,3 +6,7 @@ verksamheter:
 ---
 
 <!-- Verksamheter: SIYSS enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

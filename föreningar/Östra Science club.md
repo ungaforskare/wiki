@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Period: Avregistreringar: 2019 (Föreningar för avregistrering - RS 2019). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

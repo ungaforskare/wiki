@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFSk 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Malmö 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 744 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

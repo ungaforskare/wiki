@@ -24,3 +24,7 @@ källor:
 <!-- Distrikt: UFCX 1993 (Antagna föreningar - RS 1993); UFCX 2002 (Föreningar - RS 2002); UFCX 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Delsbo 1993 (Antagna föreningar - RS 1993); Hudiksvall 1998 (Protokoll - RS 1998). -->
 <!-- Föreningsnummer: 366 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

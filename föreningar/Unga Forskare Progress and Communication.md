@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFSk 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Lövestad 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 762 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -11,3 +11,7 @@ källor:
 
 <!-- Period: Avregistreringar: 1989 (Föreningar för avregistrering - RS 1989). -->
 <!-- Ämnen: biologi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

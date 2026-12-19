@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Distrikt: UFB 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Örebro 1993 (Föreningar för avregistrering - RS 1993). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -18,3 +18,7 @@ källor:
 <!-- Period: Avregistreringar: 1990 (Föreningar för avregistrering - RS 1990). -->
 <!-- Orter: Växjö enligt namnet. -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

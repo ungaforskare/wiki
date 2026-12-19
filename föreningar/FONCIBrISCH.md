@@ -11,3 +11,7 @@ källor:
 
 <!-- Period: Registreringar: 2007 (Föreningsrapport - RS 2008). -->
 <!-- Distrikt: UFS 2007 (Föreningsrapport - RS 2008). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

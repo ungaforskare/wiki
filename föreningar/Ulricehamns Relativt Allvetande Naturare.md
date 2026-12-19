@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Period: Avregistreringar: 2015 (Föreningar för avregistrering - RS 2015). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

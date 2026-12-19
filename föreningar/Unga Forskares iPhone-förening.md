@@ -12,3 +12,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2015 (Föreningar för avregistrering - RS 2015). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

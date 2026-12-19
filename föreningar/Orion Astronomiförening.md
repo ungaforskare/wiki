@@ -22,3 +22,7 @@ källor:
 <!-- Orter: Kungsbacka 1999 (Protokoll - RS 1999); Kungsbacka 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 450 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

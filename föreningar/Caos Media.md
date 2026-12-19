@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFÖS 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Jönköping 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 837 (Antagna föreningar - RS 1991, Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

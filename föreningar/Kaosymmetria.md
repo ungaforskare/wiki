@@ -23,3 +23,7 @@ källor:
 <!-- Distrikt: UFSk 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Lund 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 754 (Antagna föreningar - RS 1991, Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -14,3 +14,7 @@ källor:
 <!-- Period: Registreringar: 2007 (Föreningsrapport - RS 2008). -->
 <!-- Distrikt: UFNN 2007 (Föreningsrapport - RS 2008). -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

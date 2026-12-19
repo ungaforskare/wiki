@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFÖS 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Jönköping 1998 (Protokoll - RS 1998). -->
 <!-- Föreningsnummer: 861 (Protokoll - RS 1997, Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

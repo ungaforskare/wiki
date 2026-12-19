@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Kalmar enligt namnet (Calmare = Kalmar). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

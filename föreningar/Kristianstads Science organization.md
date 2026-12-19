@@ -6,3 +6,7 @@ orter:
 ---
 
 <!-- Orter: Kristianstad enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

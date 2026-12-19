@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Ämnen: medicin enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

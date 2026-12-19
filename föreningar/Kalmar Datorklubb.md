@@ -18,3 +18,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 835 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

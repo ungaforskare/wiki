@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFB 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Eskilstuna 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 239 (Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Lidingö 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 677 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

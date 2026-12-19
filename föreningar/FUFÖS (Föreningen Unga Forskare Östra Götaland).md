@@ -14,3 +14,7 @@ källor:
 
 <!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖS 2003 (Antagna föreningar - RS 2003). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

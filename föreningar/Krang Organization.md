@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFNN 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Sunsvall 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 549 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

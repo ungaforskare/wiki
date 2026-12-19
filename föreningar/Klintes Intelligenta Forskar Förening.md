@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Klintehamn 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 871 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

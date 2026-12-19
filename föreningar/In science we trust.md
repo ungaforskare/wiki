@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Tingsryd 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 874 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

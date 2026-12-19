@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFG 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Lidköping 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 435 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

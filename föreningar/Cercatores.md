@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFSk 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Malmö 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 763 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

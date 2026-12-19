@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFSk 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Kävlinge 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 769 (Antagna föreningar - RS 1994, Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

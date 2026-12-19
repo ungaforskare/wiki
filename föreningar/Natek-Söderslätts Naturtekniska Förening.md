@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Trelleborg 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Ämnen: teknik enligt namnet. -->
 <!-- Föreningsnummer: 733 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

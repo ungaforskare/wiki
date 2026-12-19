@@ -21,3 +21,7 @@ källor:
 <!-- Orter: Uppsala enligt namnet. -->
 <!-- Ämnen: astronomi enligt namnet. -->
 <!-- Föreningsnummer: 315 (Föreningar för avregistrering - RS 2015). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

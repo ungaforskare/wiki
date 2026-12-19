@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFG 1993 (Antagna föreningar - RS 1993); UFG 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Öxabäck 1993 (Antagna föreningar - RS 1993); Skene 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 433 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

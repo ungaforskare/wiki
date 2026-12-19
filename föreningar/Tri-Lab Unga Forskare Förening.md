@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFSk 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Genarp 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 761 (Föreningar för avregistrering - RS 1994, Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

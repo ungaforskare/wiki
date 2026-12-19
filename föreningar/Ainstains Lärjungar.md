@@ -12,3 +12,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2001 (Föreningar för avregistrering - RS 2001). -->
 <!-- Föreningsnummer: 347 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

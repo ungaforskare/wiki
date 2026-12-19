@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 1990 (Föreningar för avregistrering - RS 1990). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 619 (Protokoll - RS 1990). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

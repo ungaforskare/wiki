@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFNN 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Härnösand enligt namnet. -->
 <!-- Föreningsnummer: 521 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

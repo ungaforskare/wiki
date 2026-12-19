@@ -27,3 +27,7 @@ Linköpings Universitets datorförening [LiU](../skolor/LiU%20(Linköpings%20Uni
 Förening i [UFÖS](../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md) och den äldsta av de akademiska datorföreningarna i Sverige. ([Lysator - Kalendarium 1998](../källor/Lysator%20-%20Kalendarium%201998.md)) Värd för förbundets första webbplats, se [Lysator-webben](../källor/Lysator%20(Unga%20Forskares%20webbplats%201995-1998).md).
 
 * 15–17 maj 1998: Lys-25, jubileumshelg i Linköping för föreningens 25:e år. ([Lysator - Kalendarium 1998](../källor/Lysator%20-%20Kalendarium%201998.md))
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

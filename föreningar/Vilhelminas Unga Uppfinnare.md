@@ -20,3 +20,7 @@ källor:
 <!-- Distrikt: UFN 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Vilhelmina 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Ämnen: teknik enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

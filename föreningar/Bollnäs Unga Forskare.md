@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFCX 1994 (Antagna föreningar - RS 1994); UFCX 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Bollnäs 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 352 (Antagna föreningar - RS 1994, Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

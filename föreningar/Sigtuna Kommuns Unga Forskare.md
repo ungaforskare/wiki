@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993); UFS 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Rosersberg 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 679 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

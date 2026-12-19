@@ -18,3 +18,7 @@ källor:
 <!-- Period: Registreringar: 1990 (Antagna föreningar - RS 1990). Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFCX 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Uppsala 1990 (Protokoll - RS 1990). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

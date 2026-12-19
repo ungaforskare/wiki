@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997); UFSk 2002 (Föreningar - RS 2002); UFSk 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Landskrona 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 776 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

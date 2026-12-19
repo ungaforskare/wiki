@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFÖS 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Orter: Skärblacka 1991 (Föreningar för avregistrering - RS 1991). -->
 <!-- Föreningsnummer: 834 (Föreningar för avregistrering - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

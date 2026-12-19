@@ -16,3 +16,7 @@ källor:
 <!-- Period: Registreringar: 2001 (Antagna föreningar - RS 2001). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 455 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

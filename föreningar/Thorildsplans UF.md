@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFS 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Orter: Stockholm 1994 (Föreningar för avregistrering - RS 1994). -->
 <!-- Föreningsnummer: 668 (Föreningar för avregistrering - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFN 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Jokkmokk 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 535 (Antagna föreningar - RS 1991, Protokoll - RS 1995). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

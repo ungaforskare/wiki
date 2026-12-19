@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002); UFV 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Göteborg 1999 (Protokoll - RS 1999); Göteborg 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 452 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

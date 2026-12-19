@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFCX 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Uppsala 1994 (Antagna föreningar - RS 1994); Uppsala 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 350 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

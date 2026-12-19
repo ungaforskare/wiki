@@ -14,3 +14,7 @@ källor:
 
 <!-- Period: Avregistreringar: 1990 (Föreningar för avregistrering - RS 1990). -->
 <!-- Föreningsnummer: 224 (Protokoll - RS 1990). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

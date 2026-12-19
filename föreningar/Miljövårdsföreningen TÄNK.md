@@ -20,3 +20,7 @@ källor:
 <!-- Orter: Gävle 1994 (Antagna föreningar - RS 1994). -->
 <!-- Ämnen: miljö enligt namnet. -->
 <!-- Föreningsnummer: 351 (Antagna föreningar - RS 1994). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

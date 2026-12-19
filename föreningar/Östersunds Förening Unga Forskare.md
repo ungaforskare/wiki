@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Period: Registreringar: 1989 (Antagna föreningar - RS 1989). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

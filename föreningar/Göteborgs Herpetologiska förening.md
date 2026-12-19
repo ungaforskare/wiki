@@ -18,3 +18,7 @@ källor:
 <!-- Orter: Göteborg 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: biologi enligt namnet. -->
 <!-- Föreningsnummer: 414 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

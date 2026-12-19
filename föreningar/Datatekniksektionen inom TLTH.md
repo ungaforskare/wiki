@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). -->
 <!-- Ämnen: datavetenskap, teknik enligt namnet. -->
 <!-- Föreningsnummer: 1716 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

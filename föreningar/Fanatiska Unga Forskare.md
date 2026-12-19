@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Distrikt: UFG 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Göteborg 1993 (Föreningar för avregistrering - RS 1993). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

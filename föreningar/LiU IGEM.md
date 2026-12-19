@@ -11,3 +11,7 @@ orter:
 
 <!-- Skolor: LiU enligt namnet. Orter: Linköping via skolan LiU. -->
 <!-- Ämnen: biologi enligt namnet (iGEM, tävling i syntetisk biologi). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

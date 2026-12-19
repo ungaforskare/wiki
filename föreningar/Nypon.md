@@ -11,3 +11,7 @@ källor:
 
 <!-- Period: Avregistreringar: 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Distrikt: UFCX 2002 (Föreningar för avregistrering - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

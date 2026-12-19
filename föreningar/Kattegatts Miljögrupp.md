@@ -18,3 +18,7 @@ källor:
 <!-- Orter: Halmstad 1998 (Protokoll - RS 1998). -->
 <!-- Ämnen: miljö enligt namnet. -->
 <!-- Föreningsnummer: 439 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

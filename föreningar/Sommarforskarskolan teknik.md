@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Ämnen: teknik enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

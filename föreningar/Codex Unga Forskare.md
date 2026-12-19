@@ -25,3 +25,7 @@ källor:
 <!-- Distrikt: UFÖS 2000 (Protokoll - RS 2000); UFÖS 2002 (Föreningar - RS 2002); UFÖS 2003 (Föreningar för avregistrering - RS 2003). -->
 <!-- Orter: Gnosjö 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 868 (Protokoll - RS 2000). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -8,3 +8,7 @@ källor:
 ---
 
 <!-- Ämnen: matematik enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

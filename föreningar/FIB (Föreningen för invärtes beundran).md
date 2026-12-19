@@ -20,3 +20,7 @@ källor:
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Hjärtum 1999 (Protokoll - RS 1999); Lilla Edet 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 451 (Protokoll - RS 1999). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

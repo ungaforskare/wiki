@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997); UFSk 2002 (Föreningar för avregistrering - RS 2002). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 779 (Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

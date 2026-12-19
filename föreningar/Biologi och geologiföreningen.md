@@ -9,3 +9,7 @@ källor:
 ---
 
 <!-- Ämnen: biologi, geovetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

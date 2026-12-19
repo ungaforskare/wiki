@@ -19,3 +19,7 @@ källor:
 <!-- Distrikt: UFSk 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Landskrona 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 786 (Protokoll - RS 2001). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

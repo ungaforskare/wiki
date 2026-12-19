@@ -11,3 +11,7 @@ källor:
 
 <!-- Distrikt: UFÖN 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Piteå 2002 (Föreningar - RS 2002). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

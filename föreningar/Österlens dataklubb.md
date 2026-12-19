@@ -22,3 +22,7 @@ källor:
 <!-- Distrikt: UFSk 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Orter: Simrishamn 1990 (Protokoll - RS 1990); Hammenhög 1993 (Föreningar för avregistrering - RS 1993). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

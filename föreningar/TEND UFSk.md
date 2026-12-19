@@ -20,3 +20,7 @@ källor:
 <!-- Verksamheter: Projekt TEND enligt namnet. Att föreningen hörde till projektet är en tolkning: TEND-föreningarna antogs 2007, samma år som projektet började, en i varje distrikt. -->
 <!-- Distrikt: UFSk 2007 (Föreningsrapport - RS 2008). -->
 <!-- Föreningsnummer: 793 (Föreningar för avregistrering - RS 2012). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

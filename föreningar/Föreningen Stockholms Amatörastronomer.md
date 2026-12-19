@@ -20,3 +20,7 @@ källor:
 <!-- Distrikt: UFS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Stockholm enligt namnet. -->
 <!-- Ämnen: astronomi enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

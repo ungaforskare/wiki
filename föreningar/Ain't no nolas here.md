@@ -15,3 +15,7 @@ källor:
 <!-- Period: Avregistreringar: 1998 (Föreningar för avregistrering - RS 1998). -->
 <!-- Orter: Örnsköldsvik 1998 (Protokoll - RS 1998). -->
 <!-- Föreningsnummer: 536 (Protokoll - RS 1998). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFÖS 1993 (Antagna föreningar - RS 1993); UFÖS 1996 (Protokoll - RS 1996). -->
 <!-- Orter: Visby 1993 (Antagna föreningar - RS 1993). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

@@ -17,3 +17,7 @@ källor:
 <!-- Distrikt: UFS 1991 (Antagna föreningar - RS 1991). -->
 <!-- Orter: Nacka 1991 (Antagna föreningar - RS 1991). -->
 <!-- Föreningsnummer: 664 (Antagna föreningar - RS 1991). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

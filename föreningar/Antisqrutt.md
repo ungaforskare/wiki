@@ -21,3 +21,7 @@ källor:
 <!-- Distrikt: UFS 1994 (Antagna föreningar - RS 1994); UFS 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Ekerö 1994 (Antagna föreningar - RS 1994). -->
 <!-- Föreningsnummer: 682 (Antagna föreningar - RS 1994, Protokoll - RS 1997). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

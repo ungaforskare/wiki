@@ -14,3 +14,7 @@ källor:
 <!-- Period: Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Distrikt: UFSk 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Karlshamn 2008 (Föreningar för avregistrering - RS 2008). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]

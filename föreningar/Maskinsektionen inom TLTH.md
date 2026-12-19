@@ -11,3 +11,7 @@ orter:
 
 <!-- Skolor: LTH enligt namnet (TLTH, Teknologkåren vid LTH). Orter: Lund via skolan LTH. -->
 <!-- Ämnen: teknik enligt namnet (maskinteknik). -->
+
+## Historik
+
+![[Föreningar.base#Föreningens historik]]
