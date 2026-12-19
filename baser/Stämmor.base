@@ -6,7 +6,10 @@ formulas:
   saknas: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
   datum: start.format("YYYY-MM-DD")
   år: start.format("YYYY")
+  typ: if(kategorier, kategorier.filter(!("" + value).contains("stämman")), [])
 properties:
+  formula.typ:
+    displayName: Typ
   stadgeparagrafer:
     displayName: Paragrafer
   utfall:
@@ -198,5 +201,39 @@ views:
     sort:
       - property: år
         direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Att göra
+    filters:
+      and:
+        - dokumentstatus
+        - dokumentstatus.containsAny("inte överförd", "delvis ifylld", "okänd")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - bilagenummer
+      - file.name
+      - formula.typ
+      - dokumentstatus
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sökes
+    filters:
+      and:
+        - dokumentstatus
+        - dokumentstatus.containsAny("saknas i källan")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - bilagenummer
+      - file.name
+      - formula.typ
+      - dokumentstatus
+    sort:
       - property: file.name
         direction: ASC

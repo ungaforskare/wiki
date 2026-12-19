@@ -8,6 +8,8 @@ start: 2013-09-01
 verksamhetstyper:
   - arrangemang
 nämns_sist: 2019
+källor:
+  - "[[Verksamhetsberättelse 2014]]"
 ---
 
 Gnistan – Unga idéer om energi. En verksamhet för högstadieelever, som drevs tillsammans med [[Vattenfall]] och [[Föreningen Svenska Science Centers]].
