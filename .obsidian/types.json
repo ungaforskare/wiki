@@ -62,6 +62,7 @@
     "bilagenummer": "multitext",
     "dokumentstatus": "multitext",
     "antal_ombud": "number",
-    "hedersmedlemmar": "multitext"
+    "hedersmedlemmar": "multitext",
+    "stadgeparagrafer": "multitext"
   }
 }

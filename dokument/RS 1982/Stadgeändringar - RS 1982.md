@@ -9,6 +9,10 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 1982]]"
+utfall:
+  - bifall
+stadgeparagrafer:
+  - "okänt"
 ---
 
 ## Stadgeändringar

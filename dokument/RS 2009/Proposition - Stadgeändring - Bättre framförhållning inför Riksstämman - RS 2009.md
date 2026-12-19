@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2009
 namn: "Stadgeändring: Bättre framförhållning inför Riksstämman"
 utfall:
@@ -13,6 +14,10 @@ bilagenummer:
   - "11"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 4.6"
+  - "§ 4.6.1"
+  - "§ 6.2.1"
 ---
 
 >[!warning]

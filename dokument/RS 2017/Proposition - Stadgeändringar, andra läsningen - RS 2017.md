@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2017
 namn: Stadgeändringar, andra läsningen
 utfall:
@@ -13,6 +14,9 @@ bilagenummer:
   - "11"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "hela stadgan"
+  - "§ 1.2"
 ---
 
 >[!warning]

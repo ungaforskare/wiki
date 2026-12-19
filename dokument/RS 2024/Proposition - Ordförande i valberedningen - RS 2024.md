@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2024
 namn: Ordförande i valberedningen
 utfall:
@@ -13,6 +14,12 @@ bilagenummer:
   - "D12"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 3.1.1"
+  - "§ 3.1.2"
+  - "§ 3.1.3"
+  - "§ 3.2"
+  - "§ 4.6.1"
 ---
 
 <!-- Bilaga D12 till RS 2024 (Proposition — Ordförande i valberedningen, dokumentansvariga Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). "utöver strukturella respekt", "föreslå att om att-sats 1 till 5 gillas", "sammankallade" och "att-satt 1-6" står så i källan. -->

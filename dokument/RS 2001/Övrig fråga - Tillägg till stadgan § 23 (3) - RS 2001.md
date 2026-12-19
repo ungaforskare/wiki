@@ -10,6 +10,10 @@ dokumentstatus:
   - saknas i källan
 källor:
   - "[[Protokoll - RS 2001]]"
+utfall:
+  - avslag
+stadgeparagrafer:
+  - "§ 23"
 ---
 
 ## Övrig fråga - Tillägg till stadgan § 23 (3)

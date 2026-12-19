@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2009
 namn: "Stadgeändring: Ändrat antal ledamöter i FS"
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "15"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 5.2"
 ---
 
 >[!warning]

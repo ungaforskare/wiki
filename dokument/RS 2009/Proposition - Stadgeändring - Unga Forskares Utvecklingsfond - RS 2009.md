@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2009
 namn: "Stadgeändring: Unga Forskares Utvecklingsfond"
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "14"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "kapitel 11"
 ---
 
 >[!warning]

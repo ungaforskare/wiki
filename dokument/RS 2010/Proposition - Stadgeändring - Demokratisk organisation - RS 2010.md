@@ -1,6 +1,7 @@
 ---
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2010
 namn: "Stadgeändring: Demokratisk organisation"
 utfall:
@@ -11,6 +12,8 @@ bilagenummer:
   - "13"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "okänt"
 ---
 
 >[!warning]

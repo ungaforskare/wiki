@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2012
 namn: Utvecklingsfonden
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "10"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 11.4"
 ---
 
 <!-- Bilaga 10 till RS 2012. Rev A, säkerhet "Utkast". -->

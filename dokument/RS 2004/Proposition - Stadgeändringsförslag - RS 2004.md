@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2004
 namn: Stadgeändringsförslag
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "13"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "hela stadgan"
 ---
 
 >[!warning]

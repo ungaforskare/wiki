@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2022
 namn: Stadgeändring
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "16"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "okänt"
 ---
 
 >[!warning]

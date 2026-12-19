@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2024
 namn: Presidiestorlek
 utfall:
@@ -13,6 +14,10 @@ bilagenummer:
   - "D11"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 3.2"
+  - "§ 4.6.2"
+  - "§ 5.8"
 ---
 
 <!-- Bilaga D11 till RS 2024 (dokumentansvarig Förbundsstyrelsen, 2024-10-06, rev "Slutgiltig"). Försättsbladet heter "Proposition: Presidiestorlek", men sidhuvudet på själva propositionen lyder "Proposition — Stadgeändring val av förtroendevalda". "se över" står så i källan. -->

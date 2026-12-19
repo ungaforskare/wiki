@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2013
 namn: Utvecklingsfonden
 utfall:
@@ -11,6 +12,10 @@ källor:
   - "[[Protokoll - RS 2013]]"
 dokumentstatus:
   - helt ifylld
+stadgeparagrafer:
+  - "§ 11.2"
+  - "§ 11.3"
+  - "§ 11.5"
 ---
 
 Dokumentansvarig: [Gustav Johansson](../../personer/Gustav%20Johansson.md), 2013-09-30

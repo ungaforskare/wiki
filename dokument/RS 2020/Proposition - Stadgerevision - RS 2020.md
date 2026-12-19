@@ -3,6 +3,7 @@ förslagsställare:
   - "[[Max Vinger]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2020
 namn: Stadgerevision
 utfall:
@@ -13,6 +14,14 @@ bilagenummer:
   - "14"
 dokumentstatus:
   - saknas i källan
+stadgeparagrafer:
+  - "§ 2.2"
+  - "§ 4.6.2"
+  - "§ 4.9"
+  - "§ 6.3"
+  - "§ 7.1"
+  - "§ 7.2.2"
+  - "§ 7.2.3"
 ---
 
 >[!warning]

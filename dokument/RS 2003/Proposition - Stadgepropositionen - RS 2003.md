@@ -1,12 +1,15 @@
 ---
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2003
 namn: Stadgepropositionen
 utfall:
   - delvis bifall
 källor:
   - "[[Protokoll - RS 2003]]"
+stadgeparagrafer:
+  - "hela stadgan"
 ---
 
 >[!warning]

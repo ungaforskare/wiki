@@ -3,6 +3,7 @@ förslagsställare:
   - "[[FS (Förbundsstyrelsen)|Förbundsstyrelsen]]"
 kategorier:
   - proposition
+  - "[[stadgar]]"
 år: 2011
 namn: Syftesändring
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "16"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 1.2"
 ---
 
 >[!warning]

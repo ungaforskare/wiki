@@ -3,6 +3,7 @@ motionärer:
   - "[[Mikael Sunde]]"
 kategorier:
   - motion
+  - "[[stadgar]]"
 år: 2009
 namn: Rättning av bokföringslagens SFS-nummer i stadgarna
 utfall:
@@ -13,6 +14,8 @@ bilagenummer:
   - "19"
 dokumentstatus:
   - okänd
+stadgeparagrafer:
+  - "§ 6.1"
 ---
 
 >[!warning]
