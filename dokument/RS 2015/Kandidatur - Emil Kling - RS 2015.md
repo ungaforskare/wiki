@@ -2,6 +2,7 @@
 år: 2015
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[kandidatur]]"
 bilagenummer:
   - "17c"
 dokumentstatus:
@@ -13,4 +14,4 @@ källor:
 ## Kandidatur - Emil Kling
 
 > [!NOTE]
-> Bilaga 17c till [protokollet](Protokoll%20-%20RS%202015.md#bilagor-till-protokollet). Bilagan förs inte in i wikin.
+> Bilaga 17c till [protokollet](Protokoll%20-%20RS%202015.md#bilagor-till-protokollet). Kandidaturer förs inte in i wikin, eftersom de innehåller personuppgifter.

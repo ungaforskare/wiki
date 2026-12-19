@@ -2,6 +2,7 @@
 år: 2014
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[kandidatur]]"
 bilagenummer:
   - "15a"
 dokumentstatus:
@@ -13,4 +14,4 @@ källor:
 ## Kandidatur - Diana Diez
 
 > [!NOTE]
-> Bilaga 15a till [protokollet](Protokoll%20-%20RS%202014.md#bilagor-till-protokollet). Bilagan förs inte in i wikin.
+> Bilaga 15a till [protokollet](Protokoll%20-%20RS%202014.md#bilagor-till-protokollet). Kandidaturer förs inte in i wikin, eftersom de innehåller personuppgifter.

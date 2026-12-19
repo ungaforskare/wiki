@@ -2,6 +2,7 @@
 år: 2024
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[kandidatur]]"
 bilagenummer:
   - "F2"
 dokumentstatus:
@@ -13,4 +14,4 @@ källor:
 ## Kandidaturer till revisorer
 
 > [!NOTE]
-> Bilaga F2 till [protokollet](Protokoll%20-%20RS%202024.md#bilagor-till-protokollet). Bilagan förs inte in i wikin.
+> Bilaga F2 till [protokollet](Protokoll%20-%20RS%202024.md#bilagor-till-protokollet). Kandidaturer förs inte in i wikin, eftersom de innehåller personuppgifter.
