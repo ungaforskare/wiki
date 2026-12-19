@@ -12,7 +12,7 @@ föreningar:
   - "[[Saltsjöbadens Unga Forskare]]"
   - "[[Ringsjöbygdens Unga Forskare Förening]]"
   - "[[Scaania Computer Club]]"
-  - "[[Säve Skolans Data Klubb]]"
+  - "[[Säveskolans Dataklubb|Säve Skolans Data Klubb]]"
   - "[[Föreningen Unga Naturvetare-Värnamo]]"
 källor:
   - "[[Protokoll - RS 1996]]"

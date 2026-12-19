@@ -2,7 +2,7 @@
 år: 1999
 antal_föreningar: 22
 föreningar:
-  - "[[Lindesbergs Naturvetenskapliga & Tekniska förening]]"
+  - "[[Lindesbergs Naturvetenskapliga & Tekniska Förening|Lindesbergs Naturvetenskapliga & Tekniska förening]]"
   - "[[Aurora]]"
   - "[[Teknis Äpplen]]"
   - "[[ANOWA]]"

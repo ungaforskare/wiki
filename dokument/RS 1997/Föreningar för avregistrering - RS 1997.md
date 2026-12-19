@@ -6,7 +6,7 @@ föreningar:
   - "[[Bollnäs Unga Forskare]]"
   - "[[Molekylföreningen]]"
   - "[[Föreningen Umeå Naturvetare]]"
-  - "[[Föreningen Unga Forskare Härnösand]]"
+  - "[[UFH (Unga Forskare Härnösand)|Föreningen Unga Forskare Härnösand]]"
   - "[[Naturvetenskapliga Föreningen Epsilon]]"
   - "[[Tellus Stockholm|Tellus]]"
   - "[[Sigtuna Kommuns Unga Forskare]]"

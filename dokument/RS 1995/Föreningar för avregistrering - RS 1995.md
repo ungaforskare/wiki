@@ -3,11 +3,11 @@
 antal_föreningar: 27
 föreningar:
   - "[[Karlskrona Unga Forskare Trial & Error]]"
-  - "[[S:t Eskils Unga Forskare Förening]]"
+  - "[[St Eskils Unga Forskare Förening|S:t Eskils Unga Forskare Förening]]"
   - "[[Alfta Datorklubb]]"
   - "[[Hofors Heavy Hacking Club]]"
   - "[[Göteborgs Astronomiska Klubb]]"
-  - "[[BORE]]"
+  - "[[Bore|BORE]]"
   - "[[Lidköpings Unga Forskare]]"
   - "[[Lindälvsskolans Unga Forskare]]"
   - "[[Unit Unga Forskare]]"

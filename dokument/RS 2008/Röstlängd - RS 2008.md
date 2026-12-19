@@ -9,18 +9,18 @@ föreningar:
   - "[[Epsilon]]"
   - "[[Proxxi]]"
   - "[[MNF (Matematisk-Naturvetenskapliga Föreningen)|MNF]]"
-  - "[[Malmö Latinskolas Unga Forskare Förening]]"
+  - "[[Malmö latinskolas unga forskare förening|Malmö Latinskolas Unga Forskare Förening]]"
   - "[[MOFUS]]"
   - "[[FUFFENS]]"
-  - "[[Forskare utan Framsteg]]"
+  - "[[Forskare Utan Framsteg|Forskare utan Framsteg]]"
   - "[[KYSS (Kungsholmens Young Scientists' Society)|KYSS]]"
   - "[[Astrogruppen RAGGE]]"
   - "[[Uppsala Ubuntu Förening]]"
   - "[[KEBAB]]"
   - "[[Vadsbros Unga Forskare]]"
   - "[[VUN]]"
-  - "[[FONClBrISCH]]"
-  - "[[Föreningen unga forskare östra Götaland]]"
+  - "[[FONCIBrISCH|FONClBrISCH]]"
+  - "[[FUFÖS (Föreningen Unga Forskare Östra Götaland)|Föreningen unga forskare östra Götaland]]"
   - "[[Xenon]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
@@ -55,7 +55,7 @@ kategorier:
 
 13. [Aleksander Lundqvist](../../personer/Aleksander%20Lundqvist.md) ([MNF](../../föreningar/MNF%20(Matematisk-Naturvetenskapliga%20Föreningen).md))
 
-14. [[Ansari Haji Chefeh]] ([[Malmö Latinskolas Unga Forskare Förening]])
+14. [[Ansari Haji Chefeh]] ([[Malmö latinskolas unga forskare förening|Malmö Latinskolas Unga Forskare Förening]])
 
 15. [Joakim Öfverholm](../../personer/Joakim%20Öfverholm.md) ([[MOFUS]])
 
@@ -63,7 +63,7 @@ kategorier:
 
 17. [[Britta Svensson]] ([FUFFENS](../../föreningar/FUFFENS.md))
 
-18. [[Samuel Z Wolff]] ([[Forskare utan Framsteg]])
+18. [[Samuel Z Wolff]] ([[Forskare Utan Framsteg|Forskare utan Framsteg]])
 
 19. [[Anna Berg]] ([KYSS](../../föreningar/KYSS%20(Kungsholmens%20Young%20Scientists'%20Society).md))
 
@@ -83,11 +83,11 @@ kategorier:
 
 27. [[Joakim Råman]] ([[VUN]])
 
-28. [[Rani Alhallak]] ([[FONClBrISCH]])
+28. [[Rani Alhallak]] ([[FONCIBrISCH|FONClBrISCH]])
 
-29. [Louise Wallin](../../personer/Louise%20Wallin.md) ([[Föreningen unga forskare östra Götaland]])
+29. [Louise Wallin](../../personer/Louise%20Wallin.md) ([[FUFÖS (Föreningen Unga Forskare Östra Götaland)|Föreningen unga forskare östra Götaland]])
 
-30. [Karl Larsson](../../personer/Karl%20Larsson.md) ([[Föreningen unga forskare östra Götaland]])
+30. [Karl Larsson](../../personer/Karl%20Larsson.md) ([[FUFÖS (Föreningen Unga Forskare Östra Götaland)|Föreningen unga forskare östra Götaland]])
 
 31. [[Safi Naesae]] ([[Malmö latinskolas unga forskare förening]])  
 

@@ -7,7 +7,7 @@ föreningar:
   - "[[Aurora]]"
   - "[[Lillån Unga Forskare Förening|Lillån UFF]]"
   - "[[Borlänge Intelligence Group]]"
-  - "[[Organisation of Zivilization 42]]"
+  - "[[Organization of Zivilization 42|Organisation of Zivilization 42]]"
   - "[[Hassan Forum]]"
   - "[[Sveriges Yngre Naturvetares Förening]]"
   - "[[Miljövårdsföreningen TÄNK]]"
@@ -48,7 +48,7 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 - 244 [[Aurora]] (Fagersta)
 - 245 [Lillån UFF](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (Örebro)
 - 246 [[Borlänge Intelligence Group]] (Borlänge)
-- 247 [[Organisation of Zivilization 42]] (Karlstad)
+- 247 [[Organization of Zivilization 42|Organisation of Zivilization 42]] (Karlstad)
 - 248 [[Hassan Forum]] (Filipstad)
 
 ### UFCX

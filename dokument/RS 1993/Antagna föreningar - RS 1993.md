@@ -4,9 +4,9 @@ antal_föreningar: 26
 föreningar:
   - "[[Datoranvändare i Ovan Siljan]]"
   - "[[Lindesbergs Naturvetenskapliga & Tekniska Förening|Lindesbergs Naturvetensk & Tekniska För]]"
-  - "[[Dum Spiro Spero|Naturvetensk. Föreningen Dum Spiro Spero]]"
+  - "[[Naturvetenskapliga Föreningen Dum Spiro Spero|Naturvetensk. Föreningen Dum Spiro Spero]]"
   - "[[RINO]]"
-  - "[[S:t Eskils Unga Forskare Förening]]"
+  - "[[St Eskils Unga Forskare Förening|S:t Eskils Unga Forskare Förening]]"
   - "[[Hudiksvalls Unga Forskare|Föreningen Unga Forskare Hudiksvall]]"
   - "[[Silvertryck]]"
   - "[[Mark-Svenljunga UF|Unga Forskare Mark-Svenljunga]]"
@@ -14,7 +14,7 @@ föreningar:
   - "[[Rigel Computer Club]]"
   - "[[Jakobsbergs Unga Forskareförening]]"
   - "[[Naturvetarföreningen PSI]]"
-  - "[[Sigtuna kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]]"
+  - "[[Sigtuna Kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]]"
   - "[[Society of Science]]"
   - "[[Strix - Bromma]]"
   - "[[Tensta Unga Forskare Förening]]"
@@ -23,7 +23,7 @@ föreningar:
   - "[[Unga Forskare Älvsjö]]"
   - "[[Valhall Unga Forskare]]"
   - "[[Cercatores]]"
-  - "[[D-klubben|D-Klubben]]"
+  - "[[D-Klubben|D-Klubben]]"
   - "[[Unga Forskare Progress and Communication]]"
   - "[[Föreningen Unga Naturvetare-Värnamo]]"
   - "[[Säveskolans Dataklubb|Säve Skolans Data Klubb]]"
@@ -43,9 +43,9 @@ Ref: [UFB](../../distrikt/UFB%20(Unga%20Forskare%20Bergslagen).md)
 
 - [[Datoranvändare i Ovan Siljan]] (Mora)
 - [[Lindesbergs Naturvetenskapliga & Tekniska Förening|Lindesbergs Naturvetensk & Tekniska För]] (Lindesberg)
-- [[Dum Spiro Spero|Naturvetensk. Föreningen Dum Spiro Spero]] (Sala)
+- [[Naturvetenskapliga Föreningen Dum Spiro Spero|Naturvetensk. Föreningen Dum Spiro Spero]] (Sala)
 - [[RINO]] (Örebro)
-- [[S:t Eskils Unga Forskare Förening]] (Eskilstuna)
+- [[St Eskils Unga Forskare Förening|S:t Eskils Unga Forskare Förening]] (Eskilstuna)
 
 ### UFCX
 
@@ -73,7 +73,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 
 - [[Jakobsbergs Unga Forskareförening]] (Järfälla)
 - [[Naturvetarföreningen PSI]] (Tumba)
-- [[Sigtuna kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]] (Rosersberg)
+- [[Sigtuna Kommuns Unga Forskare|Sigtuna Kommuns Unga Forskare]] (Rosersberg)
 - [Society of Science](../../föreningar/Society%20of%20Science.md) (Sollentuna)
 - [Strix - Bromma](../../föreningar/Strix%20-%20Bromma.md) (Bromma)
 - [[Tensta Unga Forskare Förening]] (Kista)
@@ -87,7 +87,7 @@ Ref: [UFS](../../distrikt/UFS%20(Unga%20Forskare%20Stockholm).md)
 Ref: [UFSk](../../distrikt/UFSk%20(Unga%20Forskare%20Skåne).md)
 
 - [Cercatores](../../föreningar/Cercatores.md) (Malmö)
-- [[D-klubben|D-Klubben]] (Malmö)
+- [[D-Klubben|D-Klubben]] (Malmö)
 - [[Unga Forskare Progress and Communication]] (Lövestad)
 
 ### UFÖS

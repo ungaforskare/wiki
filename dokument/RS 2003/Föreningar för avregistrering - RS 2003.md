@@ -7,10 +7,10 @@ föreningar:
   - "[[Rattmuff]]"
   - "[[Lillån Unga Forskare Förening]]"
   - "[[CPU 2.0]]"
-  - "[[Scyssta Klubben Unga Forskare]]"
+  - "[[Schyssta Klubben Unga Forskare|Scyssta Klubben Unga Forskare]]"
   - "[[Masslösa Bosonerna|Masslösa bosonerna]]"
   - "[[Udda Forskare]]"
-  - "[[Millenium- Sundsvalls IT Förening|Millenium-Sundsvalls IT Förening]]"
+  - "[[Millenium - Sundsvalls IT-förening|Millenium-Sundsvalls IT Förening]]"
   - "[[Spånga Unga Forskare]]"
   - "[[Danderyds Unga Forskare]]"
   - "[[Malmö Astronomi- & Rymdfartssällskap|Malmö Astronomi och RymdfartsSällskap]]"
@@ -44,7 +44,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 - [Rattmuff](../../föreningar/Rattmuff.md) (RATTMUFF)
 - [Lillån Unga Forskare Förening](../../föreningar/Lillån%20Unga%20Forskare%20Förening.md) (LUFF)
 - [CPU 2.0](../../föreningar/CPU%202.0.md) (CPU 2.0)
-- [[Scyssta Klubben Unga Forskare]] (SKUF)
+- [[Schyssta Klubben Unga Forskare|Scyssta Klubben Unga Forskare]] (SKUF)
 - [[Masslösa Bosonerna|Masslösa bosonerna]] (MaBo) <!-- OCR: distrikt "UFY"; föreningen ligger i Göteborg (UFV) enligt RS 2002. -->
 - [Udda Forskare](../../föreningar/Udda%20Forskare.md) (krfsm)
 
@@ -54,7 +54,7 @@ Ref: [UFV](../../distrikt/UFV%20(Unga%20Forskare%20Väst).md)
 
 Ref: [UFNN](../../distrikt/UFNN%20(Unga%20Forskare%20Nedre%20Norrland).md)
 
-- [[Millenium- Sundsvalls IT Förening|Millenium-Sundsvalls IT Förening]] (MISIT)
+- [[Millenium - Sundsvalls IT-förening|Millenium-Sundsvalls IT Förening]] (MISIT)
 
 ### UFS
 

@@ -101,11 +101,11 @@ kategorier:
 > Beslutas att avregistrera följande föreningar:
 >
 > - 234 [[Karlskrona Unga Forskare Trial & Error]]
-> - 239 [[S:t Eskils Unga Forskare Förening]]
+> - 239 [[St Eskils Unga Forskare Förening|S:t Eskils Unga Forskare Förening]]
 > - 336 [[Alfta Datorklubb]]
 > - 345 [[Hofors Heavy Hacking Club]]
 > - 412 [[Göteborgs Astronomiska Klubb]]
-> - 424 [[BORE]]
+> - 424 [[Bore|BORE]]
 > - 427 [[Lidköpings Unga Forskare]]
 > - 431 [[Lindälvsskolans Unga Forskare]]
 > - 525 [[Unit Unga Forskare]]
