@@ -1,3 +1,4 @@
+# Vyn Personens uppdrag är gjord för att bäddas in i personnoter; se kommentaren vid vyn.
 filters:
   and:
     - file.ext == "md"
@@ -73,9 +74,11 @@ views:
         direction: ASC
   - type: table
     name: Personens uppdrag
+    # Bäddas in i en personnot. this är då personen. Öppnas basen direkt är this basfilen,
+    # och då visas alla förtroendeposter.
     filters:
       and:
-        - file.hasLink(this.file)
+        - 'if(this.file.folder == "personer", file.hasLink(this.file), true)'
     order:
       - år
       - file.name

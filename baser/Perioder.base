@@ -1,3 +1,4 @@
+# Vyerna Distriktets, Skolans och Verksamhetens föreningar är gjorda för att bäddas in i noter; se kommentarerna vid vyerna.
 filters:
   and:
     - file.ext == "md"
@@ -116,12 +117,12 @@ views:
         direction: ASC
   - type: table
     name: Distriktets föreningar
+    # Bäddas in i distriktsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - or:
-            - distrikt.contains(this.file)
-            - file.hasLink(this.file)
+        - 'if(this.file.folder == "distrikt", distrikt.contains(this.file) || file.hasLink(this.file), true)'
     order:
       - file.name
       - formula.från
@@ -138,12 +139,12 @@ views:
         direction: ASC
   - type: table
     name: Skolans föreningar
+    # Bäddas in i skolnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - or:
-            - skolor.contains(this.file)
-            - file.hasLink(this.file)
+        - 'if(this.file.folder == "skolor", skolor.contains(this.file) || file.hasLink(this.file), true)'
     order:
       - file.name
       - formula.från
@@ -157,10 +158,12 @@ views:
         direction: ASC
   - type: table
     name: Verksamhetens föreningar
+    # Bäddas in i verksamhetsnoterna (## Föreningar). this är då den noten. Öppnas basen direkt är this basfilen,
+    # och då visas alla föreningar.
     filters:
       and:
         - file.inFolder("föreningar")
-        - verksamheter.contains(this.file)
+        - 'if(this.file.folder == "verksamheter", verksamheter.contains(this.file), true)'
     order:
       - file.name
       - formula.från
