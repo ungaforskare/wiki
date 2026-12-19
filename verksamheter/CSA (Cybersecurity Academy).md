@@ -1,4 +1,7 @@
 ---
+aliases:
+  - CSA
+  - Cybersecurity Academy
 kategorier:
   - verksamheter
 start: 2019-01-01

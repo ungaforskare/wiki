@@ -30,7 +30,7 @@ gantt
 	AstraZenecas Sommarforskarskola → : 2014-06-16, 2025-12-31
 	? Kongressen : 2015-01-01, 2022-05-07
 	Sveriges Unga Forskningslandslag → : 2018-01-01, 2025-12-31
-	Cybersecurity Academy → : 2019-01-01, 2025-12-31
+	CSA → : 2019-01-01, 2025-12-31
 	? Alumniverksamhet ? : 2024-01-01, 2024-12-31
 	section Fonder
 	GCB → : 1981-01-01, 2025-12-31
