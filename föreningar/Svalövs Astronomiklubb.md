@@ -1,6 +1,8 @@
 ---
 kategorier:
   - förening
+orter:
+  - "[[Svalöv]]"
 start: 2001-01-01
 end: 2001-05-26
 källor:
@@ -8,3 +10,4 @@ källor:
 ---
 
 <!-- Period: start: första omnämnandet i dokumenten från RS 2001; föreningen kan vara äldre. end: avregistrerad på riksstämman 2001-05-26 enligt Föreningar för avregistrering - RS 2001. -->
+<!-- Orter: Svalöv enligt namnet. -->

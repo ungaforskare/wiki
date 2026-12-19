@@ -41,6 +41,7 @@
     "revisionsbyråer": "multitext",
     "nyval": "multitext",
     "omval": "multitext",
-    "utfall": "multitext"
+    "utfall": "multitext",
+    "skolor": "multitext"
   }
 }
