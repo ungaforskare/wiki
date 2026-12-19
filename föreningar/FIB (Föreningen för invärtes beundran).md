@@ -8,14 +8,15 @@ distrikt:
 orter:
   - "[[Hjärtum]]"
   - "[[Lilla Edet]]"
-start: 1999-01-01
+registreringar:
+  - "1999"
 källor:
   - "[[Antagna föreningar - RS 1999]]"
   - "[[Föreningar - RS 2002]]"
   - "[[Protokoll - RS 1999]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1999; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1999 (Antagna föreningar - RS 1999). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Hjärtum 1999 (Protokoll - RS 1999); Lilla Edet 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 451 (Protokoll - RS 1999). -->

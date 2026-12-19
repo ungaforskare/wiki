@@ -29,6 +29,10 @@ properties:
     displayName: Ämnen
   föreningsnummer:
     displayName: Nr
+  registreringar:
+    displayName: Registrerad
+  avregistreringar:
+    displayName: Avregistrerad
 views:
   - type: table
     name: Verksamheter
@@ -63,13 +67,15 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
       - föreningsnummer
       - orter
       - skolor
       - ämnen
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Föreningar per distrikt
@@ -84,8 +90,10 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Föreningar per ämne
@@ -100,9 +108,11 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - orter
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Distriktets föreningar
@@ -116,13 +126,15 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
       - föreningsnummer
       - orter
       - skolor
       - ämnen
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Skolans föreningar
@@ -136,10 +148,12 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - orter
       - distrikt
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Verksamhetens föreningar
@@ -151,10 +165,12 @@ views:
       - file.name
       - formula.från
       - formula.till
+      - registreringar
+      - avregistreringar
       - distrikt
       - orter
     sort:
-      - property: start
+      - property: registreringar
         direction: ASC
   - type: table
     name: Aktiva ett visst år
@@ -172,4 +188,21 @@ views:
       - formula.till
     sort:
       - property: start
+        direction: ASC
+  - type: table
+    name: Föreningar i förbundet ett visst år
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - or:
+            - registreringar.filter(number(value) <= 1995).length > 0
+            - avregistreringar.filter(number(value) >= 1995).length > 0
+    order:
+      - file.name
+      - registreringar
+      - avregistreringar
+      - distrikt
+      - orter
+    sort:
+      - property: registreringar
         direction: ASC

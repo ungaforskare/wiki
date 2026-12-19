@@ -5,13 +5,14 @@ föreningsnummer:
   - "455"
 distrikt:
   - "[[UFV (Unga Forskare Väst)]]"
-start: 2001-01-01
+registreringar:
+  - "2001"
 källor:
   - "[[Antagna föreningar - RS 2001]]"
   - "[[Föreningar - RS 2002]]"
   - "[[Protokoll - RS 2001]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2001; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 2001 (Antagna föreningar - RS 2001). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 455 (Protokoll - RS 2001). -->

@@ -7,14 +7,15 @@ distrikt:
   - "[[UFV (Unga Forskare Väst)]]"
 orter:
   - "[[Trollhättan]]"
-start: 1998-01-01
-end: 2013-11-29
+start: 1994-01-01
+avregistreringar:
+  - "2013"
 källor:
   - "[[Föreningar för avregistrering - RS 2013]]"
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 1998; föreningen kan vara äldre. end: avregistrerad på riksstämman 2013-11-29 enligt Föreningar för avregistrering - RS 2013. -->
+<!-- Period: Start: 1994 enligt brödtexten: "Föreningen grundades 1994"; bara året är känt. Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). -->
 <!-- Distrikt: UFV 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Trollhättan 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 437 (Föreningar för avregistrering - RS 2013). -->

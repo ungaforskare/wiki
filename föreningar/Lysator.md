@@ -3,7 +3,6 @@ web_archive:
   - http://lysator.liu.se
 kategorier:
   - förening
-start: 1991-01-01
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 skolor:
@@ -18,7 +17,6 @@ källor:
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 1991; föreningen kan vara äldre. -->
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Linköping 2002 (Föreningar - RS 2002). -->
 <!-- Skolor: LiU enligt brödtexten. Orter: Linköping via skolan LiU. -->

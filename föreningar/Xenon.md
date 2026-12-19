@@ -6,18 +6,20 @@ kategorier:
   - förening
 föreningsnummer:
   - "877"
-start: 2003-01-01
-end: 2012-11-23
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 orter:
   - "[[Jönköping]]"
+registreringar:
+  - "2003"
+avregistreringar:
+  - "2012"
 källor:
   - "[[Antagna föreningar - RS 2003]]"
   - "[[Föreningar för avregistrering - RS 2012]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2003; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2012-11-23 enligt Föreningar för avregistrering - RS 2012. -->
+<!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖS 2003 (Antagna föreningar - RS 2003). -->
 <!-- Orter: Jönköping enligt aliaset Xenon - Jönköpings Unga Forskare. -->
 <!-- Föreningsnummer: 877 (Föreningar för avregistrering - RS 2012). -->

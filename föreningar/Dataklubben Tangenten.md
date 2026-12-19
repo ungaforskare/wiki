@@ -7,13 +7,14 @@ distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 ämnen:
   - datavetenskap
-start: 1997-01-01
+registreringar:
+  - "1997"
 källor:
   - "[[Antagna föreningar - RS 1997]]"
   - "[[Protokoll - RS 1997]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1997; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1997 (Antagna föreningar - RS 1997). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997). -->
 <!-- Ämnen: datavetenskap enligt namnet. -->
 <!-- Föreningsnummer: 780 (Protokoll - RS 1997). -->

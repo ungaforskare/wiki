@@ -5,14 +5,16 @@ distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 orter:
   - "[[Rydaholm]]"
-start: 1993-01-01
-end: 1996-05-18
+registreringar:
+  - "1993"
+avregistreringar:
+  - "1996"
 källor:
   - "[[Antagna föreningar - RS 1993]]"
   - "[[Föreningar för avregistrering - RS 1996]]"
   - "[[Protokoll - RS 1996]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1993; bara året för riksstämman är känt. end: avregistrerad på riksstämman 1996-05-18 enligt Föreningar för avregistrering - RS 1996. -->
+<!-- Period: Registreringar: 1993 (Antagna föreningar - RS 1993). Avregistreringar: 1996 (Föreningar för avregistrering - RS 1996). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖS 1993 (Antagna föreningar - RS 1993); UFÖS 1996 (Protokoll - RS 1996). -->
 <!-- Orter: Rydaholm 1993 (Antagna föreningar - RS 1993). -->

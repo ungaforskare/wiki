@@ -3,12 +3,12 @@ kategorier:
   - förening
 föreningsnummer:
   - "234"
-start: 1995-01-01
-end: 1995-05-27
+avregistreringar:
+  - "1995"
 källor:
   - "[[Föreningar för avregistrering - RS 1995]]"
   - "[[Protokoll - RS 1995]]"
 ---
 
-<!-- Period: start: första omnämnandet i dokumenten från RS 1995; föreningen kan vara äldre. end: avregistrerad på riksstämman 1995-05-27 enligt Föreningar för avregistrering - RS 1995. -->
+<!-- Period: Avregistreringar: 1995 (Föreningar för avregistrering - RS 1995). -->
 <!-- Föreningsnummer: 234 (Protokoll - RS 1995). -->

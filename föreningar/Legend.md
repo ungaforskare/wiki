@@ -7,14 +7,15 @@ distrikt:
   - "[[UFÖN (Unga Forskare Övre Norrland)]]"
 orter:
   - "[[Älvsbyn]]"
-start: 1999-01-01
+registreringar:
+  - "1999"
 källor:
   - "[[Antagna föreningar - RS 1999]]"
   - "[[Föreningar - RS 2002]]"
   - "[[Protokoll - RS 1999]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1999; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1999 (Antagna föreningar - RS 1999). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖN 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Älvsbyn 1999 (Protokoll - RS 1999); Älvsbyn 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 922 (Protokoll - RS 1999). -->

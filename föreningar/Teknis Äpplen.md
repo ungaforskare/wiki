@@ -7,8 +7,10 @@ distrikt:
   - "[[UFB (Unga Forskare Bergslagen)]]"
 orter:
   - "[[Örebro]]"
-start: 1997-01-01
-end: 1999-05-15
+registreringar:
+  - "1997"
+avregistreringar:
+  - "1999"
 källor:
   - "[[Antagna föreningar - RS 1997]]"
   - "[[Föreningar för avregistrering - RS 1999]]"
@@ -16,7 +18,7 @@ källor:
   - "[[Protokoll - RS 1999]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1997; bara året för riksstämman är känt. end: avregistrerad på riksstämman 1999-05-15 enligt Föreningar för avregistrering - RS 1999. -->
+<!-- Period: Registreringar: 1997 (Antagna föreningar - RS 1997). Avregistreringar: 1999 (Föreningar för avregistrering - RS 1999). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFB 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Örebro 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 254 (Protokoll - RS 1997, Protokoll - RS 1999). -->

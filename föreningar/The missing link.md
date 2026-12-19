@@ -7,8 +7,10 @@ distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 orter:
   - "[[Vellinge]]"
-start: 1999-01-01
-end: 2000-04-30
+registreringar:
+  - "1999"
+avregistreringar:
+  - "2000"
 källor:
   - "[[Antagna föreningar - RS 1999]]"
   - "[[Föreningar för avregistrering - RS 2000]]"
@@ -16,7 +18,7 @@ källor:
   - "[[Protokoll - RS 1999]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1999; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2000-04-30 enligt Föreningar för avregistrering - RS 2000. -->
+<!-- Period: Registreringar: 1999 (Antagna föreningar - RS 1999). Avregistreringar: 2000 (Föreningar för avregistrering - RS 2000). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFSk 2000 (Protokoll - RS 2000). -->
 <!-- Orter: Vellinge 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 782 (Protokoll - RS 1999, Protokoll - RS 2000). -->

@@ -7,15 +7,17 @@ distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
 orter:
   - "[[Rosersberg]]"
-start: 1993-01-01
-end: 1997-05-10
+registreringar:
+  - "1993"
+avregistreringar:
+  - "1997"
 källor:
   - "[[Antagna föreningar - RS 1993]]"
   - "[[Föreningar för avregistrering - RS 1997]]"
   - "[[Protokoll - RS 1997]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1993; bara året för riksstämman är känt. end: avregistrerad på riksstämman 1997-05-10 enligt Föreningar för avregistrering - RS 1997. -->
+<!-- Period: Registreringar: 1993 (Antagna föreningar - RS 1993). Avregistreringar: 1997 (Föreningar för avregistrering - RS 1997). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993); UFS 1997 (Protokoll - RS 1997). -->
 <!-- Orter: Rosersberg 1993 (Antagna föreningar - RS 1993). -->
 <!-- Föreningsnummer: 679 (Protokoll - RS 1997). -->

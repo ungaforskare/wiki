@@ -11,14 +11,15 @@ distrikt:
 orter:
   - "[[Gotland]]"
   - "[[Visby]]"
-start: 1998-01-01
+registreringar:
+  - "1998"
 källor:
   - "[[Antagna föreningar - RS 1998]]"
   - "[[Föreningar - RS 2002]]"
   - "[[Protokoll - RS 1998]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1998; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1998 (Antagna föreningar - RS 1998). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFÖS 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Gotland 1998 (Protokoll - RS 1998); Visby 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 863 (Protokoll - RS 1998). -->

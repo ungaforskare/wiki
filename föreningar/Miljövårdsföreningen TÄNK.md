@@ -9,12 +9,13 @@ orter:
   - "[[Gävle]]"
 ämnen:
   - miljö
-start: 1994-01-01
+registreringar:
+  - "1994"
 källor:
   - "[[Antagna föreningar - RS 1994]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1994; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 1994 (Antagna föreningar - RS 1994). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFCX 1994 (Antagna föreningar - RS 1994). -->
 <!-- Orter: Gävle 1994 (Antagna föreningar - RS 1994). -->
 <!-- Ämnen: miljö enligt namnet. -->

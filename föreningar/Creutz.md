@@ -7,15 +7,17 @@ distrikt:
   - "[[UFB (Unga Forskare Bergslagen)]]"
 orter:
   - "[[Falun]]"
-start: 1994-01-01
-end: 2008-03-29
+registreringar:
+  - "1994"
+avregistreringar:
+  - "2008"
 källor:
   - "[[Antagna föreningar - RS 1994]]"
   - "[[Föreningar för avregistrering - RS 2008]]"
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1994; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2008-03-29 enligt Föreningar för avregistrering - RS 2008. -->
+<!-- Period: Registreringar: 1994 (Antagna föreningar - RS 1994). Avregistreringar: 2008 (Föreningar för avregistrering - RS 2008). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFB 1994 (Antagna föreningar - RS 1994); UFB 2002 (Föreningar - RS 2002); UFB 2008 (Föreningar för avregistrering - RS 2008). -->
 <!-- Orter: Falun 1994 (Antagna föreningar - RS 1994); Falun 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 242 (Antagna föreningar - RS 1994). -->

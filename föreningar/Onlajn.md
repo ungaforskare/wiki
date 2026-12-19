@@ -1,12 +1,13 @@
 ---
 kategorier:
   - förening
-start: 2003-01-01
 distrikt:
   - "[[UFS (Unga Forskare Stockholm)]]"
+registreringar:
+  - "2003"
 källor:
   - "[[Antagna föreningar - RS 2003]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2003; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFS 2003 (Antagna föreningar - RS 2003). -->

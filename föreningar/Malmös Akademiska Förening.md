@@ -9,8 +9,10 @@ distrikt:
   - "[[UFSk (Unga Forskare Skåne)]]"
 orter:
   - "[[Malmö]]"
-start: 1997-01-01
-end: 2012-11-23
+registreringar:
+  - "1997"
+avregistreringar:
+  - "2012"
 källor:
   - "[[Antagna föreningar - RS 1997]]"
   - "[[Föreningar för avregistrering - RS 2012]]"
@@ -18,7 +20,7 @@ källor:
   - "[[Föreningar - RS 2002]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1997; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2012-11-23 enligt Föreningar för avregistrering - RS 2012. -->
+<!-- Period: Registreringar: 1997 (Antagna föreningar - RS 1997). Avregistreringar: 2012 (Föreningar för avregistrering - RS 2012). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997); UFSk 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Malmö enligt namnet. -->
 <!-- Föreningsnummer: 778 (Protokoll - RS 1997, Föreningar för avregistrering - RS 2012). -->

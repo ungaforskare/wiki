@@ -5,12 +5,13 @@ föreningsnummer:
   - "457"
 orter:
   - "[[Göteborg]]"
-start: 2001-01-01
+registreringar:
+  - "2001"
 källor:
   - "[[Antagna föreningar - RS 2001]]"
   - "[[Protokoll - RS 2001]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2001; bara året för riksstämman är känt. -->
+<!-- Period: Registreringar: 2001 (Antagna föreningar - RS 2001). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Orter: Göteborg enligt namnet. -->
 <!-- Föreningsnummer: 457 (Protokoll - RS 2001). -->

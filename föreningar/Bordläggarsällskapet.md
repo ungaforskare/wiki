@@ -3,12 +3,12 @@ kategorier:
   - förening
 föreningsnummer:
   - "396"
-start: 2012-01-01
-end: 2013-11-29
+avregistreringar:
+  - "2013"
 källor:
   - "[[Röstlängd - RS 2012]]"
   - "[[Föreningar för avregistrering - RS 2013]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Röstlängd - RS 2012; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2013-11-29 enligt Föreningar för avregistrering - RS 2013. -->
+<!-- Period: Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). -->
 <!-- Föreningsnummer: 396 (Föreningar för avregistrering - RS 2013). -->

@@ -44,6 +44,8 @@
     "utfall": "multitext",
     "skolor": "multitext",
     "ämnen": "multitext",
-    "föreningsnummer": "multitext"
+    "föreningsnummer": "multitext",
+    "registreringar": "multitext",
+    "avregistreringar": "multitext"
   }
 }

@@ -33,7 +33,7 @@ Varje fil ska ligga i en mapp. Om en fil kan tillhöra flera mappar, låt den va
 | Mapp | Innehåll | `kategorier` |
 |---|---|---|
 | `personer` | Personer som förekommer i källorna | `person` |
-| `föreningar` | Lokala medlemsföreningar i Unga Forskare | `förening` |
+| `föreningar` | Lokala medlemsföreningar i Unga Forskare. `start`/`end` gäller föreningens egen start och slut, när de är kända; åren då den antogs i och avregistrerades ur förbundet står i `registreringar`/`avregistreringar` | `förening` |
 | `distrikt` | Förbundets regionala distrikt | `distrikt` |
 | `verksamheter` | Verksamhet som förbundet självt har drivit: arrangemang, läger, verksamhetsgrupper, Riksstämman, Förbundsstyrelsen | `verksamheter` |
 | `organisationer` | Organisationer utanför förbundet: stiftelser, företag, myndigheter, andra föreningar och förbund | `extern` |

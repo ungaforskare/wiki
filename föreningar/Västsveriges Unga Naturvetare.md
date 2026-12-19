@@ -5,13 +5,15 @@ föreningsnummer:
   - "458"
 distrikt:
   - "[[UFV (Unga Forskare Väst)]]"
-start: 2003-01-01
-end: 2013-11-29
+registreringar:
+  - "2003"
+avregistreringar:
+  - "2013"
 källor:
   - "[[Antagna föreningar - RS 2003]]"
   - "[[Föreningar för avregistrering - RS 2013]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2003; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2013-11-29 enligt Föreningar för avregistrering - RS 2013. -->
+<!-- Period: Registreringar: 2003 (Antagna föreningar - RS 2003). Avregistreringar: 2013 (Föreningar för avregistrering - RS 2013). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Distrikt: UFV 2003 (Antagna föreningar - RS 2003). -->
 <!-- Föreningsnummer: 458 (Föreningar för avregistrering - RS 2013). -->

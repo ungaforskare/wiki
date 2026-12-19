@@ -5,8 +5,10 @@ föreningsnummer:
   - "364"
 orter:
   - "[[Ockelbo]]"
-start: 1998-01-01
-end: 2001-05-26
+registreringar:
+  - "1998"
+avregistreringar:
+  - "2001"
 källor:
   - "[[Antagna föreningar - RS 1998]]"
   - "[[Föreningar för avregistrering - RS 2001]]"
@@ -14,6 +16,6 @@ källor:
   - "[[Protokoll - RS 2001]]"
 ---
 
-<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 1998; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2001-05-26 enligt Föreningar för avregistrering - RS 2001. -->
+<!-- Period: Registreringar: 1998 (Antagna föreningar - RS 1998). Avregistreringar: 2001 (Föreningar för avregistrering - RS 2001). Registreringsåret är riksstämmans år; föreningen antogs sedan föregående stämma. -->
 <!-- Orter: Ockelbo 1998 (Protokoll - RS 1998). -->
 <!-- Föreningsnummer: 364 (Protokoll - RS 1998, Protokoll - RS 2001). -->
