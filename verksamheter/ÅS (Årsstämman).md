@@ -9,6 +9,9 @@ end: 1981-05-21
 verksamhetstyper:
   - stämma
 nämns_först: 1977
+källor:
+  - "[[Protokoll - ÅS 1977]]"
+  - "[[Protokoll - ÅS 1981]]"
 ---
 
 <!-- Period: Slutdatumet är det sista årsmötet, 21 maj 1981, enligt protokollets frontmatter; från 1982 hette stämman riksstämma. Startdatum saknas: ÅS 1977 (5 april 1977) är äldsta bevarade protokollet, men det beviljar ansvarsfrihet "för år 1976", så det var troligen inte första årsmötet. -->
