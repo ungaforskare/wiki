@@ -13,6 +13,9 @@ orter:
 avregistreringar:
   - "2013"
   - "2023"
+avregistreringsskäl:
+  - ingen årsrapportering
+  - utesluten
 källor:
   - "[[Föreningar för avregistrering - RS 2023]]"
   - "[[Föreningar - RS 2002]]"
@@ -23,6 +26,7 @@ källor:
 <!-- Distrikt: UFCX 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Gävle 2002 (Föreningar - RS 2002). -->
 <!-- Föreningsnummer: 327 (Föreningar för avregistrering - RS 2013). -->
+<!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2013: "Ingen årsrapportering 2012"); utesluten (Föreningar för avregistrering - RS 2023: "Uteslutning"). -->
 
 > [!WARNING]
 > Kan vara samma förening som "Naturvetenskapliga Föreningen Vasaskolan Gävle" (RS 2018). Se [Möjliga dubbletter](../om/Möjliga%20dubbletter.md).

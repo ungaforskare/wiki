@@ -14,6 +14,8 @@ registreringar:
   - "2003"
 avregistreringar:
   - "2012"
+avregistreringsskäl:
+  - på egen begäran
 källor:
   - "[[Antagna föreningar - RS 2003]]"
   - "[[Föreningar för avregistrering - RS 2012]]"
@@ -23,6 +25,7 @@ källor:
 <!-- Distrikt: UFÖS 2003 (Antagna föreningar - RS 2003). -->
 <!-- Orter: Jönköping enligt aliaset Xenon - Jönköpings Unga Forskare. -->
 <!-- Föreningsnummer: 877 (Föreningar för avregistrering - RS 2012). -->
+<!-- Avregistreringsskäl: på egen begäran (Föreningar för avregistrering - RS 2012: "På egen begäran"). -->
 
 ## Historik
 

@@ -1,4 +1,3 @@
-# Vyn Föreningens historik är gjord för att bäddas in i föreningsnoterna; se kommentaren vid vyn.
 filters:
   and:
     - file.ext == "md"
@@ -72,11 +71,9 @@ views:
         direction: ASC
   - type: table
     name: Föreningens historik
-    # Bäddas in i varje föreningsnot (## Historik). this är då föreningsnoten och vyn visar
-    # föreningens händelser. Öppnas basen direkt är this basfilen, och då visas alla listor.
     filters:
       and:
-        - 'if(this.file.folder == "föreningar", föreningar.contains(this.file) || file.hasLink(this.file), true)'
+        - if(this.file.folder == "föreningar", föreningar.contains(this.file) || file.hasLink(this.file), true)
     order:
       - år
       - formula.händelse

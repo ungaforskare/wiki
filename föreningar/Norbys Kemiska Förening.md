@@ -13,6 +13,8 @@ registreringar:
   - "1997"
 avregistreringar:
   - "1999"
+avregistreringsskäl:
+  - verksamheten upphört
 källor:
   - "[[Antagna föreningar - RS 1997]]"
   - "[[Föreningar för avregistrering - RS 1999]]"
@@ -25,6 +27,7 @@ källor:
 <!-- Orter: Uppsala 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 363 (Protokoll - RS 1997, Protokoll - RS 1999). -->
+<!-- Avregistreringsskäl: verksamheten upphört (Föreningar för avregistrering - RS 1999; Protokoll - RS 1999 §12: "på grund av att deras verksamhet upphört"). -->
 
 ## Historik
 

@@ -13,6 +13,8 @@ registreringar:
   - "1994"
 avregistreringar:
   - "1999"
+avregistreringsskäl:
+  - verksamheten upphört
 källor:
   - "[[Antagna föreningar - RS 1994]]"
   - "[[Föreningar för avregistrering - RS 1999]]"
@@ -24,6 +26,7 @@ källor:
 <!-- Orter: Gävle 1994 (Antagna föreningar - RS 1994); Gävle 1999 (Protokoll - RS 1999). -->
 <!-- Ämnen: kemi enligt namnet. -->
 <!-- Föreningsnummer: 353 (Antagna föreningar - RS 1994, Protokoll - RS 1999). -->
+<!-- Avregistreringsskäl: verksamheten upphört (Föreningar för avregistrering - RS 1999; Protokoll - RS 1999 §12: "på grund av att deras verksamhet upphört"). -->
 
 ## Historik
 

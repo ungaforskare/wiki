@@ -13,6 +13,8 @@ registreringar:
   - "1998"
 avregistreringar:
   - "2000"
+avregistreringsskäl:
+  - verksamheten upphört
 källor:
   - "[[Antagna föreningar - RS 1998]]"
   - "[[Föreningar för avregistrering - RS 2000]]"
@@ -25,6 +27,7 @@ källor:
 <!-- Orter: Vallentuna 1998 (Protokoll - RS 1998). -->
 <!-- Ämnen: biologi enligt namnet. -->
 <!-- Föreningsnummer: 693 (Protokoll - RS 1998, Protokoll - RS 2000). -->
+<!-- Avregistreringsskäl: verksamheten upphört (Föreningar för avregistrering - RS 2000; Protokoll - RS 2000 §16: "på grund av att deras verksamhet upphört"). -->
 
 ## Historik
 

@@ -46,6 +46,7 @@
     "ämnen": "multitext",
     "föreningsnummer": "multitext",
     "registreringar": "multitext",
-    "avregistreringar": "multitext"
+    "avregistreringar": "multitext",
+    "avregistreringsskäl": "multitext"
   }
 }

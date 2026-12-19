@@ -11,6 +11,8 @@ registreringar:
   - "1993"
 avregistreringar:
   - "1999"
+avregistreringsskäl:
+  - verksamheten upphört
 källor:
   - "[[Antagna föreningar - RS 1993]]"
   - "[[Föreningar för avregistrering - RS 1999]]"
@@ -21,6 +23,7 @@ källor:
 <!-- Distrikt: UFS 1993 (Antagna föreningar - RS 1993). -->
 <!-- Orter: Sollentuna 1993 (Antagna föreningar - RS 1993); Sollentuna 1999 (Protokoll - RS 1999). -->
 <!-- Föreningsnummer: 676 (Protokoll - RS 1999). -->
+<!-- Avregistreringsskäl: verksamheten upphört (Föreningar för avregistrering - RS 1999; Protokoll - RS 1999 §12: "på grund av att deras verksamhet upphört"). -->
 
 ## Historik
 

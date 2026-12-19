@@ -34,6 +34,8 @@ properties:
     displayName: Registrerad
   avregistreringar:
     displayName: Avregistrerad
+  avregistreringsskäl:
+    displayName: Skäl
 views:
   - type: table
     name: Verksamheter
@@ -114,6 +116,23 @@ views:
       - orter
     sort:
       - property: registreringar
+        direction: ASC
+  - type: table
+    name: Avregistreringsskäl
+    filters:
+      and:
+        - file.inFolder("föreningar")
+        - avregistreringsskäl
+    groupBy:
+      property: avregistreringsskäl
+      direction: ASC
+    order:
+      - file.name
+      - avregistreringar
+      - registreringar
+      - distrikt
+    sort:
+      - property: avregistreringar
         direction: ASC
   - type: table
     name: Distriktets föreningar

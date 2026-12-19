@@ -13,6 +13,8 @@ registreringar:
   - "1997"
 avregistreringar:
   - "2012"
+avregistreringsskäl:
+  - ingen årsrapportering
 källor:
   - "[[Antagna föreningar - RS 1997]]"
   - "[[Föreningar för avregistrering - RS 2012]]"
@@ -24,6 +26,7 @@ källor:
 <!-- Distrikt: UFSk 1997 (Protokoll - RS 1997); UFSk 2002 (Föreningar - RS 2002). -->
 <!-- Orter: Malmö enligt namnet. -->
 <!-- Föreningsnummer: 778 (Protokoll - RS 1997, Föreningar för avregistrering - RS 2012). -->
+<!-- Avregistreringsskäl: ingen årsrapportering (Föreningar för avregistrering - RS 2012: "Ingen årsrapport 2010 eller 2011"). -->
 
 > [!WARNING]
 > Aliaset "Malmö Academica Förening" (RS 2002) kan vara en felstavning eller en annan förening. Se [Möjliga dubbletter](../om/Möjliga%20dubbletter.md).
