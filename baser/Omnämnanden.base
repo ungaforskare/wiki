@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("dokument")
+formulas:
+  roller: '[if(mötesordförande, if(mötesordförande.contains(this.file), "mötesordförande", ""), ""), if(mötessekreterare, if(mötessekreterare.contains(this.file), "mötessekreterare", ""), ""), if(justerare, if(justerare.contains(this.file), "justerare", ""), ""), if(rösträknare, if(rösträknare.contains(this.file), "rösträknare", ""), ""), if(redaktionsutskott, if(redaktionsutskott.contains(this.file), "redaktionsutskott", ""), ""), if(inflytandepunktsansvariga, if(inflytandepunktsansvariga.contains(this.file), "inflytandepunktsansvarig", ""), ""), if(motionärer, if(motionärer.contains(this.file), "motionär", ""), ""), if(förslagsställare, if(förslagsställare.contains(this.file), "förslagsställare", ""), "")].filter(value)'
+properties:
+  file.name:
+    displayName: Dokument
+  år:
+    displayName: År
+  formula.roller:
+    displayName: Roll
+views:
+  - type: table
+    name: Organisationens historik
+    filters:
+      and:
+        - if(this.file.folder == "organisationer", file.hasLink(this.file), true)
+    order:
+      - år
+      - file.name
+    sort:
+      - property: år
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Personens dokument
+    filters:
+      and:
+        - if(this.file.folder == "personer", formula.roller.length > 0 || file.hasLink(this.file), true)
+    order:
+      - år
+      - file.name
+      - formula.roller
+    sort:
+      - property: år
+        direction: ASC
+      - property: file.name
+        direction: ASC

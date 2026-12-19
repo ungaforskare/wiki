@@ -26,11 +26,23 @@ Bäddas in i varje föreningsnot under `## Historik` med `![[Föreningar.base#F�
 
 ### Personens uppdrag
 
-Bäddas in i en personnot med `![[Förtroendeposter.base#Personens uppdrag]]`, och visar personens förtroendeposter.
+Bäddas in i varje personnot under `## Uppdrag` med `![[Förtroendeposter.base#Personens uppdrag]]`, och visar personens förtroendeposter.
 
 ## Motioner och propositioner
 
 [Motioner och propositioner](Motioner%20och%20propositioner.base): alla motioner och propositioner som stämmorna behandlade, med utfall.
+
+## Omnämnanden
+
+[Omnämnanden](Omnämnanden.base): i vilka dokument en organisation eller en person förekommer, år för år.
+
+### Organisationens historik
+
+Bäddas in i varje organisationsnot under `## Historik` med `![[Omnämnanden.base#Organisationens historik]]`, och visar dokumenten som länkar till organisationen.
+
+### Personens dokument
+
+Bäddas in i varje personnot under `## Dokument` med `![[Omnämnanden.base#Personens dokument]]`. Vyn visar dokumenten som länkar till personen, och kolumnen "Roll" visar om personen står i dokumentets egenskaper som till exempel mötesordförande, justerare eller motionär.
 
 ## Perioder
 
@@ -56,6 +68,10 @@ Underlaget för tidslinjerna i [Distrikt](../om/Distrikt.md) och [Verksamhetsgru
 ## Stämmor
 
 [Stämmor](Stämmor.base): alla årsstämmor och riksstämmor med nyckeltal, verksamhetsåren med antal medlemmar och föreningar, och vilka dokument vi har från varje stämma.
+
+### Stämmor i orten
+
+Bäddas in i ortnoterna under `## Stämmor` med `![[Stämmor.base#Stämmor i orten]]`, och visar stämmorna vars protokoll har orten i `orter`.
 
 ### Stämmornas dokument
 

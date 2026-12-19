@@ -153,3 +153,16 @@ views:
     sort:
       - property: file.folder
         direction: ASC
+  - type: table
+    name: Stämmor i orten
+    filters:
+      and:
+        - file.name.startsWith("Protokoll - ")
+        - if(this.file.folder == "platser/orter", if(orter, orter.contains(this.file), false), true)
+    order:
+      - formula.datum
+      - file.name
+      - platser
+    sort:
+      - property: start
+        direction: ASC
