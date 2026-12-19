@@ -3,12 +3,15 @@ web_archive:
   - http://lysator.liu.se
 kategorier:
   - förening
+start: 1991-01-01
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
 källor:
   - "[[Lysator (Unga Forskares webbplats 1995-1998)]]"
   - "[[Lysator - Kalendarium 1998]]"
 ---
+
+<!-- Period: start: första omnämnandet i dokumenten från RS 1991; föreningen kan vara äldre. -->
 
 Linköpings Universitets datorförening [LiU](../skolor/LiU%20(Linköpings%20Universitet).md)
 

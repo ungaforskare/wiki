@@ -9,7 +9,10 @@ källor:
   - "[[Verksamhetsplan 1997]]"
   - "[[Verksamhetsberättelse 1997]]"
   - "[[Verksamhetsplan 1998]]"
+start: 1982-05-08
 ---
+
+<!-- Period: Startdatumet är den första riksstämman, 8 maj 1982, enligt protokollets frontmatter. Stämman hette årsmöte till och med 1981, och stadgan från ÅS 1981 införde riksstämman. Riksstämman finns fortfarande, så slutdatum saknas. -->
 
 * 20–23 maj 1994 (pingsthelgen): Riksstämman hålls på S:t Sigfrids folkhögskola i Växjö, arrangerad av [UFÖS](../distrikt/UFÖS%20(Unga%20Forskare%20Östergötland%20Småland).md), med 130 deltagare. RS-chef var Stefan Bengtsson. ([UFÖS verksamhetsberättelse 1994](../källor/UFÖS%20verksamhetsberättelse%201994.md))
 * 25–28 maj 1995: Riksstämman hålls i Uppsala. UFÖS ordnade minibuss för deltagare från Gislaved och norrut. ([UFÖS verksamhetsberättelse 1995](../källor/UFÖS%20verksamhetsberättelse%201995.md))

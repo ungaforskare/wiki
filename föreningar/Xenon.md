@@ -4,6 +4,13 @@ aliases:
   - XENON
 kategorier:
   - förening
+start: 2003-01-01
+end: 2012-11-23
 distrikt:
   - "[[UFÖS (Unga Forskare Östergötland Småland)]]"
+källor:
+  - "[[Antagna föreningar - RS 2003]]"
+  - "[[Föreningar för avregistrering - RS 2012]]"
 ---
+
+<!-- Period: start: antagen sedan föregående riksstämma enligt Antagna föreningar - RS 2003; bara året för riksstämman är känt. end: avregistrerad på riksstämman 2012-11-23 enligt Föreningar för avregistrering - RS 2012. -->

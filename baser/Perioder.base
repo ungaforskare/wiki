@@ -1,0 +1,78 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.name != "index"
+    - or:
+        - file.inFolder("föreningar")
+        - file.inFolder("distrikt")
+        - file.inFolder("verksamheter")
+formulas:
+  från: if(start, start.format("YYYY"), "")
+  till: if(end, end.format("YYYY"), "")
+  typ: file.folder
+properties:
+  file.name:
+    displayName: Namn
+  formula.från:
+    displayName: Från
+  formula.till:
+    displayName: Till
+  formula.typ:
+    displayName: Typ
+  distrikt:
+    displayName: Distrikt
+views:
+  - type: table
+    name: Verksamheter
+    filters:
+      and:
+        - file.inFolder("verksamheter")
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Distrikt
+    filters:
+      and:
+        - file.inFolder("distrikt")
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Föreningar
+    filters:
+      and:
+        - file.inFolder("föreningar")
+    order:
+      - file.name
+      - formula.från
+      - formula.till
+      - distrikt
+    sort:
+      - property: start
+        direction: ASC
+  - type: table
+    name: Aktiva ett visst år
+    filters:
+      and:
+        - start
+        - start <= date("1995-12-31")
+        - or:
+            - end.isEmpty()
+            - end >= date("1995-01-01")
+    order:
+      - formula.typ
+      - file.name
+      - formula.från
+      - formula.till
+    sort:
+      - property: start
+        direction: ASC

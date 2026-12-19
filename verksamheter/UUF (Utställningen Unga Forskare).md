@@ -5,4 +5,7 @@ aliases:
   - Utställningen Unga Forskare
 kategorier:
   - verksamheter
+start: 1963-01-01
 ---
+
+<!-- Period: Startåret 1963 har årsprecision. Utställningen anordnades först av Stiftelsen Unga Forskare och är alltså äldre än förbundet (1977). Den pågår fortfarande. -->
