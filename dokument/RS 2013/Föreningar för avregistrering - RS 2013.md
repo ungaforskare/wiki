@@ -1,3 +1,43 @@
+---
+år: 2013
+antal_föreningar: 31
+föreningar:
+  - "[[Gothenburg Youth Science Initiative]]"
+  - "[[Bananforskarna]]"
+  - "[[Elektronikföreningen]]"
+  - "[[Naturens Vänner]]"
+  - "[[Naturvetenskapliga Föreningen]]"
+  - "[[Forskare utan framsteg]]"
+  - "[[Föreningen Uppsala Naturvetare]]"
+  - "[[Bordläggarsällskapet]]"
+  - "[[FUFFENS]]"
+  - "[[Västsveriges unga naturvetare]]"
+  - "[[Göteborgs Unga Forskare och Naturvetenskapsfrämjande]]"
+  - "[[Kemisk Ungdom]]"
+  - "[[Stockholms Herpetologiska Förening]]"
+  - "[[Skånes Kunskapscentra]]"
+  - "[[Otium Cum Dignitate]]"
+  - "[[Veritas Naturae]]"
+  - "[[Södertäljes Unga Forskare Förening]]"
+  - "[[Steg för framtiden]]"
+  - "[[Egna vingar flyg- och astronomiklubben]]"
+  - "[[Postern miljö Kultur och sport]]"
+  - "[[UFS Medlemsförening - UMF]]"
+  - "[[Kärlek till alla]]"
+  - "[[Six Feet under teknik & forskning]]"
+  - "[[Samskolans Matematik- och Fysikförening]]"
+  - "[[Mätta Fysiker]]"
+  - "[[Postern Göteborg]]"
+  - "[[Föreningen Unga naturvetare]]"
+  - "[[Linköping Mad Scientists]]"
+  - "[[Ventus]]"
+  - "[[Värnamos Unga forskare förening]]"
+  - "[[Södra Latins Språksällskap]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[avregistrering]]"
+---
+
 ## Föreningar för avregistrering
 
 Föreningar för avregistrering under Riksstämman 2013.

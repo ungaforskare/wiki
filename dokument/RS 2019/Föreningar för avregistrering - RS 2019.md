@@ -1,6 +1,11 @@
 ---
 år: 2019
 antal_föreningar: 4
+föreningar:
+  - "[[Kemi- och biotekniksektionen inom TLTH]]"
+  - "[[Mendels ärtor]]"
+  - "[[Östra Science club]]"
+  - "[[AstraZenecas Sommarforskarskola]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

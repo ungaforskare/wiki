@@ -1,6 +1,13 @@
 ---
 år: 2024
 antal_föreningar: 6
+föreningar:
+  - "[[Kemi- och biotekniksektionen inom TLTH|Kemi- och Biotekniksektionen inom TLTH]]"
+  - "[[ProCivitas Vetenskapsråd]]"
+  - "[[Widerströmska forskningsföreningen]]"
+  - "[[Mathematics for the future]]"
+  - "[[Ung Vetenskapssport]]"
+  - "[[Kodsport Sverige|Kodsport]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

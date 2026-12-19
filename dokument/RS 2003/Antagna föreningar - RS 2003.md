@@ -1,6 +1,19 @@
 ---
 år: 2003
 antal_föreningar: 12
+föreningar:
+  - "[[Västsveriges Unga Naturvetare]]"
+  - "[[KringLAN]]"
+  - "[[Gasterix]]"
+  - "[[Sundsvalls Molekylförening]]"
+  - "[[Miljönissarnas Unga Forskare Förening]]"
+  - "[[UGUUF (Utställningsgruppen och Utställarna)|Utställningsgruppen och Utställarna]]"
+  - "[[Data & Elektronikföreningen Stockholm]]"
+  - "[[Onlajn]]"
+  - "[[Datorföreningen Andromeda]]"
+  - "[[FUFÖS (Föreningen Unga Forskare Östra Götaland)|Föreningen Unga Forskare Östra Götaland]]"
+  - "[[Xenon|Xenon - Jönköpings Unga Forskare]]"
+  - "[[Strömbacka Dataförening]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"

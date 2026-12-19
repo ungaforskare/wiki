@@ -1,6 +1,24 @@
 ---
 år: 1991
 antal_föreningar: 17
+föreningar:
+  - "[[Spångbergs UF|Spångbergsgymnasiets Unga Forskare]]"
+  - "[[Datoranvändarföreningen i Gävle]]"
+  - "[[Naturvetenskapliga Föreningen vid Bessemergymnasiet]]"
+  - "[[Hofors Heavy Hacking Club]]"
+  - "[[CPU 2.0]]"
+  - "[[Lidköpings Unga Forskare]]"
+  - "[[Fanatiska Forskares Förening]]"
+  - "[[Molekylföreningen]]"
+  - "[[Dataklubben Orion|Orion]]"
+  - "[[Jokkmokks Unga Forskares Förening|Jokkmokks Unga Forskare]]"
+  - "[[MIPS]]"
+  - "[[Stockholms Naturvetenskapliga och Intellektuella Forskarförening|Stockholms Naturvetensk. och Intellektuella Forskarför.]]"
+  - "[[Ekebyholms datorklubb]]"
+  - "[[Lidingö Unga Forskare]]"
+  - "[[Kaosymmetria|Delta]]"
+  - "[[Caos Media|Caos]]"
+  - "[[WOUFF|Westerviks Ortens Unga Forskare Förening]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[nyregistrering]]"

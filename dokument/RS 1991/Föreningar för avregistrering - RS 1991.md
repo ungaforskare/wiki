@@ -1,6 +1,23 @@
 ---
 år: 1991
 antal_föreningar: 16
+föreningar:
+  - "[[Skinnskattebergs Unga Forskare]]"
+  - "[[Köpings Ullevielevers Unga Forskare]]"
+  - "[[Nyköpings Unga Forskare]]"
+  - "[[Katrineholmsnejdens Unga Forskare]]"
+  - "[[Nordliga Observations- och Rymdfartssällskapet]]"
+  - "[[Datora]]"
+  - "[[Anderstorpsskolans Unga Forskare]]"
+  - "[[Skellefteå Unga Forskare]]"
+  - "[[Reptilia]]"
+  - "[[Norra Reals Naturvetenskapliga Förening]]"
+  - "[[Hässelbystrands Fotoklubb]]"
+  - "[[Andromeda]]"
+  - "[[Natek-Söderslätts Naturtekniska Förening]]"
+  - "[[Panta Rei]]"
+  - "[[Petri Young Scientist]]"
+  - "[[Spectra]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

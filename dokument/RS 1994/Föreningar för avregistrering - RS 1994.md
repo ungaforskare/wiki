@@ -1,6 +1,20 @@
 ---
 år: 1994
 antal_föreningar: 13
+föreningar:
+  - "[[Karlstads Tekn UFFörening]]"
+  - "[[Avesta UF]]"
+  - "[[Kristineberg Computer Club]]"
+  - "[[Uppsala Amiga Soc]]"
+  - "[[Skuggspel Fotoförening|Skuggspel, Fotoförening]]"
+  - "[[Mark-Svenljunga UF]]"
+  - "[[Cul De Sac]]"
+  - "[[Thorildsplans UF]]"
+  - "[[Ronneby TF]]"
+  - "[[Veritas Naturae]]"
+  - "[[Scientific Mjölby]]"
+  - "[[Nucleus Intelligentiae]]"
+  - "[[Appendix UF]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

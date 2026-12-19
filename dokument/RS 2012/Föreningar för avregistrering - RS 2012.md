@@ -1,6 +1,30 @@
 ---
 år: 2012
 antal_föreningar: 23
+föreningar:
+  - "[[MOFUS]]"
+  - "[[Malmös Akademiska Förening]]"
+  - "[[Pi]]"
+  - "[[Föreningen för Kinesiska Forskare och Studenter i Luleå]]"
+  - "[[Komputer And Science Society]]"
+  - "[[Föreningen Arkitektur och Teknikstudenterna]]"
+  - "[[Baltazars Unga]]"
+  - "[[Framtid Utan Droger i Malmö]]"
+  - "[[Datatekniksektionen inom TLTH]]"
+  - "[[GammaGamma]]"
+  - "[[TEND UFS]]"
+  - "[[Stockholm Linux User Group]]"
+  - "[[Hjärnverket]]"
+  - "[[Chalmers Engineering Trainee Appointment]]"
+  - "[[Uppsala Ubuntu Förening|Uppsala Ubuntu förening]]"
+  - "[[TEND CX]]"
+  - "[[TEND UFSk|TEND UFSK]]"
+  - "[[Kalmar Datorklubb]]"
+  - "[[Xenon|Xenon - Jönköpings Unga Forskare]]"
+  - "[[Radikala Allvetare]]"
+  - "[[Ambassadörerna]]"
+  - "[[Föreningen Unga Forskare Lidingö]]"
+  - "[[Technology and Science Orchestra]]"
 kategorier:
   - "[[RS (Riksstämman)|Riksstämman]]"
   - "[[avregistrering]]"

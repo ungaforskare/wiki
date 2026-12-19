@@ -1,0 +1,53 @@
+---
+år: 2001
+antal_föreningar: 41
+föreningar:
+  - "[[Teknis Radioklubb]]"
+  - "[[Cosmoz]]"
+  - "[[HiSci]]"
+  - "[[Datoranvändare i ovan Siljan]]"
+  - "[[Rino]]"
+  - "[[Bollnäs Datorförening]]"
+  - "[[Naturvetenskapliga Föreningen Delta]]"
+  - "[[Datoranvändarföreningen i Gävle]]"
+  - "[[Ainstains Lärjungar]]"
+  - "[[Unix Computing Society]]"
+  - "[[Alingsås Unga Forskare]]"
+  - "[[Bertils Brutala Biologer]]"
+  - "[[Kattegattgymnasiets Unga Forskare]]"
+  - "[[Logarithmica]]"
+  - "[[Timrå Unga Forskare]]"
+  - "[[Lycksele Unga Forskare]]"
+  - "[[HUGA|Unga ForskareFöreningen Huga]]"
+  - "[[FÖN (Föreningen Överblivna Norrlänningar)|Föreningen Överblivna Norrlänningar]]"
+  - "[[Vilhelmina Entropi]]"
+  - "[[Järfälla Unga Forskare]]"
+  - "[[Nacka Unga Forskare]]"
+  - "[[Täby Unga Forskare]]"
+  - "[[Naturvetarföreningen PSI]]"
+  - "[[Valhall Unga Forskare]]"
+  - "[[Unga Forskare Kärrtorp]]"
+  - "[[Föreningen Chemologer I Tiden]]"
+  - "[[Sollentunas Unga Forskare]]"
+  - "[[Queritatures Insatiabiles]]"
+  - "[[Xplorers - Södertälje Unga Forskare]]"
+  - "[[Derivatan]]"
+  - "[[Svalövs Astronomiklubb]]"
+  - "[[Gullstrandsskolans Naturvetarförening]]"
+  - "[[Vellinge Data Förening]]"
+  - "[[Sigma]]"
+  - "[[Cercatores]]"
+  - "[[Internat Interactive Communication Society]]"
+  - "[[Pi]]"
+  - "[[Latins Forskare]]"
+  - "[[Norrköpings Dator Förening]]"
+  - "[[Furuheds Ungdomar Laborerar]]"
+  - "[[D95B]]"
+källor:
+  - "[[Protokoll - RS 2001]]"
+kategorier:
+  - "[[RS (Riksstämman)|Riksstämman]]"
+  - "[[avregistrering]]"
+---
+
+Föreningar som avregistrerades på [Riksstämman 2001](Protokoll%20-%20RS%202001.md) ([§16](Protokoll%20-%20RS%202001.md#16-avregistrering-av-föreningar-samt-rapport-om-föreningar-anslutna-sedan-2000)). Listan står i protokollet.
