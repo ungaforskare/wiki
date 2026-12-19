@@ -12,3 +12,5 @@ källor:
 verksamhetstyper:
   - projekt
 ---
+
+<!-- Period: Startåret 1993 bygger på Verksamhetsberättelse 2000 ("har sedan 1993 drivit ett projekt") och Verksamhetsplan 1993, med årsprecision. Slutdatumet har månadsprecision: projektet "utvärderades under 2000 och avslutades i juni" enligt Verksamhetsberättelse 2000. -->
