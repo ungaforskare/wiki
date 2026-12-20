@@ -6,7 +6,7 @@ filters:
         - kategorier.contains("motion")
         - kategorier.contains("proposition")
 formulas:
-  typ: if(kategorier.contains("motion"), "motion", "proposition")
+  proposal_type: if(kategorier.contains("motion"), "motion", "proposition")
 properties:
   file.name:
     displayName: Not
@@ -14,7 +14,7 @@ properties:
     displayName: År
   namn:
     displayName: Namn
-  formula.typ:
+  formula.proposal_type:
     displayName: Typ
   utfall:
     displayName: Utfall
@@ -27,7 +27,7 @@ views:
     name: Alla
     order:
       - år
-      - formula.typ
+      - formula.proposal_type
       - file.name
       - utfall
       - motionärer
@@ -72,7 +72,7 @@ views:
       direction: ASC
     order:
       - år
-      - formula.typ
+      - formula.proposal_type
       - file.name
     sort:
       - property: år

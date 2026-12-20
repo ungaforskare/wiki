@@ -8,6 +8,8 @@ Förklaringar till baserna och vyerna står här och inte i basfilerna, eftersom
 
 Några vyer är gjorda för att bäddas in i en not och visar då det som hör till just den noten. I vyn är `this` den not som vyn är inbäddad i. Öppnar man basen direkt är `this` basfilen, och då visar vyn allt, utan att filtrera.
 
+Quartz kan inte läsa namn med å, ä eller ö i filter och formler. Därför skrivs en sådan egenskap i ett uttryck som `note["ämnen"]` i stället för `ämnen`, och formlerna har engelska namn (`formula.from_date`), eftersom formeln själv visar vad den räknar ut. Egenskaperna behåller sina svenska namn, och kolumnens rubrik sätts med `displayName`. I `order`, `sort` och `groupBy` går å, ä och ö bra.
+
 ## Föreningar
 
 [Föreningar](Föreningar.base): föreningar som antogs och avregistrerades och som hade ombud på stämmorna, år för år. Vyerna utgår från listnoterna i `dokument/` (antagna och avregistrerade föreningar, föreningsförteckningar och röstlängder) och deras egenskap `föreningar`.
