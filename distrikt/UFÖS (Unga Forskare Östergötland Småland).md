@@ -8,8 +8,11 @@ web_archive:
   - http://www.lysator.liu.se/fuf/d/ufos/
 kategorier:
   - distrikt
+start: 1981-01-01
 end: 2015-12-31
 källor:
+  - "[[Verksamhetsberättelse 1990]]"
+  - "[[Verksamhetsberättelse 1992]]"
   - "[[UFÖS verksamhetsberättelse 1994]]"
   - "[[UFÖS verksamhetsberättelse 1995]]"
   - "[[UFÖS verksamhetsberättelse 1996]]"
@@ -17,10 +20,9 @@ källor:
   - "[[Lysator - UFÖS 1997-1998]]"
 landsdelar:
   - Götaland
-nämns_först: 1984
 ---
 
-<!-- Period: Slutåret 2015 bygger på RS 2023:s allmänna uppgift att distrikten avvecklades 2015, med årsprecision. Startåret är okänt: UFÖS verksamhetsberättelse 1994 nämner en grundare men inte grundningsåret. Distriktet nämns från RS 1984 till Verksamhetsberättelse 2012 (som Unga Forskare Östra Götaland). -->
+<!-- Period: Slutåret 2015 bygger på RS 2023:s allmänna uppgift att distrikten avvecklades 2015, med årsprecision. Startåret 1981 är året då distriktet registrerades hos förbundet, enligt distriktstabellerna i Verksamhetsberättelse 1990 och 1992, med årsprecision. UFÖS verksamhetsberättelse 1994 nämner en grundare men inte grundningsåret. Distriktet nämns från RS 1984 till Verksamhetsberättelse 2012 (som Unga Forskare Östra Götaland). -->
 
 ## Hemsida
 
