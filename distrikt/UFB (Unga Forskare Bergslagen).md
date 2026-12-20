@@ -9,16 +9,18 @@ web_archive:
   - http://ufb.fuf.org
 kategorier:
   - distrikt
+start: 1979-01-01
 end: 2015-03-23
 landsdelar:
   - Svealand
-nämns_först: 1980
 källor:
+  - "[[Verksamhetsberättelse 1990]]"
+  - "[[Verksamhetsberättelse 1992]]"
   - "[[Protokoll - ÅS 1980]]"
   - "[[Proposition - Distriktens kapital - RS 2023]]"
 ---
 
-<!-- Period: Slutdatumet är dagen då distriktets årsmöte beslutade att lägga ned verksamheten, enligt propositionen Distriktens kapital (RS 2023). Avregistrering hos Skatteverket beslutades 1 september 2023. Startår okänt; distriktet nämns första gången som "UF Bergslagen" i närvarolistan vid ÅS 1980. -->
+<!-- Period: Slutdatumet är dagen då distriktets årsmöte beslutade att lägga ned verksamheten, enligt propositionen Distriktens kapital (RS 2023). Avregistrering hos Skatteverket beslutades 1 september 2023. Startåret 1979 är året då distriktet registrerades hos förbundet, enligt distriktstabellerna i Verksamhetsberättelse 1990 och 1992, med årsprecision. Distriktet nämns första gången som "UF Bergslagen" i närvarolistan vid ÅS 1980. -->
 
 Unga Forskare bergslagen
 

@@ -9,12 +9,16 @@ web_archive:
 kategorier:
   - distrikt
 källor:
+  - "[[Verksamhetsberättelse 1990]]"
+  - "[[Verksamhetsberättelse 1992]]"
   - "[[Lysator - Kalendarium 1998]]"
+start: 1976-01-01
 landsdelar:
   - Svealand
-nämns_först: 1978
 nämns_sist: 2017
 ---
+
+<!-- Period: Startåret 1976 är året då distriktet registrerades hos förbundet, enligt distriktstabellerna i Verksamhetsberättelse 1990 och 1992, med årsprecision. Det är året före förbundets bildande 1977. Distriktet nämns första gången 1978. Slutet är okänt. -->
 
 Arrangerade LARK
 
