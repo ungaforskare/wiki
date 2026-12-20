@@ -7,21 +7,21 @@ filters:
         - file.inFolder("distrikt")
         - file.inFolder("verksamheter")
 formulas:
-  från: if(start, start.format("YYYY"), "")
-  till: if(end, end.format("YYYY"), "")
-  typ: file.folder
-  etikett: file.name.split(" (")[0].split(" - ")[0]
-  från_datum: if(start, start.format("YYYY-MM-DD"), if(nämns_först, "" + nämns_först + "-01-01", ""))
-  till_datum: if(end, end.format("YYYY-MM-DD"), if(nämns_sist, "" + nämns_sist + "-12-31", ""))
-  gantt: 'if(formula.från_datum && formula.till_datum, if(start, "", "? ") + formula.etikett + if(end, "", if(nämns_sist >= 2025, " →", " ?")) + " : " + formula.från_datum + ", " + formula.till_datum, "")'
+  from_year: if(start, start.format("YYYY"), "")
+  to_year: if(end, end.format("YYYY"), "")
+  entity_type: file.folder
+  label: file.name.split(" (")[0].split(" - ")[0]
+  from_date: if(start, start.format("YYYY-MM-DD"), if(note["nämns_först"], "" + note["nämns_först"] + "-01-01", ""))
+  to_date: if(end, end.format("YYYY-MM-DD"), if(note["nämns_sist"], "" + note["nämns_sist"] + "-12-31", ""))
+  gantt: 'if(formula.from_date && formula.to_date, if(start, "", "? ") + formula.label + if(end, "", if(note["nämns_sist"] >= 2025, " →", " ?")) + " : " + formula.from_date + ", " + formula.to_date, "")'
 properties:
   file.name:
     displayName: Namn
-  formula.från:
+  formula.from_year:
     displayName: Från
-  formula.till:
+  formula.to_year:
     displayName: Till
-  formula.typ:
+  formula.entity_type:
     displayName: Typ
   distrikt:
     displayName: Distrikt
@@ -53,9 +53,9 @@ properties:
     displayName: Nämns först
   nämns_sist:
     displayName: Nämns sist
-  formula.från_datum:
+  formula.from_date:
     displayName: Från datum
-  formula.till_datum:
+  formula.to_date:
     displayName: Till datum
   formula.gantt:
     displayName: Rad i tidslinjen
@@ -67,8 +67,8 @@ views:
         - file.inFolder("verksamheter")
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
     sort:
       - property: start
         direction: ASC
@@ -79,8 +79,8 @@ views:
         - file.inFolder("distrikt")
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - föregångare
       - efterföljare
     sort:
@@ -94,8 +94,8 @@ views:
     order:
       - file.name
       - föreningstyper
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - distrikt
@@ -117,8 +117,8 @@ views:
       direction: ASC
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
     sort:
@@ -129,14 +129,14 @@ views:
     filters:
       and:
         - file.inFolder("föreningar")
-        - ämnen
+        - note["ämnen"]
     groupBy:
       property: ämnen
       direction: ASC
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - orter
@@ -148,14 +148,14 @@ views:
     filters:
       and:
         - file.inFolder("föreningar")
-        - föreningstyper
+        - note["föreningstyper"]
     groupBy:
       property: föreningstyper
       direction: ASC
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - skolor
@@ -168,7 +168,7 @@ views:
     filters:
       and:
         - file.inFolder("föreningar")
-        - avregistreringsskäl
+        - note["avregistreringsskäl"]
     groupBy:
       property: avregistreringsskäl
       direction: ASC
@@ -188,8 +188,8 @@ views:
         - if(this.file.folder == "distrikt", distrikt.contains(this.file) || file.hasLink(this.file), true)
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - distrikt
@@ -208,8 +208,8 @@ views:
         - if(this.file.folder == "skolor", skolor.contains(this.file) || file.hasLink(this.file), true)
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - orter
@@ -225,8 +225,8 @@ views:
         - if(this.file.folder == "verksamheter", verksamheter.contains(this.file), true)
     order:
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
       - registreringar
       - avregistreringar
       - distrikt
@@ -242,10 +242,10 @@ views:
         - start <= date("1995-12-31")
         - if(end, end >= date("1995-01-01"), true)
     order:
-      - formula.typ
+      - formula.entity_type
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
     sort:
       - property: start
         direction: ASC
@@ -276,15 +276,15 @@ views:
       direction: ASC
     order:
       - file.name
-      - formula.från_datum
-      - formula.till_datum
+      - formula.from_date
+      - formula.to_date
       - nämns_först
       - nämns_sist
       - formula.gantt
     sort:
-      - property: formula.från_datum
+      - property: formula.from_date
         direction: ASC
-      - property: formula.till_datum
+      - property: formula.to_date
         direction: ASC
       - property: file.name
         direction: ASC
@@ -299,15 +299,15 @@ views:
       direction: ASC
     order:
       - file.name
-      - formula.från_datum
-      - formula.till_datum
+      - formula.from_date
+      - formula.to_date
       - nämns_först
       - nämns_sist
       - formula.gantt
     sort:
-      - property: formula.från_datum
+      - property: formula.from_date
         direction: ASC
-      - property: formula.till_datum
+      - property: formula.to_date
         direction: ASC
       - property: file.name
         direction: ASC
@@ -316,14 +316,14 @@ views:
     filters:
       and:
         - start || end
-        - if(källor, källor.length == 0, true)
+        - if(note["källor"], note["källor"].length == 0, true)
     order:
-      - formula.typ
+      - formula.entity_type
       - file.name
-      - formula.från
-      - formula.till
+      - formula.from_year
+      - formula.to_year
     sort:
-      - property: formula.typ
+      - property: formula.entity_type
         direction: ASC
       - property: file.name
         direction: ASC

@@ -2,9 +2,9 @@ filters:
   and:
     - file.ext == "md"
     - file.inFolder("dokument")
-    - föreningar
+    - note["föreningar"]
 formulas:
-  händelse: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", if(file.name.startsWith("Röstlängd"), "ombud på stämman", "förteckning")))
+  event: if(file.name.startsWith("Antagna") || file.name.startsWith("Föreningsrapport"), "antagna", if(file.name.startsWith("Föreningar för avregistrering"), "avregistrerade", if(file.name.startsWith("Röstlängd"), "ombud på stämman", "förteckning")))
 properties:
   antal_ombud:
     displayName: Ombud
@@ -16,14 +16,14 @@ properties:
     displayName: Antal
   föreningar:
     displayName: Föreningar
-  formula.händelse:
+  formula.event:
     displayName: Händelse
 views:
   - type: table
     name: Per år
     order:
       - år
-      - formula.händelse
+      - formula.event
       - antal_föreningar
       - file.name
     sort:
@@ -35,7 +35,7 @@ views:
     name: Antagna
     filters:
       and:
-        - formula.händelse == "antagna"
+        - formula.event == "antagna"
     order:
       - år
       - antal_föreningar
@@ -49,7 +49,7 @@ views:
     name: Avregistrerade
     filters:
       and:
-        - formula.händelse == "avregistrerade"
+        - formula.event == "avregistrerade"
     order:
       - år
       - antal_föreningar
@@ -63,7 +63,7 @@ views:
     name: Ombud på stämmorna
     filters:
       and:
-        - formula.händelse == "ombud på stämman"
+        - formula.event == "ombud på stämman"
     order:
       - år
       - antal_ombud
@@ -76,10 +76,10 @@ views:
     name: Föreningens historik
     filters:
       and:
-        - if(this.file.folder == "föreningar", föreningar.contains(this.file) || file.hasLink(this.file), true)
+        - if(this.file.folder == "föreningar", note["föreningar"].contains(this.file) || file.hasLink(this.file), true)
     order:
       - år
-      - formula.händelse
+      - formula.event
       - file.name
     sort:
       - property: år

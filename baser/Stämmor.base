@@ -3,12 +3,12 @@ filters:
     - file.ext == "md"
     - file.inFolder("dokument")
 formulas:
-  saknas: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
-  datum: start.format("YYYY-MM-DD")
-  år: start.format("YYYY")
-  typ: if(kategorier, kategorier.filter(!("" + value).contains("stämman")), [])
+  missing: if(bilagetyper, if(dokumenttyper, bilagetyper.filter(!dokumenttyper.contains(value)), bilagetyper), [])
+  date: start.format("YYYY-MM-DD")
+  year: start.format("YYYY")
+  document_type: if(kategorier, kategorier.filter(!("" + value).contains("stämman")), [])
 properties:
-  formula.typ:
+  formula.document_type:
     displayName: Typ
   stadgeparagrafer:
     displayName: Paragrafer
@@ -18,9 +18,9 @@ properties:
     displayName: Hedersmedlemmar
   file.name:
     displayName: Dokument
-  formula.datum:
+  formula.date:
     displayName: Datum
-  formula.år:
+  formula.year:
     displayName: År
   medlemsavgift:
     displayName: Medlemsavgift (kr)
@@ -44,7 +44,7 @@ properties:
     displayName: Status
   file.folder:
     displayName: Stämma
-  formula.saknas:
+  formula.missing:
     displayName: Saknar
 views:
   - type: table
@@ -54,7 +54,7 @@ views:
         - file.name.startsWith("Protokoll - ")
     order:
       - file.name
-      - formula.datum
+      - formula.date
       - platser
       - orter
       - mötesordförande
@@ -68,7 +68,7 @@ views:
       and:
         - file.name.startsWith("Protokoll - ")
     order:
-      - formula.år
+      - formula.year
       - file.name
       - medlemsavgift
       - medlemsavgiftsår
@@ -85,7 +85,7 @@ views:
       and:
         - file.name.startsWith("Verksamhetsberättelse ")
     order:
-      - formula.år
+      - formula.year
       - file.name
       - antal_medlemmar
       - antal_föreningar
@@ -99,10 +99,10 @@ views:
         - file.name.startsWith("Protokoll - RS ") || file.name.startsWith("Protokoll - ÅS ")
     order:
       - file.name
-      - formula.år
+      - formula.year
       - bilagetyper
       - dokumenttyper
-      - formula.saknas
+      - formula.missing
     sort:
       - property: start
         direction: ASC
@@ -114,7 +114,7 @@ views:
         - if(dokumenttyper, dokumenttyper.contains("verksamhetsberättelse"), false)
     order:
       - file.name
-      - formula.år
+      - formula.year
       - dokumenttyper
     sort:
       - property: start
@@ -127,7 +127,7 @@ views:
         - if(dokumenttyper, !dokumenttyper.contains("verksamhetsberättelse"), true)
     order:
       - file.name
-      - formula.år
+      - formula.year
       - dokumenttyper
     sort:
       - property: start
@@ -169,7 +169,7 @@ views:
         - file.name.startsWith("Protokoll - ")
         - if(this.file.folder == "platser/orter", if(orter, orter.contains(this.file), false), true)
     order:
-      - formula.datum
+      - formula.date
       - file.name
       - platser
     sort:
@@ -182,7 +182,7 @@ views:
         - file.name.startsWith("Protokoll - ")
         - hedersmedlemmar
     order:
-      - formula.år
+      - formula.year
       - file.name
       - hedersmedlemmar
     sort:
@@ -215,7 +215,7 @@ views:
     order:
       - bilagenummer
       - file.name
-      - formula.typ
+      - formula.document_type
       - dokumentstatus
     sort:
       - property: file.name
@@ -232,7 +232,7 @@ views:
     order:
       - bilagenummer
       - file.name
-      - formula.typ
+      - formula.document_type
       - dokumentstatus
     sort:
       - property: file.name
